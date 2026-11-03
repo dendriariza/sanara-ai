@@ -30,6 +30,21 @@ npx serve out             # or: python3 -m http.server 3000 --directory out
    ```
    Rows without doc_id + page + quote are rejected and printed to stderr — fix them in the pipeline, not here.
 
+## 1b. Phase 1 — document ingest (after step 1)
+
+Run `db/004_document_pages.sql` in the SQL editor. Then, on any machine with the report PDFs:
+
+```bash
+pip install -r pipeline/requirements.txt
+export DATABASE_URL='postgresql://...'                   # session pooler URI
+export SUPABASE_URL='https://<ref>.supabase.co'
+export SUPABASE_SECRET_KEY='sb_secret_...'
+python3 -I pipeline/ingest.py --dir ~/reports            # files named TICKER_TYPE_FY.pdf, e.g. ADRO_SR_2024.pdf
+```
+
+Each PDF is hashed, uploaded to the private `source-docs` bucket, and split into `document_pages` rows.
+Seed placeholder document rows are retired automatically once the real file for that ticker/type/FY lands.
+
 ## 2. GitHub (5 min)
 
 Private repo `sanara-indonesia/sanara-ai` (or under your own account). Commit everything except what `.gitignore` excludes. **Never commit `.env`.**
