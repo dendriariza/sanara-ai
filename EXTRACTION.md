@@ -1,0 +1,58 @@
+# Extraction & QC — operating guide
+
+The "qualified database" is `observations`. Nothing enters it without a human decision. Everything upstream is staging.
+
+```
+taxonomy/SANARA_Indicator_Taxonomy.xlsx   (QC team edits)        ──taxonomy_import.py──▶  indicators (versioned)
+PDF reports                                ──ingest.py──▶  documents + document_pages (+ Storage)
+                                           ──triage.py──▶  page_triage           keyword prefilter → cheap model confirms
+                                           ──extract.py─▶  extractions (staging) two strong-model passes + mechanical gates
+                                           ──qc_export.py▶ QC_*.xlsx             reviewer decides in Excel
+                                           ──qc_import.py▶ observations (qualified) + examples (learning bank)
+                                           ──eval.py────▶  eval_runs             recall/precision vs gold set, per version
+```
+
+## One-time setup
+
+1. Supabase SQL editor: run `db/004_document_pages.sql` then `db/005_extraction.sql` (both idempotent).
+2. GitHub repo → Settings → Secrets and variables → Actions → **Secrets**: `DATABASE_URL` (session pooler URI), `SUPABASE_URL`,
+   `SUPABASE_SECRET_KEY`, `ANTHROPIC_API_KEY` (console.anthropic.com → API keys; set a monthly spend limit there, e.g. $300).
+   **Variables** (optional): `MODEL_TRIAGE`, `MODEL_EXTRACT` — defaults in `pipeline/llm.py`; confirm current model ids at docs.claude.com.
+3. Import the taxonomy: `python3 -I pipeline/taxonomy_import.py --version 0.2 --by "Name"` (needs `DATABASE_URL` locally, or run once from
+   a Jupyter cell). The workbook becomes the QC team's file from this point.
+
+## Daily loop
+
+| Step | Who | Where | Command / action |
+|---|---|---|---|
+| Ingest PDFs | engineer / you | laptop or Jupyter (needs the files) | `python3 -I pipeline/ingest.py --dir ~/reports` |
+| Extract | anyone | GitHub → Actions → **extraction** → Run workflow | leave doc_ids empty = all un-extracted docs; or paste doc_ids. Start with `limit=10` on one doc to see cost and quality. |
+| Review | QC team | Excel | download the `qc-workbooks-run_…` artifact from the Actions run; one file per ticker; fill DECISION / corrected_* / REASON_CODE / note / reviewer |
+| Import decisions | QC team or you | GitHub | drop the reviewed .xlsx into `qc_reviewed/` on main (GitHub web upload works). The **qc-import** workflow runs, promotes approvals, moves the file to `qc_imported/`. |
+| See it live | — | sanara-ai.vercel.app | within 5 minutes: observation counts, issuer pages show approved values with quotes |
+| Improve | QC team | the taxonomy workbook | edit keywords / rules / notes; add a Changelog row; re-import as a new version; the next run's `eval.py` shows the change |
+
+## Gold set (do this first — it is what makes the numbers mean anything)
+
+`python3 -I pipeline/eval.py --gold-template > gold.csv`, hand-fill ~25 values per ticker across indicators and both FYs
+(value as printed, page, verbatim quote), then `python3 -I pipeline/eval.py --load-gold gold.csv --by "Name"`.
+Every extraction run then reports recall and precision per indicator against it.
+
+## Reading a QC workbook
+
+- **Green** rows: both passes agree and all gates pass → usually approve after a glance at the page.
+- **Amber**: passes disagree → read both quotes; one is often the prior-year column or a parent-only figure.
+- **Red**: a mechanical gate failed. `gate_quote ✗` means the quote is not verbatim on the page — treat as suspect until you open the PDF.
+- `defer` sends the row to the other reviewer (four-eyes on the hard ones only).
+
+## Cost control
+
+Triage uses the cheap model on keyword-candidate pages only; extraction uses the strong model twice per (page, indicator).
+Expect low single-digit USD per report. `extraction_runs.input_tokens/output_tokens` record usage per run; the Anthropic console
+spend limit is the hard stop.
+
+## Model risk notes (for the governance page / an examiner)
+
+Prompts are versioned (`PROMPT_VERSION` in `pipeline/common.py`), taxonomy is versioned, every staged row records model id, run id,
+taxonomy version, prompt version, and the three mechanical gate results. Approved rows carry reviewer identity and timestamp.
+Changes to prompts or taxonomy are compared on the gold set before use (`eval.py --compare`).

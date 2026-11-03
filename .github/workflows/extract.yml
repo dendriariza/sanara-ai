@@ -1,0 +1,96 @@
+name: extraction
+
+# Manual run: Actions tab -> "extraction" -> Run workflow -> fill inputs.
+# Scheduled: weekly, picks up any ingested document that has no extraction run yet.
+# Secrets (repo Settings -> Secrets and variables -> Actions):
+#   DATABASE_URL, SUPABASE_URL, SUPABASE_SECRET_KEY, ANTHROPIC_API_KEY
+# Optional repo variables: MODEL_TRIAGE, MODEL_EXTRACT
+
+on:
+  workflow_dispatch:
+    inputs:
+      doc_ids:
+        description: "doc_id(s), space-separated (e.g. ADRO_SR_2024_1a2b3c4d). Leave empty to process all un-extracted documents."
+        required: false
+        default: ""
+      min_conf:
+        description: "triage confidence threshold"
+        required: false
+        default: "0.5"
+      limit:
+        description: "max (page, indicator) pairs per document (testing); empty = all"
+        required: false
+        default: ""
+      export_qc:
+        description: "export QC workbooks as a downloadable artifact"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC
+
+concurrency:
+  group: extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODEL_TRIAGE: ${{ vars.MODEL_TRIAGE }}
+      MODEL_EXTRACT: ${{ vars.MODEL_EXTRACT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: Resolve documents
+        id: docs
+        run: |
+          if [ -n "${{ github.event.inputs.doc_ids }}" ]; then
+            echo "docs=${{ github.event.inputs.doc_ids }}" >> "$GITHUB_OUTPUT"
+          else
+            python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import os, psycopg
+          with psycopg.connect(os.environ["DATABASE_URL"]) as c, c.cursor() as cur:
+              cur.execute("""select d.doc_id from documents d
+                             where d.storage_path is not null
+                               and exists (select 1 from document_pages p where p.doc_id = d.doc_id)
+                               and not exists (select 1 from extraction_runs r where d.doc_id = any(r.doc_ids) and r.status='done')
+                             order by d.ticker, d.fiscal_year desc""")
+              print("docs=" + " ".join(r[0] for r in cur.fetchall()))
+          EOF
+          fi
+          cat "$GITHUB_OUTPUT"
+
+      - name: Triage + extract
+        if: steps.docs.outputs.docs != ''
+        run: |
+          args=""
+          for d in ${{ steps.docs.outputs.docs }}; do args="$args --doc $d"; done
+          [ -n "${{ github.event.inputs.limit }}" ] && args="$args --limit ${{ github.event.inputs.limit }}"
+          python3 -I pipeline/extract.py $args --min-conf "${{ github.event.inputs.min_conf || '0.5' }}" | tee extract.log
+          grep -o 'run_[0-9T_a-f]*' extract.log | tail -1 > run_id.txt
+          echo "run_id=$(cat run_id.txt)" >> "$GITHUB_ENV"
+
+      - name: Evaluate against gold set
+        if: env.run_id != ''
+        run: python3 -I pipeline/eval.py --run "$run_id" || true
+
+      - name: Export QC workbooks
+        if: env.run_id != '' && (github.event.inputs.export_qc == 'true' || github.event_name == 'schedule')
+        run: python3 -I pipeline/qc_export.py --run "$run_id" --out qc
+
+      - uses: actions/upload-artifact@v4
+        if: env.run_id != ''
+        with:
+          name: qc-workbooks-${{ env.run_id }}
+          path: qc/
+          retention-days: 30

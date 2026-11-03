@@ -1,0 +1,33 @@
+name: qc-import
+
+# Reviewed QC workbooks are committed to qc_reviewed/ (or uploaded via "Run workflow" is not possible for files,
+# so: commit the reviewed .xlsx into qc_reviewed/ on main; this job imports every file there and moves it to qc_imported/).
+
+on:
+  push:
+    paths: ["qc_reviewed/**.xlsx"]
+  workflow_dispatch:
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - name: Import reviewed workbooks
+        run: |
+          shopt -s nullglob
+          mkdir -p qc_imported
+          for f in qc_reviewed/*.xlsx; do
+            echo "== $f"; python3 -I pipeline/qc_import.py "$f" && git mv "$f" "qc_imported/$(basename "$f")"
+          done
+      - name: Commit moves
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git diff --cached --quiet || (git commit -m "qc: imported reviewed workbooks" && git push)
