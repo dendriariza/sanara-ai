@@ -1,0 +1,587 @@
+[
+ {
+  "ticker": "ACES",
+  "name": "PT Aspirasi Hidup Indonesia Tbk",
+  "former_name": "PT Ace Hardware Indonesia Tbk",
+  "sector_idx": "Consumer Cyclicals",
+  "subsector_idx": "Retailing",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ADMR",
+  "name": "PT Adaro Minerals Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Coal",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ADRO",
+  "name": "PT Alamtri Resources Indonesia Tbk",
+  "former_name": "PT Adaro Energy Indonesia Tbk",
+  "sector_idx": "Energy",
+  "subsector_idx": "Coal",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "AKRA",
+  "name": "PT AKR Corporindo Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Oil, Gas & Coal Distribution",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "AMMN",
+  "name": "PT Amman Mineral Internasional Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Metals & Minerals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "AMRT",
+  "name": "PT Sumber Alfaria Trijaya Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Food & Staples Retailing",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ANTM",
+  "name": "PT Aneka Tambang Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Metals & Minerals",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "ARTO",
+  "name": "PT Bank Jago Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ASII",
+  "name": "PT Astra International Tbk",
+  "former_name": null,
+  "sector_idx": "Industrials",
+  "subsector_idx": "Multi-sector Holdings",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "BBCA",
+  "name": "PT Bank Central Asia Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "BBNI",
+  "name": "PT Bank Negara Indonesia (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "BBRI",
+  "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "BBTN",
+  "name": "PT Bank Tabungan Negara (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "BMRI",
+  "name": "PT Bank Mandiri (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "BRIS",
+  "name": "PT Bank Syariah Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Financials",
+  "subsector_idx": "Banks",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "BRPT",
+  "name": "PT Barito Pacific Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Chemicals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "CPIN",
+  "name": "PT Charoen Pokphand Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Food & Beverage",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "CTRA",
+  "name": "PT Ciputra Development Tbk",
+  "former_name": null,
+  "sector_idx": "Properties & Real Estate",
+  "subsector_idx": "Real Estate Development",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ESSA",
+  "name": "PT ESSA Industries Indonesia Tbk",
+  "former_name": "PT Surya Esa Perkasa Tbk",
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Chemicals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "EXCL",
+  "name": "PT XLSmart Telecom Sejahtera Tbk",
+  "former_name": "PT XL Axiata Tbk",
+  "sector_idx": "Infrastructure",
+  "subsector_idx": "Telecommunication",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "GOTO",
+  "name": "PT GoTo Gojek Tokopedia Tbk",
+  "former_name": null,
+  "sector_idx": "Technology",
+  "subsector_idx": "Software & IT Services",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ICBP",
+  "name": "PT Indofood CBP Sukses Makmur Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Food & Beverage",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "INCO",
+  "name": "PT Vale Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Metals & Minerals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "INDF",
+  "name": "PT Indofood Sukses Makmur Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Food & Beverage",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "INKP",
+  "name": "PT Indah Kiat Pulp & Paper Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Paper & Forest Products",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ISAT",
+  "name": "PT Indosat Tbk",
+  "former_name": null,
+  "sector_idx": "Infrastructure",
+  "subsector_idx": "Telecommunication",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "ITMG",
+  "name": "PT Indo Tambangraya Megah Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Coal",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "JPFA",
+  "name": "PT Japfa Comfeed Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Food & Beverage",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "JSMR",
+  "name": "PT Jasa Marga (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Infrastructure",
+  "subsector_idx": "Transportation Infrastructure",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "KLBF",
+  "name": "PT Kalbe Farma Tbk",
+  "former_name": null,
+  "sector_idx": "Healthcare",
+  "subsector_idx": "Pharmaceuticals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "MAPA",
+  "name": "PT MAP Aktif Adiperkasa Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Cyclicals",
+  "subsector_idx": "Retailing",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "MAPI",
+  "name": "PT Mitra Adiperkasa Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Cyclicals",
+  "subsector_idx": "Retailing",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "MBMA",
+  "name": "PT Merdeka Battery Materials Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Metals & Minerals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "MDKA",
+  "name": "PT Merdeka Copper Gold Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Metals & Minerals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "MEDC",
+  "name": "PT Medco Energi Internasional Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Oil & Gas",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "PGAS",
+  "name": "PT Perusahaan Gas Negara Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Oil & Gas",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "PGEO",
+  "name": "PT Pertamina Geothermal Energy Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Alternative Energy",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "PTBA",
+  "name": "PT Bukit Asam Tbk",
+  "former_name": null,
+  "sector_idx": "Energy",
+  "subsector_idx": "Coal",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "SIDO",
+  "name": "PT Industri Jamu dan Farmasi Sido Muncul Tbk",
+  "former_name": null,
+  "sector_idx": "Healthcare",
+  "subsector_idx": "Pharmaceuticals",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "SMGR",
+  "name": "PT Semen Indonesia (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Basic Materials",
+  "subsector_idx": "Construction Materials",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "SMRA",
+  "name": "PT Summarecon Agung Tbk",
+  "former_name": null,
+  "sector_idx": "Properties & Real Estate",
+  "subsector_idx": "Real Estate Development",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "TLKM",
+  "name": "PT Telkom Indonesia (Persero) Tbk",
+  "former_name": null,
+  "sector_idx": "Infrastructure",
+  "subsector_idx": "Telecommunication",
+  "is_soe": true,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "TOWR",
+  "name": "PT Sarana Menara Nusantara Tbk",
+  "former_name": null,
+  "sector_idx": "Infrastructure",
+  "subsector_idx": "Telecommunication",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ },
+ {
+  "ticker": "UNTR",
+  "name": "PT United Tractors Tbk",
+  "former_name": null,
+  "sector_idx": "Industrials",
+  "subsector_idx": "Industrial Goods",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "in_progress",
+  "coverage_since": "2026-07-10"
+ },
+ {
+  "ticker": "UNVR",
+  "name": "PT Unilever Indonesia Tbk",
+  "former_name": null,
+  "sector_idx": "Consumer Non-Cyclicals",
+  "subsector_idx": "Household Goods",
+  "is_soe": false,
+  "universe_tag": [
+   "LQ45"
+  ],
+  "coverage_status": "not_covered",
+  "coverage_since": null
+ }
+]

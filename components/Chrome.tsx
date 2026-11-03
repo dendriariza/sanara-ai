@@ -1,0 +1,76 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+
+const NAV = [
+  { href: "/", label: "Coverage" },
+  { href: "/indicators/", label: "Indicators" },
+  { href: "/methodology/", label: "Methodology" },
+  { href: "/governance/", label: "Governance" },
+];
+
+export function TopBar({ active, sampleMode }: { active: string; sampleMode?: boolean }) {
+  return (
+    <>
+      <div className="topbar">
+        <div className="wrap row">
+          <Link href="/" className="wordmark">SANARA <span>Intelligence</span></Link>
+          <nav className="nav">
+            {NAV.map((n) => (
+              <Link key={n.href} href={n.href} className={active === n.label ? "active" : ""}>{n.label}</Link>
+            ))}
+          </nav>
+        </div>
+      </div>
+      <div className="subbar">
+        <div className="wrap row">
+          <span><b>Universe</b> IDX · LQ45 initial</span>
+          <span><b>Methodology</b> v0.1</span>
+          <span><b>Model</b> investor-side, subscriber-pays</span>
+          <span><b>Jurisdiction</b> OJK POJK 51 → PSPK 1/2</span>
+        </div>
+      </div>
+      {sampleMode && (
+        <div className="banner">
+          <div className="wrap row">
+            DEMO BUILD — rows marked SAMPLE are illustrative placeholders, not extracted data. Production hides them.
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
+export function Footer() {
+  return (
+    <footer className="wrap">
+      <div>SANARA Intelligence · a project of SANARA Indonesia, New York · sanara.ai</div>
+      <div>Data as disclosed by issuers in filings to IDX/OJK. Every value carries document, page and verbatim quote. Not investment advice.</div>
+    </footer>
+  );
+}
+
+export function Page({ active, sampleMode, children }: { active: string; sampleMode?: boolean; children: ReactNode }) {
+  return (
+    <>
+      <TopBar active={active} sampleMode={sampleMode} />
+      <main className="wrap">{children}</main>
+      <Footer />
+    </>
+  );
+}
+
+export function Status({ s }: { s: "covered" | "in_progress" | "not_covered" }) {
+  const label = s === "covered" ? "Covered" : s === "in_progress" ? "In progress" : "Not covered";
+  return <span className={`st ${s}`}><i />{label}</span>;
+}
+
+export function TierBadge({ t }: { t?: string | null }) {
+  const v = t ?? "NR";
+  return <span className={`tier ${v}`}>{v === "NR" ? "NR" : v}</span>;
+}
+
+export function fmt(n?: number | null, unit?: string | null) {
+  if (n == null) return "—";
+  const s = Math.abs(n) >= 1000 ? n.toLocaleString("en-US") : String(n);
+  return unit ? `${s} ${unit}` : s;
+}

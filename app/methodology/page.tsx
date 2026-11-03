@@ -1,0 +1,86 @@
+import { getData } from "@/lib/data";
+import { Page } from "@/components/Chrome";
+
+export const dynamic = "force-static";
+
+export default async function Methodology() {
+  const db = getData();
+  const [versions, stats] = await Promise.all([db.listMethodologyVersions(), db.stats()]);
+  const v = versions[0];
+  return (
+    <Page active="Methodology" sampleMode={stats.sample_mode}>
+      <div className="pagehead">
+        <div>
+          <div className="kicker">Methodology</div>
+          <h1>Disclosure scrutiny framework, v{v?.version ?? "0.1"}</h1>
+          <p className="lede">{v?.summary}</p>
+        </div>
+        <div className="meta">Effective {v?.effective_from}<br />Status: working draft<br />Next review: on PSPK final issuance</div>
+      </div>
+
+      <div className="prose numbered" style={{ paddingTop: 8 }}>
+        <h2>What is being assessed</h2>
+        <p>
+          SANARA Intelligence assesses the <em>quality, completeness and verifiability of sustainability disclosure</em>
+          by Indonesian listed issuers. It does not rate environmental or social performance, and it does not produce a
+          single ESG score. Each issuer receives a decomposable profile: six layers, each with its own tier and its own
+          evidence trail, and an overall tier that is a rule-based roll-up rather than a weighted average.
+        </p>
+
+        <h2>Regulatory baseline</h2>
+        <p>
+          The completeness layer is measured against the disclosure mandate in force for the fiscal year assessed:
+          POJK 51/POJK.03/2017 and its technical annex (SEOJK 16/2021) for FY2023–FY2025, transitioning to PSPK 1 and
+          PSPK 2 (OJK's ISSB-aligned standards) as their phased effective dates arrive from 2027. The TKBI (Taksonomi
+          untuk Keuangan Berkelanjutan Indonesia) is used only for the taxonomy-alignment layer, where the issuer's own
+          classification claims are tested against the taxonomy's technical screening criteria.
+        </p>
+
+        <h2>The six layers</h2>
+        <ol>
+          <li><b>Completeness vs mandate.</b> Share of mandated disclosure elements present, by annex section, with "present but non-responsive" counted separately from "absent".</li>
+          <li><b>Internal consistency.</b> Agreement of the same figure across annual report, sustainability report and IDX financial filings; boundary changes flagged, not penalised, when explained.</li>
+          <li><b>Assurance credibility.</b> Existence, level (reasonable / limited), standard (ISAE 3000, AA1000AS) and scope of external assurance; provider independence; whether assured figures are the ones the issuer headlines.</li>
+          <li><b>Commitment–action gap.</b> For each stated target: quantified? time-bound? baseline stated? progress reported against it in the following year? Capex or operating evidence consistent with the target?</li>
+          <li><b>Specificity.</b> Density of verifiable claims per narrative page; use of boilerplate detected by cross-issuer text similarity.</li>
+          <li><b>TKBI taxonomy alignment.</b> Whether green/transition classification claims are made, for what share of activity, and whether the technical screening criteria and do-no-significant-harm tests are evidenced. Coal-related "transition" claims are assessed against the taxonomy's own conditions, not against an external view of coal.</li>
+        </ol>
+
+        <h2>Evidence standard</h2>
+        <p>
+          No value enters the indicator store without a document identifier, page number and verbatim quote. Extraction
+          is three-tier: deterministic routing of document sections, model-based page classification, and model-based
+          targeted extraction with the model identifier and run id recorded on every row. A sample of rows per issuer
+          per fiscal year is human-verified (<code>quote_verified</code>); the verified share is published on the
+          coverage page. Restated figures are preserved as superseded rows, never overwritten.
+        </p>
+
+        <h2>Tiers and the NR state</h2>
+        <p>
+          Tiers A–D are assigned per layer only once the evidence threshold for that layer is met (minimum document set
+          catalogued, minimum indicator coverage extracted and verified). Below threshold the layer is NR — not rated —
+          and the overall tier is NR regardless of the other layers. NR is a statement about SANARA's evidence, not
+          about the issuer.
+        </p>
+
+        <h2>Model risk governance</h2>
+        <p>
+          The extraction layer is treated as a model under SR 11-7 discipline: documented design, pre-deployment
+          validation against a hand-extracted gold set, ongoing monitoring of disagreement rates by indicator and by
+          language, and a change log tied to methodology versions. Governance mapping to IOSCO's 2021 recommendations
+          on ESG ratings and data providers is maintained on the Governance page.
+        </p>
+
+        <h2>Versioning</h2>
+        <table className="data" style={{ marginTop: 8 }}>
+          <thead><tr><th>Version</th><th>Effective</th><th>Summary</th></tr></thead>
+          <tbody>
+            {versions.map((x) => (
+              <tr key={x.version}><td className="mono">{x.version}</td><td className="mono">{x.effective_from}</td><td style={{ fontSize: 14 }}>{x.summary}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Page>
+  );
+}

@@ -1,0 +1,358 @@
+[
+ {
+  "indicator_id": "ENV.GHG.S1",
+  "label": "GHG emissions — Scope 1",
+  "pillar": "E",
+  "unit_default": "tCO2e",
+  "value_type": "numeric",
+  "gri": [
+   "305-1"
+  ],
+  "ojk_pojk51": [
+   "F.3"
+  ],
+  "ojk_pspk": [
+   "PSPK 2 ¶29(a)(i)"
+  ],
+  "sasb": [
+   "sector code 110a.1"
+  ],
+  "tcfd": [
+   "Metrics & Targets"
+  ],
+  "issb": [
+   "IFRS S2 ¶29(a)"
+  ],
+  "definition": "Gross direct GHG emissions, consolidated boundary as disclosed.",
+  "sort_order": 10
+ },
+ {
+  "indicator_id": "ENV.GHG.S2",
+  "label": "GHG emissions — Scope 2",
+  "pillar": "E",
+  "unit_default": "tCO2e",
+  "value_type": "numeric",
+  "gri": [
+   "305-2"
+  ],
+  "ojk_pojk51": [
+   "F.3"
+  ],
+  "ojk_pspk": [
+   "PSPK 2 ¶29(a)(i)"
+  ],
+  "sasb": [
+   "sector code 110a.1"
+  ],
+  "tcfd": [
+   "Metrics & Targets"
+  ],
+  "issb": [
+   "IFRS S2 ¶29(a)"
+  ],
+  "definition": "Indirect emissions from purchased energy; location- or market-based as disclosed.",
+  "sort_order": 20
+ },
+ {
+  "indicator_id": "ENV.GHG.S3",
+  "label": "GHG emissions — Scope 3",
+  "pillar": "E",
+  "unit_default": "tCO2e",
+  "value_type": "numeric",
+  "gri": [
+   "305-3"
+  ],
+  "ojk_pojk51": [
+   "F.3"
+  ],
+  "ojk_pspk": [
+   "PSPK 2 ¶29(a)(i)"
+  ],
+  "sasb": [],
+  "tcfd": [
+   "Metrics & Targets"
+  ],
+  "issb": [
+   "IFRS S2 ¶29(a)(iii)"
+  ],
+  "definition": "Value-chain emissions; categories covered must be noted in scope_note.",
+  "sort_order": 30
+ },
+ {
+  "indicator_id": "ENV.GHG.INT",
+  "label": "GHG intensity",
+  "pillar": "E",
+  "unit_default": "tCO2e / unit",
+  "value_type": "numeric",
+  "gri": [
+   "305-4"
+  ],
+  "ojk_pojk51": [
+   "F.3"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [
+   "Metrics & Targets"
+  ],
+  "issb": [],
+  "definition": "Emissions per unit of output or revenue; denominator in scope_note.",
+  "sort_order": 40
+ },
+ {
+  "indicator_id": "ENV.ENE.TOT",
+  "label": "Energy consumption within organisation",
+  "pillar": "E",
+  "unit_default": "GJ",
+  "value_type": "numeric",
+  "gri": [
+   "302-1"
+  ],
+  "ojk_pojk51": [
+   "F.2"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Total energy consumed inside the reporting boundary.",
+  "sort_order": 50
+ },
+ {
+  "indicator_id": "ENV.WAT.CON",
+  "label": "Water consumption",
+  "pillar": "E",
+  "unit_default": "megalitres",
+  "value_type": "numeric",
+  "gri": [
+   "303-5"
+  ],
+  "ojk_pojk51": [
+   "F.4"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Total water consumed (withdrawal minus discharge).",
+  "sort_order": 60
+ },
+ {
+  "indicator_id": "ENV.WST.GEN",
+  "label": "Waste generated",
+  "pillar": "E",
+  "unit_default": "tonnes",
+  "value_type": "numeric",
+  "gri": [
+   "306-3"
+  ],
+  "ojk_pojk51": [
+   "F.5"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Total waste generated, hazardous and non-hazardous.",
+  "sort_order": 70
+ },
+ {
+  "indicator_id": "ENV.BIO.OPS",
+  "label": "Operations in or adjacent to protected areas",
+  "pillar": "E",
+  "unit_default": null,
+  "value_type": "boolean",
+  "gri": [
+   "304-1"
+  ],
+  "ojk_pojk51": [
+   "F.6"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Whether any site is in or adjacent to protected / high-biodiversity-value areas.",
+  "sort_order": 80
+ },
+ {
+  "indicator_id": "SOC.OHS.LTIFR",
+  "label": "Lost-time injury frequency rate",
+  "pillar": "S",
+  "unit_default": "per 1,000,000 hours",
+  "value_type": "numeric",
+  "gri": [
+   "403-9"
+  ],
+  "ojk_pojk51": [
+   "F.9"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "LTIFR as disclosed; denominator basis in scope_note.",
+  "sort_order": 110
+ },
+ {
+  "indicator_id": "SOC.OHS.FAT",
+  "label": "Work-related fatalities",
+  "pillar": "S",
+  "unit_default": "count",
+  "value_type": "numeric",
+  "gri": [
+   "403-9"
+  ],
+  "ojk_pojk51": [
+   "F.9"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Employee and contractor fatalities, as disclosed.",
+  "sort_order": 120
+ },
+ {
+  "indicator_id": "SOC.DIV.WOM",
+  "label": "Women in workforce",
+  "pillar": "S",
+  "unit_default": "%",
+  "value_type": "numeric",
+  "gri": [
+   "405-1"
+  ],
+  "ojk_pojk51": [
+   "F.8"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Share of women among total employees.",
+  "sort_order": 130
+ },
+ {
+  "indicator_id": "SOC.COM.ENG",
+  "label": "Local community engagement programmes",
+  "pillar": "S",
+  "unit_default": null,
+  "value_type": "boolean",
+  "gri": [
+   "413-1"
+  ],
+  "ojk_pojk51": [
+   "F.10"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Formal community engagement / impact assessment disclosed.",
+  "sort_order": 140
+ },
+ {
+  "indicator_id": "GOV.ACR.INC",
+  "label": "Confirmed corruption incidents",
+  "pillar": "G",
+  "unit_default": "count",
+  "value_type": "numeric",
+  "gri": [
+   "205-3"
+  ],
+  "ojk_pojk51": [
+   "F.11"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Number of confirmed incidents in the period.",
+  "sort_order": 210
+ },
+ {
+  "indicator_id": "GOV.BRD.SUS",
+  "label": "Board-level sustainability oversight",
+  "pillar": "G",
+  "unit_default": null,
+  "value_type": "boolean",
+  "gri": [
+   "2-12",
+   "2-13"
+  ],
+  "ojk_pojk51": [
+   "C.1"
+  ],
+  "ojk_pspk": [
+   "PSPK 1 ¶27"
+  ],
+  "sasb": [],
+  "tcfd": [
+   "Governance"
+  ],
+  "issb": [
+   "IFRS S1 ¶27"
+  ],
+  "definition": "A named board body or director with explicit sustainability responsibility.",
+  "sort_order": 220
+ },
+ {
+  "indicator_id": "GOV.ASR.EXT",
+  "label": "External assurance of sustainability report",
+  "pillar": "X",
+  "unit_default": null,
+  "value_type": "categorical",
+  "gri": [
+   "2-5"
+  ],
+  "ojk_pojk51": [
+   "Art. 10"
+  ],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "reasonable / limited / none; provider and standard recorded on the document row.",
+  "sort_order": 310
+ },
+ {
+  "indicator_id": "X.TGT.NZ",
+  "label": "Net-zero or absolute reduction target disclosed",
+  "pillar": "X",
+  "unit_default": null,
+  "value_type": "boolean",
+  "gri": [
+   "305-5"
+  ],
+  "ojk_pojk51": [
+   "F.3"
+  ],
+  "ojk_pspk": [
+   "PSPK 2 ¶33"
+  ],
+  "sasb": [],
+  "tcfd": [
+   "Metrics & Targets"
+  ],
+  "issb": [
+   "IFRS S2 ¶33"
+  ],
+  "definition": "Quantified, time-bound GHG target stated; details in commitments table.",
+  "sort_order": 320
+ },
+ {
+  "indicator_id": "X.TKBI.ALIGN",
+  "label": "TKBI taxonomy alignment claim",
+  "pillar": "X",
+  "unit_default": null,
+  "value_type": "categorical",
+  "gri": [],
+  "ojk_pojk51": [],
+  "ojk_pspk": [],
+  "sasb": [],
+  "tcfd": [],
+  "issb": [],
+  "definition": "Whether the issuer claims green / transition classification under TKBI, and for what share of activity.",
+  "sort_order": 330
+ }
+]
