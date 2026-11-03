@@ -7,9 +7,9 @@ const isStatic = process.env.STATIC_EXPORT === "1";
 
 const nextConfig = {
   reactStrictMode: true,
-  // Demo / static mode: `npm run demo:build` emits ./out with the seed data baked in.
-  // Production on Vercel: leave STATIC_EXPORT unset; pages render from Supabase at request time.
-  ...(isStatic ? { output: "export", trailingSlash: true } : {}),
+  // Pages use ISR (revalidate = 300). For a fully static demo build from seed data,
+  // set STATIC_EXPORT=1 (note: ISR is ignored under static export).
+  ...(isStatic ? { output: "export", trailingSlash: true } : { trailingSlash: true }),
   images: { unoptimized: true },
   webpack: (config) => {
     config.resolve.alias["@"] = __dirname;

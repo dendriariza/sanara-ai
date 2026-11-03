@@ -4,8 +4,8 @@ import { getData } from "@/lib/data";
 import { Page, Status, TierBadge, fmt } from "@/components/Chrome";
 import type { Layer } from "@/lib/types";
 
-export const dynamic = "force-static";
-export const dynamicParams = false;
+export const revalidate = 300; // ISR: refresh from the database every 5 minutes
+export const dynamicParams = true; // tickers added after the build render on first request
 
 export async function generateStaticParams() {
   const issuers = await getData().listIssuers();

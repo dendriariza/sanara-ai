@@ -1,7 +1,7 @@
 import { getData } from "@/lib/data";
 import { Page } from "@/components/Chrome";
 
-export const dynamic = "force-static";
+export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
 
 export default async function Indicators() {
   const db = getData();

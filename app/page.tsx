@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getData } from "@/lib/data";
 import { Page, Status, TierBadge } from "@/components/Chrome";
 
-export const dynamic = "force-static";
+export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
 
 export default async function Home() {
   const db = getData();
