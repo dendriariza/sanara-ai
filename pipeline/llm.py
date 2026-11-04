@@ -12,8 +12,8 @@ Check current ids and pricing at https://docs.claude.com before a large run.
 import os, json, time
 import anthropic
 
-MODEL_TRIAGE = os.environ.get("MODEL_TRIAGE", "claude-haiku-5-5")
-MODEL_EXTRACT = os.environ.get("MODEL_EXTRACT", "claude-sonnet-5-5")
+MODEL_TRIAGE = os.environ.get("MODEL_TRIAGE") or "claude-haiku-5-5"
+MODEL_EXTRACT = os.environ.get("MODEL_EXTRACT") or "claude-sonnet-5-5"
 
 _client = None
 def client():

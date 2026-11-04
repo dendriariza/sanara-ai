@@ -93,7 +93,7 @@ def new_run(cur, taxonomy_version, doc_ids, notes=""):
     run_id = f"run_{dt.datetime.utcnow():%Y%m%dT%H%M%S}_{uuid.uuid4().hex[:6]}"
     cur.execute("""insert into extraction_runs (run_id, taxonomy_version, prompt_version, model_triage, model_extract, doc_ids, notes)
                    values (%s,%s,%s,%s,%s,%s,%s)""",
-                (run_id, taxonomy_version, PROMPT_VERSION, MODEL_TRIAGE, os.environ.get("MODEL_EXTRACT", "claude-sonnet-5-5"), doc_ids, notes))
+                (run_id, taxonomy_version, PROMPT_VERSION, MODEL_TRIAGE, (os.environ.get("MODEL_EXTRACT") or "claude-sonnet-5-5"), doc_ids, notes))
     return run_id
 
 
