@@ -25,11 +25,32 @@ def client():
     return _client
 
 
+def _extract_json(text: str):
+    """Fallback: pull the first JSON object out of free text."""
+    start = text.find("{")
+    if start < 0: return None
+    depth = 0
+    for i, ch in enumerate(text[start:], start):
+        if ch == "{": depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                try: return json.loads(text[start:i + 1])
+                except json.JSONDecodeError: return None
+    return None
+
+
 def structured_call(model: str, system_static: str, system_dynamic: str, user: str, tool_name: str,
                     schema: dict, max_tokens: int = 1500, retries: int = 3):
-    """Returns (parsed_json, usage_dict). Raises after retries."""
+    """Returns (parsed_json, usage_dict). Raises after retries.
+
+    Structured output via a tool definition the model is instructed to call. Newer models reject a *forced*
+    tool_choice, so we use tool_choice=auto plus an explicit instruction, and fall back to parsing a JSON
+    object from the text if the model answers in prose."""
+    instr = (f"\n\nRESPONSE FORMAT: call the `{tool_name}` tool exactly once with your result. "
+             f"Do not answer in prose. If you cannot call the tool, reply with ONLY a JSON object matching the tool's input schema.")
     system = [
-        {"type": "text", "text": system_static, "cache_control": {"type": "ephemeral"}},
+        {"type": "text", "text": system_static + instr, "cache_control": {"type": "ephemeral"}},
     ]
     if system_dynamic:
         system.append({"type": "text", "text": system_dynamic})
@@ -39,19 +60,25 @@ def structured_call(model: str, system_static: str, system_dynamic: str, user: s
         try:
             resp = client().messages.create(
                 model=model, max_tokens=max_tokens, system=system,
-                tools=[tool], tool_choice={"type": "tool", "name": tool_name},
+                tools=[tool], tool_choice={"type": "auto"},
                 messages=[{"role": "user", "content": user}],
             )
+            u = resp.usage
+            usage = {
+                "input": u.input_tokens, "output": u.output_tokens,
+                "cache_read": getattr(u, "cache_read_input_tokens", 0) or 0,
+                "cache_write": getattr(u, "cache_creation_input_tokens", 0) or 0,
+            }
+            text_parts = []
             for block in resp.content:
                 if block.type == "tool_use" and block.name == tool_name:
-                    u = resp.usage
-                    usage = {
-                        "input": u.input_tokens, "output": u.output_tokens,
-                        "cache_read": getattr(u, "cache_read_input_tokens", 0) or 0,
-                        "cache_write": getattr(u, "cache_creation_input_tokens", 0) or 0,
-                    }
                     return block.input, usage
-            last = RuntimeError("no tool_use block in response")
+                if block.type == "text":
+                    text_parts.append(block.text)
+            parsed = _extract_json("".join(text_parts))
+            if parsed is not None:
+                return parsed, usage
+            last = RuntimeError("no tool_use block and no JSON in response: " + "".join(text_parts)[:300])
         except anthropic.RateLimitError as e:
             last = e; time.sleep(5 * (attempt + 1))
         except anthropic.APIStatusError as e:
