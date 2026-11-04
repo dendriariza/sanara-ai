@@ -96,7 +96,7 @@ def extract_pair(cur, run_id, doc_id, ticker, fy, page, ind, examples):
     pair_id = uuid.uuid4()
     results = []
     for pass_no, dyn in ((1, ""), (2, PASS2_FRAME)):
-        res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, dyn, ctx + body, "report_extraction", SCHEMA, max_tokens=1200)
+        res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, dyn, ctx + body, "report_extraction", SCHEMA, max_tokens=3000)
         results.append((pass_no, res, usage))
     # gates + insert
     inserted = []

@@ -73,7 +73,7 @@ def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
         if dry: continue
         listing = "\n".join(f"- {i['indicator_id']}: {i['label']} — {i['definition']}" for i, _ in cands)
         user = f"CANDIDATE INDICATORS:\n{listing}\n\nPAGE {page} TEXT:\n<<<\n{text[:12000]}\n>>>"
-        result, usage = structured_call(MODEL_TRIAGE, TRIAGE_SYSTEM, "", user, "classify_page", TRIAGE_SCHEMA, max_tokens=800)
+        result, usage = structured_call(MODEL_TRIAGE, TRIAGE_SYSTEM, "", user, "classify_page", TRIAGE_SCHEMA, max_tokens=2500)
         sent += 1
         for k in usage_tot: usage_tot[k] += usage.get(k, 0)
         valid = {i["indicator_id"] for i, _ in cands}

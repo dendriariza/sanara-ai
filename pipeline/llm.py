@@ -9,7 +9,7 @@ Model ids are read from env so they can be changed without a code change:
   MODEL_EXTRACT  (default claude-sonnet-5-5)
 Check current ids and pricing at https://docs.claude.com before a large run.
 """
-import os, json, time
+import os, sys, json, time
 import anthropic
 
 MODEL_TRIAGE = os.environ.get("MODEL_TRIAGE") or "claude-haiku-5-5"
@@ -78,7 +78,15 @@ def structured_call(model: str, system_static: str, system_dynamic: str, user: s
             parsed = _extract_json("".join(text_parts))
             if parsed is not None:
                 return parsed, usage
-            last = RuntimeError("no tool_use block and no JSON in response: " + "".join(text_parts)[:300])
+            kinds = [b.type for b in resp.content]
+            print(f"[llm] empty structured response: stop_reason={resp.stop_reason} blocks={kinds} "
+                  f"out_tokens={u.output_tokens} max_tokens={max_tokens} model={model}", file=sys.stderr)
+            # retry once with a larger budget and a JSON-only user nudge
+            if attempt == 0:
+                max_tokens = max_tokens * 4
+                user = user + "\n\nReply with ONLY the JSON object. No prose."
+                continue
+            last = RuntimeError(f"no tool_use block and no JSON in response (stop_reason={resp.stop_reason}, blocks={kinds})")
         except anthropic.RateLimitError as e:
             last = e; time.sleep(5 * (attempt + 1))
         except anthropic.APIStatusError as e:
