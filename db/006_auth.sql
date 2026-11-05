@@ -21,11 +21,7 @@ insert into public.profiles (user_id, email, role)
 select id, email, 'viewer' from auth.users
 on conflict (user_id) do nothing;
 
--- Admins can read and change every profile (role management from the app later)
-drop policy if exists "admin manage profiles" on profiles;
-create policy "admin manage profiles" on profiles for all
-  using (exists (select 1 from profiles p where p.user_id = auth.uid() and p.role = 'admin'))
-  with check (exists (select 1 from profiles p where p.user_id = auth.uid() and p.role = 'admin'));
+-- Admin policy on profiles lives in 007_fix_profiles_rls.sql (uses app_role() to avoid RLS recursion)
 
 -- Audit: role changes are logged
 create or replace function public.log_role_change()
