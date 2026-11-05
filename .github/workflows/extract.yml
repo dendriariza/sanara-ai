@@ -42,6 +42,7 @@ jobs:
       SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
+      VOYAGE_MODEL: ${{ vars.VOYAGE_MODEL }}
       MODEL_TRIAGE: ${{ vars.MODEL_TRIAGE }}
       MODEL_EXTRACT: ${{ vars.MODEL_EXTRACT }}
     steps:
