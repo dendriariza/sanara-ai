@@ -13,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
     permissions:
       contents: write
     steps:
@@ -27,6 +28,8 @@ jobs:
           for f in qc_reviewed/*.xlsx; do
             echo "== $f"; python3 -I pipeline/qc_import.py "$f" && git mv "$f" "qc_imported/$(basename "$f")"
           done
+      - name: Embed newly approved observations
+        run: python3 -I pipeline/embed.py
       - name: Commit moves
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"

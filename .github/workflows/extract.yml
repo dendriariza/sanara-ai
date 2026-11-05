@@ -41,6 +41,7 @@ jobs:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
       MODEL_TRIAGE: ${{ vars.MODEL_TRIAGE }}
       MODEL_EXTRACT: ${{ vars.MODEL_EXTRACT }}
     steps:
@@ -82,6 +83,10 @@ jobs:
           rid=$(grep -o 'run_[0-9T_a-f]*' extract.log | tail -1)
           [ -n "$rid" ] || { echo "::error::no run id produced"; exit 1; }
           echo "run_id=$rid" >> "$GITHUB_ENV"
+
+      - name: Embed document pages (staff retrieval)
+        if: env.run_id != ''
+        run: python3 -I pipeline/embed.py --pages || true
 
       - name: Evaluate against gold set
         if: env.run_id != ''
