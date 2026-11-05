@@ -7,6 +7,7 @@ const NAV = [
   { href: "/indicators/", label: "Indicators" },
   { href: "/methodology/", label: "Methodology" },
   { href: "/governance/", label: "Governance" },
+  { href: "/ask/", label: "Ask" },
 ];
 
 export function TopBar({ active, sampleMode }: { active: string; sampleMode?: boolean }) {
