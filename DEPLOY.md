@@ -67,6 +67,19 @@ Private repo `sanara-indonesia/sanara-ai` (or under your own account). Commit ev
 2. At your registrar: `A` record `@` → `76.76.21.21`; `CNAME` `www` → `cname.vercel-dns.com`. Vercel shows the exact values to use — follow those if they differ.
 3. TLS is automatic once DNS resolves.
 
+## 4b. Authentication (step 2)
+
+1. SQL editor: run `db/006_auth.sql` (profile auto-creation, admin policy, role-change audit).
+2. Supabase → Authentication → URL Configuration: Site URL `https://sanara-ai.vercel.app`; Redirect URLs add
+   `https://sanara-ai.vercel.app/auth/callback` (and the sanara.ai equivalent when the domain is live).
+3. Authentication → Providers → Email: enabled, Confirm email on (magic links are the only sign-in method).
+4. Authentication → Users → Add user → invite yourself and each reviewer by email.
+5. Table Editor → `profiles` → set `role` = `admin` (you) / `analyst` (reviewers). Everyone else stays `viewer`.
+6. Test: `/admin` signed out → `/login`; signed in as analyst/admin → workbench; signed in as viewer → 403.
+
+Built-in email sending is rate-limited (a few per hour). Before opening sign-in to outsiders, add an SMTP provider
+under Authentication → SMTP Settings (Resend free tier works).
+
 ## 5. Before inviting a data partner
 
 - Create their user in Supabase Auth, insert a `profiles` row with `role='contributor'` and `org='<partner>'`.

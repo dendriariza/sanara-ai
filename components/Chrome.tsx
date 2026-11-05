@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import UserChip from "./UserChip";
 
 const NAV = [
   { href: "/", label: "Coverage" },
@@ -18,6 +19,7 @@ export function TopBar({ active, sampleMode }: { active: string; sampleMode?: bo
             {NAV.map((n) => (
               <Link key={n.href} href={n.href} className={active === n.label ? "active" : ""}>{n.label}</Link>
             ))}
+            <UserChip />
           </nav>
         </div>
       </div>
