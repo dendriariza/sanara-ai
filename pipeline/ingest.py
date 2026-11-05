@@ -147,7 +147,7 @@ def main():
     else:
         sys.exit("give --dir, or --file with --ticker --type --fy")
 
-    run_id = f"ingest_{dt.datetime.utcnow():%Y%m%dT%H%M%S}_{uuid.uuid4().hex[:6]}"
+    run_id = f"ingest_{dt.datetime.now(dt.timezone.utc):%Y%m%dT%H%M%S}_{uuid.uuid4().hex[:6]}"
     total_pages = 0
     with psycopg.connect(db_url) as conn, conn.cursor() as cur:
         cur.execute("insert into ingest_runs (run_id, tool_version) values (%s, %s)", (run_id, TOOL_VERSION))

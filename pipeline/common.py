@@ -2,7 +2,7 @@
 import os, re, sys, unicodedata
 import psycopg
 
-PROMPT_VERSION = "p0.1"   # bump when any prompt text in triage.py / extract.py changes
+PROMPT_VERSION = "p0.2"   # bump when any prompt text in triage.py / extract.py changes
 
 
 def db():
@@ -66,29 +66,77 @@ def parse_number(s: str):
     except ValueError: return None
 
 
+# Unit aliases: printed unit (normalised, lowercase) -> (canonical unit, factor to canonical).
+# A unit that already contains a scale word ("Million Liters", "Juta Liter") is matched here and the
+# separate multiplier is then IGNORED, so the scale is never applied twice.
+UNIT_ALIASES = {
+    # GHG
+    "tco2e": ("tCO2e", 1), "tco₂e": ("tCO2e", 1), "ton co2e": ("tCO2e", 1), "tonnes co2e": ("tCO2e", 1),
+    "ton co2 ekuivalen": ("tCO2e", 1), "tco2-e": ("tCO2e", 1),
+    "ktco2e": ("tCO2e", 1e3), "ktco₂e": ("tCO2e", 1e3), "ribu ton co2e": ("tCO2e", 1e3),
+    "mtco2e": ("tCO2e", 1e6), "mtco₂e": ("tCO2e", 1e6), "juta ton co2e": ("tCO2e", 1e6),
+    # energy
+    "gj": ("GJ", 1), "gigajoule": ("GJ", 1), "gigajoules": ("GJ", 1), "tj": ("GJ", 1e3), "terajoule": ("GJ", 1e3),
+    "mwh": ("MWh", 1), "gwh": ("MWh", 1e3), "kwh": ("MWh", 1e-3),
+    # water
+    "megalitres": ("megalitres", 1), "megaliters": ("megalitres", 1), "ml": ("megalitres", 1),
+    "million liters": ("megalitres", 1), "million litres": ("megalitres", 1), "juta liter": ("megalitres", 1),
+    "million liters juta liter": ("megalitres", 1), "million liters / juta liter": ("megalitres", 1),
+    "m3": ("megalitres", 1e-3), "m³": ("megalitres", 1e-3), "meter kubik": ("megalitres", 1e-3),
+    "cubic metres": ("megalitres", 1e-3), "cubic meters": ("megalitres", 1e-3), "kilolitres": ("megalitres", 1e-3),
+    "liter": ("megalitres", 1e-6), "litres": ("megalitres", 1e-6), "liters": ("megalitres", 1e-6),
+    # mass
+    "tonnes": ("tonnes", 1), "tonne": ("tonnes", 1), "ton": ("tonnes", 1), "tons": ("tonnes", 1),
+    "tonnes ton": ("tonnes", 1), "kg": ("tonnes", 1e-3),
+    # area / counts / money / ratios
+    "ha": ("ha", 1), "hektar": ("ha", 1), "hectares": ("ha", 1),
+    "count": ("count", 1), "people": ("count", 1), "orang": ("count", 1), "persons": ("count", 1),
+    "people / orang": ("count", 1), "people orang": ("count", 1), "employees": ("count", 1), "karyawan": ("count", 1),
+    "cases": ("count", 1), "kasus": ("count", 1), "incidents": ("count", 1),
+    "rp": ("IDR", 1), "idr": ("IDR", 1), "rupiah": ("IDR", 1), "usd": ("USD", 1), "us$": ("USD", 1),
+    "%": ("%", 1), "persen": ("%", 1), "percent": ("%", 1),
+}
+SCALE_WORDS = ("million", "juta", "ribu", "thousand", "miliar", "billion", "triliun", "'000")
+
+
+def _unit_key(u: str) -> str:
+    u = _norm(u).replace("₂", "2")
+    return re.sub(r"\s+", " ", u.strip(" .,:;()"))
+
+
 def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed: str, ind: dict):
-    """-> (value_normalised, unit_normalised, gate_unit)"""
+    """-> (value_normalised, unit_normalised, gate_unit)
+
+    Order: (1) unit alias lookup, which carries its own scale; (2) the separate multiplier word, applied
+    only when the unit itself carries no scale word; (3) gate = canonical unit is in the indicator's allowed list.
+    Intensity indicators (allowed unit contains '/') pass the gate on a numerator/denominator shape check."""
     v = parse_number(value_as_printed)
     if v is None: return None, None, None
+    allowed = [a for a in (ind.get("unit_allowed") or []) if a]
+    key = _unit_key(unit_as_printed or "")
+    canon, factor = None, 1.0
+    if key in UNIT_ALIASES:
+        canon, factor = UNIT_ALIASES[key]
+    else:
+        for k, (c, f) in UNIT_ALIASES.items():   # longest alias contained in the printed unit
+            if len(k) > 2 and k in key and (canon is None or len(k) > len(canon_key)):
+                canon, factor, canon_key = c, f, k
+    unit_has_scale = any(w in key for w in SCALE_WORDS)
     m = 1.0
-    mw = _norm(multiplier_as_printed or "")
-    for k, f in MULT.items():
-        if k in mw: m = f; break
-    allowed = ind.get("unit_allowed") or []
-    u = (unit_as_printed or "").strip()
-    un = _norm(u)
-    # canonical unit = first allowed; accept aliases loosely
-    canon = allowed[0] if allowed else u
-    gate = (not allowed) or any(_norm(a) == un or _norm(a) in un or un in _norm(a) for a in allowed if a)
-    # common scale aliases
-    if canon == "tCO2e":
-        if "kt" in un: m *= 1e3; un = "tco2e"
-        elif "mt" in un and "mtco2e" in un: m *= 1e6; un = "tco2e"
-        gate = gate or "co2" in un
-    if canon == "GJ" and "tj" == un: m *= 1e3
-    if canon == "megalitres" and un in ("m3", "m³", "meter kubik", "cubic metres"): m *= 1e-3
-    if canon == "tonnes" and un == "kg": m *= 1e-3
-    return v * m, canon if gate else u, gate
+    if not unit_has_scale:
+        mw = _norm(multiplier_as_printed or "")
+        if mw and mw not in ("none", "-", "n/a") and "full" not in mw:
+            for k, f in MULT.items():
+                if k in mw: m = f; break
+    is_intensity = any("/" in a for a in allowed)
+    if is_intensity:
+        gate = "/" in key and ("co2" in key or "gj" in key or "mwh" in key or not allowed)
+        return v * m, (unit_as_printed or "").strip(), gate
+    if canon is None:
+        gate = (not allowed) or any(_norm(a) == key for a in allowed)
+        return v * m, (unit_as_printed or "").strip(), gate
+    gate = (not allowed) or canon in allowed or any(UNIT_ALIASES.get(_unit_key(a), (None,))[0] == canon for a in allowed)
+    return v * factor * m, canon, gate
 
 
 # ---------------------------------------------------------------------------

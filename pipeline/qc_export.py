@@ -26,7 +26,7 @@ COLS = [
  ("pair_id", 10), ("ticker", 8), ("doc_id", 24), ("fy", 6), ("indicator_id", 20), ("indicator", 30), ("page", 6), ("source", 10),
  ("p1_disclosed", 9), ("p1_value", 16), ("p1_unit", 14), ("p1_mult", 12), ("p1_period", 10), ("p1_quote", 60), ("p1_conf", 7),
  ("p2_disclosed", 9), ("p2_value", 16), ("p2_unit", 14), ("p2_mult", 12), ("p2_period", 10), ("p2_quote", 60), ("p2_conf", 7),
- ("agreement", 10), ("gate_quote", 9), ("gate_period", 9), ("gate_unit", 9), ("value_normalised", 16), ("boundary_note", 36),
+ ("agreement", 10), ("gate_quote", 9), ("gate_period", 9), ("gate_unit", 9), ("value_normalised", 16), ("consistency", 30), ("boundary_note", 36),
  ("DECISION", 12), ("corrected_value", 16), ("corrected_unit", 14), ("corrected_page", 10), ("REASON_CODE", 20), ("note", 40), ("reviewer", 14),
 ]
 INPUT_COLS = {"DECISION", "corrected_value", "corrected_unit", "corrected_page", "REASON_CODE", "note", "reviewer"}
@@ -71,7 +71,32 @@ def fetch_pairs(cur, run_id=None, ticker=None, pending_only=True):
     return list(pairs.values())
 
 
+def consistency_flags(pairs):
+    """Same ticker/indicator/FY extracted from different pages with different values -> flag every member.
+    This is the methodology's internal-consistency layer surfacing at QC time; table vs narrative is the usual cause."""
+    groups = {}
+    for p in pairs:
+        groups.setdefault((p["ticker"], p["indicator_id"], p["fy"]), []).append(p)
+    for g in groups.values():
+        if len(g) < 2: continue
+        vals = {}
+        for p in g:
+            v = p.get("value_normalised")
+            if v is None: v = (p.get("p1") or {}).get("value")
+            vals[p["pair_id"]] = v
+        distinct = {round(float(v), 6) if isinstance(v, (int, float)) or (isinstance(v, str) and v.replace('.', '', 1).isdigit()) else v
+                    for v in vals.values() if v is not None}
+        for p in g:
+            others = [f"p.{o['page']}={vals[o['pair_id']]}" for o in g if o is not p]
+            if len(distinct) > 1:
+                p["consistency"] = "CONFLICT vs " + "; ".join(others)
+            else:
+                p["consistency"] = "same value also on " + ", ".join(f"p.{o['page']}" for o in g if o is not p)
+    return pairs
+
+
 def write_workbook(pairs, path, reviewer=""):
+    pairs = consistency_flags(pairs)
     wb = Workbook(); ws = wb.active; ws.title = "QC"
     for j, (h, w) in enumerate(COLS, start=1):
         c = ws.cell(row=1, column=j, value=h); c.font, c.fill = HDR; ws.column_dimensions[get_column_letter(j)].width = w
@@ -89,7 +114,7 @@ def write_workbook(pairs, path, reviewer=""):
             "p2_period": p2.get("period"), "p2_quote": p2.get("quote"), "p2_conf": p2.get("conf"),
             "agreement": p.get("agreement"), "gate_quote": tick(p.get("gate_quote")), "gate_period": tick(p.get("gate_period")),
             "gate_unit": tick(p.get("gate_unit")), "value_normalised": float(p["value_normalised"]) if p.get("value_normalised") is not None else None,
-            "boundary_note": p.get("boundary_note"), "reviewer": reviewer,
+            "consistency": p.get("consistency"), "boundary_note": p.get("boundary_note"), "reviewer": reviewer,
         }
         for j, (h, _) in enumerate(COLS, start=1):
             c = ws.cell(row=i, column=j, value=vals.get(h))
@@ -111,6 +136,8 @@ def write_workbook(pairs, path, reviewer=""):
     ws.conditional_formatting.add(rng, FormulaRule(formula=[f'${dec}2<>""'], fill=PatternFill("solid", fgColor="E8E6E1")))
     ws.conditional_formatting.add(rng, FormulaRule(formula=[f'OR(${gq}2="✗",${gp}2="✗",${gu}2="✗")'], fill=PatternFill("solid", fgColor="F4CCCC")))
     ws.conditional_formatting.add(rng, FormulaRule(formula=[f'${a}2="disagree"'], fill=PatternFill("solid", fgColor="FFE5B4")))
+    cc = col["consistency"]
+    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'LEFT(${cc}2,8)="CONFLICT"'], fill=PatternFill("solid", fgColor="FFE5B4")))
     ws.conditional_formatting.add(rng, FormulaRule(formula=[f'AND(${a}2="agree",${gq}2="✓",${gp}2="✓",OR(${gu}2="✓",${gu}2=""))'], fill=PatternFill("solid", fgColor="D9EAD3")))
     ws.auto_filter.ref = f"A1:{get_column_letter(len(COLS))}{n}"
     # reference + instructions
@@ -122,7 +149,8 @@ def write_workbook(pairs, path, reviewer=""):
     lines = [
      "QC workbook — how to review", "",
      "Each row is one candidate value: two independent model passes (p1 analyst, p2 skeptical auditor) on the same page.",
-     "Green = passes agree and all mechanical gates pass. Amber = passes disagree. Red = a gate failed (quote not found verbatim on page, wrong period, unit not allowed).",
+     "Green = passes agree and all mechanical gates pass. Amber = passes disagree, or the same indicator/year has a different value on another page (consistency column). Red = a gate failed (quote not found verbatim on page, wrong period, unit not allowed).",
+     "Consistency CONFLICT: decide which figure is authoritative (performance tables usually beat narrative text), approve that row, reject the other with REASON_CODE=duplicate and say why in note. The conflict itself is kept for the internal-consistency assessment.",
      "Click 'open PDF' in the source column to see the page. Compare the quote with the page, check the year column and the unit/multiplier.",
      "", "Fill the blue/yellow columns:",
      "DECISION  approve = p1 value is right as shown · correct = right indicator/page but value/unit/page needs fixing (fill corrected_*) · reject = not a valid disclosure (fill REASON_CODE) · defer = ask the other reviewer",

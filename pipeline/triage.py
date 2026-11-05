@@ -12,7 +12,7 @@ created by extract.py (or this script when run standalone).
   export DATABASE_URL=... ANTHROPIC_API_KEY=...
   python3 -I pipeline/triage.py --doc ADRO_SR_2024_xxxxxxxx [--doc ...] [--min-conf 0.5]
 """
-import argparse, json, os, sys, uuid, datetime as dt
+import argparse, json, os, re, sys, uuid, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, load_taxonomy, keyword_hits, PROMPT_VERSION  # noqa: E402
 from llm import structured_call, MODEL_TRIAGE  # noqa: E402
@@ -48,11 +48,25 @@ TRIAGE_SCHEMA = {
 }
 
 
-def candidates_for_page(text, taxonomy):
+def keyword_weight(k: str) -> float:
+    """Specific terms (acronyms, units, multi-word phrases, codes) count fully; bare years and single
+    common words count partially, so a page needs real evidence to be sent to the model."""
+    k = k.strip()
+    if re.fullmatch(r"(19|20)\d\d", k): return 0.25                     # 2030, 2050
+    if " " in k or "-" in k: return 1.0                                  # multi-word phrase
+    if re.search(r"[A-Z]{2,}|\d", k): return 1.0                         # LTIFR, tCO2e, ISAE 3000, B3
+    if len(k) <= 4: return 0.25                                          # ha, GJ handled above; short words
+    return 0.5                                                           # single common word
+
+
+def candidates_for_page(text, taxonomy, threshold=1.0):
     out = []
     for ind in taxonomy:
         pos, neg = keyword_hits(text, ind)
-        if pos and not (neg and len(pos) < 2):
+        if not pos: continue
+        score = sum(keyword_weight(k) for k in pos)
+        if neg and score < 2.0: continue
+        if score >= threshold:
             out.append((ind, pos))
     return out
 
@@ -90,7 +104,7 @@ def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
 
 
 def new_run(cur, taxonomy_version, doc_ids, notes=""):
-    run_id = f"run_{dt.datetime.utcnow():%Y%m%dT%H%M%S}_{uuid.uuid4().hex[:6]}"
+    run_id = f"run_{dt.datetime.now(dt.timezone.utc):%Y%m%dT%H%M%S}_{uuid.uuid4().hex[:6]}"
     cur.execute("""insert into extraction_runs (run_id, taxonomy_version, prompt_version, model_triage, model_extract, doc_ids, notes)
                    values (%s,%s,%s,%s,%s,%s,%s)""",
                 (run_id, taxonomy_version, PROMPT_VERSION, MODEL_TRIAGE, (os.environ.get("MODEL_EXTRACT") or "claude-sonnet-5-5"), doc_ids, notes))

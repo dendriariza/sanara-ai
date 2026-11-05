@@ -15,7 +15,7 @@ Nothing here writes to `observations`. That happens only on QC approval (qc_impo
   export DATABASE_URL=... ANTHROPIC_API_KEY=...
   python3 -I pipeline/extract.py --doc ADRO_SR_2024_xxxxxxxx [--fy 2024] [--skip-triage --run run_...]
 """
-import argparse, json, os, sys, uuid
+import argparse, json, os, re, sys, uuid
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, load_taxonomy, normalise, quote_on_page, period_matches, PROMPT_VERSION  # noqa: E402
 from llm import structured_call, MODEL_EXTRACT  # noqa: E402
@@ -35,7 +35,9 @@ Hard rules
 6. Follow the indicator's boundary_rule and period_rule exactly. Put boundary/scope caveats in `boundary_note`.
 7. If the page discusses the topic but does not disclose the indicator's value for the company (policy text, targets, GRI index,
    table of contents, a different scope), set disclosed=false and explain in `why_not`.
-8. confidence: 0.95+ only when label, year column, unit and value are all unambiguous."""
+8. confidence: 0.95+ only when label, year column, unit and value are all unambiguous.
+9. Boolean indicators: always set `value_bool` (true/false) and put the supporting wording in `value_text`.
+   Categorical indicators: `value_text` must be exactly one of the allowed values listed for the indicator."""
 
 PASS2_FRAME = """SECOND-OPINION MODE. Another analyst has already extracted from this page. Your job is to find the reasons their most
 obvious reading would be WRONG: the number under the wrong year column, a restated prior-year figure, a parent-only figure where
@@ -60,6 +62,25 @@ SCHEMA = {
     },
     "required": ["disclosed", "confidence"],
 }
+
+
+NEG_WORDS = re.compile(r"\b(no|not|none|tidak|belum|bukan|false|absent|without)\b", re.I)
+
+
+def coerce_bool(text):
+    """Boolean fallback when the model returned a statement instead of value_bool."""
+    if text is None: return None
+    t = str(text).strip().lower()
+    if t in ("true", "yes", "ya", "1"): return True
+    if t in ("false", "no", "tidak", "0"): return False
+    return not bool(NEG_WORDS.search(t))
+
+
+def already_extracted(cur, doc_id, page, indicator_id, taxonomy_version):
+    cur.execute("""select 1 from extractions e join extraction_runs r using (run_id)
+                   where e.doc_id=%s and e.page=%s and e.indicator_id=%s and r.taxonomy_version=%s
+                     and r.prompt_version=%s limit 1""", (doc_id, page, indicator_id, taxonomy_version, PROMPT_VERSION))
+    return cur.fetchone() is not None
 
 
 def indicator_block(ind, examples):
@@ -107,6 +128,8 @@ def extract_pair(cur, run_id, doc_id, ticker, fy, page, ind, examples):
         if disclosed and ind["value_type"] == "numeric":
             vnorm, unorm, gate_unit = normalise(res.get("value_as_printed"), res.get("unit_as_printed"), res.get("multiplier_as_printed"), ind)
             value_num = vnorm
+        if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:
+            res["value_bool"] = coerce_bool(res.get("value_text") or res.get("value_as_printed"))
         gate_quote = quote_on_page(res.get("quote", ""), target) if disclosed else None
         gate_period = period_matches(res.get("period_as_printed", ""), fy) if disclosed else None
         if disclosed and ind["value_type"] == "categorical":
@@ -163,13 +186,17 @@ def main():
             pairs = cur.fetchall()
             if a.limit: pairs = pairs[:a.limit]
             print(f"{doc_id}: {len(pairs)} (page, indicator) pairs to extract with {MODEL_EXTRACT}")
+            skipped = 0
             for page, iid, conf in pairs:
                 ind = tax.get(iid)
                 if not ind: continue
+                if already_extracted(cur, doc_id, page, iid, version):
+                    skipped += 1; continue
                 agr = extract_pair(cur, run_id, doc_id, ticker, fy, page, ind, load_examples(cur, iid))
                 total[agr] += 1
                 conn.commit()
-            cur.execute("update extraction_runs set n_candidates = n_candidates + %s where run_id=%s", (len(pairs), run_id))
+            if skipped: print(f"{doc_id}: skipped {skipped} pairs already extracted under taxonomy {version} / prompts {PROMPT_VERSION}")
+            cur.execute("update extraction_runs set n_candidates = n_candidates + %s where run_id=%s", (len(pairs) - skipped, run_id))
             conn.commit()
         cur.execute("update extraction_runs set status='done', finished_at=now() where run_id=%s", (run_id,))
         conn.commit()
