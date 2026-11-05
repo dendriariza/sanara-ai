@@ -12,7 +12,8 @@ Promotion rules:
   * approve  -> observation from pass 1 values (pass 2 is the check, not the source); quote_verified=true
   * correct  -> observation from corrected_* values; the quote stays the model's quote only if gate_quote passed, else blank + flagged
   * reject/defer -> no observation
-  * promoting the same (ticker, indicator, fy, doc) twice supersedes the earlier observation (point-in-time rule)
+  * promoting the same (ticker, indicator, fy, doc, page) twice supersedes the earlier observation (point-in-time rule);
+    rows from different pages coexist and are resolved by a reviewer rejecting one (reason 'duplicate')
 """
 import argparse, os, sys, datetime as dt
 from openpyxl import load_workbook
@@ -65,9 +66,12 @@ def main():
                     q = quote if gq else ""
                 else:
                     unit = unorm or uprint; q = quote
-                # supersede any current observation for the same key from the same document
-                cur.execute("""select obs_id from observations where ticker=%s and indicator_id=%s and period_fy=%s and doc_id=%s and superseded_by is null and is_sample=false""",
-                            (ticker, iid, fy, doc_id))
+                # Supersede only the same disclosure: same issuer, indicator, year, document AND page.
+                # Different pages of one report are different disclosures; if they disagree, both stay current
+                # and the QC export flags the conflict until a reviewer rejects one (table beats narrative).
+                cur.execute("""select obs_id from observations where ticker=%s and indicator_id=%s and period_fy=%s and doc_id=%s
+                               and page=%s and superseded_by is null and is_sample=false""",
+                            (ticker, iid, fy, doc_id, page))
                 prev = [x[0] for x in cur.fetchall()]
                 cur.execute("""insert into observations (ticker, indicator_id, period_fy, value_num, value_text, value_bool, unit, doc_id, page, quote,
                                                          quote_verified, extraction_method, extraction_model, extraction_run_id, source_org,
