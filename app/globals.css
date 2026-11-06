@@ -124,3 +124,31 @@ footer { border-top: 1px solid var(--rule-strong); margin-top: 48px; padding: 18
   .pagehead { flex-direction: column; align-items: flex-start; }
   .pagehead .meta { text-align: left; }
 }
+
+/* ---------- Sanara.AI chat ---------- */
+.chat-main { display: flex; flex-direction: column; min-height: calc(100vh - 80px); }
+.chat { display: flex; flex-direction: column; flex: 1; max-width: 780px; width: 100%; margin: 0 auto; }
+.chat-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 0 30px; }
+.chat-examples { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.chat-example { font: inherit; font-size: var(--fs-14); text-align: left; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; color: var(--ink); }
+.chat-example:hover { border-color: var(--rule-strong); }
+.chat-thread { flex: 1; padding: 28px 0 24px; }
+.turn { margin-bottom: 34px; }
+.turn-q { font-family: var(--sans); font-size: var(--fs-14); color: var(--ink); background: var(--paper-2); border-radius: 4px; padding: 10px 14px; margin-left: 20%; margin-bottom: 14px; white-space: pre-wrap; }
+.turn-a { padding-left: 2px; }
+.turn-meta { font-family: var(--sans); font-size: var(--fs-11); text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-3); margin: 0 0 8px; }
+.turn-text { font-size: var(--fs-18); line-height: 1.6; margin: 0 0 8px; white-space: pre-wrap; }
+.chip { font-size: var(--fs-11); margin: 0 2px 0 6px; vertical-align: 2px; white-space: nowrap; }
+.chip-ev { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.chip-ev:hover { background: var(--paper-2); text-decoration: none; }
+.cursor { display: inline-block; width: 8px; height: 18px; background: var(--ink); margin-left: 3px; vertical-align: -3px; animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.turn-ev { margin-top: 10px; }
+.turn-ev summary { font-family: var(--sans); font-size: var(--fs-12); color: var(--ink-2); cursor: pointer; }
+.chat-composer { position: sticky; bottom: 0; background: var(--paper); padding: 10px 0 18px; border-top: 1px solid var(--rule); }
+.chat-composer form { display: flex; align-items: flex-end; gap: 8px; border: 1px solid var(--rule-strong); border-radius: 6px; padding: 8px 8px 8px 14px; background: var(--paper); }
+.chat-composer textarea { flex: 1; font: inherit; font-size: var(--fs-16); border: 0; outline: 0; resize: none; background: transparent; line-height: 1.5; max-height: 160px; }
+.chat-composer button { font: inherit; font-family: var(--sans); font-weight: 700; width: 36px; height: 36px; border: 0; border-radius: 4px; background: var(--ink); color: var(--paper); cursor: pointer; }
+.chat-composer button:disabled { background: var(--rule); cursor: default; }
+.chat-foot { font-family: var(--sans); font-size: var(--fs-11); color: var(--ink-3); margin-top: 8px; text-align: center; }
+@media (max-width: 700px) { .chat-examples { grid-template-columns: 1fr; } .turn-q { margin-left: 0; } }

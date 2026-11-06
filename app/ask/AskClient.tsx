@@ -1,39 +1,44 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 type Ev = { tag: string; obs_id: string; ticker: string; indicator_id: string; fy: number; value: any; unit: string | null; page: number; quote: string; doc_id: string };
 type Pg = { tag: string; doc_id: string; page: number; ticker: string };
 type Kn = { tag: string; slug: string; title: string };
+type Turn = {
+  id: number; q: string; text: string; ev: Ev[]; pg: Pg[]; kn: Kn[];
+  meta: { ticker: string | null; method: string } | null; final: any; err: string; busy: boolean;
+};
 
 const EXAMPLES = [
-  "Did ADRO obtain external assurance for its 2025 sustainability report?",
-  "Berapa limbah B3 yang dihasilkan ADRO pada 2025?",
-  "What was ADRO's social investment in 2025?",
-  "How many female employees did ADRO report for 2025?",
-  "What is SANARA Intelligence and how does it assess disclosure?",
+  ["Assurance", "Did ADRO obtain external assurance for its 2025 sustainability report?"],
+  ["Limbah B3", "Berapa limbah B3 yang dihasilkan ADRO pada 2025?"],
+  ["Social investment", "What was ADRO's social investment in 2025?"],
+  ["Tentang SANARA", "Apa itu SANARA Intelligence dan bagaimana cara kerjanya?"],
 ];
 
 export default function AskClient({ staff }: { staff: boolean }) {
   const [q, setQ] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [text, setText] = useState("");
-  const [ev, setEv] = useState<Ev[]>([]);
-  const [pg, setPg] = useState<Pg[]>([]);
-  const [kn, setKn] = useState<Kn[]>([]);
-  const [meta, setMeta] = useState<{ ticker: string | null; method: string } | null>(null);
-  const [final, setFinal] = useState<any>(null);
-  const [err, setErr] = useState("");
-  const abort = useRef<AbortController | null>(null);
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const busy = turns.some((t) => t.busy);
+  const endRef = useRef<HTMLDivElement>(null);
+  const taRef = useRef<HTMLTextAreaElement>(null);
+  const idRef = useRef(0);
+
+  useEffect(() => { endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [turns]);
+  useEffect(() => { taRef.current?.focus(); }, []);
+
+  function patch(id: number, f: (t: Turn) => Turn) { setTurns((ts) => ts.map((t) => (t.id === id ? f(t) : t))); }
 
   async function ask(question: string) {
     const qq = question.trim();
-    if (qq.length < 3) { setErr("Ask a fuller question."); return; }
-    setErr(""); setBusy(true); setText(""); setEv([]); setPg([]); setKn([]); setMeta(null); setFinal(null);
-    abort.current?.abort(); abort.current = new AbortController();
+    if (qq.length < 3 || busy) return;
+    const id = ++idRef.current;
+    setTurns((ts) => [...ts, { id, q: qq, text: "", ev: [], pg: [], kn: [], meta: null, final: null, err: "", busy: true }]);
+    setQ("");
     try {
-      const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: qq }), signal: abort.current.signal });
-      if (!res.ok || !res.body) { const j = await res.json().catch(() => ({})); setErr(j.error || `error ${res.status}`); setBusy(false); return; }
+      const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: qq }) });
+      if (!res.ok || !res.body) { const j = await res.json().catch(() => ({})); patch(id, (t) => ({ ...t, err: j.error || `error ${res.status}`, busy: false })); return; }
       const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
       while (true) {
         const { value, done } = await reader.read(); if (done) break;
@@ -43,86 +48,110 @@ export default function AskClient({ staff }: { staff: boolean }) {
           const line = buf.slice(0, nl); buf = buf.slice(nl + 1);
           if (!line.trim()) continue;
           const m = JSON.parse(line);
-          if (m.type === "meta") { setEv(m.evidence); setPg(m.pages); setKn(m.knowledge ?? []); setMeta({ ticker: m.ticker, method: m.method }); }
-          else if (m.type === "delta") setText((t) => t + m.text);
-          else if (m.type === "final") { setText(m.text); setFinal(m); }
-          else if (m.type === "error") setErr(m.message);
+          if (m.type === "meta") patch(id, (t) => ({ ...t, ev: m.evidence, pg: m.pages, kn: m.knowledge ?? [], meta: { ticker: m.ticker, method: m.method } }));
+          else if (m.type === "delta") patch(id, (t) => ({ ...t, text: t.text + m.text }));
+          else if (m.type === "final") patch(id, (t) => ({ ...t, text: m.text, final: m }));
+          else if (m.type === "error") patch(id, (t) => ({ ...t, err: m.message }));
         }
       }
-    } catch (e: any) { if (e.name !== "AbortError") setErr(e.message); }
-    setBusy(false);
+    } catch (e: any) { patch(id, (t) => ({ ...t, err: e.message })); }
+    patch(id, (t) => ({ ...t, busy: false }));
   }
 
-  const byTag = new Map<string, Ev>(ev.map((e) => [e.tag, e]));
-  const parts = text.split(/(\[[EPK]\d+\])/g);
+  function onKey(e: React.KeyboardEvent<HTMLTextAreaElement>) {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(q); }
+  }
 
   return (
-    <div style={{ maxWidth: 820 }}>
-      <form onSubmit={(e) => { e.preventDefault(); ask(q); }} style={{ display: "flex", gap: 8, marginTop: 22 }}>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Ask about a covered issuer's disclosure…"
-          style={{ flex: 1, font: "inherit", padding: "10px 12px", border: "1px solid var(--rule-strong)", borderRadius: 2, background: "var(--paper)" }} />
-        <button type="submit" disabled={busy}
-          style={{ font: "inherit", fontFamily: "var(--sans)", fontWeight: 600, padding: "10px 16px", background: "var(--ink)", color: "var(--paper)", border: 0, borderRadius: 2, cursor: "pointer" }}>
-          {busy ? "Working…" : "Ask"}
-        </button>
-      </form>
-      {err && <div style={{ fontFamily: "var(--sans)", fontSize: 13, color: "var(--tier-d)", marginTop: 8 }}>{err}</div>}
-      {!text && !busy && (
-        <div style={{ marginTop: 14, fontFamily: "var(--sans)", fontSize: 13, color: "var(--ink-3)" }}>
-          Try: {EXAMPLES.map((x, i) => (
-            <button key={i} type="button" onClick={() => { setQ(x); ask(x); }}
-              style={{ display: "block", font: "inherit", color: "var(--accent)", background: "none", border: 0, padding: "3px 0", cursor: "pointer", textAlign: "left" }}>{x}</button>
-          ))}
+    <div className="chat">
+      {turns.length === 0 ? (
+        <div className="chat-empty">
+          <div className="wordmark" style={{ fontSize: 22 }}>Sanara<span>.AI</span></div>
+          <p className="lede" style={{ textAlign: "center", margin: "10px auto 26px", maxWidth: 52 + "ch" }}>
+            Ask about any covered issuer's sustainability disclosure. Every answer cites the report page it comes from.
+          </p>
+          <div className="chat-examples">
+            {EXAMPLES.map(([label, text]) => (
+              <button key={text} type="button" className="chat-example" onClick={() => ask(text)}>
+                <span className="kicker" style={{ marginBottom: 4 }}>{label}</span>
+                <span>{text}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div className="chat-thread">
+          {turns.map((t) => <TurnView key={t.id} t={t} staff={staff} />)}
+          <div ref={endRef} />
         </div>
       )}
 
-      {(text || busy) && (
-        <div className="section">
-          <div className="note" style={{ fontFamily: "var(--sans)", fontSize: 12, color: "var(--ink-3)" }}>
-            {meta ? <>Issuer {meta.ticker ?? "—"} · retrieval {meta.method} · {ev.length} qualified rows{staff && pg.length ? ` · ${pg.length} page excerpts` : ""}</> : "Retrieving…"}
-          </div>
-          <p style={{ fontSize: 18, lineHeight: 1.55 }}>
-            {parts.map((p, i) => {
-              const m = p.match(/^\[([EPK])(\d+)\]$/);
-              if (!m) return <span key={i}>{p}</span>;
-              if (m[1] === "K") { const k = kn[Number(m[2]) - 1]; return <span key={i} className="tag" title={k?.slug}>SANARA · {k?.title ?? "knowledge"}</span>; }
-              const e = byTag.get(`E${m[2]}`);
-              if (m[1] === "P") return <span key={i} className="tag" title="unreviewed source text">source p.{pg[Number(m[2]) - 1]?.page ?? "?"}</span>;
-              if (!e) return null;
-              return (
-                <Link key={i} href={`/issuers/${e.ticker}/`} className="tag" title={`"${e.quote}"`}
-                  style={{ color: "var(--accent)", borderColor: "var(--accent)", marginLeft: 4, textDecoration: "none" }}>
-                  {e.ticker} · {e.indicator_id} · FY{e.fy} · p.{e.page}
-                </Link>
-              );
-            })}
-          </p>
-          {final && (
-            <div style={{ fontFamily: "var(--sans)", fontSize: 12, color: "var(--ink-3)" }}>
-              {final.refused ? "No qualified evidence for this question." : `${final.citations_ok} citation${final.citations_ok === 1 ? "" : "s"} verified`}
-              {final.citations_bad ? ` · ${final.citations_bad} invalid citation${final.citations_bad === 1 ? "" : "s"} removed` : ""}
-              {final.overridden ? " · answer replaced: no verifiable citation" : ""} · {(final.latency_ms / 1000).toFixed(1)}s
-            </div>
-          )}
-          {ev.length > 0 && (
-            <details style={{ marginTop: 16 }}>
-              <summary style={{ fontFamily: "var(--sans)", fontSize: 12, color: "var(--ink-2)", cursor: "pointer" }}>Evidence handed to the model ({ev.length})</summary>
-              <table className="data" style={{ marginTop: 8, fontSize: 13 }}>
-                <thead><tr><th>Tag</th><th>Indicator</th><th>FY</th><th className="num">Value</th><th>Page</th><th>Quote</th></tr></thead>
-                <tbody>
-                  {ev.map((e) => (
-                    <tr key={e.tag}>
-                      <td className="mono">{e.tag}</td><td className="mono">{e.indicator_id}</td><td className="mono">{e.fy}</td>
-                      <td className="num">{String(e.value)}{e.unit ? ` ${e.unit}` : ""}</td><td className="mono">{e.page}</td>
-                      <td style={{ fontFamily: "var(--serif)", fontStyle: "italic", color: "var(--ink-2)" }}>{e.quote}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </details>
-          )}
+      <div className="chat-composer">
+        <form onSubmit={(e) => { e.preventDefault(); ask(q); }}>
+          <textarea ref={taRef} value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={onKey} rows={1}
+            placeholder="Ask about a covered issuer, or about SANARA…" disabled={busy} />
+          <button type="submit" disabled={busy || q.trim().length < 3} aria-label="Ask">{busy ? "…" : "↑"}</button>
+        </form>
+        <div className="chat-foot">
+          Sanara.AI · qualified evidence only · each question stands alone{staff ? " · staff: unreviewed page text may be retrieved" : ""}
         </div>
-      )}
+      </div>
+    </div>
+  );
+}
+
+function TurnView({ t, staff }: { t: Turn; staff: boolean }) {
+  const byTag = new Map<string, Ev>(t.ev.map((e) => [e.tag, e]));
+  const parts = t.text.split(/(\[[EPK]\d+\])/g);
+  return (
+    <div className="turn">
+      <div className="turn-q">{t.q}</div>
+      <div className="turn-a">
+        <div className="turn-meta">
+          {t.meta ? <>Issuer {t.meta.ticker ?? "—"} · retrieval {t.meta.method} · {t.ev.length} qualified rows{t.kn.length ? ` · ${t.kn.length} SANARA notes` : ""}{staff && t.pg.length ? ` · ${t.pg.length} page excerpts` : ""}</> : "Retrieving evidence…"}
+        </div>
+        {t.err && <div style={{ fontFamily: "var(--sans)", fontSize: 13, color: "var(--tier-d)" }}>{t.err}</div>}
+        <p className="turn-text">
+          {parts.map((p, i) => {
+            const m = p.match(/^\[([EPK])(\d+)\]$/);
+            if (!m) return <span key={i}>{p}</span>;
+            if (m[1] === "K") { const k = t.kn[Number(m[2]) - 1]; return <span key={i} className="tag chip">SANARA · {k?.title ?? "note"}</span>; }
+            if (m[1] === "P") return <span key={i} className="tag chip" title="unreviewed source text">source p.{t.pg[Number(m[2]) - 1]?.page ?? "?"}</span>;
+            const e = byTag.get(`E${m[2]}`);
+            if (!e) return null;
+            return (
+              <Link key={i} href={`/issuers/${e.ticker}/`} className="tag chip chip-ev" title={`"${e.quote}"`}>
+                {e.ticker} · {e.indicator_id} · FY{e.fy} · p.{e.page}
+              </Link>
+            );
+          })}
+          {t.busy && <span className="cursor" />}
+        </p>
+        {t.final && (
+          <div className="turn-meta">
+            {t.final.refused ? "No qualified evidence for this question" : `${t.final.citations_ok} citation${t.final.citations_ok === 1 ? "" : "s"} verified`}
+            {t.final.citations_bad ? ` · ${t.final.citations_bad} invalid removed` : ""}
+            {t.final.overridden ? " · answer replaced: no verifiable citation" : ""} · {(t.final.latency_ms / 1000).toFixed(1)}s
+          </div>
+        )}
+        {t.ev.length > 0 && (
+          <details className="turn-ev">
+            <summary>Evidence handed to the model ({t.ev.length})</summary>
+            <table className="data" style={{ marginTop: 8, fontSize: 13 }}>
+              <thead><tr><th>Tag</th><th>Indicator</th><th>FY</th><th className="num">Value</th><th>Page</th><th>Quote</th></tr></thead>
+              <tbody>
+                {t.ev.map((e) => (
+                  <tr key={e.tag}>
+                    <td className="mono">{e.tag}</td><td className="mono">{e.indicator_id}</td><td className="mono">{e.fy}</td>
+                    <td className="num">{String(e.value)}{e.unit ? ` ${e.unit}` : ""}</td><td className="mono">{e.page}</td>
+                    <td style={{ fontFamily: "var(--serif)", fontStyle: "italic", color: "var(--ink-2)" }}>{e.quote}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </details>
+        )}
+      </div>
     </div>
   );
 }
