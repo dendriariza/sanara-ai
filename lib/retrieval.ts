@@ -22,23 +22,31 @@ async function embedQuery(q: string): Promise<number[] | null> {
   return j?.data?.[0]?.embedding ?? null;
 }
 
-/** Detect a ticker the question is about: explicit 4-letter code, or issuer name / former name words. */
-export async function detectTicker(q: string): Promise<string | null> {
+/** Detect which issuers a question is about. Returns ALL plausible tickers: an explicit code, or any issuer whose current
+ *  or former name shares a distinctive word with the question ("adaro" -> ADRO (former name) and ADMR). The caller filters
+ *  by the whole set and falls back to unfiltered search, so a wrong guess can never produce a false refusal. */
+export async function detectTickers(q: string): Promise<string[]> {
   const sb = await supabaseServer();
   const { data } = await sb.from("issuers").select("ticker, name, former_name");
-  if (!data) return null;
+  if (!data) return [];
   const upper = q.toUpperCase();
-  for (const i of data) if (new RegExp(`\\b${i.ticker}\\b`).test(upper)) return i.ticker;
+  const explicit = data.filter((i) => new RegExp(`\\b${i.ticker}\\b`).test(upper)).map((i) => i.ticker);
+  if (explicit.length) return explicit;
   const lower = q.toLowerCase();
-  const stop = new Set(["pt", "tbk", "persero", "indonesia", "bank", "the", "of"]);
+  const stop = new Set(["pt", "tbk", "persero", "indonesia", "bank", "the", "of", "international", "group", "resources", "energy", "tambang"]);
+  const hits = new Set<string>();
   for (const i of data) {
     for (const nm of [i.name, i.former_name].filter(Boolean) as string[]) {
-      const words = nm.toLowerCase().replace(/[().,]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !stop.has(w));
-      if (words.length && words.slice(0, 2).every((w) => lower.includes(w))) return i.ticker;
-      if (words[0] && words[0].length >= 5 && lower.includes(words[0])) return i.ticker;
+      const words = nm.toLowerCase().replace(/[().,]/g, " ").split(/\s+/).filter((w) => w.length >= 5 && !stop.has(w));
+      if (words.some((w) => lower.includes(w))) hits.add(i.ticker);
     }
   }
-  return null;
+  return [...hits];
+}
+
+/** Back-compat single-ticker helper (first candidate). */
+export async function detectTicker(q: string): Promise<string | null> {
+  const t = await detectTickers(q); return t[0] ?? null;
 }
 
 /** Retrieve evidence for a question. Vector path when VOYAGE_API_KEY is set and rows are embedded; full-text otherwise.
@@ -46,18 +54,25 @@ export async function detectTicker(q: string): Promise<string | null> {
 export async function retrieve(q: string, opts: { k?: number; pages?: boolean } = {}) {
   const k = opts.k ?? 12;
   const sb = await supabaseServer();
-  const ticker = await detectTicker(q);
+  const tickers = await detectTickers(q);
   const emb = await embedQuery(q);
   let method: "vector" | "fulltext" = "fulltext";
   let evidence: Evidence[] = [];
-  if (emb) {
-    const { data } = await sb.rpc("match_observations", { query_embedding: emb as any, p_ticker: ticker, k });
-    if (data && data.length) { evidence = data as Evidence[]; method = "vector"; }
+  let ticker: string | null = null;
+
+  // try each candidate ticker, then unfiltered
+  const scopes: (string | null)[] = [...tickers, null];
+  for (const t of scopes) {
+    if (emb) {
+      const { data } = await sb.rpc("match_observations", { query_embedding: emb as any, p_ticker: t, k });
+      if (data && data.length) { evidence = data as Evidence[]; method = "vector"; ticker = t; break; }
+    }
+    const { data } = await sb.rpc("search_observations", { q, p_ticker: t, k });
+    if (data && data.length) { evidence = data as Evidence[]; method = "fulltext"; ticker = t; break; }
   }
-  if (!evidence.length) {
-    const { data } = await sb.rpc("search_observations", { q, p_ticker: ticker, k });
-    evidence = (data ?? []) as Evidence[];
-  }
+  if (!ticker && evidence.length) ticker = evidence[0].ticker;
+  if (!ticker && tickers.length === 1) ticker = tickers[0];
+
   let pages: PageHit[] = [];
   if (opts.pages) {
     const r = emb
@@ -65,5 +80,13 @@ export async function retrieve(q: string, opts: { k?: number; pages?: boolean } 
       : await sb.rpc("search_pages", { q, p_ticker: ticker, k: 6 });
     pages = (r.data ?? []) as PageHit[];
   }
-  return { ticker, method, evidence, pages };
+  const knowledge = await retrieveKnowledge(sb, q);
+  return { ticker, candidates: tickers, method, evidence, pages, knowledge };
+}
+
+export type Knowledge = { slug: string; title: string; body: string; score: number };
+
+async function retrieveKnowledge(sb: any, q: string, k = 3): Promise<Knowledge[]> {
+  const { data } = await sb.rpc("search_knowledge", { q, k });
+  return (data ?? []) as Knowledge[];
 }

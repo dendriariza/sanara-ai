@@ -28,15 +28,16 @@ export async function POST(req: NextRequest) {
   const staff = user.role === "analyst" || user.role === "admin";
   const t0 = Date.now();
   const r = await retrieve(q, { k: 12, pages: staff });
-  const evidence = r.evidence, pages = staff ? r.pages : [];
+  const evidence = r.evidence, pages = staff ? r.pages : [], knowledge = r.knowledge;
 
   const meta = {
-    type: "meta", ticker: r.ticker, method: r.method,
+    type: "meta", ticker: r.ticker, candidates: r.candidates, method: r.method,
     evidence: evidence.map((e, i) => ({
       tag: `E${i + 1}`, obs_id: e.obs_id, ticker: e.ticker, indicator_id: e.indicator_id, fy: e.period_fy,
       value: e.value_num ?? e.value_text ?? e.value_bool, unit: e.unit, page: e.page, quote: e.quote, doc_id: e.doc_id,
     })),
     pages: pages.map((p, i) => ({ tag: `P${i + 1}`, doc_id: p.doc_id, page: p.page, ticker: p.ticker })),
+    knowledge: knowledge.map((kn, i) => ({ tag: `K${i + 1}`, slug: kn.slug, title: kn.title })),
   };
 
   const anthropic = new Anthropic();
@@ -47,14 +48,15 @@ export async function POST(req: NextRequest) {
     async start(controller) {
       controller.enqueue(encoder.encode(JSON.stringify(meta) + "\n"));
       try {
-        if (!evidence.length && !pages.length) {
-          raw = `${REFUSAL} ${r.ticker ? `${r.ticker} has no qualified observations matching this question yet.` : "No covered issuer matched this question."}`;
+        if (!evidence.length && !pages.length && !knowledge.length) {
+          const who = r.candidates.length ? r.candidates.join("/") : null;
+          raw = `${REFUSAL} ${who ? `${who} has no qualified observations matching this question yet.` : "No covered issuer or SANARA topic matched this question."}`;
           controller.enqueue(encoder.encode(JSON.stringify({ type: "delta", text: raw }) + "\n"));
         } else {
           const s = anthropic.messages.stream({
             model: ASK_MODEL, max_tokens: 700,
             system: [{ type: "text", text: SYSTEM_RULES, cache_control: { type: "ephemeral" } }],
-            messages: [{ role: "user", content: buildUserMessage(q, evidence, pages) }],
+            messages: [{ role: "user", content: buildUserMessage(q, evidence, pages, knowledge) }],
           });
           for await (const ev of s) {
             if (ev.type === "content_block_delta" && ev.delta.type === "text_delta") {
@@ -65,7 +67,7 @@ export async function POST(req: NextRequest) {
           const final = await s.finalMessage();
           inTok = final.usage.input_tokens; outTok = final.usage.output_tokens;
         }
-        const v = validateAnswer(raw, evidence.length, pages.length);
+        const v = validateAnswer(raw, evidence.length, pages.length, knowledge.length);
         const latency = Date.now() - t0;
         await db.from("conversations").insert({
           user_id: user.id, role: user.role, question: q, ticker: r.ticker, method: r.method,

@@ -4,12 +4,14 @@ import Link from "next/link";
 
 type Ev = { tag: string; obs_id: string; ticker: string; indicator_id: string; fy: number; value: any; unit: string | null; page: number; quote: string; doc_id: string };
 type Pg = { tag: string; doc_id: string; page: number; ticker: string };
+type Kn = { tag: string; slug: string; title: string };
 
 const EXAMPLES = [
   "Did ADRO obtain external assurance for its 2025 sustainability report?",
   "Berapa limbah B3 yang dihasilkan ADRO pada 2025?",
   "What was ADRO's social investment in 2025?",
   "How many female employees did ADRO report for 2025?",
+  "What is SANARA Intelligence and how does it assess disclosure?",
 ];
 
 export default function AskClient({ staff }: { staff: boolean }) {
@@ -18,6 +20,7 @@ export default function AskClient({ staff }: { staff: boolean }) {
   const [text, setText] = useState("");
   const [ev, setEv] = useState<Ev[]>([]);
   const [pg, setPg] = useState<Pg[]>([]);
+  const [kn, setKn] = useState<Kn[]>([]);
   const [meta, setMeta] = useState<{ ticker: string | null; method: string } | null>(null);
   const [final, setFinal] = useState<any>(null);
   const [err, setErr] = useState("");
@@ -26,7 +29,7 @@ export default function AskClient({ staff }: { staff: boolean }) {
   async function ask(question: string) {
     const qq = question.trim();
     if (qq.length < 3) { setErr("Ask a fuller question."); return; }
-    setErr(""); setBusy(true); setText(""); setEv([]); setPg([]); setMeta(null); setFinal(null);
+    setErr(""); setBusy(true); setText(""); setEv([]); setPg([]); setKn([]); setMeta(null); setFinal(null);
     abort.current?.abort(); abort.current = new AbortController();
     try {
       const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: qq }), signal: abort.current.signal });
@@ -40,7 +43,7 @@ export default function AskClient({ staff }: { staff: boolean }) {
           const line = buf.slice(0, nl); buf = buf.slice(nl + 1);
           if (!line.trim()) continue;
           const m = JSON.parse(line);
-          if (m.type === "meta") { setEv(m.evidence); setPg(m.pages); setMeta({ ticker: m.ticker, method: m.method }); }
+          if (m.type === "meta") { setEv(m.evidence); setPg(m.pages); setKn(m.knowledge ?? []); setMeta({ ticker: m.ticker, method: m.method }); }
           else if (m.type === "delta") setText((t) => t + m.text);
           else if (m.type === "final") { setText(m.text); setFinal(m); }
           else if (m.type === "error") setErr(m.message);
@@ -51,7 +54,7 @@ export default function AskClient({ staff }: { staff: boolean }) {
   }
 
   const byTag = new Map<string, Ev>(ev.map((e) => [e.tag, e]));
-  const parts = text.split(/(\[[EP]\d+\])/g);
+  const parts = text.split(/(\[[EPK]\d+\])/g);
 
   return (
     <div style={{ maxWidth: 820 }}>
@@ -80,8 +83,9 @@ export default function AskClient({ staff }: { staff: boolean }) {
           </div>
           <p style={{ fontSize: 18, lineHeight: 1.55 }}>
             {parts.map((p, i) => {
-              const m = p.match(/^\[([EP])(\d+)\]$/);
+              const m = p.match(/^\[([EPK])(\d+)\]$/);
               if (!m) return <span key={i}>{p}</span>;
+              if (m[1] === "K") { const k = kn[Number(m[2]) - 1]; return <span key={i} className="tag" title={k?.slug}>SANARA · {k?.title ?? "knowledge"}</span>; }
               const e = byTag.get(`E${m[2]}`);
               if (m[1] === "P") return <span key={i} className="tag" title="unreviewed source text">source p.{pg[Number(m[2]) - 1]?.page ?? "?"}</span>;
               if (!e) return null;
