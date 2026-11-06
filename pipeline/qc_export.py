@@ -147,7 +147,8 @@ def write_workbook(pairs, codes):
         second = ""
         if r2:
             v2 = result_of(r2)
-            second = f"{v2:g}" if isinstance(v2, float) else str(v2 if v2 is not None else "—")
+            second = (format(v2, "f").rstrip("0").rstrip(".") if isinstance(v2, float) else None) if isinstance(v2, float) else None
+            second = second if second is not None else str(v2 if v2 is not None else "—")
             if r2["page"] != r["page"]: second += f" (p.{r2['page']})"
         vals = {
             "COMPANY TICKER": r["ticker"], "COMPANY NAME": r["name"], "Reporting Year": r["period_fy"],
@@ -254,7 +255,8 @@ def main():
         by_ticker = {}
         for p in pairs: by_ticker.setdefault(p["p1"]["ticker"], []).append(p)
         for t, ps in by_ticker.items():
-            path = os.path.join(a.out, f"QC_{t}_{a.run or 'pending'}_{dt.date.today():%Y%m%d}.xlsx")
+            tag = a.run or ("all" if a.include_decided else "pending")
+            path = os.path.join(a.out, f"QC_{t}_{tag}_{dt.date.today():%Y%m%d}.xlsx")
             wb = write_workbook(ps, codes)
             if a.reviewer:
                 c = next(j for j, (h, _, _) in enumerate(COLS, start=1) if h == "Reviewed By")
