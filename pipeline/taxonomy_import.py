@@ -5,7 +5,7 @@
 
 Validation (fails the import, nothing written):
   * indicator_id unique, non-empty, matches ^[A-Z]+(\\.[A-Z0-9]+)+$
-  * pillar in E/S/G/X, value_type in numeric/boolean/text/categorical, status in active/draft/retired
+  * pillar in E/S/G/X/D/W, value_type in numeric/boolean/text/categorical, status in active/draft/retired
   * at least one keyword (id or en) for every active indicator
   * categorical indicators must list allowed values in unit_allowed
 Behaviour:
@@ -19,7 +19,7 @@ import psycopg
 
 HERE = os.path.dirname(__file__)
 DEFAULT_FILE = os.path.join(HERE, "..", "taxonomy", "SANARA_Indicator_Taxonomy.xlsx")
-ID_RE = re.compile(r"^[A-Z]+(\.[A-Z0-9]+)+$")
+ID_RE = re.compile(r"^[A-Z](?:[A-Z0-9]*(?:\.[A-Z0-9]+)+|[0-9]+[a-z]?)$")   # ENV.GHG.S1 or G01 / J04a
 LIST_COLS = {"unit_allowed", "multiplier_words", "keywords_id", "keywords_en", "negative_keywords", "gri", "ojk_pojk51", "ojk_pspk", "tcfd", "issb"}
 RENAME = {"pojk51": "ojk_pojk51", "pspk": "ojk_pspk"}
 
@@ -52,7 +52,7 @@ def validate(rows):
         if not ID_RE.match(i): errs.append(f"bad id: {i!r}")
         if i in seen: errs.append(f"duplicate id: {i}")
         seen.add(i)
-        if d.get("pillar") not in ("E", "S", "G", "X"): errs.append(f"{i}: pillar {d.get('pillar')!r}")
+        if d.get("pillar") not in ("E", "S", "G", "X", "D", "W"): errs.append(f"{i}: pillar {d.get('pillar')!r}")
         if d.get("value_type") not in ("numeric", "boolean", "text", "categorical"): errs.append(f"{i}: value_type {d.get('value_type')!r}")
         st = d.get("status") or "active"
         if st not in ("active", "draft", "retired"): errs.append(f"{i}: status {st!r}")
@@ -95,10 +95,12 @@ def main():
             cur.execute("""
               insert into indicators (indicator_id, label, label_id, pillar, unit_default, value_type, gri, ojk_pojk51, ojk_pspk, sasb, tcfd, issb,
                                       definition, sort_order, taxonomy_version, unit_allowed, multiplier_words, boundary_rule, period_rule,
-                                      keywords_id, keywords_en, negative_keywords, example_quotes, extraction_notes, qc_notes, status, owner)
+                                      keywords_id, keywords_en, negative_keywords, example_quotes, extraction_notes, qc_notes, status, owner,
+                                      theme, scope, allowed_values, scoring_rule, typical_reference)
               values (%(indicator_id)s, %(label_en)s, %(label_id)s, %(pillar)s, %(unit_default)s, %(value_type)s, %(gri)s, %(ojk_pojk51)s, %(ojk_pspk)s, '{}', %(tcfd)s, %(issb)s,
                       %(definition)s, %(sort_order)s, %(version)s, %(unit_allowed)s, %(multiplier_words)s, %(boundary_rule)s, %(period_rule)s,
-                      %(keywords_id)s, %(keywords_en)s, %(negative_keywords)s, %(example_quotes)s, %(extraction_notes)s, %(qc_notes)s, %(status)s, %(owner)s)
+                      %(keywords_id)s, %(keywords_en)s, %(negative_keywords)s, %(example_quotes)s, %(extraction_notes)s, %(qc_notes)s, %(status)s, %(owner)s,
+                      %(theme)s, %(scope)s, %(allowed_values)s, %(scoring_rule)s, %(typical_reference)s)
               on conflict (indicator_id) do update set
                 label = excluded.label, label_id = excluded.label_id, pillar = excluded.pillar, unit_default = excluded.unit_default,
                 value_type = excluded.value_type, gri = excluded.gri, ojk_pojk51 = excluded.ojk_pojk51, ojk_pspk = excluded.ojk_pspk,
@@ -106,8 +108,10 @@ def main():
                 taxonomy_version = excluded.taxonomy_version, unit_allowed = excluded.unit_allowed, multiplier_words = excluded.multiplier_words,
                 boundary_rule = excluded.boundary_rule, period_rule = excluded.period_rule, keywords_id = excluded.keywords_id,
                 keywords_en = excluded.keywords_en, negative_keywords = excluded.negative_keywords, example_quotes = excluded.example_quotes,
-                extraction_notes = excluded.extraction_notes, qc_notes = excluded.qc_notes, status = excluded.status, owner = excluded.owner
-            """, {**d, "unit_default": (d.get("unit_allowed") or [None])[0], "sort_order": order, "version": a.version,
+                extraction_notes = excluded.extraction_notes, qc_notes = excluded.qc_notes, status = excluded.status, owner = excluded.owner,
+                theme = excluded.theme, scope = excluded.scope, allowed_values = excluded.allowed_values, scoring_rule = excluded.scoring_rule,
+                typical_reference = excluded.typical_reference
+            """, {"theme": None, "scope": None, "allowed_values": None, "scoring_rule": None, "typical_reference": None, **d, "unit_default": (d.get("unit_allowed") or [None])[0], "sort_order": order, "version": a.version,
                   "status": d.get("status") or "active", "owner": d.get("owner")})
         # ids present in DB but absent from the workbook: mark retired, never delete
         cur.execute("update indicators set status = 'retired' where indicator_id <> all(%s) and status <> 'retired'",

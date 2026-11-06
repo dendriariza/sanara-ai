@@ -39,7 +39,7 @@ export interface Document {
 export interface Indicator {
   indicator_id: string;
   label: string;
-  pillar: "E" | "S" | "G" | "X";
+  pillar: "E" | "S" | "G" | "X" | "D" | "W";
   unit_default?: string | null;
   value_type: "numeric" | "boolean" | "text" | "categorical";
   gri?: string[] | null;

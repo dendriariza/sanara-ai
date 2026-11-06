@@ -1,0 +1,21 @@
+name: taxonomy-import
+
+# Imports taxonomy/SANARA_Indicator_Taxonomy.xlsx as a new taxonomy version and makes it current.
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "taxonomy version, e.g. 1.0", required: true }
+      by:      { description: "who", required: true, default: "Dendri" }
+      notes:   { description: "notes", required: false }
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - run: python3 -I pipeline/taxonomy_import.py --version "${{ inputs.version }}" --by "${{ inputs.by }}" --notes "${{ inputs.notes }}"

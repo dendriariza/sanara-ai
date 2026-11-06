@@ -17,7 +17,7 @@ def load_taxonomy(cur):
     version = r[0]
     cur.execute("""select indicator_id, label, label_id, pillar, value_type, unit_allowed, multiplier_words, definition,
                           boundary_rule, period_rule, keywords_id, keywords_en, negative_keywords, example_quotes,
-                          extraction_notes, gri, ojk_pojk51
+                          extraction_notes, gri, ojk_pojk51, theme, scope, allowed_values, scoring_rule
                    from indicators where status = 'active' order by sort_order""")
     cols = [d[0] for d in cur.description]
     return version, [dict(zip(cols, row)) for row in cur.fetchall()]

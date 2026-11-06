@@ -90,7 +90,8 @@ value_type: {ind['value_type']}   allowed units: {', '.join(ind.get('unit_allowe
 definition: {ind['definition']}
 boundary_rule: {ind.get('boundary_rule') or '-'}
 period_rule: {ind.get('period_rule') or '-'}
-extraction_notes: {ind.get('extraction_notes') or '-'}
+scope: {ind.get('scope') or '-'}   allowed values: {ind.get('allowed_values') or '-'}
+HOW TO SCORE / RECORD (follow exactly; it decides disclosed vs not): {ind.get('scoring_rule') or ind.get('extraction_notes') or '-'}
 examples of good disclosures for this indicator:
 {ex}"""
 
