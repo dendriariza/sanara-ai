@@ -7,7 +7,7 @@ on:
       ticker: { description: "ticker, e.g. BBRI", required: true }
       type:   { description: "SR (sustainability) | AR (annual) | FIN", required: true, default: "SR" }
       fy:     { description: "fiscal year, e.g. 2025", required: true }
-      url:    { description: "public URL of the PDF", required: true }
+      url:    { description: "public URL of the PDF (blank = use reports/TICKER_TYPE_FY.pdf committed in the repo)", required: false }
 
 jobs:
   ingest:
@@ -26,6 +26,7 @@ jobs:
           set -euo pipefail
           mkdir -p reports
           f="reports/${{ inputs.ticker }}_${{ inputs.type }}_${{ inputs.fy }}.pdf"
+          if [ -z "${{ inputs.url }}" ]; then test -f "$f" || { echo "$f not in repo"; exit 1; }; ls -la "$f"; exit 0; fi
           curl -sSL --retry 3 -o "$f" -w "http %{http_code} %{size_download} bytes\n" \
             -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36" \
             -H "Accept: application/pdf,*/*" -H "Accept-Language: id-ID,id;q=0.9,en;q=0.8" "${{ inputs.url }}"
@@ -33,4 +34,4 @@ jobs:
           head -c 5 "$f" | grep -q '%PDF' || { echo "not a PDF"; exit 1; }
       - name: Ingest
         run: python3 -I pipeline/ingest.py --ticker "${{ inputs.ticker }}" --type "${{ inputs.type }}" --fy "${{ inputs.fy }}" \
-               --file "reports/${{ inputs.ticker }}_${{ inputs.type }}_${{ inputs.fy }}.pdf" --url "${{ inputs.url }}"
+               --file "reports/${{ inputs.ticker }}_${{ inputs.type }}_${{ inputs.fy }}.pdf" ${{ inputs.url && format('--url "{0}"', inputs.url) || '' }}
