@@ -1,12 +1,15 @@
-"""Export pending extractions to a QC workbook the sustainability team reviews in Excel.
+"""Export extractions to a QC workbook in the Datapoints Methodology layout (the pilot collection sheet).
 
-One row per PAIR (pass 1 and pass 2 side by side). Columns the reviewer fills are blue-on-yellow with dropdowns.
-Conditional formatting: disagreement = amber, failed gate = red, agree+all gates = green.
-The `source` column is a hyperlink to the PDF page (signed Storage URL, valid 7 days) when SUPABASE_URL/SECRET_KEY are set.
+One row per datapoint candidate (one pass-1/pass-2 pair). The AI pre-fills the collector columns; the reviewer
+checks them against the page and fills Review Status. Layout and colours follow the methodology workbook:
+  Blue    = datapoint details and document facts, don't edit
+  Yellow  = filled by the AI, the reviewer may change it (any change to Result / Page / Excerpt = Corrected)
+  Red Result cell = wrong format for the row's Result Type
+  Grey    = AI check columns (second pass, gates, consistency) to help the review
 
   export DATABASE_URL=... [SUPABASE_URL=... SUPABASE_SECRET_KEY=...]
-  python3 -I pipeline/qc_export.py --run run_xxx [--ticker ADRO] [--reviewer "Name"] [--out qc/]
-  python3 -I pipeline/qc_export.py --pending            # everything pending, split one file per ticker
+  python3 -I pipeline/qc_export.py --run run_xxx [--ticker ADRO] [--include-decided] [--out qc/]
+  python3 -I pipeline/qc_export.py --pending
 """
 import argparse, os, sys, datetime as dt
 from openpyxl import Workbook
@@ -19,17 +22,32 @@ from common import db  # noqa: E402
 
 FONT = "Arial"
 HDR = (Font(name=FONT, bold=True, color="FFFFFF", size=10), PatternFill("solid", fgColor="141311"))
-INPUT = (Font(name=FONT, color="0000FF", size=10), PatternFill("solid", fgColor="FFFF00"))
-BODY = Font(name=FONT, size=10)
+BLUE = (Font(name=FONT, color="1F3A93", size=10), PatternFill("solid", fgColor="DDE7F5"))
+YELLOW = (Font(name=FONT, color="0000FF", size=10), PatternFill("solid", fgColor="FFFF00"))
+GREY = (Font(name=FONT, color="444444", size=9), PatternFill("solid", fgColor="EFEFEF"))
 
+STATUS_LABEL = {
+    "disclosed_quantitative": "Disclosed – quantitative", "disclosed_qualitative": "Disclosed – qualitative",
+    "partially_disclosed": "Partially disclosed", "not_disclosed": "Not disclosed", "not_applicable": "Not applicable",
+}
+REVIEW_LABEL = {"approved": "Approved", "corrected": "Corrected", "rejected": "Rejected", "deferred": "Deferred"}
+SOURCE_TYPE = {"sustainability_report": "Sustainability report", "annual_report": "Annual report",
+               "idx_financials": "IDX filing", "other": "Other"}
+RESULT_TYPE = {"numeric": "Number", "boolean": "Y/N", "categorical": "Category", "text": "Text"}
+
+# (header, width, kind)  kind: B blue/locked, Y yellow/AI-filled editable, I yellow/reviewer input, G grey/AI check
 COLS = [
- ("pair_id", 10), ("ticker", 8), ("doc_id", 24), ("fy", 6), ("indicator_id", 20), ("indicator", 30), ("page", 6), ("source", 10),
- ("p1_disclosed", 9), ("p1_value", 16), ("p1_unit", 14), ("p1_mult", 12), ("p1_period", 10), ("p1_quote", 60), ("p1_conf", 7),
- ("p2_disclosed", 9), ("p2_value", 16), ("p2_unit", 14), ("p2_mult", 12), ("p2_period", 10), ("p2_quote", 60), ("p2_conf", 7),
- ("agreement", 10), ("gate_quote", 9), ("gate_period", 9), ("gate_unit", 9), ("value_normalised", 16), ("consistency", 30), ("boundary_note", 36),
- ("DECISION", 12), ("corrected_value", 16), ("corrected_unit", 14), ("corrected_page", 10), ("REASON_CODE", 20), ("note", 40), ("reviewer", 14),
+    ("COMPANY TICKER", 9, "B"), ("COMPANY NAME", 24, "B"), ("Reporting Year", 8, "B"),
+    ("Datapoint ID", 18, "B"), ("Datapoint", 30, "B"), ("Result Type", 9, "B"), ("Unit", 14, "B"),
+    ("Result", 16, "Y"), ("Disclosure Status", 20, "Y"), ("Green-specific? (Y/N)", 9, "Y"),
+    ("Source Type", 14, "B"), ("Document Title", 26, "B"), ("Source URL", 18, "B"),
+    ("Page No.", 8, "Y"), ("Excerpt / Quote", 60, "Y"), ("Language", 8, "B"),
+    ("Standard Ref. Found in Report", 18, "Y"), ("Confidence", 10, "Y"),
+    ("Collected By", 20, "B"), ("Date Collected (YYYY-MM-DD)", 12, "B"),
+    ("Reviewed By", 14, "I"), ("Review Status", 12, "I"), ("Reason Code", 20, "I"), ("Notes", 40, "I"),
+    ("AI check", 14, "G"), ("Second pass", 22, "G"), ("Consistency", 28, "G"), ("Boundary note", 30, "G"),
+    ("Open PDF", 9, "G"), ("pair_id", 10, "G"),
 ]
-INPUT_COLS = {"DECISION", "corrected_value", "corrected_unit", "corrected_page", "REASON_CODE", "note", "reviewer"}
 
 
 def signed_url(storage_path, page):
@@ -37,157 +55,214 @@ def signed_url(storage_path, page):
     if not (url and key and storage_path): return None
     try:
         from supabase import create_client
-        sb = create_client(url, key)
-        r = sb.storage.from_("source-docs").create_signed_url(storage_path, 7 * 24 * 3600)
+        r = create_client(url, key).storage.from_("source-docs").create_signed_url(storage_path, 7 * 24 * 3600)
         u = r.get("signedURL") or r.get("signedUrl")
         return f"{u}#page={page}" if u else None
     except Exception:
         return None
 
 
-def fetch_pairs(cur, run_id=None, ticker=None, pending_only=True):
-    where = ["e.qc_status = 'pending'"] if pending_only else ["true"]
-    args = []
+def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False):
+    where, args = ([] if include_decided else ["e.qc_status = 'pending'"]), []
     if run_id: where.append("e.run_id = %s"); args.append(run_id)
     if ticker: where.append("e.ticker = %s"); args.append(ticker)
     cur.execute(f"""
-      select e.pair_id, e.ticker, e.doc_id, e.period_fy, e.indicator_id, i.label, e.page, d.storage_path,
-             e.pass_no, e.disclosed, coalesce(e.value_num::text, e.value_text, e.value_bool::text), e.unit_as_printed,
-             e.multiplier_as_printed, e.period_as_printed, e.quote, e.model_confidence, e.agreement, e.gate_quote, e.gate_period,
-             e.gate_unit, e.value_normalised, e.boundary_note, e.extraction_id
+      select e.pair_id::text, e.pass_no, e.ticker, s.name, e.period_fy, e.indicator_id, i.label, i.value_type, i.unit_default,
+             e.disclosed, e.value_num, e.value_text, e.value_bool, e.value_normalised, e.unit_normalised, e.unit_as_printed,
+             e.page, e.quote, e.model_confidence, e.agreement, e.gate_quote, e.gate_period, e.gate_unit, e.boundary_note,
+             d.doc_type, d.title, d.source_url, d.language, d.storage_path, d.doc_id, r.run_id, r.started_at,
+             e.qc_status, e.qc_by, e.qc_reason_code, e.qc_note, e.qc_disclosure_status, e.qc_green_specific,
+             e.qc_confidence_label, e.qc_standard_ref
       from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
-      where {' and '.join(where)} order by e.ticker, e.doc_id, e.indicator_id, e.page, e.pass_no""", args)
+           join issuers s on s.ticker = e.ticker join extraction_runs r using (run_id)
+      where {' and '.join(where) or 'true'}
+      order by e.ticker, e.period_fy, e.indicator_id, e.page, e.pass_no""", args)
+    cols = [c.name for c in cur.description]
     pairs = {}
-    for r in cur.fetchall():
-        p = pairs.setdefault(str(r[0]), {"pair_id": str(r[0]), "ticker": r[1], "doc_id": r[2], "fy": r[3], "indicator_id": r[4],
-                                         "indicator": r[5], "page": r[6], "storage_path": r[7], "agreement": r[16],
-                                         "gate_quote": r[17], "gate_period": r[18], "gate_unit": r[19], "value_normalised": r[20],
-                                         "boundary_note": r[21]})
-        k = f"p{r[8]}"
-        p[k] = {"disclosed": r[9], "value": r[10], "unit": r[11], "mult": r[12], "period": r[13], "quote": r[14], "conf": r[15]}
-        # gates: take the stricter (both passes must pass to show ✓)
-        for g, idx in (("gate_quote", 17), ("gate_period", 18), ("gate_unit", 19)):
-            if r[idx] is False: p[g] = False
-    return list(pairs.values())
+    for row in cur.fetchall():
+        r = dict(zip(cols, row))
+        p = pairs.setdefault(r["pair_id"], {"passes": {}})
+        p["passes"][r["pass_no"]] = r
+    out = []
+    for pid, p in pairs.items():
+        p1 = p["passes"].get(1) or next(iter(p["passes"].values()))
+        p2 = p["passes"].get(2)
+        gates = [x.get(g) for x in p["passes"].values() for g in ("gate_quote", "gate_period", "gate_unit")]
+        out.append({"pair_id": pid, "p1": p1, "p2": p2, "gate_fail": any(g is False for g in gates)})
+    return out
 
 
-def consistency_flags(pairs):
-    """Same ticker/indicator/FY extracted from different pages with different values -> flag every member.
-    This is the methodology's internal-consistency layer surfacing at QC time; table vs narrative is the usual cause."""
+def result_of(r):
+    vt = r["value_type"]
+    if vt == "boolean": return None if r["value_bool"] is None else ("Y" if r["value_bool"] else "N")
+    if vt == "numeric":
+        v = r["value_normalised"] if r["value_normalised"] is not None else r["value_num"]
+        return float(v) if v is not None else None
+    return r["value_text"]
+
+
+def confidence_of(p):
+    """Methodology scale. High = clearly stated and both passes agree with all gates passing.
+    Medium = agree but model unsure, or passes disagree. Low = a mechanical gate failed."""
+    r = p["p1"]
+    if r.get("qc_confidence_label"): return r["qc_confidence_label"]
+    if p["gate_fail"]: return "Low"
+    if r["agreement"] == "disagree": return "Medium"
+    return "High" if (r["model_confidence"] or 0) >= 0.8 else "Medium"
+
+
+def ai_check(p):
+    if p["gate_fail"]: return "GATE FAIL"
+    return {"agree": "agree", "disagree": "DISAGREE", "single": "single pass"}.get(p["p1"]["agreement"], "")
+
+
+def consistency(pairs):
     groups = {}
-    for p in pairs:
-        groups.setdefault((p["ticker"], p["indicator_id"], p["fy"]), []).append(p)
+    for p in pairs: groups.setdefault((p["p1"]["ticker"], p["p1"]["indicator_id"], p["p1"]["period_fy"]), []).append(p)
     for g in groups.values():
         if len(g) < 2: continue
-        vals = {}
+        vals = {p["pair_id"]: result_of(p["p1"]) for p in g}
+        distinct = {v for v in vals.values() if v is not None}
         for p in g:
-            v = p.get("value_normalised")
-            if v is None: v = (p.get("p1") or {}).get("value")
-            vals[p["pair_id"]] = v
-        distinct = {round(float(v), 6) if isinstance(v, (int, float)) or (isinstance(v, str) and v.replace('.', '', 1).isdigit()) else v
-                    for v in vals.values() if v is not None}
-        for p in g:
-            others = [f"p.{o['page']}={vals[o['pair_id']]}" for o in g if o is not p]
-            if len(distinct) > 1:
-                p["consistency"] = "CONFLICT vs " + "; ".join(others)
-            else:
-                p["consistency"] = "same value also on " + ", ".join(f"p.{o['page']}" for o in g if o is not p)
+            others = [o for o in g if o is not p]
+            p["consistency"] = ("CONFLICT vs " + "; ".join(f"p.{o['p1']['page']}={vals[o['pair_id']]}" for o in others)
+                                if len(distinct) > 1 else "same value also on " + ", ".join(f"p.{o['p1']['page']}" for o in others))
     return pairs
 
 
-def write_workbook(pairs, path, reviewer=""):
-    pairs = consistency_flags(pairs)
+def write_workbook(pairs, codes):
+    pairs = consistency(pairs)
     wb = Workbook(); ws = wb.active; ws.title = "QC"
-    for j, (h, w) in enumerate(COLS, start=1):
-        c = ws.cell(row=1, column=j, value=h); c.font, c.fill = HDR; ws.column_dimensions[get_column_letter(j)].width = w
-        c.alignment = Alignment(wrap_text=True, vertical="center")
-    ws.freeze_panes = "I2"
-    tick = lambda v: "✓" if v is True else ("✗" if v is False else "")
+    col = {h: get_column_letter(j) for j, (h, _, _) in enumerate(COLS, start=1)}
+    for j, (h, w, kind) in enumerate(COLS, start=1):
+        c = ws.cell(row=1, column=j, value=h); c.font, c.fill = HDR
+        c.alignment = Alignment(wrap_text=True, vertical="center"); ws.column_dimensions[get_column_letter(j)].width = w
+    ws.row_dimensions[1].height = 42
+    ws.freeze_panes = "H2"
     for i, p in enumerate(pairs, start=2):
-        p1, p2 = p.get("p1", {}), p.get("p2", {})
+        r, r2 = p["p1"], p["p2"]
+        unit = r["unit_normalised"] or r["unit_default"] or ""
+        status = r["qc_disclosure_status"] or ("disclosed_quantitative" if r["value_type"] in ("numeric", "boolean")
+                                               else "disclosed_qualitative")
+        second = ""
+        if r2:
+            v2 = result_of(r2)
+            second = f"{v2:g}" if isinstance(v2, float) else str(v2 if v2 is not None else "—")
+            if r2["page"] != r["page"]: second += f" (p.{r2['page']})"
         vals = {
-            "pair_id": p["pair_id"][:8], "ticker": p["ticker"], "doc_id": p["doc_id"], "fy": p["fy"], "indicator_id": p["indicator_id"],
-            "indicator": p["indicator"], "page": p["page"], "source": "open PDF",
-            "p1_disclosed": tick(p1.get("disclosed")), "p1_value": p1.get("value"), "p1_unit": p1.get("unit"), "p1_mult": p1.get("mult"),
-            "p1_period": p1.get("period"), "p1_quote": p1.get("quote"), "p1_conf": p1.get("conf"),
-            "p2_disclosed": tick(p2.get("disclosed")), "p2_value": p2.get("value"), "p2_unit": p2.get("unit"), "p2_mult": p2.get("mult"),
-            "p2_period": p2.get("period"), "p2_quote": p2.get("quote"), "p2_conf": p2.get("conf"),
-            "agreement": p.get("agreement"), "gate_quote": tick(p.get("gate_quote")), "gate_period": tick(p.get("gate_period")),
-            "gate_unit": tick(p.get("gate_unit")), "value_normalised": float(p["value_normalised"]) if p.get("value_normalised") is not None else None,
-            "consistency": p.get("consistency"), "boundary_note": p.get("boundary_note"), "reviewer": reviewer,
+            "COMPANY TICKER": r["ticker"], "COMPANY NAME": r["name"], "Reporting Year": r["period_fy"],
+            "Datapoint ID": r["indicator_id"], "Datapoint": r["label"], "Result Type": RESULT_TYPE.get(r["value_type"], "Text"),
+            "Unit": unit if r["value_type"] == "numeric" else RESULT_TYPE.get(r["value_type"]),
+            "Result": result_of(r), "Disclosure Status": STATUS_LABEL[status],
+            "Green-specific? (Y/N)": "Y" if r["qc_green_specific"] else "N",
+            "Source Type": SOURCE_TYPE.get(r["doc_type"], r["doc_type"]), "Document Title": r["title"] or r["doc_id"],
+            "Source URL": r["source_url"], "Page No.": r["page"], "Excerpt / Quote": r["quote"],
+            "Language": {"id": "ID", "en": "EN"}.get(r["language"], r["language"]),
+            "Standard Ref. Found in Report": r["qc_standard_ref"], "Confidence": confidence_of(p),
+            "Collected By": f"SANARA AI · {r['run_id']}", "Date Collected (YYYY-MM-DD)": f"{r['started_at']:%Y-%m-%d}",
+            "Reviewed By": r["qc_by"], "Review Status": REVIEW_LABEL.get(r["qc_status"]),
+            "Reason Code": r["qc_reason_code"], "Notes": r["qc_note"],
+            "AI check": ai_check(p), "Second pass": second, "Consistency": p.get("consistency"),
+            "Boundary note": r["boundary_note"], "Open PDF": "open", "pair_id": p["pair_id"][:8],
         }
-        for j, (h, _) in enumerate(COLS, start=1):
+        for j, (h, _, kind) in enumerate(COLS, start=1):
             c = ws.cell(row=i, column=j, value=vals.get(h))
-            c.font = BODY; c.alignment = Alignment(wrap_text=True, vertical="top")
-            if h in INPUT_COLS: c.font, c.fill = INPUT
-            if h == "source":
-                u = signed_url(p.get("storage_path"), p["page"])
-                if u: c.hyperlink = u; c.font = Font(name=FONT, color="7A2E1F", underline="single", size=10)
-                else: c.value = f"p.{p['page']}"
-        ws.row_dimensions[i].height = 75
-    n = len(pairs) + 1
-    col = {h: get_column_letter(j) for j, (h, _) in enumerate(COLS, start=1)}
-    # dropdowns
-    dv1 = DataValidation(type="list", formula1='"approve,correct,reject,defer"', allow_blank=True); ws.add_data_validation(dv1); dv1.add(f"{col['DECISION']}2:{col['DECISION']}{n}")
-    dv2 = DataValidation(type="list", formula1="=Reference!$A$2:$A$9", allow_blank=True); ws.add_data_validation(dv2); dv2.add(f"{col['REASON_CODE']}2:{col['REASON_CODE']}{n}")
-    # row colouring by status
-    rng = f"A2:{get_column_letter(len(COLS))}{n}"
-    a, gq, gp, gu, dec = col["agreement"], col["gate_quote"], col["gate_period"], col["gate_unit"], col["DECISION"]
-    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'${dec}2<>""'], fill=PatternFill("solid", fgColor="E8E6E1")))
-    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'OR(${gq}2="✗",${gp}2="✗",${gu}2="✗")'], fill=PatternFill("solid", fgColor="F4CCCC")))
-    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'${a}2="disagree"'], fill=PatternFill("solid", fgColor="FFE5B4")))
-    cc = col["consistency"]
-    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'LEFT(${cc}2,8)="CONFLICT"'], fill=PatternFill("solid", fgColor="FFE5B4")))
-    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'AND(${a}2="agree",${gq}2="✓",${gp}2="✓",OR(${gu}2="✓",${gu}2=""))'], fill=PatternFill("solid", fgColor="D9EAD3")))
+            c.font, c.fill = {"B": BLUE, "Y": YELLOW, "I": YELLOW, "G": GREY}[kind]
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+        u = signed_url(r["storage_path"], r["page"])
+        pdf = ws[f"{col['Open PDF']}{i}"]
+        if u: pdf.hyperlink = u; pdf.font = Font(name=FONT, color="7A2E1F", underline="single", size=9)
+        else: pdf.value = f"p.{r['page']}"
+        if r["source_url"]:
+            ws[f"{col['Source URL']}{i}"].hyperlink = r["source_url"]
+        ws.row_dimensions[i].height = 72
+    n = max(len(pairs) + 1, 2)
+
+    def dv(formula, letter):
+        d = DataValidation(type="list", formula1=formula, allow_blank=True); ws.add_data_validation(d); d.add(f"{letter}2:{letter}{n}")
+    dv('"Disclosed – quantitative,Disclosed – qualitative,Partially disclosed,Not disclosed,Not applicable"', col["Disclosure Status"])
+    dv('"Y,N"', col["Green-specific? (Y/N)"])
+    dv('"High,Medium,Low"', col["Confidence"])
+    dv('"Approved,Corrected,Rejected,Deferred"', col["Review Status"])
+    dv(f"=Reference!$A$2:$A${len(codes) + 1}", col["Reason Code"])
+
+    res, rt = col["Result"], col["Result Type"]
+    ws.conditional_formatting.add(f"{res}2:{res}{n}", FormulaRule(
+        formula=[f'AND({res}2<>"",OR(AND(${rt}2="Number",NOT(ISNUMBER({res}2))),AND(${rt}2="Y/N",{res}2<>"Y",{res}2<>"N")))'],
+        fill=PatternFill("solid", fgColor="F4CCCC"), font=Font(name=FONT, color="9C0006", bold=True)))
+    ai, cs = col["AI check"], col["Consistency"]
+    ws.conditional_formatting.add(f"{ai}2:{ai}{n}", FormulaRule(formula=[f'{ai}2="GATE FAIL"'], fill=PatternFill("solid", fgColor="F4CCCC")))
+    ws.conditional_formatting.add(f"{ai}2:{ai}{n}", FormulaRule(formula=[f'{ai}2="DISAGREE"'], fill=PatternFill("solid", fgColor="FFE5B4")))
+    ws.conditional_formatting.add(f"{ai}2:{ai}{n}", FormulaRule(formula=[f'{ai}2="agree"'], fill=PatternFill("solid", fgColor="D9EAD3")))
+    ws.conditional_formatting.add(f"{cs}2:{cs}{n}", FormulaRule(formula=[f'LEFT({cs}2,8)="CONFLICT"'], fill=PatternFill("solid", fgColor="FFE5B4")))
+    rs = col["Review Status"]
+    ws.conditional_formatting.add(f"{rs}2:{rs}{n}", FormulaRule(formula=[f'{rs}2="Rejected"'], fill=PatternFill("solid", fgColor="F4CCCC")))
+    ws.conditional_formatting.add(f"{rs}2:{rs}{n}", FormulaRule(formula=[f'OR({rs}2="Approved",{rs}2="Corrected")'], fill=PatternFill("solid", fgColor="D9EAD3")))
     ws.auto_filter.ref = f"A1:{get_column_letter(len(COLS))}{n}"
-    # reference + instructions
-    rs = wb.create_sheet("Reference")
+
+    ref = wb.create_sheet("Reference")
     for j, h in enumerate(["reason_code", "label", "feeds_back_to"], start=1):
-        c = rs.cell(row=1, column=j, value=h); c.font, c.fill = HDR
-    rs.column_dimensions["A"].width = 24; rs.column_dimensions["B"].width = 56; rs.column_dimensions["C"].width = 30
-    rd = wb.create_sheet("README")
+        c = ref.cell(row=1, column=j, value=h); c.font, c.fill = HDR
+    for i, (code, label, fb) in enumerate(codes, start=2):
+        ref[f"A{i}"], ref[f"B{i}"], ref[f"C{i}"] = code, label, fb
+    ref.column_dimensions["A"].width = 24; ref.column_dimensions["B"].width = 56; ref.column_dimensions["C"].width = 30
+
+    rd = wb.create_sheet("READ ME")
     lines = [
-     "QC workbook — how to review", "",
-     "Each row is one candidate value: two independent model passes (p1 analyst, p2 skeptical auditor) on the same page.",
-     "Green = passes agree and all mechanical gates pass. Amber = passes disagree, or the same indicator/year has a different value on another page (consistency column). Red = a gate failed (quote not found verbatim on page, wrong period, unit not allowed).",
-     "Consistency CONFLICT: decide which figure is authoritative (performance tables usually beat narrative text), approve that row, reject the other with REASON_CODE=duplicate and say why in note. The conflict itself is kept for the internal-consistency assessment.",
-     "Click 'open PDF' in the source column to see the page. Compare the quote with the page, check the year column and the unit/multiplier.",
-     "", "Fill the blue/yellow columns:",
-     "DECISION  approve = p1 value is right as shown · correct = right indicator/page but value/unit/page needs fixing (fill corrected_*) · reject = not a valid disclosure (fill REASON_CODE) · defer = ask the other reviewer",
-     "corrected_value  as printed in the report (e.g. 1.234.567 or 12,5). corrected_unit as printed. corrected_page only if the value is actually on another page.",
-     "REASON_CODE  required for reject and correct. note is free text — write what the model got wrong; it feeds the taxonomy's extraction_notes.",
-     "reviewer  your name. Save the file with the same name and give it back for import (pipeline/qc_import.py).",
-     "", "Rules: never approve a row whose gate_quote is ✗ without checking the page yourself. A 'zero' is only approved when the report says zero. Silence is not zero.",
+        ("QC workbook – Datapoints Methodology layout", True), ("", False),
+        ("Each row is one datapoint the AI found. It filled the collector columns the way a human collector would; your job is to check them against the page.", False),
+        ("Click 'open' in Open PDF to see the page. Compare Result and Excerpt with the page, the year column, and the Unit.", False),
+        ("", False), ("COLUMN COLOURS", True),
+        ("Blue – datapoint and document details. Don't edit.", False),
+        ("Yellow – filled by the AI, you may change it. Reviewed By / Review Status / Reason Code / Notes are yours to fill.", False),
+        ("Grey – AI check: second pass value, mechanical gates, other pages with the same datapoint. Use it to decide, don't edit.", False),
+        ("Red Result cell – wrong format for the row's Result Type (text in a Number row, anything but Y/N in a Y/N row). Fix before submitting.", False),
+        ("", False), ("REVIEW STATUS", True),
+        ("Approved – Result, Page No. and Excerpt are right as shown. You may still change Disclosure Status, Green-specific, Confidence and Standard Ref.", False),
+        ("Corrected – right datapoint, but you changed Result, Page No. or Excerpt. Reason Code required. Result is entered in the Unit shown (numbers only, no %, no separators).", False),
+        ("Rejected – not a valid disclosure. Reason Code required (not_disclosed, duplicate, wrong_indicator, …).", False),
+        ("Deferred – ask the other reviewer. Nothing is imported for this row.", False),
+        ("Rows left blank are not imported and stay pending.", False),
+        ("", False), ("RULES", True),
+        ("Reported figures first. A zero is only approved when the report says zero; silence is not zero.", False),
+        ("Disclosure Status must be Disclosed – quantitative, Disclosed – qualitative or Partially disclosed for Approved/Corrected rows. If the datapoint is not there, Reject with not_disclosed.", False),
+        ("AI check GATE FAIL means the quote was not found verbatim on the page, or the year or unit failed the check. Never approve it without reading the page yourself.", False),
+        ("Consistency CONFLICT means the same datapoint has a different value on another page. Approve the authoritative one (tables beat narrative), Reject the other with duplicate.", False),
+        ("", False), ("Save the file with the same name and upload it to qc_reviewed/ in GitHub. It is imported automatically.", False),
     ]
-    for i, t in enumerate(lines, start=1):
-        c = rd.cell(row=i, column=1, value=t); c.font = Font(name=FONT, bold=(i == 1 or t.endswith(":")), size=11 if i == 1 else 10)
+    for i, (t, bold) in enumerate(lines, start=1):
+        c = rd.cell(row=i, column=1, value=t); c.font = Font(name=FONT, bold=bold, size=12 if i == 1 else 10)
         c.alignment = Alignment(wrap_text=True, vertical="top")
     rd.column_dimensions["A"].width = 120
-    return wb, rs
+    wb.move_sheet("READ ME", offset=-2)
+    wb.active = wb.sheetnames.index("QC")
+    return wb
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run"); ap.add_argument("--ticker"); ap.add_argument("--pending", action="store_true")
+    ap.add_argument("--include-decided", action="store_true", help="also export rows already reviewed (prefilled with the decision)")
     ap.add_argument("--reviewer", default=""); ap.add_argument("--out", default="qc")
     a = ap.parse_args()
-    if not (a.run or a.pending): sys.exit("give --run run_id or --pending")
+    if not (a.run or a.pending or a.ticker): sys.exit("give --run run_id, --ticker or --pending")
     os.makedirs(a.out, exist_ok=True)
     with db() as conn, conn.cursor() as cur:
         cur.execute("select code, label, feeds_back_to from qc_reason_codes order by code"); codes = cur.fetchall()
-        pairs = fetch_pairs(cur, a.run, a.ticker)
-        if not pairs: sys.exit("no pending rows match")
+        pairs = fetch_pairs(cur, a.run, a.ticker, a.include_decided)
+        if not pairs: sys.exit("no rows match")
         by_ticker = {}
-        for p in pairs: by_ticker.setdefault(p["ticker"], []).append(p)
+        for p in pairs: by_ticker.setdefault(p["p1"]["ticker"], []).append(p)
         for t, ps in by_ticker.items():
-            tag = (a.run or "pending")
-            path = os.path.join(a.out, f"QC_{t}_{tag}_{dt.date.today():%Y%m%d}.xlsx")
-            wb, rs = write_workbook(ps, path, a.reviewer)
-            for i, (code, label, fb) in enumerate(codes, start=2):
-                rs[f"A{i}"] = code; rs[f"B{i}"] = label; rs[f"C{i}"] = fb
+            path = os.path.join(a.out, f"QC_{t}_{a.run or 'pending'}_{dt.date.today():%Y%m%d}.xlsx")
+            wb = write_workbook(ps, codes)
+            if a.reviewer:
+                c = next(j for j, (h, _, _) in enumerate(COLS, start=1) if h == "Reviewed By")
+                for i in range(2, len(ps) + 2):
+                    if not wb["QC"].cell(row=i, column=c).value: wb["QC"].cell(row=i, column=c, value=a.reviewer)
             wb.save(path)
-            agree = sum(1 for p in ps if p.get("agreement") == "agree")
-            print(f"{path}: {len(ps)} rows ({agree} agree, {len(ps)-agree} disagree)")
+            agree = sum(1 for p in ps if p["p1"]["agreement"] == "agree")
+            print(f"{path}: {len(ps)} rows ({agree} agree, {len(ps) - agree} other)")
 
 
 if __name__ == "__main__":
