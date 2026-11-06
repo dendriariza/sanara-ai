@@ -11,6 +11,8 @@ on:
 jobs:
   export:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -30,3 +32,8 @@ jobs:
           python3 -I pipeline/qc_export.py "${args[@]}" --out qc
       - uses: actions/upload-artifact@v4
         with: { name: qc-workbook, path: qc/*.xlsx }
+      - name: Commit to qc_exports/
+        run: |
+          mkdir -p qc_exports && cp qc/*.xlsx qc_exports/
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add qc_exports && (git diff --cached --quiet || (git commit -m "qc: export $(ls qc | tr '\n' ' ')" && git push))
