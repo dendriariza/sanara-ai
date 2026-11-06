@@ -1,0 +1,24 @@
+name: db-apply
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "SQL file under db/ to apply (e.g. 010_knowledge.sql)"
+        required: true
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install psql
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client
+      - name: Apply
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          set -euo pipefail
+          f="db/${{ inputs.file }}"
+          test -f "$f"
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f "$f"
