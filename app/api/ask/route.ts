@@ -54,7 +54,7 @@ export async function POST(req: NextRequest) {
           controller.enqueue(encoder.encode(JSON.stringify({ type: "delta", text: raw }) + "\n"));
         } else {
           const s = anthropic.messages.stream({
-            model: ASK_MODEL, max_tokens: 700,
+            model: ASK_MODEL, max_tokens: 1400,
             system: [{ type: "text", text: SYSTEM_RULES, cache_control: { type: "ephemeral" } }],
             messages: [{ role: "user", content: buildUserMessage(q, evidence, pages, knowledge) }],
           });

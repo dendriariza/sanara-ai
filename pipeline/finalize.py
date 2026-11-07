@@ -93,8 +93,9 @@ def add_gap_and_doc_rows(cur, run_id, taxonomy):
     cur.execute("select doc_ids from extraction_runs where run_id=%s", (run_id,)); docs = cur.fetchone()[0]
     n_gap = n_doc = 0
     for doc_id in docs:
-        cur.execute("select ticker, fiscal_year, doc_type, title, source_url from documents where doc_id=%s", (doc_id,))
-        ticker, fy, dtype, title, url = cur.fetchone()
+        cur.execute("select ticker, fiscal_year, doc_type, title, source_url, source_tier from documents where doc_id=%s", (doc_id,))
+        ticker, fy, dtype, title, url, tier = cur.fetchone()
+        if tier == 2: continue          # website only fills gaps; the report run already produced gap and document rows
         cur.execute("""select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary and qc_status in ('pending','approved','corrected')
                        union select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null""",
                     (ticker, fy, ticker, fy))

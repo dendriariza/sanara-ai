@@ -33,7 +33,7 @@ STATUS_LABEL = {
 }
 REVIEW_LABEL = {"approved": "Approved", "corrected": "Corrected", "rejected": "Rejected", "deferred": "Deferred"}
 SOURCE_TYPE = {"sustainability_report": "Sustainability report", "annual_report": "Annual report",
-               "idx_financials": "IDX filing", "other": "Other"}
+               "idx_financials": "IDX filing", "web_snapshot": "Official website", "other": "Other"}
 RESULT_TYPE = {"numeric": "Number", "boolean": "Y/N", "categorical": "Category", "text": "Text"}
 
 # (header, width, kind)  kind: B blue/locked, Y yellow/AI-filled editable, I yellow/reviewer input, G grey/AI check
@@ -75,8 +75,10 @@ def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False, all_candid
              e.page, e.quote, e.model_confidence, e.agreement, e.gate_quote, e.gate_period, e.gate_unit, e.boundary_note,
              d.doc_type, d.title, d.source_url, d.language, d.storage_path, d.doc_id, r.run_id, r.started_at,
              e.qc_status, e.qc_by, e.qc_reason_code, e.qc_note, e.qc_disclosure_status, e.qc_green_specific,
-             e.qc_confidence_label, e.qc_standard_ref, e.source_kind, e.qc_rank_reason, i.unit_default as rec_unit
+             e.qc_confidence_label, e.qc_standard_ref, e.source_kind, e.qc_rank_reason, i.unit_default as rec_unit,
+             dp.source_url as page_url, dp.retrieved_at as page_retrieved
       from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
+           left join document_pages dp on dp.doc_id = e.doc_id and dp.page = e.page
            join issuers s on s.ticker = e.ticker join extraction_runs r using (run_id)
       where {' and '.join(where) or 'true'}
       order by e.ticker, e.period_fy, e.indicator_id, e.page, e.pass_no""", args)
@@ -184,7 +186,7 @@ def write_workbook(pairs, codes, cur=None, all_pairs=None):
             "Result": result_of(r) if kind != "gap" else None, "Disclosure Status": STATUS_LABEL[status],
             "Green-specific? (Y/N)": "Y" if r["qc_green_specific"] else "N",
             "Source Type": SOURCE_KIND_TYPE.get(kind) or SOURCE_TYPE.get(r["doc_type"], r["doc_type"]), "Document Title": r["title"] or r["doc_id"],
-            "Source URL": r["source_url"], "Page No.": r["page"] or None, "Excerpt / Quote": r["quote"] or None,
+            "Source URL": r.get("page_url") or r["source_url"], "Page No.": r["page"] or None, "Excerpt / Quote": r["quote"] or None,
             "Language": {"id": "ID", "en": "EN"}.get(r["language"], r["language"]),
             "Standard Ref. Found in Report": r["qc_standard_ref"], "Confidence": confidence_of(p) if kind == "page" else ("High" if kind == "rule" else None),
             "Collected By": f"SANARA AI · {r['run_id']}", "Date Collected (YYYY-MM-DD)": f"{r['started_at']:%Y-%m-%d}",
@@ -199,12 +201,12 @@ def write_workbook(pairs, codes, cur=None, all_pairs=None):
             c = ws.cell(row=i, column=j, value=vals.get(h))
             c.font, c.fill = {"B": BLUE, "Y": YELLOW, "I": YELLOW, "G": GREY}[kind]
             c.alignment = Alignment(wrap_text=True, vertical="top")
-        u = signed_url(r["storage_path"], r["page"]) if r["page"] else None
+        u = r.get("page_url") or (signed_url(r["storage_path"], r["page"]) if r["page"] else None)
         pdf = ws[f"{col['Open PDF']}{i}"]
         if u: pdf.hyperlink = u; pdf.font = Font(name=FONT, color="7A2E1F", underline="single", size=9)
         elif r["page"]: pdf.value = f"p.{r['page']}"
-        if r["source_url"]:
-            ws[f"{col['Source URL']}{i}"].hyperlink = r["source_url"]
+        if r.get("page_url") or r["source_url"]:
+            ws[f"{col['Source URL']}{i}"].hyperlink = r.get("page_url") or r["source_url"]
         ws.row_dimensions[i].height = 72
     n = max(len(pairs) + 1, 2)
 
@@ -261,6 +263,7 @@ def write_workbook(pairs, codes, cur=None, all_pairs=None):
         ("Click 'open' in Open PDF to see the page. Compare Result and Excerpt with the page, the year column, and the Unit. Result is in the Unit shown (IDR million means millions).", False),
         ("Supporting pages lists the other pages where the AI found the same datapoint, with their values. The 'All candidates' sheet has every candidate with its rank. If a supporting page is the better source, change Page No. / Result / Excerpt and mark Corrected.", False),
         ("Rows with Source Type '— not found in report' are gaps: the AI found nothing. Approve to confirm 'Not disclosed', or enter Page No., Result and Excerpt and mark Corrected.", False),
+        ("Rows with Source Type 'Official website' come from the issuer's own website (Tier 2), crawled only for datapoints the report did not disclose. Source URL opens the page as it is now; the text the AI read is stored in the snapshot with its retrieval date.", False),
         ("Rows with 'Document record' are derived from the documents on file (G01, G02). Rows with 'External source' (E03, E04) are for you to fill from IDX / rating providers; put the URL in Notes.", False),
         ("", False), ("COLUMN COLOURS", True),
         ("Blue – datapoint and document details. Don't edit.", False),

@@ -121,7 +121,7 @@ function TurnView({ t, staff }: { t: Turn; staff: boolean }) {
             if (!e) return null;
             return (
               <Link key={i} href={`/issuers/${e.ticker}/`} className="tag chip chip-ev" title={`"${e.quote}"`}>
-                {e.ticker} · {e.indicator_id} · FY{e.fy} · p.{e.page}
+                {e.ticker} · {e.indicator_id} · FY{e.fy} · {e.page ? `p.${e.page}` : "not found"}
               </Link>
             );
           })}

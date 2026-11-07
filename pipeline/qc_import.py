@@ -159,6 +159,10 @@ def main():
                 new_id = cur.fetchone()[0]
                 for o in prev:
                     cur.execute("update observations set superseded_by=%s, supersede_reason='correction' where obs_id=%s", (new_id, o))
+                # a value found later (e.g. on the official website) retires the confirmed gap for the same datapoint/year
+                cur.execute("""update observations set superseded_by=%s, supersede_reason='better_source'
+                               where ticker=%s and indicator_id=%s and period_fy=%s and superseded_by is null and obs_id<>%s
+                                 and disclosure_status in ('not_disclosed','not_applicable')""", (new_id, ticker, iid, fy, new_id))
                 cur.execute("update extractions set promoted_obs_id=%s where extraction_id=%s", (new_id, eid))
                 cur.execute("select sector_idx from issuers where ticker=%s", (ticker,)); sec = (cur.fetchone() or [None])[0]
                 if kind == "page" and not o_quote.startswith("["):

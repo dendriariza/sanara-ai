@@ -1,0 +1,24 @@
+name: web-ingest
+
+# Tier 2: crawl an issuer's official website into a web_snapshot document (no API cost). Then run "extraction" on the doc_id it prints.
+on:
+  workflow_dispatch:
+    inputs:
+      ticker:    { description: "ticker, e.g. BBRI", required: true }
+      fy:        { description: "reporting year the website fills gaps for, e.g. 2025", required: true }
+      max_pages: { description: "max pages to keep", required: false, default: "40" }
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - run: python3 -I pipeline/ingest_web.py --ticker "${{ inputs.ticker }}" --fy "${{ inputs.fy }}" --max-pages "${{ inputs.max_pages }}"

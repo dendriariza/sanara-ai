@@ -199,12 +199,22 @@ def main():
         spent = lambda: (cur.execute("select coalesce(cost_usd_est,0) from extraction_runs where run_id=%s", (run_id,)), cur.fetchone()[0])[1]
         budget_hit = False
         for doc_id in a.doc:
-            cur.execute("select ticker, fiscal_year from documents where doc_id=%s", (doc_id,))
+            cur.execute("select ticker, fiscal_year, source_tier from documents where doc_id=%s", (doc_id,))
             r = cur.fetchone()
             if not r: sys.exit(f"unknown doc_id {doc_id}")
-            ticker, fy = r[0], a.fy or r[1]
+            ticker, fy, tier = r[0], a.fy or r[1], r[2]
+            doc_tax = taxonomy
+            if tier == 2:
+                # Tier 2 (official website) only fills gaps: datapoints with no current value for this issuer/year
+                cur.execute("""select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null and is_sample=false
+                                 and disclosure_status not in ('not_disclosed','not_applicable')
+                               union select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary and qc_status='pending'
+                                 and source_kind='page'""", (ticker, fy, ticker, fy))
+                have = {x[0] for x in cur.fetchall()}
+                doc_tax = [i for i in taxonomy if i["indicator_id"] not in have]
+                print(f"{doc_id}: Tier 2 website — looking only for {len(doc_tax)} datapoints with no value yet: {', '.join(i['indicator_id'] for i in doc_tax)}", flush=True)
             if not a.skip_triage:
-                n, sent, usage = run_triage(cur, run_id, doc_id, taxonomy, a.min_conf)
+                n, sent, usage = run_triage(cur, run_id, doc_id, doc_tax, a.min_conf)
                 conn.commit(); print(f"{doc_id}: triage {n} pages, {sent} sent to the triage model, est. ${spent():.2f} so far", flush=True)
             if a.fallback_pages:
                 cur.execute("""with confirmed as (select distinct indicator_id from page_triage where run_id=%s and doc_id=%s and source='model' and confidence>=%s),
@@ -224,7 +234,8 @@ def main():
             jobs = []
             for page, iids in page_sets:
                 done = already_extracted(cur, doc_id, page, version)
-                inds = [tax[i] for i in iids if i in tax and i not in done]
+                allowed_ids = {i["indicator_id"] for i in doc_tax}
+                inds = [tax[i] for i in iids if i in tax and i in allowed_ids and i not in done]
                 if not inds: continue
                 jobs.append((ticker, fy, page, text.get(page, ""), text.get(page - 1, ""), text.get(page + 1, ""), inds, examples))
             n_pairs = sum(len(j[6]) for j in jobs)
