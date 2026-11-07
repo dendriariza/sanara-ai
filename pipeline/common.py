@@ -5,7 +5,31 @@ import psycopg
 PROMPT_VERSION = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
 
 # Datapoints that are not on a report page: derived from the documents table (rule) or entered by the reviewer (manual)
-DOC_LEVEL = {"G01": "rule", "G02": "rule", "E03": "manual", "E04": "manual"}
+DOC_LEVEL = {"G01": "rule", "G02": "rule"}          # never on a page: derived from the documents table
+MANUAL_FALLBACK = {"E03", "E04"}                     # usually external (IDX, rating providers): a manual row is added when no page has it
+
+# Indonesian / English synonyms used to widen the QC team's keywords without editing their list.
+# Each keyword is matched as written AND with any of these words swapped for a synonym.
+SYNONYMS = {
+    "karyawan": ["pegawai", "pekerja", "tenaga kerja", "insan", "employee", "employees", "staff"],
+    "pegawai": ["karyawan", "pekerja", "tenaga kerja", "insan", "employee", "employees"],
+    "pekerja": ["karyawan", "pegawai", "tenaga kerja", "worker", "workers"],
+    "perempuan": ["wanita", "female", "women"], "wanita": ["perempuan", "female", "women"],
+    "laki-laki": ["pria", "male", "men"],
+    "pelatihan": ["training", "pengembangan kompetensi", "pembelajaran", "learning"],
+    "jumlah": ["total", "banyaknya"], "total": ["jumlah"],
+    "rasio": ["ratio", "perbandingan"], "tingkat": ["rate", "persentase", "level"],
+    "turnover": ["perputaran", "attrition", "pengunduran diri", "resign"],
+    "promosi": ["promotion", "kenaikan jabatan", "dipromosikan"],
+    "cuti": ["leave"], "kecelakaan": ["accident", "insiden", "injury"],
+    "upah": ["gaji", "remunerasi", "wage", "salary"], "gaji": ["upah", "remunerasi", "salary"],
+    "disabilitas": ["difabel", "disability", "disabilities", "berkebutuhan khusus"],
+    "sertifikasi": ["certification", "certified", "tersertifikasi", "sertifikat"],
+    "relawan": ["volunteer", "volunteers", "sukarelawan", "voluntary"],
+    "keterlibatan": ["engagement", "keterikatan"], "kepuasan": ["satisfaction"],
+    "fleksibel": ["flexible", "flexibility", "hybrid"],
+    "hijau": ["green"], "green": ["hijau"],
+}
 
 
 def db():
@@ -34,10 +58,21 @@ def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).lower()
 
 
+def _variants(keyword: str):
+    """The keyword plus one-word synonym substitutions (one swap at a time)."""
+    k = _norm(keyword); out = {k}
+    words = k.split()
+    for i, w in enumerate(words):
+        for s in SYNONYMS.get(w, []):
+            out.add(" ".join(words[:i] + [s] + words[i + 1:]))
+    return out
+
+
 def keyword_hits(page_text: str, ind: dict):
-    """Returns (positive_hits, negative_hits) — lists of matched keyword strings."""
+    """Returns (positive_hits, negative_hits) — lists of matched keyword strings (as written by the QC team).
+    A keyword hits if it or a synonym variant of it is on the page."""
     t = _norm(page_text)
-    pos = [k for k in (ind.get("keywords_id") or []) + (ind.get("keywords_en") or []) if _norm(k) in t]
+    pos = [k for k in (ind.get("keywords_id") or []) + (ind.get("keywords_en") or []) if any(v in t for v in _variants(k))]
     neg = [k for k in (ind.get("negative_keywords") or []) if _norm(k) in t]
     return pos, neg
 

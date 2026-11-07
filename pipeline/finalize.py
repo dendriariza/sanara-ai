@@ -14,7 +14,7 @@ Everything else becomes supporting (qc_primary=false) and is listed on the prima
 """
 import argparse, os, sys, uuid, collections
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, table_score, DOC_LEVEL  # noqa: E402
+from common import db, load_taxonomy, table_score, DOC_LEVEL, MANUAL_FALLBACK  # noqa: E402
 
 
 def rank_candidates(cur, run_id):
@@ -82,14 +82,14 @@ def add_gap_and_doc_rows(cur, run_id, taxonomy):
     for doc_id in docs:
         cur.execute("select ticker, fiscal_year, doc_type, title, source_url from documents where doc_id=%s", (doc_id,))
         ticker, fy, dtype, title, url = cur.fetchone()
-        cur.execute("""select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary
+        cur.execute("""select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary and qc_status in ('pending','approved','corrected')
                        union select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null""",
                     (ticker, fy, ticker, fy))
         covered = {r[0] for r in cur.fetchall()}
         for ind in taxonomy:
             iid = ind["indicator_id"]
             if iid in covered: continue
-            kind = DOC_LEVEL.get(iid)
+            kind = DOC_LEVEL.get(iid) or ("manual" if iid in MANUAL_FALLBACK else None)
             cur.execute("""select 1 from extractions where ticker=%s and period_fy=%s and indicator_id=%s and source_kind in ('gap','rule','manual')
                            and qc_status='pending'""", (ticker, fy, iid))
             if cur.fetchone(): continue
