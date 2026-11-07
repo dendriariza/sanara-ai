@@ -10,6 +10,7 @@ on:
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     permissions:
       contents: write
     env:
@@ -19,6 +20,7 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
       VOYAGE_MODEL: ${{ vars.VOYAGE_MODEL }}
+      VOYAGE_MIN_INTERVAL: ${{ vars.VOYAGE_MIN_INTERVAL || '21' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

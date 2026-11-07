@@ -15,21 +15,26 @@ URL = "https://api.voyageai.com/v1/embeddings"
 # Batch size by approximate tokens (~4 chars/token). Low-tier Voyage accounts allow ~10K tokens/min and 3 requests/min,
 # so batches stay small and a 429 waits for the window to reset instead of failing the run.
 TOKENS_PER_BATCH = int(os.environ.get("VOYAGE_BATCH_TOKENS") or 8000)
+MIN_INTERVAL = float(os.environ.get("VOYAGE_MIN_INTERVAL") or 21)   # seconds between requests; 0 once a card raises the limits
+_last = [0.0]
 
 
 def embed(texts, input_type):
     body = json.dumps({"input": texts, "model": MODEL, "input_type": input_type, "output_dimension": 1024}).encode()
     req = urllib.request.Request(URL, data=body, headers={"Authorization": f"Bearer {os.environ['VOYAGE_API_KEY']}",
                                                           "Content-Type": "application/json"})
-    for attempt in range(8):
+    for attempt in range(30):
+        gap = MIN_INTERVAL - (time.time() - _last[0])
+        if gap > 0: time.sleep(gap)
+        _last[0] = time.time()
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return [d["embedding"] for d in json.loads(r.read())["data"]]
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 7:
-                wait = int(e.headers.get("Retry-After") or 0) or 25
+            if e.code == 429 and attempt < 29:
+                wait = int(e.headers.get("Retry-After") or 0) or 61
                 print(f"  rate-limited, waiting {wait}s", flush=True); time.sleep(wait); continue
-            if e.code >= 500 and attempt < 7: time.sleep(5 * (attempt + 1)); continue
+            if e.code >= 500 and attempt < 29: time.sleep(min(60, 5 * (attempt + 1))); continue
             raise
         except Exception:
             if attempt >= 3: raise
