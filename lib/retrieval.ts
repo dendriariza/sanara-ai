@@ -7,7 +7,7 @@ export type Evidence = {
 };
 export type PageHit = { doc_id: string; page: number; ticker: string; fiscal_year: number; excerpt: string; score: number };
 
-const VOYAGE_MODEL = process.env.VOYAGE_MODEL || "voyage-3.5";
+const VOYAGE_MODEL = process.env.VOYAGE_MODEL || "voyage-4-large";
 
 async function embedQuery(q: string): Promise<number[] | null> {
   const key = process.env.VOYAGE_API_KEY;

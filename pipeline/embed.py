@@ -2,13 +2,13 @@
 
 Needs VOYAGE_API_KEY. Without it, exits 0 — the app falls back to Postgres full-text search.
   python3 -I pipeline/embed.py [--pages] [--limit N]
-Env: DATABASE_URL, VOYAGE_API_KEY, VOYAGE_MODEL (default voyage-3.5, 1024 dims — must match db/008 vector size)
+Env: DATABASE_URL, VOYAGE_API_KEY, VOYAGE_MODEL (default voyage-4-large, 1024 dims — must match db/008 vector size)
 """
 import argparse, json, os, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db  # noqa: E402
 
-MODEL = os.environ.get("VOYAGE_MODEL") or "voyage-3.5"
+MODEL = os.environ.get("VOYAGE_MODEL") or "voyage-4-large"
 URL = "https://api.voyageai.com/v1/embeddings"
 
 
