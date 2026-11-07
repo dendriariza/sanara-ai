@@ -9,6 +9,7 @@ checks them against the page and fills Review Status. Layout and colours follow 
 
   export DATABASE_URL=... [SUPABASE_URL=... SUPABASE_SECRET_KEY=...]
   python3 -I pipeline/qc_export.py --run run_xxx [--ticker ADRO] [--include-decided] [--out qc/]
+  (--run selects the run's DOCUMENTS: every pending row for them is exported, whichever run produced it)
   python3 -I pipeline/qc_export.py --pending
 """
 import argparse, os, sys, datetime as dt
@@ -66,7 +67,7 @@ def signed_url(storage_path, page):
 def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False, all_candidates=False):
     where, args = ([] if include_decided else ["e.qc_status = 'pending'"]), []
     if not all_candidates: where.append("coalesce(e.qc_primary, true)")
-    if run_id: where.append("e.run_id = %s"); args.append(run_id)
+    if run_id: where.append("e.doc_id = any((select doc_ids from extraction_runs where run_id = %s))"); args.append(run_id)
     if ticker: where.append("e.ticker = %s"); args.append(ticker)
     cur.execute(f"""
       select e.pair_id::text, e.pass_no, e.ticker, s.name, e.period_fy, e.indicator_id, i.label, i.value_type, i.unit_default,
@@ -112,9 +113,9 @@ def supporting(cur, r):
     """Other candidate pages for the same datapoint/year in this run: 'p.12=80123 (agree) · p.40=80100 (QUOTE?)'."""
     cur.execute("""select e.page, e.value_normalised, e.value_text, e.value_bool, e.agreement, e.gate_quote, e.qc_rank, i.value_type
                    from extractions e join indicators i using (indicator_id)
-                   where e.run_id=%s and e.ticker=%s and e.indicator_id=%s and e.period_fy=%s and e.pass_no=1 and e.disclosed
-                     and e.source_kind='page' and coalesce(e.qc_primary,false)=false order by e.qc_rank nulls last, e.page""",
-                (r["run_id"], r["ticker"], r["indicator_id"], r["period_fy"]))
+                   where e.doc_id=%s and e.ticker=%s and e.indicator_id=%s and e.period_fy=%s and e.pass_no=1 and e.disclosed
+                     and e.source_kind='page' and e.qc_status='pending' and coalesce(e.qc_primary,false)=false order by e.qc_rank nulls last, e.page""",
+                (r["doc_id"], r["ticker"], r["indicator_id"], r["period_fy"]))
     out = []
     for page, vn, vt_, vb, agr, gq, rank, vtype in cur.fetchall():
         if vtype == "numeric": v = f"{float(vn) / recording_scale(r.get('rec_unit') or ''):g}" if vn is not None else "?"

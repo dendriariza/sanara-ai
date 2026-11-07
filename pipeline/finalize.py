@@ -1,4 +1,4 @@
-"""Stage 5 — finalize a run for QC: pick ONE primary candidate per (ticker, datapoint, year), add gap rows for
+"""Stage 5 — finalize a run's documents for QC (all pending rows for those documents, from any run): pick ONE primary candidate per (ticker, datapoint, year), add gap rows for
 datapoints with no candidate, and add rule / manual rows for document-level datapoints.
 
 Ranking (higher first), per candidate pair with pass-1 disclosed:
@@ -23,7 +23,8 @@ def rank_candidates(cur, run_id):
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
                           i.value_type, e.doc_id, d.page_count
                    from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
-                   where e.run_id=%s and e.source_kind='page' and e.qc_status='pending' order by e.pair_id, e.pass_no""", (run_id,))
+                   where e.doc_id = any((select doc_ids from extraction_runs where run_id=%s)) and e.source_kind='page' and e.qc_status='pending'
+                   order by e.pair_id, e.pass_no""", (run_id,))
     pairs = {}
     for r in cur.fetchall():
         p = pairs.setdefault(r[0], {"pair_id": r[0], "ticker": r[1], "iid": r[2], "fy": r[3], "page": r[4], "vt": r[15],
@@ -76,7 +77,8 @@ def rank_candidates(cur, run_id):
                         (rank == 1, rank, f"score {s:.2f}: {why}", p["pair_id"]))
         n_primary += 1
     # non-disclosed page rows: never primary
-    cur.execute("update extractions set qc_primary=false where run_id=%s and source_kind='page' and qc_primary is null", (run_id,))
+    cur.execute("""update extractions set qc_primary=false where doc_id = any((select doc_ids from extraction_runs where run_id=%s))
+                   and source_kind='page' and qc_status='pending' and qc_primary is null""", (run_id,))
     return n_primary, len(pairs)
 
 
