@@ -27,11 +27,20 @@ async function embedQuery(q: string): Promise<number[] | null> {
  *  by the whole set and falls back to unfiltered search, so a wrong guess can never produce a false refusal. */
 export async function detectTickers(q: string): Promise<string[]> {
   const sb = await supabaseServer();
-  const { data } = await sb.from("issuers").select("ticker, name, former_name");
+  const { data } = await sb.from("issuers").select("ticker, name, former_name, aliases");
   if (!data) return [];
   const upper = q.toUpperCase();
   const explicit = data.filter((i) => new RegExp(`\\b${i.ticker}\\b`).test(upper)).map((i) => i.ticker);
   if (explicit.length) return explicit;
+  // short names as whole words ("BRI" must not match "BRIS"); longest alias wins when several issuers share a word
+  const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const aliasHits: { t: string; len: number }[] = [];
+  for (const i of data as any[]) for (const a of (i.aliases ?? []) as string[])
+    if (new RegExp(`(^|[^\\p{L}\\p{N}])${esc(a)}([^\\p{L}\\p{N}]|$)`, "iu").test(q)) aliasHits.push({ t: i.ticker, len: a.length });
+  if (aliasHits.length) {
+    const best = Math.max(...aliasHits.map((h) => h.len));
+    return [...new Set(aliasHits.filter((h) => h.len === best).map((h) => h.t))];
+  }
   const lower = q.toLowerCase();
   const stop = new Set(["pt", "tbk", "persero", "indonesia", "bank", "the", "of", "international", "group", "resources", "energy", "tambang"]);
   const hits = new Set<string>();
