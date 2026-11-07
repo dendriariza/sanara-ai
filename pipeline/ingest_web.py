@@ -13,7 +13,7 @@ for that year; the QC row says so). Re-running creates a new snapshot document (
   export DATABASE_URL=... [SUPABASE_URL=... SUPABASE_SECRET_KEY=...]
   python3 -I pipeline/ingest_web.py --ticker BBRI --fy 2025 [--max-pages 40] [--dry-run]
 """
-import argparse, datetime as dt, hashlib, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
+import argparse, datetime as dt, hashlib, http.cookiejar, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, page_kind  # noqa: E402
@@ -66,10 +66,14 @@ def domain_root(host):
     return ".".join(parts[-3:]) if parts[-2:] in (["co", "id"], ["or", "id"], ["go", "id"]) else ".".join(parts[-2:])
 
 
+OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+ERROR_PAGE = re.compile(r"/(404|error|not-?found|halaman-tidak-ditemukan)\b", re.I)
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.5",
                                                "Accept-Language": "id-ID,id;q=0.9,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with OPENER.open(req, timeout=30) as r:
         ctype = r.headers.get("Content-Type", "")
         return r.geturl(), ctype, r.read(3_000_000)
 
@@ -126,7 +130,8 @@ def crawl(ticker, seeds, max_pages):
         text = p.text()
         if len(text.split()) < 60:
             print(f"  thin page ({len(text.split())} words), likely script-rendered: {final}"); continue
-        keep = depth > 0 or relevant(final, anchor) or anchor == "seed"
+        keep = (depth > 0 or relevant(final, anchor) or anchor == "seed") and not ERROR_PAGE.search(final)
+        if final != url and final.split("#")[0] in {p_["url"] for p_ in pages}: keep = False
         if keep:
             pages.append({"url": final, "title": re.sub(r"\s+", " ", p.title).strip(), "text": text})
             print(f"  [{len(pages):>2}] {len(text.split()):>5} words  {final}", flush=True)
