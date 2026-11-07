@@ -14,8 +14,8 @@ created by extract.py (or this script when run standalone).
 """
 import argparse, json, os, re, sys, uuid, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, keyword_hits, PROMPT_VERSION  # noqa: E402
-from llm import structured_call, MODEL_TRIAGE  # noqa: E402
+from common import db, load_taxonomy, keyword_hits, page_kind, DOC_LEVEL, PROMPT_VERSION  # noqa: E402
+from llm import structured_call, MODEL_TRIAGE, add_cost  # noqa: E402
 
 TRIAGE_SYSTEM = """You are a page classifier for Indonesian corporate sustainability and annual reports (Bahasa Indonesia and English).
 You are given the text of ONE page and a list of candidate indicators. Your only job: for each candidate, say whether this page
@@ -72,12 +72,17 @@ def candidates_for_page(text, taxonomy, threshold=1.0):
 
 
 def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
-    cur.execute("select page, text, char_count from document_pages where doc_id=%s order by page", (doc_id,))
+    cur.execute("select page, text, char_count, page_kind from document_pages where doc_id=%s order by page", (doc_id,))
     pages = cur.fetchall()
     if not pages: sys.exit(f"{doc_id}: no document_pages — run ingest.py first")
-    sent, usage_tot = 0, {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
-    for page, text, cc in pages:
-        if cc < 40: continue
+    taxonomy = [i for i in taxonomy if i["indicator_id"] not in DOC_LEVEL]    # document-level datapoints are not on a page
+    sent, skipped, usage_tot = 0, 0, {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
+    for page, text, cc, kind in pages:
+        if kind is None:
+            kind = page_kind(text)
+            cur.execute("update document_pages set page_kind=%s where doc_id=%s and page=%s", (kind, doc_id, page))
+        if kind != "body":
+            skipped += 1; continue
         cands = candidates_for_page(text, taxonomy)
         if not cands: continue
         for ind, pos in cands:
@@ -98,8 +103,10 @@ def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
                                on conflict (run_id, doc_id, page, indicator_id) do update set source='model', confidence=excluded.confidence""",
                             (run_id, doc_id, page, d["indicator_id"], d["confidence"]))
     cur.execute("""update extraction_runs set n_pages_scanned = n_pages_scanned + %s, n_pages_sent = n_pages_sent + %s,
+                   n_pages_skipped = n_pages_skipped + %s, n_calls = n_calls + %s,
                    input_tokens = input_tokens + %s, output_tokens = output_tokens + %s where run_id=%s""",
-                (len(pages), sent, usage_tot["input"] + usage_tot["cache_read"] + usage_tot["cache_write"], usage_tot["output"], run_id))
+                (len(pages), sent, skipped, sent, usage_tot["input"] + usage_tot["cache_read"] + usage_tot["cache_write"], usage_tot["output"], run_id))
+    add_cost(cur, run_id, MODEL_TRIAGE, usage_tot)
     return len(pages), sent, usage_tot
 
 
@@ -123,7 +130,7 @@ def main():
         for d in a.doc:
             n, sent, usage = run_triage(cur, run_id, d, taxonomy, a.min_conf, a.dry)
             conn.commit()
-            print(f"{d}: {n} pages scanned, {sent} sent to {MODEL_TRIAGE}, tokens {usage}")
+            print(f"{d}: {n} pages scanned, {sent} sent to {MODEL_TRIAGE} (non-body pages skipped), tokens {usage}")
         cur.execute("update extraction_runs set status='done', finished_at=now() where run_id=%s", (run_id,))
         conn.commit()
     print("run", run_id)

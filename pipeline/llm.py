@@ -15,6 +15,30 @@ import anthropic
 MODEL_TRIAGE = os.environ.get("MODEL_TRIAGE") or "claude-haiku-5-5"
 MODEL_EXTRACT = os.environ.get("MODEL_EXTRACT") or "claude-sonnet-5-5"
 
+# USD per million tokens: (input, output). Cache read = 10% of input, cache write = 125% of input.
+# Override with PRICE_<model-id-with-dashes-as-underscores>="in,out" if list prices change.
+PRICES = {"claude-haiku-5-5": (1.0, 5.0), "claude-sonnet-5-5": (3.0, 15.0), "claude-opus-5-5": (15.0, 75.0)}
+
+
+def price_of(model: str):
+    env = os.environ.get("PRICE_" + model.replace("-", "_").upper())
+    if env:
+        a, b = env.split(","); return float(a), float(b)
+    for k, v in PRICES.items():
+        if model.startswith(k): return v
+    return (3.0, 15.0)
+
+
+def usage_cost(model: str, usage: dict) -> float:
+    i, o = price_of(model)
+    return (usage.get("input", 0) * i + usage.get("cache_read", 0) * i * 0.1 + usage.get("cache_write", 0) * i * 1.25
+            + usage.get("output", 0) * o) / 1e6
+
+
+def add_cost(cur, run_id: str, model: str, usage: dict):
+    cur.execute("update extraction_runs set cost_usd_est = coalesce(cost_usd_est, 0) + %s where run_id=%s", (usage_cost(model, usage), run_id))
+
+
 _client = None
 def client():
     global _client

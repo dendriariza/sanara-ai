@@ -17,7 +17,7 @@ Promotion supersedes only the same (ticker, datapoint, year, document, page) —
 import argparse, os, sys
 from openpyxl import load_workbook
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, parse_number  # noqa: E402
+from common import db, parse_number, recording_scale  # noqa: E402
 
 REVIEW = {"approved": "approved", "corrected": "corrected", "rejected": "rejected", "deferred": "deferred"}
 STATUS = {
@@ -26,6 +26,7 @@ STATUS = {
     "partially disclosed": "partially_disclosed", "not disclosed": "not_disclosed", "not applicable": "not_applicable",
 }
 PROMOTABLE = {"disclosed_quantitative", "disclosed_qualitative", "partially_disclosed"}
+GAP_STATUS = {"not_disclosed", "not_applicable"}
 
 
 def s(v): return "" if v is None else str(v).strip()
@@ -65,24 +66,28 @@ def main():
             if not reviewer: problems.append((pid8, "Reviewed By empty")); continue
             if dec in ("corrected", "rejected") and reason not in codes: problems.append((pid8, "Reason Code required")); continue
             if conf and conf not in ("High", "Medium", "Low"): problems.append((pid8, f"Confidence {conf!r}")); continue
-            if dec in ("approved", "corrected") and status not in PROMOTABLE:
-                problems.append((pid8, f"Disclosure Status {g(r, 'Disclosure Status')!r} cannot be {dec}; Reject with not_disclosed")); continue
-
             cur.execute("""select e.extraction_id, e.ticker, e.indicator_id, e.period_fy, e.doc_id, e.page, e.value_num, e.value_text,
                                   e.value_bool, e.value_normalised, e.unit_normalised, e.unit_as_printed, i.unit_default, e.quote,
-                                  e.gate_quote, e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.qc_status
+                                  e.gate_quote, e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.qc_status, e.source_kind
                            from extractions e join indicators i using (indicator_id) join extraction_runs x using (run_id)
                            where e.pair_id::text like %s || '%%' order by e.pass_no""", (pid8,))
             passes = cur.fetchall()
             if not passes: problems.append((pid8, "pair not found")); continue
             if passes[0][19] != "pending": skipped += 1; continue
             (eid, ticker, iid, fy, doc_id, page, vnum, vtext, vbool, vnorm, unorm, uprint, udef, aiquote, gq, run_id,
-             vtype, taxv, model, _) = passes[0]
+             vtype, taxv, model, _, kind) = passes[0]
+            scale = recording_scale(udef or "") if vtype == "numeric" else 1.0
+            gap_row = kind in ("gap", "manual")
+            if dec == "approved" and gap_row and status in GAP_STATUS:
+                pass                                   # confirming the absence: a finding, promoted with null value
+            elif dec in ("approved", "corrected") and status not in PROMOTABLE:
+                problems.append((pid8, f"Disclosure Status {g(r, 'Disclosure Status')!r} cannot be {dec} on a row with a value; Reject with not_disclosed")); continue
 
             # what the reviewer's Result means for this datapoint type
             if vtype == "numeric":
                 rnum = res if isinstance(res, (int, float)) else parse_number(res)
                 if s(res) and rnum is None: problems.append((pid8, f"Result {res!r} is not a number")); continue
+                if rnum is not None: rnum = float(rnum) * scale          # workbook shows the recording unit; DB stores canonical
                 ai_num = vnorm if vnorm is not None else vnum
                 value_changed = not same_number(rnum, ai_num)
             elif vtype == "boolean":
@@ -94,9 +99,16 @@ def main():
             try: rpage = int(pg) if s(pg) else page
             except ValueError: problems.append((pid8, f"Page No. {pg!r}")); continue
             changed = value_changed or rpage != page or (quote and quote != s(aiquote))
-            if dec == "approved" and changed:
+            if gap_row and dec == "corrected":
+                has_value = (vtype == "numeric" and rnum is not None) or (vtype == "boolean" and rb is not None) or (vtype not in ("numeric", "boolean") and s(res))
+                if not has_value: problems.append((pid8, "Corrected on a not-found row needs a Result")); continue
+                if status not in PROMOTABLE: problems.append((pid8, "Corrected row needs a Disclosed… status")); continue
+                changed = True
+            if gap_row and dec == "approved" and status in PROMOTABLE:
+                problems.append((pid8, "a not-found row with a value must be Corrected, not Approved")); continue
+            if dec == "approved" and changed and not gap_row:
                 problems.append((pid8, "Result / Page No. / Excerpt changed — set Review Status to Corrected and add a Reason Code")); continue
-            if dec == "corrected" and not changed:
+            if dec == "corrected" and not changed and not gap_row:
                 problems.append((pid8, "Corrected but Result / Page No. / Excerpt unchanged — use Approved")); continue
 
             if a.dry_run: done[dec] += 1; continue
@@ -110,7 +122,21 @@ def main():
                          rb if dec == "corrected" and vtype == "boolean" else None,
                          rpage if dec == "corrected" and rpage != page else None,
                          quote if dec == "corrected" and quote != s(aiquote) else None, pid8))
-            if dec in ("approved", "corrected"):
+            if dec == "approved" and gap_row:
+                cur.execute("""select obs_id from observations where ticker=%s and indicator_id=%s and period_fy=%s and superseded_by is null and is_sample=false""",
+                            (ticker, iid, fy))
+                prev = [x[0] for x in cur.fetchall()]
+                cur.execute("""insert into observations (ticker, indicator_id, period_fy, doc_id, page, quote, quote_verified, extraction_method,
+                                 extraction_run_id, source_org, extraction_id, taxonomy_version, scope_note, disclosure_status, green_specific,
+                                 confidence_label, standard_ref)
+                               values (%s,%s,%s,%s,0,%s,true,%s,%s,'SANARA',%s,%s,%s,%s,%s,%s,%s) returning obs_id""",
+                            (ticker, iid, fy, doc_id, "[not found in the document — confirmed by reviewer]" if kind == "gap" else "[external source — not available]",
+                             "llm" if kind == "gap" else "manual", run_id, eid, taxv, f"QC gap confirmed by {reviewer}" + (f": {note}" if note else ""),
+                             status, green, conf, stdref))
+                new_id = cur.fetchone()[0]
+                for o in prev: cur.execute("update observations set superseded_by=%s, supersede_reason='correction' where obs_id=%s", (new_id, o))
+                cur.execute("update extractions set promoted_obs_id=%s where extraction_id=%s", (new_id, eid))
+            elif dec in ("approved", "corrected"):
                 if vtype == "numeric":
                     o_num, o_text, o_bool = (rnum if dec == "corrected" else (vnorm if vnorm is not None else vnum)), None, None
                     unit = unorm or udef or uprint
@@ -118,22 +144,23 @@ def main():
                     o_num, o_text, o_bool, unit = None, None, (rb if dec == "corrected" else vbool), None
                 else:
                     o_num, o_text, o_bool, unit = None, (s(res) if dec == "corrected" else vtext), None, None
-                o_quote = quote or (aiquote if gq else "") or "[quote pending — corrected by QC, see extraction]"
+                o_quote = quote or (aiquote if (gq or kind == "rule") else "") or ("[manual entry by reviewer — see Notes]" if gap_row else "[quote pending — corrected by QC, see extraction]")
                 cur.execute("""select obs_id from observations where ticker=%s and indicator_id=%s and period_fy=%s and doc_id=%s
                                and page=%s and superseded_by is null and is_sample=false""", (ticker, iid, fy, doc_id, rpage))
                 prev = [x[0] for x in cur.fetchall()]
                 cur.execute("""insert into observations (ticker, indicator_id, period_fy, value_num, value_text, value_bool, unit, doc_id, page,
                                  quote, quote_verified, extraction_method, extraction_model, extraction_run_id, source_org, extraction_id,
                                  taxonomy_version, scope_note, disclosure_status, green_specific, confidence_label, standard_ref)
-                               values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,true,'llm',%s,%s,'SANARA',%s,%s,%s,%s,%s,%s,%s) returning obs_id""",
-                            (ticker, iid, fy, o_num, o_text, o_bool, unit, doc_id, rpage, o_quote, model, run_id, eid, taxv,
+                               values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,true,%s,%s,%s,'SANARA',%s,%s,%s,%s,%s,%s,%s) returning obs_id""",
+                            (ticker, iid, fy, o_num, o_text, o_bool, unit, doc_id, rpage, o_quote,
+                             "rule" if kind == "rule" else ("manual" if gap_row else "llm"), model, run_id, eid, taxv,
                              f"QC {dec} by {reviewer}" + (f": {note}" if note else ""), status, green, conf, stdref))
                 new_id = cur.fetchone()[0]
                 for o in prev:
                     cur.execute("update observations set superseded_by=%s, supersede_reason='correction' where obs_id=%s", (new_id, o))
                 cur.execute("update extractions set promoted_obs_id=%s where extraction_id=%s", (new_id, eid))
                 cur.execute("select sector_idx from issuers where ticker=%s", (ticker,)); sec = (cur.fetchone() or [None])[0]
-                if not o_quote.startswith("[quote pending"):
+                if kind == "page" and not o_quote.startswith("["):
                   vrepr = f"{o_num:g} {unit or ''}".strip() if o_num is not None else (o_text or ("Y" if o_bool else "N"))
                   cur.execute("""insert into examples (indicator_id, extraction_id, ticker, sector_idx, period_fy, quote, value_repr, page, approved_by)
                                values (%s,%s,%s,%s,%s,%s,%s,%s,%s)""", (iid, eid, ticker, sec, fy, o_quote, vrepr, rpage, reviewer))

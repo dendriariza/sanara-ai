@@ -18,7 +18,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.formatting.rule import FormulaRule
 from openpyxl.utils import get_column_letter
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db  # noqa: E402
+from common import db, recording_scale  # noqa: E402
 
 FONT = "Arial"
 HDR = (Font(name=FONT, bold=True, color="FFFFFF", size=10), PatternFill("solid", fgColor="141311"))
@@ -45,9 +45,10 @@ COLS = [
     ("Standard Ref. Found in Report", 18, "Y"), ("Confidence", 10, "Y"),
     ("Collected By", 20, "B"), ("Date Collected (YYYY-MM-DD)", 12, "B"),
     ("Reviewed By", 14, "I"), ("Review Status", 12, "I"), ("Reason Code", 20, "I"), ("Notes", 40, "I"),
-    ("AI check", 14, "G"), ("Second pass", 22, "G"), ("Consistency", 28, "G"), ("Boundary note", 30, "G"),
-    ("Open PDF", 9, "G"), ("pair_id", 10, "G"),
+    ("AI check", 14, "G"), ("Second pass", 22, "G"), ("Supporting pages", 34, "G"), ("Consistency", 28, "G"),
+    ("Boundary note", 30, "G"), ("Why this page", 30, "G"), ("Open PDF", 9, "G"), ("pair_id", 10, "G"),
 ]
+SOURCE_KIND_TYPE = {"gap": "— not found in report", "rule": "Document record", "manual": "External source"}
 
 
 def signed_url(storage_path, page):
@@ -62,8 +63,9 @@ def signed_url(storage_path, page):
         return None
 
 
-def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False):
+def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False, all_candidates=False):
     where, args = ([] if include_decided else ["e.qc_status = 'pending'"]), []
+    if not all_candidates: where.append("coalesce(e.qc_primary, true)")
     if run_id: where.append("e.run_id = %s"); args.append(run_id)
     if ticker: where.append("e.ticker = %s"); args.append(ticker)
     cur.execute(f"""
@@ -72,7 +74,7 @@ def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False):
              e.page, e.quote, e.model_confidence, e.agreement, e.gate_quote, e.gate_period, e.gate_unit, e.boundary_note,
              d.doc_type, d.title, d.source_url, d.language, d.storage_path, d.doc_id, r.run_id, r.started_at,
              e.qc_status, e.qc_by, e.qc_reason_code, e.qc_note, e.qc_disclosure_status, e.qc_green_specific,
-             e.qc_confidence_label, e.qc_standard_ref
+             e.qc_confidence_label, e.qc_standard_ref, e.source_kind, e.qc_rank_reason, i.unit_default as rec_unit
       from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
            join issuers s on s.ticker = e.ticker join extraction_runs r using (run_id)
       where {' and '.join(where) or 'true'}
@@ -93,12 +95,32 @@ def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False):
 
 
 def result_of(r):
+    """Result in the datapoint's RECORDING unit (IDR million -> millions), as the methodology asks."""
     vt = r["value_type"]
     if vt == "boolean": return None if r["value_bool"] is None else ("Y" if r["value_bool"] else "N")
     if vt == "numeric":
         v = r["value_normalised"] if r["value_normalised"] is not None else r["value_num"]
-        return float(v) if v is not None else None
+        if v is None: return None
+        v = float(v) / recording_scale(r.get("rec_unit") or "")
+        return round(v, 6)
     return r["value_text"]
+
+
+def supporting(cur, r):
+    """Other candidate pages for the same datapoint/year in this run: 'p.12=80123 (agree) · p.40=80100 (QUOTE?)'."""
+    cur.execute("""select e.page, e.value_normalised, e.value_text, e.value_bool, e.agreement, e.gate_quote, e.qc_rank, i.value_type
+                   from extractions e join indicators i using (indicator_id)
+                   where e.run_id=%s and e.ticker=%s and e.indicator_id=%s and e.period_fy=%s and e.pass_no=1 and e.disclosed
+                     and e.source_kind='page' and coalesce(e.qc_primary,false)=false order by e.qc_rank nulls last, e.page""",
+                (r["run_id"], r["ticker"], r["indicator_id"], r["period_fy"]))
+    out = []
+    for page, vn, vt_, vb, agr, gq, rank, vtype in cur.fetchall():
+        if vtype == "numeric": v = f"{float(vn) / recording_scale(r.get('rec_unit') or ''):g}" if vn is not None else "?"
+        elif vtype == "boolean": v = "Y" if vb else "N"
+        else: v = (vt_ or "")[:30]
+        flags = ("agree" if agr == "agree" else "disagree") + ("" if gq else ", QUOTE?")
+        out.append(f"p.{page}={v} ({flags})")
+    return " · ".join(out)
 
 
 def confidence_of(p):
@@ -130,7 +152,7 @@ def consistency(pairs):
     return pairs
 
 
-def write_workbook(pairs, codes):
+def write_workbook(pairs, codes, cur=None, all_pairs=None):
     pairs = consistency(pairs)
     wb = Workbook(); ws = wb.active; ws.title = "QC"
     col = {h: get_column_letter(j) for j, (h, _, _) in enumerate(COLS, start=1)}
@@ -142,8 +164,9 @@ def write_workbook(pairs, codes):
     for i, p in enumerate(pairs, start=2):
         r, r2 = p["p1"], p["p2"]
         unit = r["unit_normalised"] or r["unit_default"] or ""
-        status = r["qc_disclosure_status"] or ("disclosed_quantitative" if r["value_type"] in ("numeric", "boolean")
-                                               else "disclosed_qualitative")
+        kind = r.get("source_kind") or "page"
+        status = r["qc_disclosure_status"] or ("not_disclosed" if kind in ("gap", "manual") else
+                                               "disclosed_quantitative" if r["value_type"] in ("numeric", "boolean") else "disclosed_qualitative")
         second = ""
         if r2:
             v2 = result_of(r2)
@@ -153,27 +176,29 @@ def write_workbook(pairs, codes):
         vals = {
             "COMPANY TICKER": r["ticker"], "COMPANY NAME": r["name"], "Reporting Year": r["period_fy"],
             "Datapoint ID": r["indicator_id"], "Datapoint": r["label"], "Result Type": RESULT_TYPE.get(r["value_type"], "Text"),
-            "Unit": unit if r["value_type"] == "numeric" else RESULT_TYPE.get(r["value_type"]),
-            "Result": result_of(r), "Disclosure Status": STATUS_LABEL[status],
+            "Unit": (r.get("rec_unit") or unit) if r["value_type"] == "numeric" else RESULT_TYPE.get(r["value_type"]),
+            "Result": result_of(r) if kind != "gap" else None, "Disclosure Status": STATUS_LABEL[status],
             "Green-specific? (Y/N)": "Y" if r["qc_green_specific"] else "N",
-            "Source Type": SOURCE_TYPE.get(r["doc_type"], r["doc_type"]), "Document Title": r["title"] or r["doc_id"],
-            "Source URL": r["source_url"], "Page No.": r["page"], "Excerpt / Quote": r["quote"],
+            "Source Type": SOURCE_KIND_TYPE.get(kind) or SOURCE_TYPE.get(r["doc_type"], r["doc_type"]), "Document Title": r["title"] or r["doc_id"],
+            "Source URL": r["source_url"], "Page No.": r["page"] or None, "Excerpt / Quote": r["quote"] or None,
             "Language": {"id": "ID", "en": "EN"}.get(r["language"], r["language"]),
-            "Standard Ref. Found in Report": r["qc_standard_ref"], "Confidence": confidence_of(p),
+            "Standard Ref. Found in Report": r["qc_standard_ref"], "Confidence": confidence_of(p) if kind == "page" else ("High" if kind == "rule" else None),
             "Collected By": f"SANARA AI · {r['run_id']}", "Date Collected (YYYY-MM-DD)": f"{r['started_at']:%Y-%m-%d}",
             "Reviewed By": r["qc_by"], "Review Status": REVIEW_LABEL.get(r["qc_status"]),
             "Reason Code": r["qc_reason_code"], "Notes": r["qc_note"],
-            "AI check": ai_check(p), "Second pass": second, "Consistency": p.get("consistency"),
-            "Boundary note": r["boundary_note"], "Open PDF": "open", "pair_id": p["pair_id"][:8],
+            "AI check": ai_check(p) if kind == "page" else kind.upper(), "Second pass": second,
+            "Supporting pages": supporting(cur, r) if (cur is not None and kind == "page") else "",
+            "Consistency": p.get("consistency"), "Boundary note": r["boundary_note"], "Why this page": r.get("qc_rank_reason"),
+            "Open PDF": "open" if r["page"] else "", "pair_id": p["pair_id"][:8],
         }
         for j, (h, _, kind) in enumerate(COLS, start=1):
             c = ws.cell(row=i, column=j, value=vals.get(h))
             c.font, c.fill = {"B": BLUE, "Y": YELLOW, "I": YELLOW, "G": GREY}[kind]
             c.alignment = Alignment(wrap_text=True, vertical="top")
-        u = signed_url(r["storage_path"], r["page"])
+        u = signed_url(r["storage_path"], r["page"]) if r["page"] else None
         pdf = ws[f"{col['Open PDF']}{i}"]
         if u: pdf.hyperlink = u; pdf.font = Font(name=FONT, color="7A2E1F", underline="single", size=9)
-        else: pdf.value = f"p.{r['page']}"
+        elif r["page"]: pdf.value = f"p.{r['page']}"
         if r["source_url"]:
             ws[f"{col['Source URL']}{i}"].hyperlink = r["source_url"]
         ws.row_dimensions[i].height = 72
@@ -208,11 +233,31 @@ def write_workbook(pairs, codes):
         ref[f"A{i}"], ref[f"B{i}"], ref[f"C{i}"] = code, label, fb
     ref.column_dimensions["A"].width = 24; ref.column_dimensions["B"].width = 56; ref.column_dimensions["C"].width = 30
 
+    if all_pairs:
+        ac = wb.create_sheet("All candidates")
+        hdr = ["Datapoint ID", "Datapoint", "Page", "Rank", "Result", "Unit", "Second pass", "AI check", "Excerpt", "Why ranked here", "pair_id"]
+        for j, h in enumerate(hdr, start=1):
+            c = ac.cell(row=1, column=j, value=h); c.font, c.fill = HDR
+        for w, L in zip([12, 30, 6, 6, 14, 12, 14, 12, 60, 40, 10], "ABCDEFGHIJK"): ac.column_dimensions[L].width = w
+        rows = sorted((q for q in all_pairs if q["p1"].get("source_kind", "page") == "page" and q["p1"]["disclosed"]),
+                      key=lambda q: (q["p1"]["indicator_id"], q["p1"].get("qc_rank") or 99, q["p1"]["page"]))
+        for i, q in enumerate(rows, start=2):
+            r = q["p1"]; v2 = result_of(q["p2"]) if q["p2"] else None
+            for j, v in enumerate([r["indicator_id"], r["label"], r["page"], r.get("qc_rank"), result_of(r), r.get("rec_unit") or r["unit_normalised"],
+                                   v2, ai_check(q), r["quote"], r.get("qc_rank_reason"), q["pair_id"][:8]], start=1):
+                c = ac.cell(row=i, column=j, value=v); c.font = GREY[0]; c.alignment = Alignment(wrap_text=True, vertical="top")
+            if r.get("qc_rank") == 1:
+                for j in range(1, len(hdr) + 1): ac.cell(row=i, column=j).fill = PatternFill("solid", fgColor="D9EAD3")
+        ac.freeze_panes = "C2"
+
     rd = wb.create_sheet("READ ME")
     lines = [
         ("QC workbook – Datapoints Methodology layout", True), ("", False),
-        ("Each row is one datapoint the AI found. It filled the collector columns the way a human collector would; your job is to check them against the page.", False),
-        ("Click 'open' in Open PDF to see the page. Compare Result and Excerpt with the page, the year column, and the Unit.", False),
+        ("One row per datapoint. The AI read the whole report, kept the best page for each datapoint, and filled the collector columns the way a human collector would. Your job is to check each row against the page.", False),
+        ("Click 'open' in Open PDF to see the page. Compare Result and Excerpt with the page, the year column, and the Unit. Result is in the Unit shown (IDR million means millions).", False),
+        ("Supporting pages lists the other pages where the AI found the same datapoint, with their values. The 'All candidates' sheet has every candidate with its rank. If a supporting page is the better source, change Page No. / Result / Excerpt and mark Corrected.", False),
+        ("Rows with Source Type '— not found in report' are gaps: the AI found nothing. Approve to confirm 'Not disclosed', or enter Page No., Result and Excerpt and mark Corrected.", False),
+        ("Rows with 'Document record' are derived from the documents on file (G01, G02). Rows with 'External source' (E03, E04) are for you to fill from IDX / rating providers; put the URL in Notes.", False),
         ("", False), ("COLUMN COLOURS", True),
         ("Blue – datapoint and document details. Don't edit.", False),
         ("Yellow – filled by the AI, you may change it. Reviewed By / Review Status / Reason Code / Notes are yours to fill.", False),
@@ -226,7 +271,7 @@ def write_workbook(pairs, codes):
         ("Rows left blank are not imported and stay pending.", False),
         ("", False), ("RULES", True),
         ("Reported figures first. A zero is only approved when the report says zero; silence is not zero.", False),
-        ("Disclosure Status must be Disclosed – quantitative, Disclosed – qualitative or Partially disclosed for Approved/Corrected rows. If the datapoint is not there, Reject with not_disclosed.", False),
+        ("Disclosure Status: Disclosed – quantitative / qualitative / Partially disclosed for rows with a value. Not disclosed or Not applicable only on gap or external-source rows (Approve = the gap is confirmed as a finding).", False),
         ("AI check GATE FAIL means the quote was not found verbatim on the page, or the year or unit failed the check. Never approve it without reading the page yourself.", False),
         ("Consistency CONFLICT means the same datapoint has a different value on another page. Approve the authoritative one (tables beat narrative), Reject the other with duplicate.", False),
         ("", False), ("Save the file with the same name and upload it to qc_reviewed/ in GitHub. It is imported automatically.", False),
@@ -252,12 +297,16 @@ def main():
         cur.execute("select code, label, feeds_back_to from qc_reason_codes order by code"); codes = cur.fetchall()
         pairs = fetch_pairs(cur, a.run, a.ticker, a.include_decided)
         if not pairs: sys.exit("no rows match")
-        by_ticker = {}
+        everything = fetch_pairs(cur, a.run, a.ticker, a.include_decided, all_candidates=True)
+        cur.execute("select indicator_id, sort_order from indicators"); order = dict(cur.fetchall())
+        pairs.sort(key=lambda p: (order.get(p["p1"]["indicator_id"], 9999), p["p1"]["page"]))
+        by_ticker, all_by_ticker = {}, {}
         for p in pairs: by_ticker.setdefault(p["p1"]["ticker"], []).append(p)
+        for p in everything: all_by_ticker.setdefault(p["p1"]["ticker"], []).append(p)
+        tag = a.run or ("all" if a.include_decided else "pending")
         for t, ps in by_ticker.items():
-            tag = a.run or ("all" if a.include_decided else "pending")
             path = os.path.join(a.out, f"QC_{t}_{tag}_{dt.date.today():%Y%m%d}.xlsx")
-            wb = write_workbook(ps, codes)
+            wb = write_workbook(ps, codes, cur, all_by_ticker.get(t))
             if a.reviewer:
                 c = next(j for j, (h, _, _) in enumerate(COLS, start=1) if h == "Reviewed By")
                 for i in range(2, len(ps) + 2):

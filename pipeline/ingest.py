@@ -30,6 +30,8 @@ from pathlib import Path
 
 import pymupdf as fitz  # PyMuPDF
 import psycopg
+sys.path.insert(0, os.path.dirname(__file__))
+from common import page_kind  # noqa: E402
 from supabase import create_client
 
 TYPE_MAP = {"AR": "annual_report", "SR": "sustainability_report", "FIN": "idx_financials"}
@@ -93,7 +95,7 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     for i, page in enumerate(pdf, start=1):
         text = page.get_text("text") or ""
         cc = len(text.strip())
-        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text)))
+        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text), page_kind(text)))
         if i <= 5: sample_text += text
     pdf.close()
 
@@ -113,10 +115,10 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     """, (ticker, TYPE_MAP[dtype], fy, doc_id))
 
     cur.executemany("""
-      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess)
-      values (%s, %s, %s, %s, %s, %s, %s)
+      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess, page_kind)
+      values (%s, %s, %s, %s, %s, %s, %s, %s)
       on conflict (doc_id, page) do update set text = excluded.text, char_count = excluded.char_count,
-        has_tables = excluded.has_tables, needs_ocr = excluded.needs_ocr, lang_guess = excluded.lang_guess
+        has_tables = excluded.has_tables, needs_ocr = excluded.needs_ocr, lang_guess = excluded.lang_guess, page_kind = excluded.page_kind
     """, rows)
 
     ocr = sum(1 for r in rows if r[5])

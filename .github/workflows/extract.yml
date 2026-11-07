@@ -18,9 +18,13 @@ on:
         required: false
         default: "0.5"
       limit:
-        description: "max (page, indicator) pairs per document (testing); empty = all"
+        description: "max pages per document (testing); empty = all"
         required: false
         default: ""
+      budget_usd:
+        description: "stop the run when the estimated spend reaches this (USD)"
+        required: false
+        default: "25"
       export_qc:
         description: "export QC workbooks as a downloadable artifact"
         type: boolean
@@ -36,7 +40,10 @@ jobs:
   extract:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    permissions:
+      contents: write
     env:
+      EXTRACT_WORKERS: ${{ vars.EXTRACT_WORKERS || '8' }}
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
@@ -80,10 +87,15 @@ jobs:
           args=""
           for d in ${{ steps.docs.outputs.docs }}; do args="$args --doc $d"; done
           [ -n "${{ github.event.inputs.limit }}" ] && args="$args --limit ${{ github.event.inputs.limit }}"
-          python3 -I pipeline/extract.py $args --min-conf "${{ github.event.inputs.min_conf || '0.5' }}" | tee extract.log
+          python3 -I pipeline/extract.py $args --min-conf "${{ github.event.inputs.min_conf || '0.5' }}" \
+            --budget "${{ github.event.inputs.budget_usd || '25' }}" | tee extract.log
           rid=$(grep -o 'run_[0-9T_a-f]*' extract.log | tail -1)
           [ -n "$rid" ] || { echo "::error::no run id produced"; exit 1; }
           echo "run_id=$rid" >> "$GITHUB_ENV"
+
+      - name: Finalize (best page per datapoint, gap rows, document-level rows)
+        if: env.run_id != ''
+        run: python3 -I pipeline/finalize.py --run "$run_id"
 
       - name: Embed document pages (staff retrieval)
         if: env.run_id != ''
@@ -103,3 +115,10 @@ jobs:
           name: qc-workbooks-${{ env.run_id }}
           path: qc/
           retention-days: 30
+
+      - name: Commit QC workbooks to qc_exports/
+        if: env.run_id != '' && (github.event.inputs.export_qc == 'true' || github.event_name == 'schedule')
+        run: |
+          mkdir -p qc_exports && cp qc/*.xlsx qc_exports/ 2>/dev/null || true
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add qc_exports && (git diff --cached --quiet || (git commit -m "qc: export $run_id" && git pull --rebase && git push))

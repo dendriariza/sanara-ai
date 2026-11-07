@@ -2,7 +2,10 @@
 import os, re, sys, unicodedata
 import psycopg
 
-PROMPT_VERSION = "p0.2"   # bump when any prompt text in triage.py / extract.py changes
+PROMPT_VERSION = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
+
+# Datapoints that are not on a report page: derived from the documents table (rule) or entered by the reviewer (manual)
+DOC_LEVEL = {"G01": "rule", "G02": "rule", "E03": "manual", "E04": "manual"}
 
 
 def db():
@@ -94,6 +97,10 @@ UNIT_ALIASES = {
     "people / orang": ("count", 1), "people orang": ("count", 1), "employees": ("count", 1), "karyawan": ("count", 1),
     "cases": ("count", 1), "kasus": ("count", 1), "incidents": ("count", 1),
     "rp": ("IDR", 1), "idr": ("IDR", 1), "rupiah": ("IDR", 1), "usd": ("USD", 1), "us$": ("USD", 1),
+    "rp ribu": ("IDR", 1e3), "ribu rupiah": ("IDR", 1e3), "idr thousand": ("IDR", 1e3), "rp juta": ("IDR", 1e6), "juta rupiah": ("IDR", 1e6),
+    "idr million": ("IDR", 1e6), "rp miliar": ("IDR", 1e9), "miliar rupiah": ("IDR", 1e9), "idr billion": ("IDR", 1e9),
+    "rp triliun": ("IDR", 1e12), "triliun rupiah": ("IDR", 1e12), "idr trillion": ("IDR", 1e12),
+    "jam": ("hours", 1), "hours": ("hours", 1), "hour": ("hours", 1),
     "%": ("%", 1), "persen": ("%", 1), "percent": ("%", 1),
 }
 SCALE_WORDS = ("million", "juta", "ribu", "thousand", "miliar", "billion", "triliun", "'000")
@@ -104,23 +111,43 @@ def _unit_key(u: str) -> str:
     return re.sub(r"\s+", " ", u.strip(" .,:;()"))
 
 
+def canon_of(unit: str):
+    """Canonical unit and factor for a printed or allowed unit string, by exact alias then longest contained alias."""
+    key = _unit_key(unit or "")
+    if not key: return None, 1.0
+    if key in UNIT_ALIASES: return UNIT_ALIASES[key]
+    if "%" in key: return "%", 1.0
+    best = None
+    for k, (c, f) in UNIT_ALIASES.items():
+        if len(k) > 2 and k in key and (best is None or len(k) > len(best[0])):
+            best = (k, c, f)
+    return (best[1], best[2]) if best else (None, 1.0)
+
+
+UNCHECKED_PREFIXES = ("ratio", "score", "rate", "hours", "index", "x")   # unit gate not meaningful; value taken as printed
+
+
+def recording_scale(unit: str) -> float:
+    """Scale word inside a recording unit ('IDR million' -> 1e6, 'IDR billion' -> 1e9), 1 otherwise."""
+    key = _unit_key(unit or "")
+    for k, f in MULT.items():
+        if re.search(r"(^|\s)" + re.escape(k) + r"(\s|$)", key): return f
+    return 1.0
+
+
 def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed: str, ind: dict):
     """-> (value_normalised, unit_normalised, gate_unit)
 
-    Order: (1) unit alias lookup, which carries its own scale; (2) the separate multiplier word, applied
-    only when the unit itself carries no scale word; (3) gate = canonical unit is in the indicator's allowed list.
-    Intensity indicators (allowed unit contains '/') pass the gate on a numerator/denominator shape check."""
+    value_normalised is in the CANONICAL unit (IDR, count, %, tCO2e, ...). Datapoints whose recording unit carries a
+    scale word ('IDR million') are converted at export/import time with recording_scale(), never here.
+    Order: (1) unit alias lookup, which carries its own scale; (2) the separate multiplier word, applied only when
+    the unit itself carries no scale word; (3) gate = canonical unit matches the datapoint's allowed unit.
+    Ratio / score / rate / hours datapoints: value as printed, gate not applied (None)."""
     v = parse_number(value_as_printed)
     if v is None: return None, None, None
     allowed = [a for a in (ind.get("unit_allowed") or []) if a]
     key = _unit_key(unit_as_printed or "")
-    canon, factor = None, 1.0
-    if key in UNIT_ALIASES:
-        canon, factor = UNIT_ALIASES[key]
-    else:
-        for k, (c, f) in UNIT_ALIASES.items():   # longest alias contained in the printed unit
-            if len(k) > 2 and k in key and (canon is None or len(k) > len(canon_key)):
-                canon, factor, canon_key = c, f, k
+    canon, factor = canon_of(unit_as_printed)
     unit_has_scale = any(w in key for w in SCALE_WORDS)
     m = 1.0
     if not unit_has_scale:
@@ -128,14 +155,19 @@ def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed
         if mw and mw not in ("none", "-", "n/a") and "full" not in mw:
             for k, f in MULT.items():
                 if k in mw: m = f; break
-    is_intensity = any("/" in a for a in allowed)
+    if allowed and all(_unit_key(a).startswith(UNCHECKED_PREFIXES) for a in allowed):
+        return v, (unit_as_printed or "").strip() or allowed[0], None
+    is_intensity = any("/" in a and any(x in _unit_key(a) for x in ("co2", "gj", "mwh", "ton")) for a in allowed)
     if is_intensity:
         gate = "/" in key and ("co2" in key or "gj" in key or "mwh" in key or not allowed)
         return v * m, (unit_as_printed or "").strip(), gate
+    allowed_canon = {canon_of(a)[0] for a in allowed} - {None}
     if canon is None:
-        gate = (not allowed) or any(_norm(a) == key for a in allowed)
+        gate = (not allowed) or any(_norm(a) == key for a in allowed) or (not key and len(allowed_canon) == 1)
+        if not key and len(allowed_canon) == 1:        # unit not printed (e.g. a headcount column): assume the datapoint's unit
+            return v * m, next(iter(allowed_canon)), None
         return v * m, (unit_as_printed or "").strip(), gate
-    gate = (not allowed) or canon in allowed or any(UNIT_ALIASES.get(_unit_key(a), (None,))[0] == canon for a in allowed)
+    gate = (not allowed) or canon in allowed_canon
     return v * factor * m, canon, gate
 
 
@@ -156,3 +188,48 @@ def quote_on_page(quote: str, page_text: str) -> bool:
 def period_matches(period_as_printed: str, fy: int) -> bool:
     if not period_as_printed: return False
     return str(fy) in period_as_printed
+
+
+# ---------------------------------------------------------------------------
+# Page kind: which pages are never extraction sources
+# ---------------------------------------------------------------------------
+_GRI_CODE = re.compile(r"\bGRI\s*\d{1,3}-\d{1,2}\b", re.I)
+_LEADER = re.compile(r"(\.{4,}|…{2,})\s*\d{1,3}\b")
+_PAGE_REF = re.compile(r"(?<![\d.,])\b\d{1,3}(\s*[-–]\s*\d{1,3})?\b(?![\d.,%])")
+_YEAR = re.compile(r"\b(19|20)\d\d\b")
+
+
+def page_kind(text: str) -> str:
+    """body | toc | index | glossary | form | blank. Conservative: a page is 'index' only when it has the signature of a
+    content index (a page-number column: 'Halaman'/'Hal'/'Page' plus many bare page references and no units or money),
+    so a profile page with GRI/OJK tags in the margin stays 'body'."""
+    if not text or len(text.strip()) < 40: return "blank"
+    low = _norm(text)
+    words = text.split(); n_words = max(1, len(words))
+    if _LEADER.search(text) and len(_LEADER.findall(text)) >= 8: return "toc"
+    if "daftar isi" in low[:600] or "table of contents" in low[:600]: return "toc"
+    has_page_col = bool(re.search(r"\b(halaman|hal\.?|page|pages)\b", low))
+    index_word = bool(re.search(r"\b(indeks|index|referensi|cross-reference|content index)\b", low))
+    refs = len(_PAGE_REF.findall(text)) - len(_YEAR.findall(text))
+    decimals = len(re.findall(r"\d+[.,]\d+", text))
+    money = low.count("rp") + low.count("idr") + low.count("usd")
+    pct = text.count("%")
+    gri = len(_GRI_CODE.findall(text))
+    if has_page_col and refs >= 15 and refs / n_words > 0.08 and money <= 2 and pct <= 2 and decimals <= 3 and (index_word or refs / n_words > 0.15):
+        return "index"
+    if gri >= 20 and gri / n_words > 0.05: return "index"
+    if ("glosarium" in low[:600] or "glossary" in low[:600] or "daftar istilah" in low[:600] or "daftar singkatan" in low[:600]) and n_words > 80:
+        return "glossary"
+    if ("umpan balik" in low or "feedback" in low) and n_words < 200 and re.search(r"\b(nama|name)\b", low) and re.search(r"\b(email|e-mail|alamat|address)\b", low):
+        return "form"
+    return "body"
+
+
+def table_score(text: str) -> float:
+    """0..1 how table-like a page is: share of numeric tokens plus year headers. Used to rank candidate pages."""
+    toks = text.split()
+    if not toks: return 0.0
+    nums = sum(1 for x in toks if re.fullmatch(r"[\d.,%()-]+", x) and re.search(r"\d", x))
+    years = len(set(re.findall(r"\b20[12]\d\b", text)))
+    s = min(1.0, nums / len(toks) * 3) * 0.7 + min(years, 3) / 3 * 0.3
+    return round(s, 3)

@@ -1,0 +1,37 @@
+name: pipeline-run
+
+# Run one pipeline script against the database (finalize, qc_export, embed, eval ...). Output is committed to qc_exports/ when any .xlsx is produced.
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "script under pipeline/, e.g. finalize.py", required: true }
+      args:   { description: "arguments, e.g. --run run_xxx", required: false, default: "" }
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
+      VOYAGE_MODEL: ${{ vars.VOYAGE_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - name: Run
+        run: |
+          case "${{ inputs.script }}" in *..*|*/*) echo "bad script name"; exit 1;; esac
+          python3 -I "pipeline/${{ inputs.script }}" ${{ inputs.args }} --out qc 2>&1 | tee run.log || python3 -I "pipeline/${{ inputs.script }}" ${{ inputs.args }} 2>&1 | tee run.log
+      - name: Commit outputs
+        run: |
+          shopt -s nullglob; f=(qc/*.xlsx)
+          [ ${#f[@]} -gt 0 ] || exit 0
+          mkdir -p qc_exports && cp qc/*.xlsx qc_exports/
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add qc_exports && (git diff --cached --quiet || (git commit -m "qc: export via pipeline-run" && git pull --rebase && git push))
