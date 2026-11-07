@@ -151,7 +151,9 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes)
             if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:
                 res["value_bool"] = coerce_bool(res.get("value_text") or res.get("value_as_printed"))
             gate_quote = quote_on_page(res.get("quote", ""), target) if disclosed else None
-            gate_period = period_matches(res.get("period_as_printed", ""), fy) if disclosed else None
+            per = (res.get("period_as_printed") or "").strip()
+            # numeric values must sit under the right year column; an undated Y/N or text statement has no year to check
+            gate_period = (period_matches(per, fy) if (per or ind["value_type"] == "numeric") else None) if disclosed else None
             if disclosed and ind["value_type"] == "categorical":
                 allowed = [a.lower() for a in (ind.get("unit_allowed") or [])]
                 gate_unit = (res.get("value_text") or "").strip().lower() in allowed if allowed else None
@@ -184,6 +186,7 @@ def main():
     ap.add_argument("--min-conf", type=float, default=0.5); ap.add_argument("--run", help="reuse an existing triage run")
     ap.add_argument("--skip-triage", action="store_true"); ap.add_argument("--limit", type=int, help="max pages per doc (testing)")
     ap.add_argument("--budget", type=float, default=float(os.environ.get("RUN_BUDGET_USD") or 25), help="stop when estimated spend reaches this (USD)")
+    ap.add_argument("--fallback-pages", type=int, default=3, help="datapoints the triage model confirmed nowhere: send their top-N keyword pages anyway")
     a = ap.parse_args()
     with db() as conn, conn.cursor() as cur:
         version, taxonomy = load_taxonomy(cur)
@@ -203,8 +206,17 @@ def main():
             if not a.skip_triage:
                 n, sent, usage = run_triage(cur, run_id, doc_id, taxonomy, a.min_conf)
                 conn.commit(); print(f"{doc_id}: triage {n} pages, {sent} sent to the triage model, est. ${spent():.2f} so far", flush=True)
+            if a.fallback_pages:
+                cur.execute("""with confirmed as (select distinct indicator_id from page_triage where run_id=%s and doc_id=%s and source='model' and confidence>=%s),
+                                    ranked as (select page, indicator_id, row_number() over (partition by indicator_id order by confidence desc, page desc) rn
+                                               from page_triage where run_id=%s and doc_id=%s and source='keyword'
+                                                 and indicator_id not in (select indicator_id from confirmed))
+                               update page_triage p set source='fallback', confidence=%s
+                                 from ranked r where p.run_id=%s and p.doc_id=%s and p.page=r.page and p.indicator_id=r.indicator_id and r.rn<=%s""",
+                            (run_id, doc_id, a.min_conf, run_id, doc_id, a.min_conf, run_id, doc_id, a.fallback_pages))
+                print(f"{doc_id}: fallback — {cur.rowcount} (page, datapoint) pairs added for datapoints the triage model confirmed nowhere", flush=True)
             cur.execute("""select page, array_agg(indicator_id order by indicator_id) from page_triage
-                           where run_id=%s and doc_id=%s and source='model' and confidence>=%s group by page order by page""",
+                           where run_id=%s and doc_id=%s and source in ('model','fallback') and confidence>=%s group by page order by page""",
                         (run_id, doc_id, a.min_conf))
             page_sets = cur.fetchall()
             if a.limit: page_sets = page_sets[:a.limit]

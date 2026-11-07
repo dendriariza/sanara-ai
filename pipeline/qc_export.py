@@ -89,6 +89,8 @@ def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False, all_candid
     for pid, p in pairs.items():
         p1 = p["passes"].get(1) or next(iter(p["passes"].values()))
         p2 = p["passes"].get(2)
+        if not p1["disclosed"] and p2 and p2["disclosed"]:     # auditor pass found it, analyst pass did not: show the auditor's values
+            p1, p2 = p2, p1
         gates = [x.get(g) for x in p["passes"].values() for g in ("gate_quote", "gate_period", "gate_unit")]
         out.append({"pair_id": pid, "p1": p1, "p2": p2, "gate_fail": any(g is False for g in gates)})
     return out
@@ -135,6 +137,7 @@ def confidence_of(p):
 
 def ai_check(p):
     if p["gate_fail"]: return "GATE FAIL"
+    if p["p1"]["pass_no"] == 2: return "AUDITOR ONLY"
     return {"agree": "agree", "disagree": "DISAGREE", "single": "single pass"}.get(p["p1"]["agreement"], "")
 
 

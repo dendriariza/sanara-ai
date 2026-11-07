@@ -5,6 +5,7 @@ Ranking (higher first), per candidate pair with pass-1 disclosed:
   +3  both passes agree               +2  quote verified on page     +1 period gate     +1 unit gate (when applicable)
   +1.5 x table_score of the page (numeric datapoints prefer performance tables over narrative)
   +1  model confidence               -2  page is a highlights/summary section (first 15% of the report) for numeric datapoints
+  -1.5 found by the auditor pass only (pass 1 said not disclosed)
   -1  value differs from the majority of other candidates (outlier)
 Ties: later page (appendix data tables usually sit at the back) wins for numeric; earlier page for Y/N and text.
 Everything else becomes supporting (qc_primary=false) and is listed on the primary's QC row.
@@ -32,7 +33,9 @@ def rank_candidates(cur, run_id):
     groups = collections.defaultdict(list)
     for p in pairs.values():
         p1 = p["passes"].get(1) or next(iter(p["passes"].values()))
-        if not p1["disclosed"]: continue
+        p2 = p["passes"].get(2)
+        if not p1["disclosed"] and not (p2 and p2["disclosed"]): continue
+        p["lead"] = p1 if p1["disclosed"] else p2          # the pass whose values are shown; pass 2 only when pass 1 found nothing
         groups[(p["ticker"], p["iid"], p["fy"])].append(p)
     page_text = {}
     def tscore(doc, page):
@@ -42,7 +45,7 @@ def rank_candidates(cur, run_id):
         return page_text[(doc, page)]
 
     def value_of(p):
-        p1 = p["passes"][1]
+        p1 = p["lead"]
         return p1["num"] if p["vt"] == "numeric" else (p1["bool"] if p["vt"] == "boolean" else (p1["text"] or "").strip().lower())
 
     n_primary = 0
@@ -52,8 +55,9 @@ def rank_candidates(cur, run_id):
         maj = majority[0][0] if majority and majority[0][1] > 1 else None
         scored = []
         for p in cands:
-            p1 = p["passes"][1]; s, why = 0.0, []
+            p1 = p["lead"]; s, why = 0.0, []
             if p1["agreement"] == "agree": s += 3; why.append("passes agree")
+            if p1 is not p["passes"].get(1): s -= 1.5; why.append("found by auditor pass only")
             if p1["gq"]: s += 2; why.append("quote verified")
             if p1["gp"]: s += 1; why.append("year ok")
             if p1["gu"]: s += 1; why.append("unit ok")
