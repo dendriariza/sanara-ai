@@ -303,7 +303,7 @@ def main():
     with db() as conn, conn.cursor() as cur:
         cur.execute("select code, label, feeds_back_to from qc_reason_codes order by code"); codes = cur.fetchall()
         pairs = fetch_pairs(cur, a.run, a.ticker, a.include_decided)
-        if not pairs: sys.exit("no rows match")
+        if not pairs: print("no pending rows to export for this selection"); return
         everything = fetch_pairs(cur, a.run, a.ticker, a.include_decided, all_candidates=True)
         cur.execute("select indicator_id, sort_order from indicators"); order = dict(cur.fetchall())
         pairs.sort(key=lambda p: (order.get(p["p1"]["indicator_id"], 9999), p["p1"]["page"]))
