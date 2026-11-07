@@ -74,6 +74,16 @@ export function TierBadge({ t }: { t?: string | null }) {
 
 export function fmt(n?: number | null, unit?: string | null) {
   if (n == null) return "—";
+  if (unit === "IDR" && Math.abs(n) >= 1e9) {
+    const [d, u] = Math.abs(n) >= 1e12 ? [1e12, "IDR tn"] : [1e9, "IDR bn"];
+    return `${(n / d).toLocaleString("en-US", { maximumFractionDigits: 2 })} ${u}`;
+  }
   const s = Math.abs(n) >= 1000 ? n.toLocaleString("en-US") : String(n);
-  return unit ? `${s} ${unit}` : s;
+  if (unit === "count") return s;
+  return unit ? `${s}${unit === "%" ? "%" : " " + unit}` : s;
 }
+
+export const DISCLOSURE_LABEL: Record<string, string> = {
+  disclosed_quantitative: "Disclosed", disclosed_qualitative: "Disclosed (qualitative)", partially_disclosed: "Partially disclosed",
+  not_disclosed: "Not disclosed", not_applicable: "Not applicable",
+};

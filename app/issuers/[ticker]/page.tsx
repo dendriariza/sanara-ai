@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
-import { Page, Status, TierBadge, fmt } from "@/components/Chrome";
+import { Page, Status, TierBadge, fmt, DISCLOSURE_LABEL } from "@/components/Chrome";
 import type { Layer } from "@/lib/types";
 
 export const revalidate = 300; // ISR: refresh from the database every 5 minutes
@@ -39,7 +39,8 @@ export default async function IssuerPage({ params }: { params: Promise<{ ticker:
   const fy = Math.max(2024, ...obs.map((o) => o.period_fy));
   const years = Array.from(new Set(obs.map((o) => o.period_fy))).sort((a, b) => b - a);
 
-  const indicatorRows = inds.map((ind) => {
+  const activeInds = inds.filter((i: any) => (i.status ?? "active") === "active" || obs.some((o) => o.indicator_id === i.indicator_id));
+  const indicatorRows = activeInds.map((ind) => {
     const cells = years.map((y) => obs.find((o) => o.indicator_id === ind.indicator_id && o.period_fy === y) ?? null);
     return { ind, cells };
   });
@@ -131,11 +132,12 @@ export default async function IssuerPage({ params }: { params: Promise<{ ticker:
                       {o ? (
                         <>
                           {o.is_sample && <div><span className="sample">SAMPLE</span></div>}
-                          {o.value_num != null ? fmt(o.value_num, o.unit) : o.value_bool != null ? (o.value_bool ? "Yes" : "No") : o.value_text}
+                          {o.value_num != null ? fmt(o.value_num, o.unit) : o.value_bool != null ? (o.value_bool ? "Yes" : "No")
+                            : o.value_text ?? <span className="dim">{DISCLOSURE_LABEL[(o as any).disclosure_status] ?? "—"}</span>}
                           <div className="src" style={{ textAlign: "right", fontFamily: "var(--sans)" }}>
-                            {docBy.get(o.doc_id)?.title ?? o.doc_id}, p.{o.page}
+                            {docBy.get(o.doc_id)?.title ?? o.doc_id}{o.page ? `, p.${o.page}` : " — searched, not found"}
                             {o.quote_verified ? " ✓" : ""}
-                            {o.quote && !o.is_sample && <div className="q">“{o.quote}”</div>}
+                            {o.quote && !o.is_sample && !o.quote.startsWith("[") && <div className="q">“{o.quote}”</div>}
                           </div>
                         </>
                       ) : <span className="dim">—</span>}

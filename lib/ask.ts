@@ -32,6 +32,8 @@ Rules
 export function formatEvidence(evidence: Evidence[], pages: PageHit[] = [], knowledge: Knowledge[] = []) {
   const lines = evidence.map((e, i) => {
     const v = e.value_num != null ? `${e.value_num}${e.unit ? " " + e.unit : ""}` : e.value_text ?? (e.value_bool == null ? "" : e.value_bool ? "yes" : "no");
+    const gap = !v && (e as any).disclosure_status === "not_disclosed";
+    if (gap) return `[E${i + 1}] ${e.ticker} · ${e.indicator_id} (${(e as any).label ?? ""}) · FY${e.period_fy} · NOT DISCLOSED: SANARA searched the report and found no disclosure; a reviewer confirmed the gap`;
     return `[E${i + 1}] ${e.ticker} · ${e.indicator_id} · FY${e.period_fy} · value: ${v} · page ${e.page}${e.scope_note ? " · note: " + e.scope_note : ""}\n    quote: "${e.quote}"`;
   });
   const plines = pages.map((p, i) => `[P${i + 1}] ${p.ticker} · ${p.doc_id} · page ${p.page} (unreviewed source text)\n    ${p.excerpt.replace(/\s+/g, " ").slice(0, 900)}`);
