@@ -76,6 +76,13 @@ def rank_candidates(cur, run_id):
             cur.execute("update extractions set qc_primary=%s, qc_rank=%s, qc_rank_reason=%s where pair_id=%s",
                         (rank == 1, rank, f"score {s:.2f}: {why}", p["pair_id"]))
         n_primary += 1
+    # a gap / manual row is withdrawn once a page candidate exists for the same datapoint
+    cur.execute("""update extractions g set qc_status='rejected', qc_by='pipeline', qc_at=now(), qc_reason_code='other', qc_primary=false,
+                     qc_note='withdrawn: a page candidate was found in a later run'
+                   where g.source_kind in ('gap','manual') and g.qc_status='pending'
+                     and g.doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s)
+                     and exists (select 1 from extractions p where p.ticker=g.ticker and p.indicator_id=g.indicator_id and p.period_fy=g.period_fy
+                                 and p.source_kind='page' and p.qc_primary and p.qc_status='pending')""", (run_id,))
     # non-disclosed page rows: never primary
     cur.execute("""update extractions set qc_primary=false where doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s)
                    and source_kind='page' and qc_status='pending' and qc_primary is null""", (run_id,))
