@@ -38,7 +38,8 @@ def same_number(a, b):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("file"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("file"); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--rollback", action="store_true", help="do every write, check constraints, then roll back (nothing saved)"); a = ap.parse_args()
     wb = load_workbook(a.file, data_only=True); ws = wb["QC"]
     hdr = [s(c.value) for c in ws[1]]; H = {h: i for i, h in enumerate(hdr)}
     need = ["pair_id", "Result", "Disclosure Status", "Green-specific? (Y/N)", "Page No.", "Excerpt / Quote",
@@ -166,7 +167,11 @@ def main():
                                values (%s,%s,%s,%s,%s,%s,%s,%s,%s)""", (iid, eid, ticker, sec, fy, o_quote, vrepr, rpage, reviewer))
                 cur.execute("update issuers set coverage_status='covered', coverage_since=coalesce(coverage_since, current_date) where ticker=%s", (ticker,))
             done[dec] += 1
-        if not a.dry_run: conn.commit()
+        if a.rollback:
+            cur.execute("select count(*) from observations where extraction_id in (select extraction_id from extractions where qc_by=%s)", ("dryrun",))
+            print("rollback test: observations that would be written =", cur.fetchone()[0])
+            conn.rollback(); print("rolled back — nothing saved")
+        elif not a.dry_run: conn.commit()
     print("applied:", done, f"· already decided, skipped: {skipped}")
     if problems:
         print(f"{len(problems)} rows NOT imported — fix and re-upload:", file=sys.stderr)
