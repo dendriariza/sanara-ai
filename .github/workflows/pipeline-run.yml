@@ -27,7 +27,9 @@ jobs:
       - name: Run
         run: |
           case "${{ inputs.script }}" in *..*|*/*) echo "bad script name"; exit 1;; esac
-          python3 -I "pipeline/${{ inputs.script }}" ${{ inputs.args }} --out qc 2>&1 | tee run.log || python3 -I "pipeline/${{ inputs.script }}" ${{ inputs.args }} 2>&1 | tee run.log
+          set -o pipefail
+          extra=""; [ "${{ inputs.script }}" = "qc_export.py" ] && extra="--out qc"
+          python3 -I "pipeline/${{ inputs.script }}" ${{ inputs.args }} $extra 2>&1 | tee run.log
       - name: Commit outputs
         run: |
           shopt -s nullglob; f=(qc/*.xlsx)
