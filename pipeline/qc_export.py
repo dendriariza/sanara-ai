@@ -67,7 +67,7 @@ def signed_url(storage_path, page):
 def fetch_pairs(cur, run_id=None, ticker=None, include_decided=False, all_candidates=False):
     where, args = ([] if include_decided else ["e.qc_status = 'pending'"]), []
     if not all_candidates: where.append("coalesce(e.qc_primary, true)")
-    if run_id: where.append("e.doc_id = any((select doc_ids from extraction_runs where run_id = %s))"); args.append(run_id)
+    if run_id: where.append("e.doc_id in (select unnest(doc_ids) from extraction_runs where run_id = %s)"); args.append(run_id)
     if ticker: where.append("e.ticker = %s"); args.append(ticker)
     cur.execute(f"""
       select e.pair_id::text, e.pass_no, e.ticker, s.name, e.period_fy, e.indicator_id, i.label, i.value_type, i.unit_default,

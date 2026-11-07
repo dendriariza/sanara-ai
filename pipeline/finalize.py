@@ -23,7 +23,7 @@ def rank_candidates(cur, run_id):
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
                           i.value_type, e.doc_id, d.page_count
                    from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
-                   where e.doc_id = any((select doc_ids from extraction_runs where run_id=%s)) and e.source_kind='page' and e.qc_status='pending'
+                   where e.doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s) and e.source_kind='page' and e.qc_status='pending'
                    order by e.pair_id, e.pass_no""", (run_id,))
     pairs = {}
     for r in cur.fetchall():
@@ -77,7 +77,7 @@ def rank_candidates(cur, run_id):
                         (rank == 1, rank, f"score {s:.2f}: {why}", p["pair_id"]))
         n_primary += 1
     # non-disclosed page rows: never primary
-    cur.execute("""update extractions set qc_primary=false where doc_id = any((select doc_ids from extraction_runs where run_id=%s))
+    cur.execute("""update extractions set qc_primary=false where doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s)
                    and source_kind='page' and qc_status='pending' and qc_primary is null""", (run_id,))
     return n_primary, len(pairs)
 
