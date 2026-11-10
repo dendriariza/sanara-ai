@@ -13,6 +13,7 @@ for u in sys.argv[1:]:
             vis = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I); vis = re.sub(r"<[^>]+>", " ", vis); vis = re.sub(r"\s+", " ", vis)
             links = sorted(set(re.findall(r'href="(/[^"#?]{3,80}|https?://[^"#?]*bri\.co\.id[^"#?]{0,80})"', html)))
             rel = [l for l in links if re.search(r"keberlanjutan|sustain|karir|career|esg|csr|tentang|about|green|hijau|human|sdm|talent", l, re.I)]
-            print(f"{name:7} {r.status} {r.geturl()}  visible words={len(vis.split())}\n        {vis[:200]}\n        relevant links: {rel[:25]}")
+            pdfs = sorted(set(re.findall(r'href="([^"]+\.pdf)"', html, re.I)))
+            print(f"{name:7} {r.status} {r.geturl()}  visible words={len(vis.split())}\n        {vis[:200]}\n        relevant links: {rel[:25]}\n        pdf links: {pdfs[:40]}")
         except Exception as e:
             print(f"{name:7} ERR {type(e).__name__}: {str(e)[:120]}  {u}")
