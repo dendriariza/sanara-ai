@@ -1,0 +1,29 @@
+name: Fetch asset
+# Downloads one file from the web into the repo (for images whose licence allows it). Run from the Actions tab.
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "File URL", required: true }
+      path: { description: "Path in repo, e.g. public/img/hero.jpg", required: true }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        env:
+          URL: ${{ inputs.url }}
+          DEST: ${{ inputs.path }}
+        run: |
+          set -euo pipefail
+          case "$DEST" in public/*) ;; *) echo "path must be under public/"; exit 1;; esac
+          mkdir -p "$(dirname "$DEST")"
+          curl -fsSL --max-time 120 -A "Mozilla/5.0" -o "$DEST" "$URL"
+          file "$DEST"; ls -l "$DEST"
+          file "$DEST" | grep -qiE "image|font" || { echo "not an image"; exit 1; }
+      - name: Commit
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@users.noreply.github.com"
+          git add public && git commit -m "assets: add ${{ inputs.path }}" && git push
