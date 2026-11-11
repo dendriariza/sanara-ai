@@ -1,6 +1,7 @@
 import { Link } from "next-view-transitions";
 import { getData } from "@/lib/data";
 import { TopBar } from "@/components/Chrome";
+import CountUp from "@/components/CountUp";
 import Matrix, { type MxBank, type MxInd } from "@/components/Matrix";
 import { cellStatus, fmtValue, groupOf, isActive, isPilot, type BankState } from "@/lib/disclosure";
 import type { Observation } from "@/lib/types";
@@ -91,9 +92,9 @@ export default async function Home() {
       </section>
       <section className="b-stats">
         <div className="in" data-reveal="stagger">
-          <div className="b-stat"><div className="n" data-count={inds.length}>{inds.length}</div><div className="l">datapoints per bank</div></div>
-          <div className="b-stat"><div className="n" data-count={reports}>{reports}</div><div className="l">{reports === 1 ? "report" : "reports"} read, of {rows.length} banks</div></div>
-          <div className="b-stat"><div className="n" data-count={reviewed.length}>{reviewed.length}</div><div className="l">{reviewed.length === 1 ? "bank" : "banks"} fully reviewed</div></div>
+          <div className="b-stat"><div className="n"><CountUp to={inds.length} /></div><div className="l">datapoints per bank</div></div>
+          <div className="b-stat"><div className="n"><CountUp to={reports} /></div><div className="l">{reports === 1 ? "report" : "reports"} read, of {rows.length} banks</div></div>
+          <div className="b-stat"><div className="n"><CountUp to={reviewed.length} /></div><div className="l">{reviewed.length === 1 ? "bank" : "banks"} fully reviewed</div></div>
           <div className="b-stat"><div className="n">0</div><div className="l">figures without a page</div></div>
         </div>
       </section>

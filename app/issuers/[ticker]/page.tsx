@@ -2,6 +2,7 @@ import { Link } from "next-view-transitions";
 import { GroupIndex, RowSearch } from "@/components/RowTools";
 import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
+import CountUp from "@/components/CountUp";
 import { TopBar } from "@/components/Chrome";
 import { cellStatus, fmtValue, groupOf, isActive, STATUS_LABEL } from "@/lib/disclosure";
 
@@ -58,7 +59,7 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
             <div className="b-crumb"><Link href="/">Compare</Link> / {issuer.ticker}</div>
             <h2 style={{ marginTop: 8, viewTransitionName: `bank-${issuer.ticker}` }}>{issuer.name}</h2>
             {reviewed ? (
-              <div className="b-big"><span data-count={disclosed}>{disclosed}</span> <small>of {inds.length} disclosed</small></div>
+              <div className="b-big"><CountUp to={disclosed} /> <small>of {inds.length} disclosed</small></div>
             ) : (
               <div className="b-big" style={{ fontSize: 32 }}>{ingested ? "In review" : "Not yet covered"}</div>
             )}
