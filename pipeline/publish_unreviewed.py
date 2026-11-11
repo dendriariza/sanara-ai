@@ -9,8 +9,9 @@ replaces these rows with the reviewed ones.
 
   python3 pipeline/publish_unreviewed.py --tickers BBCA,BBTN,BBNI [--dry-run]
 """
-import argparse
-from common import db
+import argparse, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from common import db  # noqa: E402
 
 SQL = """
 select e.extraction_id, e.ticker, e.indicator_id, e.period_fy, e.doc_id, e.page, e.value_num, e.value_text, e.value_bool,
