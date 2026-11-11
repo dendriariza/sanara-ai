@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import { Link } from "next-view-transitions";
 
 type Ev = { tag: string; obs_id: string; ticker: string; indicator_id: string; fy: number; value: any; unit: string | null; page: number; quote: string; doc_id: string };
 type Pg = { tag: string; doc_id: string; page: number; ticker: string };

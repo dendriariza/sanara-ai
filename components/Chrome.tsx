@@ -1,6 +1,7 @@
-import Link from "next/link";
+import { Link } from "next-view-transitions";
 import type { ReactNode } from "react";
 import UserChip from "./UserChip";
+import MobileNav from "./MobileNav";
 
 const NAV = [
   { href: "/", label: "Compare" },
@@ -23,6 +24,7 @@ export function TopBar({ active, sampleMode }: { active: string; sampleMode?: bo
             ))}
             <UserChip />
           </nav>
+          <MobileNav items={NAV} active={ALIAS[active] ?? active} />
         </div>
       </div>
       <div className="subbar">
@@ -59,6 +61,30 @@ export function Page({ active, sampleMode, children }: { active: string; sampleM
       <TopBar active={active} sampleMode={sampleMode} />
       <main className="wrap">{children}</main>
       <Footer />
+    </>
+  );
+}
+
+/** Inner pages in the brand layout: teal header, then a white card for the body. */
+export function BrandPage({ active, kicker, title, lede, meta, wide, children }: { active: string; kicker?: ReactNode; title: ReactNode; lede?: ReactNode; meta?: ReactNode; wide?: boolean; children: ReactNode }) {
+  return (
+    <>
+      <TopBar active={active} />
+      <section className="b-dark b-head">
+        <div className="in">
+          <div className="lead rise">
+            {kicker && <div className="b-crumb">{kicker}</div>}
+            <h2 style={{ marginTop: 8 }}>{title}</h2>
+            {lede && <p className="b-lede">{lede}</p>}
+          </div>
+          {meta && <div className="b-headmeta rise" style={{ ["--d" as any]: "120ms" }}>{meta}</div>}
+        </div>
+      </section>
+      <section className={`b-sec b-inner${wide ? " wide" : ""}`}>{children}</section>
+      <div className="b-foot">
+        <div>A count of what is disclosed, not a score. Banks were not consulted before publication.</div>
+        <div><Link href="/">Compare</Link> · <Link href="/indicators/">Datapoints</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
+      </div>
     </>
   );
 }

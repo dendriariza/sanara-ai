@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "next-view-transitions";
 import { getData } from "@/lib/data";
 import { TopBar } from "@/components/Chrome";
 import Matrix, { type MxBank, type MxInd } from "@/components/Matrix";
@@ -114,18 +114,25 @@ export default async function Home() {
           <p className="b-sub">Open a reviewed bank to see every datapoint with its page and quote.</p>
         </div>
         <div className="b-banks" data-reveal="stagger">
-          {rows.map((r) => r.state === "reviewed" ? (
-            <Link className="b-bank" href={`/issuers/${r.ticker}/`} key={r.ticker}>
-              <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
-              <div className="c">{r.disclosed} of {inds.length} disclosed</div>
-              <div className="bar" aria-hidden><i style={{ width: `${(100 * r.disclosed) / Math.max(1, inds.length)}%` }} /></div>
-              <div className="go" aria-hidden>→</div>
-            </Link>
-          ) : (
+          {rows.map((r) => r.state === "uncovered" ? (
             <div className="b-bank off" key={r.ticker}>
               <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
-              <div className="c">{r.state === "awaiting" ? "Report read, awaiting review" : "Not yet covered"}</div>
+              <div className="c">Not yet covered</div>
             </div>
+          ) : (
+            <Link className={`b-bank${r.state === "awaiting" ? " wait" : ""}`} href={`/issuers/${r.ticker}/`} key={r.ticker}>
+              <div className="t">{r.ticker}</div>
+              <div className="nm" style={{ viewTransitionName: `bank-${r.ticker}` }}>{r.name}</div>
+              {r.state === "reviewed" ? (
+                <>
+                  <div className="c">{r.disclosed} of {inds.length} disclosed</div>
+                  <div className="bar" aria-hidden><i style={{ width: `${(100 * r.disclosed) / Math.max(1, inds.length)}%` }} /></div>
+                </>
+              ) : (
+                <div className="c"><span className="pulse" aria-hidden />Report read, in review</div>
+              )}
+              <div className="go" aria-hidden>→</div>
+            </Link>
           ))}
         </div>
       </section>

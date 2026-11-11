@@ -1,5 +1,5 @@
 import { getData } from "@/lib/data";
-import { Page } from "@/components/Chrome";
+import { BrandPage } from "@/components/Chrome";
 
 export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
 
@@ -15,19 +15,10 @@ const IOSCO = [
 export default async function Governance() {
   const stats = await getData().stats();
   return (
-    <Page active="Governance" sampleMode={stats.sample_mode}>
-      <div className="pagehead">
-        <div>
-          <div className="kicker">Governance</div>
-          <h1>Independence, controls and data access</h1>
-          <p className="lede">
-            SANARA Intelligence is a project of SANARA Indonesia, a New York-based network of Indonesian sustainability
+    <BrandPage active="Governance" kicker={<>Governance</>} title={<>Independence, controls and data access</>} lede={<>SANARA Intelligence is a project of SANARA Indonesia, a New York-based network of Indonesian sustainability
             professionals. The platform is built investor-side: it is paid for by users of the analysis, never by the
-            issuers assessed.
-          </p>
-        </div>
-        <div className="meta">Status as of 3 Nov 2026</div>
-      </div>
+            issuers assessed.</>} meta={<>Status as of 3 Nov 2026</>}>
+      <div className="b-card b-prose" data-reveal>
 
       <div className="section">
         <h2>IOSCO 2021 recommendations — mapping</h2>
@@ -66,6 +57,7 @@ export default async function Governance() {
           role and industry, and disclose any issuer-related interests.
         </p>
       </div>
-    </Page>
+      </div>
+    </BrandPage>
   );
 }

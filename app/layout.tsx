@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Motion from "@/components/Motion";
+import { ViewTransitions } from "next-view-transitions";
+
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" as const, themeColor: "#0f2a2c" };
 
 export const metadata: Metadata = {
   title: "Sanara Intelligence — what Indonesia's banks disclose, and what they don't",
@@ -10,6 +13,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
+    <ViewTransitions>
     <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,5 +26,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>{children}<Motion /></body>
     </html>
+    </ViewTransitions>
   );
 }

@@ -1,5 +1,5 @@
 import { getData } from "@/lib/data";
-import { Page } from "@/components/Chrome";
+import { BrandPage } from "@/components/Chrome";
 
 export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
 
@@ -8,15 +8,8 @@ export default async function Methodology() {
   const [versions, stats] = await Promise.all([db.listMethodologyVersions(), db.stats()]);
   const v = versions[0];
   return (
-    <Page active="Methodology" sampleMode={stats.sample_mode}>
-      <div className="pagehead">
-        <div>
-          <div className="kicker">Methodology</div>
-          <h1>Disclosure scrutiny framework, v{v?.version ?? "0.1"}</h1>
-          <p className="lede">{v?.summary}</p>
-        </div>
-        <div className="meta">Effective {v?.effective_from}<br />Status: working draft<br />Next review: on PSPK final issuance</div>
-      </div>
+    <BrandPage active="Methodology" kicker={<>Methodology</>} title={<>Disclosure scrutiny framework, v{v?.version ?? "0.1"}</>} lede={<>{v?.summary}</>} meta={<>Effective {v?.effective_from}<br />Status: working draft<br />Next review: on PSPK final issuance</>}>
+      <div className="b-card b-prose" data-reveal>
 
       <div className="prose numbered" style={{ paddingTop: 8 }}>
         <h2>What is being assessed</h2>
@@ -81,6 +74,7 @@ export default async function Methodology() {
           </tbody>
         </table>
       </div>
-    </Page>
+      </div>
+    </BrandPage>
   );
 }

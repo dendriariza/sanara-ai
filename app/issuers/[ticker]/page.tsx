@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { Link } from "next-view-transitions";
+import { GroupIndex, RowSearch } from "@/components/RowTools";
 import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
 import { TopBar } from "@/components/Chrome";
@@ -43,6 +44,9 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
     const last = groups[groups.length - 1];
     if (last && last.name === g) last.rows.push(r); else groups.push({ name: g, rows: [r] });
   }
+  const slug = (n: string) => "g-" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const index = groups.map((g) => ({ id: slug(g.name), name: g.name, count: `${g.rows.filter((r) => r.status === "disclosed" || r.status === "partial").length}/${g.rows.length}` }));
+  const ingested = docs.some((d) => (d.page_count ?? 0) > 0);
   const docTitle = (id: string) => docBy.get(id)?.title || (docBy.get(id)?.doc_type === "sustainability_report" ? "Sustainability Report" : "Report");
 
   return (
@@ -52,11 +56,11 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
         <div className="in">
           <div className="lead sticky">
             <div className="b-crumb"><Link href="/">Compare</Link> / {issuer.ticker}</div>
-            <h2 style={{ marginTop: 8 }}>{issuer.name}</h2>
+            <h2 style={{ marginTop: 8, viewTransitionName: `bank-${issuer.ticker}` }}>{issuer.name}</h2>
             {reviewed ? (
               <div className="b-big"><span data-count={disclosed}>{disclosed}</span> <small>of {inds.length} disclosed</small></div>
             ) : (
-              <div className="b-big" style={{ fontSize: 32 }}>Awaiting review</div>
+              <div className="b-big" style={{ fontSize: 32 }}>{ingested ? "In review" : "Not yet covered"}</div>
             )}
             <div className="b-meta">
               {mainDoc && <>Source: {mainDoc.title || "Sustainability Report"}{fy ? `, FY${fy}` : ""}{mainDoc.page_count ? `, ${mainDoc.page_count} pages` : ""}<br /></>}
@@ -64,21 +68,40 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
               {reviewed && <>{gaps} {gaps === 1 ? "gap" : "gaps"} confirmed against the full report<br /></>}
               {mainDoc?.source_url && <a href={mainDoc.source_url} rel="noopener noreferrer" target="_blank">Open the report</a>}
             </div>
+            {reviewed && <GroupIndex groups={index} />}
           </div>
           <div className="body b-card" style={{ color: "var(--teal)" }}>
-            {!reviewed && <p style={{ fontSize: 17, margin: "8px 0" }}>This bank's report has been read. Values appear here once a reviewer has checked each one against the page.</p>}
+            {reviewed && (
+              <div className="b-pin issuer-pin">
+                <div className="who"><b>{issuer.ticker}</b><span>{disclosed} of {inds.length} disclosed</span></div>
+                <RowSearch />
+              </div>
+            )}
+            {!reviewed && (
+              <div className="b-wait">
+                <h3>{ingested ? "This bank's report is being checked" : "This bank's report has not been collected yet"}</h3>
+                <p>Figures appear here only after a reviewer has checked each one against the report page. Nothing is published straight from the machine.</p>
+                <ol className="steps">
+                  {["Report collected", "Read by the pipeline", "Checked by a reviewer", "Published"].map((t, k) => {
+                    const at = ingested ? 2 : 0;
+                    return <li key={t} className={k < at ? "done" : k === at ? "now" : ""}><i>{k < at ? "✓" : k + 1}</i><span>{t}</span></li>;
+                  })}
+                </ol>
+                <Link href="/#compare" className="b-pill">See the banks already reviewed</Link>
+              </div>
+            )}
             {reviewed && groups.map((g) => (
-              <div className="ev-group" key={g.name} data-reveal>
+              <div className="ev-group" key={g.name} id={slug(g.name)} data-reveal>
                 <h3>{g.name}</h3>
                 {g.rows.map(({ ind, o, status }) => {
                   const has = o && (status === "disclosed" || status === "partial");
                   const realQuote = o?.quote && !o.quote.startsWith("[");
                   return (
-                    <details className="ev" key={ind.indicator_id}>
+                    <details className="ev" key={ind.indicator_id} data-q={`${ind.indicator_id} ${ind.label} ${has ? fmtValue(o!) : STATUS_LABEL[status]}`.toLowerCase()}>
                       <summary>
                         <span className="id">{ind.indicator_id}</span>
                         <span className="nm">{ind.label}</span>
-                        <span className={`vl${has ? "" : " dim"}`}>{has ? fmtValue(o!) : STATUS_LABEL[status]}</span>
+                        <span className={`vl${has ? "" : " dim"}`}><i className={`dot s-${status}`} aria-hidden />{has ? fmtValue(o!) : STATUS_LABEL[status]}</span>
                         <span className="pg">{has && o!.page ? `p. ${o!.page}` : ""}</span>
                       </summary>
                       <div className="drawer">
