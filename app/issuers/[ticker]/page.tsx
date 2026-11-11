@@ -50,11 +50,11 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
       <TopBar active="Banks" />
       <section className="b-dark">
         <div className="in">
-          <div className="lead">
+          <div className="lead sticky">
             <div className="b-crumb"><Link href="/">Compare</Link> / {issuer.ticker}</div>
             <h2 style={{ marginTop: 8 }}>{issuer.name}</h2>
             {reviewed ? (
-              <div className="b-big">{disclosed} <small>of {inds.length} disclosed</small></div>
+              <div className="b-big"><span data-count={disclosed}>{disclosed}</span> <small>of {inds.length} disclosed</small></div>
             ) : (
               <div className="b-big" style={{ fontSize: 32 }}>Awaiting review</div>
             )}
@@ -68,7 +68,7 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
           <div className="body b-card" style={{ color: "var(--teal)" }}>
             {!reviewed && <p style={{ fontSize: 17, margin: "8px 0" }}>This bank's report has been read. Values appear here once a reviewer has checked each one against the page.</p>}
             {reviewed && groups.map((g) => (
-              <div className="ev-group" key={g.name}>
+              <div className="ev-group" key={g.name} data-reveal>
                 <h3>{g.name}</h3>
                 {g.rows.map(({ ind, o, status }) => {
                   const has = o && (status === "disclosed" || status === "partial");

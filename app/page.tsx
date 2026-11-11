@@ -21,7 +21,8 @@ export default async function Home() {
   const mxInds: MxInd[] = inds.map((i) => ({ id: i.indicator_id, label: i.label, group: groupOf(i) }));
   const rows: (MxBank & { disclosed: number; fy: number | null })[] = banks.map((b) => {
     const obs = obsBy.get(b.ticker) ?? [];
-    const hasReport = docs.some((d) => d.ticker === b.ticker && (d.doc_type === "sustainability_report" || d.doc_type === "annual_report"));
+    // A report counts only once it has really been ingested (it has pages), not when a placeholder row exists.
+    const hasReport = docs.some((d) => d.ticker === b.ticker && (d.page_count ?? 0) > 0 && (d.doc_type === "sustainability_report" || d.doc_type === "annual_report"));
     const state: BankState = obs.length ? "reviewed" : hasReport ? "awaiting" : "uncovered";
     const fy = obs.length ? Math.max(...obs.map((o) => o.period_fy)) : null;
     const byId = new Map(obs.filter((o) => o.period_fy === fy).map((o) => [o.indicator_id, o]));
@@ -49,44 +50,79 @@ export default async function Home() {
   const fy = reviewed.find((r) => r.fy)?.fy ?? null;
   const firstValue = Math.max(0, reviewed.length ? reviewed[0].cells.findIndex((c) => c.status === "disclosed" && /\d/.test(c.value)) : 0);
 
+  const top = reviewed[0];
+  const samples = top
+    ? top.cells.map((c, i) => ({ c, i })).filter(({ c }) => c.status === "disclosed" && /\d/.test(c.value) && c.value.length <= 22).slice(0, 3)
+        .map(({ c, i }) => ({ id: mxInds[i].id, label: mxInds[i].label, value: c.value, page: (c.note.match(/page (\d+)/) ?? [])[1] ? `p. ${(c.note.match(/page (\d+)/) ?? [])[1]}` : "" }))
+    : [];
+
   return (
     <>
       <TopBar active="Compare" />
-      <section className="b-hero">
+      <section className="b-hero has-photo">
+        <div className="ph" aria-hidden />
         <div className="in">
-          <div className="b-eyebrow">Indonesian banks{fy ? ` · FY${fy} sustainability reports` : ""}</div>
-          <h1>What Indonesia's banks disclose. And what they <span className="b-em">don't.</span></h1>
-          <p>{inds.length} datapoints on workers and green jobs. Each one traced to a page, or confirmed missing.</p>
+          <div className="copy">
+            <div className="b-eyebrow rise">Indonesian banks{fy ? ` · FY${fy} sustainability reports` : ""}</div>
+            <h1 className="rise" style={{ ["--d" as any]: "80ms" }}>What Indonesia's banks disclose. And what they <span className="b-em">don't.</span></h1>
+            <p className="rise" style={{ ["--d" as any]: "180ms" }}>{inds.length} datapoints on workers and green jobs. Each one traced to a page, or confirmed missing.</p>
+            <div className="b-cta rise" style={{ ["--d" as any]: "280ms" }}>
+              <a href="#compare" className="b-pill lime">Compare the banks</a>
+              <Link href="/ask/" className="b-pill ghost">Ask Sanara.AI</Link>
+            </div>
+          </div>
+          {top && (
+            <Link href={`/issuers/${top.ticker}/`} className="hero-panel rise" style={{ ["--d" as any]: "380ms" }}>
+              <div className="hp-top"><span className="tk">{top.ticker}</span><span>{top.name}</span></div>
+              <div className="hp-n">{top.disclosed}<small> of {inds.length} disclosed</small></div>
+              <div className="hp-strip" aria-hidden>
+                {top.cells.map((c, i) => <i key={i} className={`s-${c.status}`} style={{ ["--i" as any]: i }} />)}
+              </div>
+              {samples.map((x) => (
+                <div className="hp-row" key={x.id}>
+                  <div className="l">{x.label}</div>
+                  <div className="v">{x.value}<span>{x.page}</span></div>
+                </div>
+              ))}
+              <div className="hp-more">Open every datapoint <span aria-hidden>→</span></div>
+            </Link>
+          )}
         </div>
       </section>
       <section className="b-stats">
-        <div className="in">
-          <div className="b-stat"><div className="n">{inds.length}</div><div className="l">datapoints per bank</div></div>
-          <div className="b-stat"><div className="n">{reports}</div><div className="l">reports read, of {rows.length} banks</div></div>
-          <div className="b-stat"><div className="n">{reviewed.length}</div><div className="l">{reviewed.length === 1 ? "bank" : "banks"} fully reviewed</div></div>
+        <div className="in" data-reveal="stagger">
+          <div className="b-stat"><div className="n" data-count={inds.length}>{inds.length}</div><div className="l">datapoints per bank</div></div>
+          <div className="b-stat"><div className="n" data-count={reports}>{reports}</div><div className="l">{reports === 1 ? "report" : "reports"} read, of {rows.length} banks</div></div>
+          <div className="b-stat"><div className="n" data-count={reviewed.length}>{reviewed.length}</div><div className="l">{reviewed.length === 1 ? "bank" : "banks"} fully reviewed</div></div>
           <div className="b-stat"><div className="n">0</div><div className="l">figures without a page</div></div>
         </div>
       </section>
 
       <section className="b-sec" id="compare">
-        <h2>Compare the <span className="b-em">banks</span></h2>
-        <p className="b-sub">One mark per datapoint. Select any mark.</p>
+        <div data-reveal>
+          <h2>Compare the <span className="b-em">banks</span></h2>
+          <p className="b-sub">One mark per datapoint. Select any mark.</p>
+        </div>
         {mxInds.length > 0 && rows.length > 0
           ? <Matrix inds={mxInds} banks={rows} initial={firstValue} />
           : <div className="b-card">No banks are loaded yet.</div>}
       </section>
 
       <section className="b-sec" id="banks" style={{ paddingTop: 0 }}>
-        <h2>The <span className="b-em">banks</span></h2>
-        <p className="b-sub">Open a reviewed bank to see every datapoint with its page and quote.</p>
-        <div className="b-banks">
+        <div data-reveal>
+          <h2>The <span className="b-em">banks</span></h2>
+          <p className="b-sub">Open a reviewed bank to see every datapoint with its page and quote.</p>
+        </div>
+        <div className="b-banks" data-reveal="stagger">
           {rows.map((r) => r.state === "reviewed" ? (
             <Link className="b-bank" href={`/issuers/${r.ticker}/`} key={r.ticker}>
               <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
               <div className="c">{r.disclosed} of {inds.length} disclosed</div>
+              <div className="bar" aria-hidden><i style={{ width: `${(100 * r.disclosed) / Math.max(1, inds.length)}%` }} /></div>
+              <div className="go" aria-hidden>→</div>
             </Link>
           ) : (
-            <div className="b-bank" key={r.ticker} style={{ opacity: 0.75 }}>
+            <div className="b-bank off" key={r.ticker}>
               <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
               <div className="c">{r.state === "awaiting" ? "Report read, awaiting review" : "Not yet covered"}</div>
             </div>
@@ -96,19 +132,19 @@ export default async function Home() {
 
       <section className="b-dark">
         <div className="in" style={{ alignItems: "center" }}>
-          <div className="lead">
+          <div className="lead" data-reveal>
             <h2>Ask it in <span className="b-em" style={{ color: "var(--lime)" }}>plain words</span></h2>
             <p style={{ fontSize: 18, lineHeight: 1.5, color: "#c9d6d2", margin: "14px 0 26px", maxWidth: "24em" }}>
               Sanara.AI answers only from reviewed rows, and cites each one.
             </p>
-            <Link href="/ask/" className="b-pill" style={{ background: "var(--lime)", color: "var(--teal)" }}>Open Sanara.AI</Link>
+            <Link href="/ask/" className="b-pill lime">Open Sanara.AI</Link>
           </div>
         </div>
       </section>
 
       <div className="b-foot">
         <div>A count of what is disclosed, not a score. Banks were not consulted before publication.</div>
-        <div><Link href="/methodology/">Method</Link> · <Link href="/indicators/">Datapoints</Link> · SANARA Indonesia, New York</div>
+        <div><Link href="/methodology/">Method</Link> · <Link href="/indicators/">Datapoints</Link> · SANARA Indonesia, New York · Photo: Pexels</div>
       </div>
     </>
   );
