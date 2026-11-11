@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "SANARA Intelligence — Indonesian issuer sustainability disclosure analytics",
+  title: "Sanara Intelligence — what Indonesia's banks disclose, and what they don't",
   description:
-    "Investor-side scrutiny of Indonesian listed companies' sustainability disclosure. Source-traceable indicators, assurance credibility, commitment–action gaps, TKBI alignment.",
+    "Fifty datapoints on workers and green jobs for Indonesian banks. Each one traced to a report page, or confirmed missing.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=Geist+Mono:wght@400;500&display=swap"
           rel="stylesheet"
         />
       </head>

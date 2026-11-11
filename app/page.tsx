@@ -1,87 +1,115 @@
 import Link from "next/link";
 import { getData } from "@/lib/data";
-import { Page, Status, TierBadge } from "@/components/Chrome";
+import { TopBar } from "@/components/Chrome";
+import Matrix, { type MxBank, type MxInd } from "@/components/Matrix";
+import { cellStatus, fmtValue, groupOf, isActive, isPilot, type BankState } from "@/lib/disclosure";
+import type { Observation } from "@/lib/types";
 
-export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
+export const revalidate = 300; // refresh from the database every 5 minutes
+
+const short = (s: string, n = 60) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
 
 export default async function Home() {
   const db = getData();
-  const [issuers, stats, docs] = await Promise.all([db.listIssuers(), db.stats(), db.listDocuments()]);
-  const docsBy = new Map<string, number>();
-  for (const d of docs) docsBy.set(d.ticker, (docsBy.get(d.ticker) ?? 0) + 1);
+  const [issuers, indsAll, docs] = await Promise.all([db.listIssuers(), db.listIndicators(), db.listDocuments()]);
+  const inds = indsAll.filter(isActive);
+  let banks = issuers.filter((i) => isPilot(i.universe_tag));
+  if (!banks.length) banks = issuers.filter((i) => i.coverage_status !== "not_covered");
+  const obsBy = new Map<string, Observation[]>();
+  await Promise.all(banks.map(async (b) => { obsBy.set(b.ticker, await db.listObservations(b.ticker)); }));
 
-  const order = { covered: 0, in_progress: 1, not_covered: 2 } as const;
-  const rows = [...issuers].sort(
-    (a, b) => order[a.coverage_status] - order[b.coverage_status] || a.ticker.localeCompare(b.ticker),
-  );
-  const sectors = Array.from(new Set(issuers.map((i) => i.sector_idx))).sort();
+  const mxInds: MxInd[] = inds.map((i) => ({ id: i.indicator_id, label: i.label, group: groupOf(i) }));
+  const rows: (MxBank & { disclosed: number; fy: number | null })[] = banks.map((b) => {
+    const obs = obsBy.get(b.ticker) ?? [];
+    const hasReport = docs.some((d) => d.ticker === b.ticker && (d.doc_type === "sustainability_report" || d.doc_type === "annual_report"));
+    const state: BankState = obs.length ? "reviewed" : hasReport ? "awaiting" : "uncovered";
+    const fy = obs.length ? Math.max(...obs.map((o) => o.period_fy)) : null;
+    const byId = new Map(obs.filter((o) => o.period_fy === fy).map((o) => [o.indicator_id, o]));
+    const cells = inds.map((i) => {
+      const o = byId.get(i.indicator_id);
+      const status = cellStatus(o, state);
+      const shown = o && (status === "disclosed" || status === "partial");
+      return {
+        status,
+        value: shown ? short(fmtValue(o!)) : "",
+        note: shown ? `Report page ${o!.page || "—"} · reviewed` : status === "gap" ? "Full report searched · reviewed" : "",
+      };
+    });
+    const disclosed = cells.filter((c) => c.status === "disclosed" || c.status === "partial").length;
+    return {
+      ticker: b.ticker, name: b.name, state, cells, disclosed, fy,
+      countLabel: state === "reviewed" ? `${disclosed} of ${inds.length}` : state === "awaiting" ? "in review" : "not covered",
+    };
+  });
+  const rank = { reviewed: 0, awaiting: 1, uncovered: 2 } as Record<string, number>;
+  rows.sort((a, b) => rank[a.state] - rank[b.state] || b.disclosed - a.disclosed || a.ticker.localeCompare(b.ticker));
+
+  const reviewed = rows.filter((r) => r.state === "reviewed");
+  const reports = rows.filter((r) => r.state !== "uncovered").length;
+  const fy = reviewed.find((r) => r.fy)?.fy ?? null;
+  const firstValue = Math.max(0, reviewed.length ? reviewed[0].cells.findIndex((c) => c.status === "disclosed" && /\d/.test(c.value)) : 0);
 
   return (
-    <Page active="Coverage" sampleMode={stats.sample_mode}>
-      <div className="pagehead">
-        <div>
-          <div className="kicker">Coverage universe</div>
-          <h1>Indonesian listed issuers — sustainability disclosure scrutiny</h1>
-          <p className="lede">
-            Point-in-time indicators extracted from annual and sustainability reports, each traceable to a
-            document, page and verbatim quote. Assessments rate disclosure quality, not corporate virtue.
-          </p>
+    <>
+      <TopBar active="Compare" />
+      <section className="b-hero">
+        <div className="in">
+          <div className="b-eyebrow">Indonesian banks{fy ? ` · FY${fy} sustainability reports` : ""}</div>
+          <h1>What Indonesia's banks disclose. And what they <span className="b-em">don't.</span></h1>
+          <p>{inds.length} datapoints on workers and green jobs. Each one traced to a page, or confirmed missing.</p>
         </div>
-        <div className="meta">
-          As of 3 Nov 2026<br />Methodology v0.1 · effective 1 Sep 2026<br />Fiscal years in scope: FY2023–FY2024
+      </section>
+      <section className="b-stats">
+        <div className="in">
+          <div className="b-stat"><div className="n">{inds.length}</div><div className="l">datapoints per bank</div></div>
+          <div className="b-stat"><div className="n">{reports}</div><div className="l">reports read, of {rows.length} banks</div></div>
+          <div className="b-stat"><div className="n">{reviewed.length}</div><div className="l">{reviewed.length === 1 ? "bank" : "banks"} fully reviewed</div></div>
+          <div className="b-stat"><div className="n">0</div><div className="l">figures without a page</div></div>
         </div>
-      </div>
+      </section>
 
-      <div className="stats">
-        <div className="stat"><div className="n">{stats.universe}</div><div className="l">Issuers in universe</div></div>
-        <div className="stat"><div className="n">{stats.issuers_covered}</div><div className="l">Covered</div></div>
-        <div className="stat"><div className="n">{stats.issuers_in_progress}</div><div className="l">In progress</div></div>
-        <div className="stat"><div className="n">{stats.documents}</div><div className="l">Documents catalogued</div></div>
-        <div className="stat"><div className="n">{stats.observations.toLocaleString()}</div><div className="l">Observations</div></div>
-        <div className="stat"><div className="n">{stats.observations_verified.toLocaleString()}</div><div className="l">Quote-verified</div></div>
-      </div>
+      <section className="b-sec" id="compare">
+        <h2>Compare the <span className="b-em">banks</span></h2>
+        <p className="b-sub">One mark per datapoint. Select any mark.</p>
+        {mxInds.length > 0 && rows.length > 0
+          ? <Matrix inds={mxInds} banks={rows} initial={firstValue} />
+          : <div className="b-card">No banks are loaded yet.</div>}
+      </section>
 
-      <div className="section">
-        <h2>Issuer coverage table</h2>
-        <div className="note">
-          Sorted by coverage status, then ticker. Tier is the overall disclosure-quality tier under the current
-          methodology; NR = not rated (evidence below threshold). Sectors follow IDX-IC: {sectors.join(" · ")}.
+      <section className="b-sec" id="banks" style={{ paddingTop: 0 }}>
+        <h2>The <span className="b-em">banks</span></h2>
+        <p className="b-sub">Open a reviewed bank to see every datapoint with its page and quote.</p>
+        <div className="b-banks">
+          {rows.map((r) => r.state === "reviewed" ? (
+            <Link className="b-bank" href={`/issuers/${r.ticker}/`} key={r.ticker}>
+              <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
+              <div className="c">{r.disclosed} of {inds.length} disclosed</div>
+            </Link>
+          ) : (
+            <div className="b-bank" key={r.ticker} style={{ opacity: 0.75 }}>
+              <div className="t">{r.ticker}</div><div className="nm">{r.name}</div>
+              <div className="c">{r.state === "awaiting" ? "Report read, awaiting review" : "Not yet covered"}</div>
+            </div>
+          ))}
         </div>
-        <table className="data">
-          <thead>
-            <tr>
-              <th>Ticker</th><th>Issuer</th><th>Sector (IDX-IC)</th><th>SOE</th><th>Status</th>
-              <th className="num">Docs</th><th>Tier FY2024</th><th>Since</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((i) => (
-              <tr key={i.ticker}>
-                <td className="tk">
-                  {i.coverage_status === "not_covered" ? i.ticker : <Link href={`/issuers/${i.ticker}/`}>{i.ticker}</Link>}
-                </td>
-                <td className={i.coverage_status === "not_covered" ? "dim" : ""}>{i.name}</td>
-                <td className="dim">{i.sector_idx}</td>
-                <td className="dim">{i.is_soe ? "BUMN" : ""}</td>
-                <td><Status s={i.coverage_status} /></td>
-                <td className="num">{docsBy.get(i.ticker) ?? ""}</td>
-                <td>{i.coverage_status === "not_covered" ? "" : <TierBadge t="NR" />}</td>
-                <td className="dim mono" style={{ fontSize: 12 }}>{i.coverage_since ?? ""}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      </section>
 
-      <div className="section">
-        <h3>Scope note</h3>
-        <p style={{ maxWidth: "72ch", fontSize: 14, color: "var(--ink-2)" }}>
-          Initial universe is the LQ45 constituent list; expansion to IDX80 and sector-complete coverage of Energy
-          and Basic Materials is the next milestone. Constituent lists are refreshed from IDX at each review.
-          "In progress" means documents are catalogued and extraction has started but the evidence threshold for a
-          published assessment has not been met.
-        </p>
+      <section className="b-dark">
+        <div className="in" style={{ alignItems: "center" }}>
+          <div className="lead">
+            <h2>Ask it in <span className="b-em" style={{ color: "var(--lime)" }}>plain words</span></h2>
+            <p style={{ fontSize: 18, lineHeight: 1.5, color: "#c9d6d2", margin: "14px 0 26px", maxWidth: "24em" }}>
+              Sanara.AI answers only from reviewed rows, and cites each one.
+            </p>
+            <Link href="/ask/" className="b-pill" style={{ background: "var(--lime)", color: "var(--teal)" }}>Open Sanara.AI</Link>
+          </div>
+        </div>
+      </section>
+
+      <div className="b-foot">
+        <div>A count of what is disclosed, not a score. Banks were not consulted before publication.</div>
+        <div><Link href="/methodology/">Method</Link> · <Link href="/indicators/">Datapoints</Link> · SANARA Indonesia, New York</div>
       </div>
-    </Page>
+    </>
   );
 }

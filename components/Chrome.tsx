@@ -3,22 +3,23 @@ import type { ReactNode } from "react";
 import UserChip from "./UserChip";
 
 const NAV = [
-  { href: "/", label: "Coverage" },
-  { href: "/indicators/", label: "Indicators" },
-  { href: "/methodology/", label: "Methodology" },
-  { href: "/governance/", label: "Governance" },
-  { href: "/ask/", label: "Ask" },
+  { href: "/", label: "Compare" },
+  { href: "/#banks", label: "Banks" },
+  { href: "/indicators/", label: "Datapoints" },
+  { href: "/ask/", label: "Sanara.AI" },
+  { href: "/methodology/", label: "Method" },
 ];
+const ALIAS: Record<string, string> = { Coverage: "Compare", Indicators: "Datapoints", Ask: "Sanara.AI", Methodology: "Method", Governance: "Method" };
 
 export function TopBar({ active, sampleMode }: { active: string; sampleMode?: boolean }) {
   return (
     <>
       <div className="topbar">
         <div className="wrap row">
-          <Link href="/" className="wordmark">SANARA <span>Intelligence</span></Link>
+          <Link href="/" className="wordmark">Sanara <span>Intelligence</span></Link>
           <nav className="nav">
             {NAV.map((n) => (
-              <Link key={n.href} href={n.href} className={active === n.label ? "active" : ""}>{n.label}</Link>
+              <Link key={n.href} href={n.href} className={(ALIAS[active] ?? active) === n.label ? "active" : ""}>{n.label}</Link>
             ))}
             <UserChip />
           </nav>
@@ -46,8 +47,8 @@ export function TopBar({ active, sampleMode }: { active: string; sampleMode?: bo
 export function Footer() {
   return (
     <footer className="wrap">
-      <div>SANARA Intelligence · a project of SANARA Indonesia, New York · sanara.ai</div>
-      <div>Data as disclosed by issuers in filings to IDX/OJK. Every value carries document, page and verbatim quote. Not investment advice.</div>
+      <div>Sanara Intelligence · a project of SANARA Indonesia, New York</div>
+      <div>A count of what is disclosed, not a score. Every value carries its report, page and quote. Banks were not consulted before publication. Not investment advice.</div>
     </footer>
   );
 }

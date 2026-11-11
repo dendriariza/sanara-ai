@@ -1,159 +1,108 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
-import { Page, Status, TierBadge, fmt, DISCLOSURE_LABEL } from "@/components/Chrome";
-import type { Layer } from "@/lib/types";
+import { TopBar } from "@/components/Chrome";
+import { cellStatus, fmtValue, groupOf, isActive, STATUS_LABEL } from "@/lib/disclosure";
 
-export const revalidate = 300; // ISR: refresh from the database every 5 minutes
-export const dynamicParams = true; // tickers added after the build render on first request
+export const revalidate = 300; // refresh from the database every 5 minutes
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   const issuers = await getData().listIssuers();
   return issuers.filter((i) => i.coverage_status !== "not_covered").map((i) => ({ ticker: i.ticker }));
 }
 
-const LAYER_LABEL: Record<Layer, string> = {
-  completeness: "Completeness vs mandate",
-  consistency: "Internal consistency",
-  assurance: "Assurance credibility",
-  commitment_gap: "Commitment–action gap",
-  specificity: "Specificity",
-  taxonomy_alignment: "TKBI taxonomy alignment",
-  overall: "Overall",
-};
-const LAYERS: Layer[] = ["completeness", "consistency", "assurance", "commitment_gap", "specificity", "taxonomy_alignment"];
+const day = (s?: string | null) => (s ? new Date(s).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : null);
 
-export default async function IssuerPage({ params }: { params: Promise<{ ticker: string }> }) {
+export default async function BankPage({ params }: { params: Promise<{ ticker: string }> }) {
   const { ticker } = await params;
   const db = getData();
-  const issuer = await db.getIssuer(ticker);
+  const issuer = await db.getIssuer(ticker.toUpperCase());
   if (!issuer) notFound();
-  const [docs, inds, obs, asmts, stats] = await Promise.all([
-    db.listDocuments(issuer.ticker), db.listIndicators(), db.listObservations(issuer.ticker),
-    db.listAssessments(issuer.ticker), db.stats(),
-  ]);
-  const indBy = new Map(inds.map((i) => [i.indicator_id, i]));
+  const [docs, indsAll, obsAll] = await Promise.all([db.listDocuments(issuer.ticker), db.listIndicators(), db.listObservations(issuer.ticker)]);
+  const inds = indsAll.filter(isActive);
+  const fy = obsAll.length ? Math.max(...obsAll.map((o) => o.period_fy)) : null;
+  const obs = obsAll.filter((o) => o.period_fy === fy);
+  const byId = new Map(obs.map((o) => [o.indicator_id, o]));
   const docBy = new Map(docs.map((d) => [d.doc_id, d]));
-  const overall = asmts.find((a) => a.layer === "overall");
-  const byLayer = new Map(asmts.map((a) => [a.layer, a]));
-  const fy = Math.max(2024, ...obs.map((o) => o.period_fy));
-  const years = Array.from(new Set(obs.map((o) => o.period_fy))).sort((a, b) => b - a);
+  const reviewed = obs.length > 0;
 
-  const activeInds = inds.filter((i: any) => (i.status ?? "active") === "active" || obs.some((o) => o.indicator_id === i.indicator_id));
-  const indicatorRows = activeInds.map((ind) => {
-    const cells = years.map((y) => obs.find((o) => o.indicator_id === ind.indicator_id && o.period_fy === y) ?? null);
-    return { ind, cells };
+  const rows = inds.map((ind) => {
+    const o = byId.get(ind.indicator_id);
+    return { ind, o, status: cellStatus(o, reviewed ? "reviewed" : "awaiting") };
   });
+  const disclosed = rows.filter((r) => r.status === "disclosed" || r.status === "partial").length;
+  const gaps = rows.filter((r) => r.status === "gap").length;
+  const usedDocs = Array.from(new Set(obs.map((o) => o.doc_id))).map((id) => docBy.get(id)).filter(Boolean) as typeof docs;
+  const mainDoc = usedDocs.find((d) => d.doc_type === "sustainability_report") ?? usedDocs[0] ?? docs[0];
+  const lastReview = obs.reduce<string | null>((m, o) => (!m || o.as_of > m ? o.as_of : m), null);
+
+  const groups: { name: string; rows: typeof rows }[] = [];
+  for (const r of rows) {
+    const g = groupOf(r.ind);
+    const last = groups[groups.length - 1];
+    if (last && last.name === g) last.rows.push(r); else groups.push({ name: g, rows: [r] });
+  }
+  const docTitle = (id: string) => docBy.get(id)?.title || (docBy.get(id)?.doc_type === "sustainability_report" ? "Sustainability Report" : "Report");
 
   return (
-    <Page active="Coverage" sampleMode={stats.sample_mode}>
-      <div className="pagehead">
-        <div>
-          <div className="kicker"><Link href="/">Coverage</Link> / Issuer</div>
-          <h1><span className="mono">{issuer.ticker}</span> &nbsp; {issuer.name}</h1>
-          <div style={{ marginTop: 8, display: "flex", gap: 16, alignItems: "center", fontFamily: "var(--sans)", fontSize: 13 }}>
-            <span>{issuer.sector_idx}{issuer.subsector_idx ? ` · ${issuer.subsector_idx}` : ""}</span>
-            {issuer.is_soe && <span className="tag">BUMN</span>}
-            {issuer.former_name && <span className="dim" style={{ color: "var(--ink-3)" }}>formerly {issuer.former_name}</span>}
-            <Status s={issuer.coverage_status} />
+    <>
+      <TopBar active="Banks" />
+      <section className="b-dark">
+        <div className="in">
+          <div className="lead">
+            <div className="b-crumb"><Link href="/">Compare</Link> / {issuer.ticker}</div>
+            <h2 style={{ marginTop: 8 }}>{issuer.name}</h2>
+            {reviewed ? (
+              <div className="b-big">{disclosed} <small>of {inds.length} disclosed</small></div>
+            ) : (
+              <div className="b-big" style={{ fontSize: 32 }}>Awaiting review</div>
+            )}
+            <div className="b-meta">
+              {mainDoc && <>Source: {mainDoc.title || "Sustainability Report"}{fy ? `, FY${fy}` : ""}{mainDoc.page_count ? `, ${mainDoc.page_count} pages` : ""}<br /></>}
+              {lastReview && <>Reviewed {day(lastReview)}<br /></>}
+              {reviewed && <>{gaps} {gaps === 1 ? "gap" : "gaps"} confirmed against the full report<br /></>}
+              {mainDoc?.source_url && <a href={mainDoc.source_url} rel="noopener noreferrer" target="_blank">Open the report</a>}
+            </div>
+          </div>
+          <div className="body b-card" style={{ color: "var(--teal)" }}>
+            {!reviewed && <p style={{ fontSize: 17, margin: "8px 0" }}>This bank's report has been read. Values appear here once a reviewer has checked each one against the page.</p>}
+            {reviewed && groups.map((g) => (
+              <div className="ev-group" key={g.name}>
+                <h3>{g.name}</h3>
+                {g.rows.map(({ ind, o, status }) => {
+                  const has = o && (status === "disclosed" || status === "partial");
+                  const realQuote = o?.quote && !o.quote.startsWith("[");
+                  return (
+                    <details className="ev" key={ind.indicator_id}>
+                      <summary>
+                        <span className="id">{ind.indicator_id}</span>
+                        <span className="nm">{ind.label}</span>
+                        <span className={`vl${has ? "" : " dim"}`}>{has ? fmtValue(o!) : STATUS_LABEL[status]}</span>
+                        <span className="pg">{has && o!.page ? `p. ${o!.page}` : ""}</span>
+                      </summary>
+                      <div className="drawer">
+                        {has && realQuote && <div className="q">“{o!.quote}”</div>}
+                        <div className="s">
+                          {has && <>{docTitle(o!.doc_id)}{o!.page ? `, page ${o!.page}` : ""} · {o!.quote_verified ? "quote checked on the page" : "quote not yet checked"}{status === "partial" ? " · partly disclosed" : ""}{o!.scope_note ? <><br />{o!.scope_note}</> : null}</>}
+                          {status === "gap" && <>The full report was searched for this datapoint and nothing was found. A reviewer confirmed the gap{o?.as_of ? ` on ${day(o.as_of)}` : ""}.</>}
+                          {status === "na" && <>Marked not applicable to this bank by a reviewer.</>}
+                          {status === "unreviewed" && <>Not yet reviewed.</>}
+                          {ind.definition && <><br /><span style={{ color: "var(--ink-3)" }}>Definition: {ind.definition}</span></>}
+                        </div>
+                      </div>
+                    </details>
+                  );
+                })}
+              </div>
+            ))}
           </div>
         </div>
-        <div className="meta">
-          Disclosure tier FY{fy} <TierBadge t={overall?.tier} /><br />
-          Methodology v{overall?.methodology_version ?? "0.1"} · {overall?.status ?? "draft"}<br />
-          Coverage since {issuer.coverage_since ?? "—"}
-        </div>
+      </section>
+      <div className="b-foot">
+        <div>A count of what is disclosed, not a score. This bank was not consulted before publication.</div>
+        <div><Link href="/">Compare</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
-
-      <div className="cols" style={{ marginTop: 24 }}>
-        <div className="left">
-          <h3>Assessment</h3>
-          <dl className="kv">
-            {LAYERS.map((l) => {
-              const a = byLayer.get(l);
-              return (
-                <div key={l} style={{ display: "contents" }}>
-                  <dt>{LAYER_LABEL[l]}</dt>
-                  <dd><TierBadge t={a?.tier} />{a?.score != null && <span className="mono" style={{ marginLeft: 8 }}>{a.score}</span>}</dd>
-                </div>
-              );
-            })}
-          </dl>
-          <p style={{ marginTop: 14 }}>
-            {overall?.rationale ??
-              "No assessment has been produced for this issuer under the current methodology."}
-          </p>
-          <p style={{ fontSize: 14, color: "var(--ink-2)" }}>
-            Tiers describe the quality and verifiability of what the issuer discloses — completeness against the
-            OJK mandate, internal consistency across documents, credibility of external assurance, the gap between
-            stated commitments and reported action, specificity of targets, and alignment claims under the TKBI
-            taxonomy. They are not a measure of environmental or social performance.
-          </p>
-
-          <h3 style={{ marginTop: 28 }}>Documents</h3>
-          <table className="data" style={{ fontSize: 13 }}>
-            <thead><tr><th>FY</th><th>Document</th><th>Lang</th><th className="num">Pages</th><th>Assurance</th></tr></thead>
-            <tbody>
-              {docs.map((d) => (
-                <tr key={d.doc_id}>
-                  <td className="mono">{d.fiscal_year}</td>
-                  <td>{d.title ?? d.doc_type}<div className="src mono">{d.doc_id}</div></td>
-                  <td className="dim">{d.language}</td>
-                  <td className="num">{d.page_count ?? "—"}</td>
-                  <td className="dim">{d.assurance_level ? `${d.assurance_level}${d.assurance_provider ? " · " + d.assurance_provider : ""}` : "—"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-
-        <div className="right">
-          <h3>Indicators</h3>
-          <div className="note" style={{ fontFamily: "var(--sans)", fontSize: 12, color: "var(--ink-3)", margin: "6px 0 10px" }}>
-            Values as disclosed; boundary and basis in the scope note. Source line gives document, page and verbatim quote.
-          </div>
-          <table className="data">
-            <thead>
-              <tr>
-                <th>Indicator</th>
-                {years.map((y) => <th key={y} className="num">FY{y}</th>)}
-                <th>Frameworks</th>
-              </tr>
-            </thead>
-            <tbody>
-              {indicatorRows.map(({ ind, cells }) => (
-                <tr key={ind.indicator_id}>
-                  <td>
-                    <span className="tag">{ind.pillar}</span>{ind.label}
-                    <div className="src mono">{ind.indicator_id}</div>
-                  </td>
-                  {cells.map((o, k) => (
-                    <td key={k} className="num">
-                      {o ? (
-                        <>
-                          {o.is_sample && <div><span className="sample">SAMPLE</span></div>}
-                          {o.value_num != null ? fmt(o.value_num, o.unit) : o.value_bool != null ? (o.value_bool ? "Yes" : "No")
-                            : o.value_text ?? <span className="dim">{DISCLOSURE_LABEL[(o as any).disclosure_status] ?? "—"}</span>}
-                          <div className="src" style={{ textAlign: "right", fontFamily: "var(--sans)" }}>
-                            {docBy.get(o.doc_id)?.title ?? o.doc_id}{o.page ? `, p.${o.page}` : " — searched, not found"}
-                            {o.quote_verified ? " ✓" : ""}
-                            {o.quote && !o.is_sample && !o.quote.startsWith("[") && <div className="q">“{o.quote}”</div>}
-                          </div>
-                        </>
-                      ) : <span className="dim">—</span>}
-                    </td>
-                  ))}
-                  <td style={{ fontSize: 12 }}>
-                    {(ind.gri ?? []).map((g) => <span key={g} className="tag">GRI {g}</span>)}
-                    {(ind.ojk_pojk51 ?? []).map((g) => <span key={g} className="tag">POJK51 {g}</span>)}
-                    {(ind.tcfd ?? []).map((g) => <span key={g} className="tag">TCFD {g}</span>)}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </Page>
+    </>
   );
 }
