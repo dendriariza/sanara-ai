@@ -6,9 +6,9 @@ import { ViewTransitions } from "next-view-transitions";
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" as const, themeColor: "#0f2a2c" };
 
 export const metadata: Metadata = {
-  title: "Sanara Intelligence — what Indonesia's banks disclose, and what they don't",
+  title: "Sanara Intelligence — sustainability disclosure data for Indonesian banks",
   description:
-    "Fifty datapoints on workers and green jobs for Indonesian banks. Each one traced to a report page, or confirmed missing.",
+    "Workforce and green-jobs disclosure by Indonesian banks: fifty datapoints per bank, each sourced to a report page.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

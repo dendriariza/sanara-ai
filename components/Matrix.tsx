@@ -8,11 +8,12 @@ export type MxBank = { ticker: string; name: string; state: string; countLabel: 
 
 const LABEL: Record<string, string> = {
   disclosed: "Disclosed", partial: "Partly disclosed", gap: "Confirmed gap", na: "Not applicable",
-  unreviewed: "Not yet reviewed", awaiting: "Awaiting review", uncovered: "Not yet covered",
+  machine: "Not reviewed", machine_gap: "Not found, not reviewed",
+  unreviewed: "Not reviewed", awaiting: "In progress", uncovered: "Not covered",
 };
 const FILTERS = [["all", "All"], ["disclosed", "Disclosed"], ["gap", "Gaps only"]] as const;
 type Filter = (typeof FILTERS)[number][0];
-const has = (c: MxCell) => c.status === "disclosed" || c.status === "partial";
+const has = (c: MxCell) => c.status === "disclosed" || c.status === "partial" || c.status === "machine";
 const useIso = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 function Legend() {
@@ -22,8 +23,9 @@ function Legend() {
       <span><i className="s-partial" />Partly disclosed</span>
       <span><i className="s-gap" />Confirmed gap</span>
       <span><i className="s-na" />Not applicable</span>
-      <span><i className="s-awaiting" />Awaiting review</span>
-      <span><i className="s-uncovered" />Not yet covered</span>
+      <span><i className="s-machine" />Not reviewed</span>
+      <span><i className="s-machine_gap" />Not found, not reviewed</span>
+      <span><i className="s-uncovered" />Not covered</span>
     </div>
   );
 }
@@ -44,7 +46,7 @@ export default function Matrix({ inds, banks, initial }: { inds: MxInd[]; banks:
   });
   const cur = inds[sel];
   const dim = (c: MxCell, i: number) =>
-    (theme !== "" && inds[i].group !== theme) || (filter === "disclosed" && !has(c)) || (filter === "gap" && c.status !== "gap");
+    (theme !== "" && inds[i].group !== theme) || (filter === "disclosed" && !has(c)) || (filter === "gap" && c.status !== "gap" && c.status !== "machine_gap");
 
   // One highlight for the selected datapoint, running down every bank's row. It glides between columns.
   const cardRef = useRef<HTMLDivElement>(null);
@@ -188,7 +190,7 @@ export default function Matrix({ inds, banks, initial }: { inds: MxInd[]; banks:
             ))}
           </div>
           <Legend />
-          <div className="mx-hint">Tap a mark for the figure. Swipe for the next bank.</div>
+          <div className="mx-hint">Tap a mark for detail. Swipe to change bank.</div>
         </div>
         <div className={`mx-sheet${sheet ? " open" : ""}`} aria-hidden={!sheet}>
           <button type="button" className="bg" aria-label="Close" tabIndex={-1} onClick={() => setSheet(false)} />

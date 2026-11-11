@@ -170,6 +170,10 @@ def main():
                   cur.execute("""insert into examples (indicator_id, extraction_id, ticker, sector_idx, period_fy, quote, value_repr, page, approved_by)
                                values (%s,%s,%s,%s,%s,%s,%s,%s,%s)""", (iid, eid, ticker, sec, fy, o_quote, vrepr, rpage, reviewer))
                 cur.execute("update issuers set coverage_status='covered', coverage_since=coalesce(coverage_since, current_date) where ticker=%s", (ticker,))
+            # a machine-read row published before review gives way to the reviewer's decision, whatever it was
+            if dec != "deferred":
+                cur.execute("""update observations set review_state='withdrawn'
+                               where ticker=%s and indicator_id=%s and period_fy=%s and review_state='unreviewed'""", (ticker, iid, fy))
             done[dec] += 1
         if a.rollback:
             cur.execute("select count(*) from observations where extraction_id in (select extraction_id from extractions where qc_by=%s)", ("dryrun",))

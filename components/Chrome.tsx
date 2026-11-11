@@ -50,7 +50,7 @@ export function Footer() {
   return (
     <footer className="wrap">
       <div>Sanara Intelligence · a project of SANARA Indonesia, New York</div>
-      <div>A count of what is disclosed, not a score. Every value carries its report, page and quote. Banks were not consulted before publication. Not investment advice.</div>
+      <div>Counts of disclosed datapoints, not a rating. Each value cites its report, page and quote. Banks were not consulted. Not investment advice.</div>
     </footer>
   );
 }
@@ -82,7 +82,7 @@ export function BrandPage({ active, kicker, title, lede, meta, wide, children }:
       </section>
       <section className={`b-sec b-inner${wide ? " wide" : ""}`}>{children}</section>
       <div className="b-foot">
-        <div>A count of what is disclosed, not a score. Banks were not consulted before publication.</div>
+        <div>Counts of disclosed datapoints, not a rating. Based on published reports; banks were not consulted.</div>
         <div><Link href="/">Compare</Link> · <Link href="/indicators/">Datapoints</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
     </>

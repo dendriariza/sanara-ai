@@ -16,7 +16,7 @@ export default async function Indicators() {
   return (
     <BrandPage active="Datapoints" kicker="Taxonomy v1.0" wide
       title={<>The {inds.length} <span className="b-em" style={{ color: "var(--lime)" }}>datapoints</span></>}
-      lede="What we look for in every report. Each has a definition, a rule for what counts as disclosed, and the standard it usually sits under."
+      lede="The datapoints assessed in each report, with definition, disclosure rule and reference standard."
       meta={<><b>{groups.length}</b> {groups.length === 1 ? "theme" : "themes"}<br /><b>{inds.length}</b> datapoints per bank</>}>
       <div className="b-card">
         <div className="b-pin"><div className="who"><b>Datapoints</b><span>{inds.length} in {groups.length} {groups.length === 1 ? "theme" : "themes"}</span></div><RowSearch /></div>

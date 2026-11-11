@@ -1,0 +1,73 @@
+"""Publish the pipeline's own rows before human review, flagged review_state='unreviewed'.
+
+One row per datapoint per document: the primary candidate from finalize.py.
+  page / rule rows  -> published with value, page and quote, only if every mechanical check passed
+  gap rows          -> published as not_disclosed ("not found by the pipeline")
+  manual rows, and rows that failed a check -> not published (the site shows them as Not reviewed, no value)
+Nothing here changes qc_status: the QC workbook for the same run still imports normally, and qc_import.py
+replaces these rows with the reviewed ones.
+
+  python3 pipeline/publish_unreviewed.py --tickers BBCA,BBTN,BBNI [--dry-run]
+"""
+import argparse
+from common import db
+
+SQL = """
+select e.extraction_id, e.ticker, e.indicator_id, e.period_fy, e.doc_id, e.page, e.value_num, e.value_text, e.value_bool,
+       e.value_normalised, e.unit_normalised, e.unit_as_printed, i.unit_default, e.quote, e.gate_quote, e.gate_period, e.gate_unit,
+       e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.source_kind, e.boundary_note
+from extractions e join indicators i using (indicator_id) join extraction_runs x using (run_id)
+where e.ticker = any(%s) and e.qc_primary and e.qc_status = 'pending' and e.pass_no = 1 and coalesce(i.status, 'active') = 'active'
+order by e.ticker, e.indicator_id, e.created_at desc
+"""
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--tickers", required=True); ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args(); tickers = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
+    out = {}
+    with db() as conn, conn.cursor() as cur:
+        cur.execute(SQL, (tickers,)); rows = cur.fetchall(); seen = set()
+        for (eid, ticker, iid, fy, doc_id, page, vnum, vtext, vbool, vnorm, unorm, uprint, udef, quote, gq, gp, gu,
+             run_id, vtype, taxv, model, kind, boundary) in rows:
+            c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0})
+            if (ticker, iid, fy) in seen: continue            # newest primary row wins
+            seen.add((ticker, iid, fy))
+            cur.execute("""select 1 from observations where ticker=%s and indicator_id=%s and period_fy=%s
+                           and superseded_by is null and is_sample=false and review_state <> 'withdrawn' limit 1""", (ticker, iid, fy))
+            if cur.fetchone(): c["already"] += 1; continue
+            if kind == "manual": c["held_back"] += 1; continue
+            if kind == "gap":
+                c["gap"] += 1
+                if a.dry_run: continue
+                cur.execute("""insert into observations (ticker, indicator_id, period_fy, doc_id, page, quote, quote_verified, extraction_method,
+                                 extraction_model, extraction_run_id, source_org, extraction_id, taxonomy_version, scope_note, disclosure_status, review_state)
+                               values (%s,%s,%s,%s,0,'[not found by the pipeline — not reviewed]',false,'llm',%s,%s,'SANARA',%s,%s,
+                                       'Machine-read, not reviewed','not_disclosed','unreviewed')""", (ticker, iid, fy, doc_id, model, run_id, eid, taxv))
+                continue
+            if vtype == "numeric":
+                o_num, o_text, o_bool, unit = (vnorm if vnorm is not None else vnum), None, None, (unorm or udef or uprint)
+            elif vtype == "boolean":
+                o_num, o_text, o_bool, unit = None, None, vbool, None
+            else:
+                o_num, o_text, o_bool, unit = None, (vtext or None), None, None
+            has_value = o_num is not None or o_bool is not None or bool(o_text)
+            checks_ok = kind == "rule" or (gq is True and gp is not False and gu is not False)
+            if not has_value or not checks_ok or not (quote or kind == "rule"): c["held_back"] += 1; continue
+            c["value"] += 1
+            if a.dry_run: continue
+            status = "disclosed_quantitative" if vtype in ("numeric", "boolean") else "disclosed_qualitative"
+            note = "Machine-read, not reviewed" + (f". {boundary}" if boundary else "")
+            cur.execute("""insert into observations (ticker, indicator_id, period_fy, value_num, value_text, value_bool, unit, doc_id, page, quote,
+                             quote_verified, extraction_method, extraction_model, extraction_run_id, source_org, extraction_id, taxonomy_version,
+                             scope_note, disclosure_status, review_state)
+                           values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,false,%s,%s,%s,'SANARA',%s,%s,%s,%s,'unreviewed')""",
+                        (ticker, iid, fy, o_num, o_text, o_bool, unit, doc_id, page or 0, quote or "[derived from the document record]",
+                         "rule" if kind == "rule" else "llm", model, run_id, eid, taxv, note, status))
+        if a.dry_run: conn.rollback()
+        else: conn.commit()
+    for t in tickers:
+        print(t, out.get(t, "no pending primary rows"))
+    print("dry run, nothing saved" if a.dry_run else "published as unreviewed")
+
+if __name__ == "__main__":
+    main()
