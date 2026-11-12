@@ -97,7 +97,7 @@ def rank_candidates(cur, run_id):
         p1 = p["lead"]
         return p1["num"] if p["vt"] == "numeric" else (p1["bool"] if p["vt"] == "boolean" else (p1["text"] or "").strip().lower())
 
-    n_primary = 0
+    n_primary = 0; primaries = collections.defaultdict(dict)
     for key, cands in groups.items():
         vals = [value_of(p) for p in cands]
         majority = collections.Counter(v for v in vals if v is not None).most_common(1)
@@ -137,10 +137,22 @@ def rank_candidates(cur, run_id):
                 else:
                     cur.execute("""update extractions set boundary_note = coalesce(boundary_note,'') || %s
                                    where pair_id=%s and position(%s in coalesce(boundary_note,'')) = 0""", (f" [{note}]", top["pair_id"], note))
+        primaries[(key[0], key[2])][key[1]] = scored[0][2]
         for rank, (s, _, p, why) in enumerate(scored, start=1):
             cur.execute("update extractions set qc_primary=%s, qc_rank=%s, qc_rank_reason=%s where pair_id=%s",
                         (rank == 1, rank, f"score {s:.2f}: {why}", p["pair_id"]))
         n_primary += 1
+    # Permanent + contract employees cannot exceed total employees. When they do, one of the three is misread: neither part is published.
+    for (ticker, fy), prim in primaries.items():
+        g, j1, j2 = prim.get("G10"), prim.get("J01"), prim.get("J02")
+        if not (g and j1 and j2 and all(x["lead"]["gq"] and x["lead"]["num"] is not None for x in (g, j1, j2))): continue
+        tot, a, b = (float(x["lead"]["num"]) for x in (g, j1, j2))
+        if a + b > tot * 1.005:
+            note = f" [not published: permanent {a:g} + contract {b:g} = {a + b:g}, above total employees {tot:g}]"
+            for x in (j1, j2):
+                cur.execute("""update extractions set gate_quote=false, boundary_note = coalesce(boundary_note,'') || %s
+                               where pair_id=%s and position('above total employees' in coalesce(boundary_note,'')) = 0""", (note, x["pair_id"]))
+                cur.execute("update extractions set qc_rank_reason = qc_rank_reason || '; CONSISTENCY CHECK FAILED' where pair_id=%s and position('CONSISTENCY' in qc_rank_reason) = 0", (x["pair_id"],))
     # a gap / manual row is withdrawn once a page candidate exists for the same datapoint
     cur.execute("""update extractions g set qc_status='rejected', qc_by='pipeline', qc_at=now(), qc_reason_code='other', qc_primary=false,
                      qc_note='withdrawn: a page candidate was found in a later run'
