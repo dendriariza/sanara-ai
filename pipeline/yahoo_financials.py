@@ -39,6 +39,19 @@ def main():
                     for col, v in series.items():
                         if v is None or (isinstance(v, float) and math.isnan(v)): continue
                         rows.append((t, col.year, item, float(v), cur_code, col.date(), sym, label))
+                # full statements, every line the source provides (item = 'IS:Total Revenue' etc.)
+                full = []
+                for st, df in (("IS", inc), ("BS", bal), ("CF", k.cashflow)):
+                    if df is None or df.empty: continue
+                    for label in df.index:
+                        for col, v in df.loc[label].items():
+                            if v is None or (isinstance(v, float) and math.isnan(v)): continue
+                            full.append((t, col.year, f"{st}:{label}", float(v), cur_code, col.date(), sym, str(label), st))
+                if full:
+                    cur.executemany("""insert into company_financials (ticker, fiscal_year, item, value, currency, period_end, source, source_symbol, source_label, statement)
+                                       values (%s,%s,%s,%s,%s,%s,'yahoo_finance',%s,%s,%s)
+                                       on conflict (ticker, fiscal_year, item, source) do update set value=excluded.value, currency=excluded.currency,
+                                         period_end=excluded.period_end, statement=excluded.statement, retrieved_at=now()""", full)
                 yr = dt.date.today().year
                 if info.get("marketCap"): rows.append((t, yr, "market_cap", float(info["marketCap"]), info.get("currency"), None, sym, "marketCap"))
                 if info.get("fullTimeEmployees"): rows.append((t, yr, "employees", float(info["fullTimeEmployees"]), None, None, sym, "fullTimeEmployees"))

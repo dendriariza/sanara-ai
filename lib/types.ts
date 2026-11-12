@@ -95,7 +95,7 @@ export interface MethodologyVersion {
 
 export interface Financial {
   ticker: string; fiscal_year: number; item: string; value: number | null; currency: string | null;
-  period_end: string | null; source: string; source_symbol: string | null; source_label: string | null; retrieved_at: string;
+  period_end: string | null; source: string; source_symbol: string | null; source_label: string | null; retrieved_at: string; statement: string | null;
 }
 
 export interface DataProvider {
