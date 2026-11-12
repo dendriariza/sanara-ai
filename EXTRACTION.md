@@ -56,3 +56,12 @@ spend limit is the hard stop.
 Prompts are versioned (`PROMPT_VERSION` in `pipeline/common.py`), taxonomy is versioned, every staged row records model id, run id,
 taxonomy version, prompt version, and the three mechanical gate results. Approved rows carry reviewer identity and timestamp.
 Changes to prompts or taxonomy are compared on the gold set before use (`eval.py --compare`).
+
+## p1.2 (12 Nov 2026): calculated values and consistency checks
+
+- **Calculated values.** Where the methodology allows a calculation (female employees, women in management, turnover rate, ESG unit headcount) or a headcount is printed only as a male / female split (total, permanent, contract employees), the model returns the printed inputs and the code does the arithmetic (`common.calc_value`). A calculated row passes only if every input is in the quote as a whole number, the quote is on the page, both passes reach the same figure, and there are at most 12 inputs. The working is stored in the note ("Calculated: 92 ÷ (640 + 92) × 100 = 12.57").
+- **Women in management** calculated from a level table counts mid-level and above; the levels counted are named in the note.
+- **Figure-in-quote check** now matches whole numbers. The earlier digit-string match could span two table cells. Small counts written as words (zero, two, tidak ada) are accepted.
+- **Checks in `finalize.py`:** a calculated share of total employees must divide by a total-employees figure found in the report; permanent + contract cannot exceed total employees; a calculated figure that another page contradicts by more than 0.5 points is held back; a money figure below one unit of its recording scale is held back; when both passes agree and only the second quoted the figure verbatim, its quote is used.
+- **`recalc.py`** re-reads only the pages needed for datapoints without a published value. Workforce datapoints are asked on every page where any of them was found, because the gender and level tables rarely contain the keywords.
+- **Still held back by design, pending a decision:** "all employees are enrolled" recorded as 100 with no figure printed (J07, P02); headcounts whose printed unit word is not in the unit list.
