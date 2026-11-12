@@ -24,6 +24,7 @@ order by e.ticker, e.indicator_id, e.created_at desc
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tickers", required=True); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--replace-values", action="store_true", help="a newer reading replaces an existing not-reviewed number when the two differ and both passes agree")
     ap.add_argument("--changed-only", action="store_true", help="publish only rows extracted with the current prompt version or released by a second-pass quote")
     ap.add_argument("--require-agree", action="store_true", help="do not publish a page value the second pass did not confirm")
     a = ap.parse_args(); tickers = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
@@ -35,13 +36,17 @@ def main():
             c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0, "new": []})
             if (ticker, iid, fy) in seen: continue            # newest primary row wins
             seen.add((ticker, iid, fy))
-            cur.execute("""select obs_id, review_state, disclosure_status from observations where ticker=%s and indicator_id=%s and period_fy=%s
+            cur.execute("""select obs_id, review_state, disclosure_status, value_num, extraction_id from observations where ticker=%s and indicator_id=%s and period_fy=%s
                            and superseded_by is null and is_sample=false and review_state <> 'withdrawn' limit 1""", (ticker, iid, fy))
-            prior = cur.fetchone(); replace_gap = None
+            prior = cur.fetchone(); replace_gap = None; replace_val = None
             if prior:
-                # a machine "not found" row gives way when a later run finds a value that passes every check; nothing else is replaced
-                if not (prior[1] == "unreviewed" and prior[2] == "not_disclosed" and kind == "page"): c["already"] += 1; continue
-                replace_gap = prior[0]
+                # A machine "not found" row gives way when a later run finds a value that passes every check.
+                # With --replace-values a machine number gives way to a different number from a newer reading. Reviewed rows are never touched.
+                is_gap = prior[1] == "unreviewed" and prior[2] == "not_disclosed"
+                is_num = prior[1] == "unreviewed" and prior[2] not in ("not_disclosed", "not_applicable") and prior[3] is not None
+                if kind == "page" and is_gap: replace_gap = prior[0]
+                elif kind == "page" and is_num and a.replace_values and vtype == "numeric" and prior[4] != eid: replace_val = prior
+                else: c["already"] += 1; continue
             if kind == "manual": c["held_back"] += 1; continue
             if kind == "gap":
                 c["gap"] += 1
@@ -62,7 +67,12 @@ def main():
             if a.require_agree and kind == "page" and agreement != "agree": checks_ok = False
             if a.changed_only and kind == "page" and not (pv == PROMPT_VERSION or "[quote from the second pass]" in (boundary or "")): checks_ok = False
             if not has_value or not checks_ok or not (quote or kind == "rule"):
-                c["already" if replace_gap else "held_back"] += 1; continue
+                c["already" if (replace_gap or replace_val) else "held_back"] += 1; continue
+            if replace_val is not None:
+                old = float(replace_val[3])
+                if agreement != "agree" or abs(float(o_num) - old) <= 1e-9 * max(1.0, abs(old)): c["already"] += 1; continue     # same figure: nothing to replace
+                c.setdefault("replaced", []).append(f"{iid}: {old:g} -> {float(o_num):g}")
+                if not a.dry_run: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (replace_val[0],))
             c["value"] += 1; c["new"].append(f"{iid}={o_num if o_num is not None else (o_bool if o_bool is not None else (o_text or '')[:20])}"); c["replaced_gap"] = c.get("replaced_gap", 0) + (1 if replace_gap else 0)
             if a.dry_run: continue
             if replace_gap: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (replace_gap,))

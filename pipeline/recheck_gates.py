@@ -10,7 +10,7 @@ Machine-read observations published from those rows (review_state='unreviewed') 
 """
 import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, normalise, number_in_quote, period_matches  # noqa: E402
+from common import db, load_taxonomy, normalise, number_in_quote, period_matches, stated_all  # noqa: E402
 from extract import year_by_position  # noqa: E402
 
 def main():
@@ -22,7 +22,7 @@ def main():
                        from extractions e join indicators i using (indicator_id)
                             left join document_pages p on p.doc_id = e.doc_id and p.page = e.page
                        where e.qc_status='pending' and e.source_kind='page' and e.disclosed and i.value_type='numeric'""")
-        changed_val = changed_gate = changed_unit = changed_year = withdrawn = corrected = 0
+        changed_val = changed_gate = changed_unit = changed_year = withdrawn = corrected = released = 0
         for eid, ticker, iid, raw, quote, vnorm, gq, gu, gp, fy, pass_no, layout in cur.fetchall():
             vnorm = float(vnorm) if vnorm is not None else None
             ind = tax.get(iid)
@@ -43,12 +43,15 @@ def main():
             vp = r.get("value_as_printed")
             nv, nu, ngu = normalise(vp, r.get("unit_as_printed"), r.get("multiplier_as_printed"), ind)
             ngq = gq
-            if gq and not r.get("quote_check") and not number_in_quote(vp, quote): ngq = False
+            if gq and not r.get("quote_check") and not number_in_quote(vp, quote) and not stated_all(ind, vp, quote): ngq = False
+            # held back only because no figure is printed, where the rule says an "all employees" statement is recorded as 100
+            if gq is False and stated_all(ind, vp, quote) and ("[figure not in quote]" in (r.get("why_not") or "") or r.get("quote_check") == "figures on page"):
+                ngq = True; released += 1; print(f"  all=100 {ticker} {iid} pass {pass_no}: {str(quote)[:100]!r}")
             val_diff = nv is not None and vnorm is not None and abs(nv - vnorm) > 1e-9 * max(1.0, abs(vnorm))
             unit_fix = gu is False and ngu is not False
             if val_diff:
                 changed_val += 1; print(f"  value  {ticker} {iid}: {vnorm} -> {nv}  (printed {vp!r} {r.get('unit_as_printed')!r} {r.get('multiplier_as_printed')!r})")
-            if ngq != gq:
+            if ngq != gq and ngq is False:
                 changed_gate += 1; print(f"  gate   {ticker} {iid}: figure {vp!r} not in quote {str(quote)[:90]!r}")
             if unit_fix:
                 changed_unit += 1; print(f"  unit   {ticker} {iid}: {r.get('unit_as_printed')!r} now read as {nu!r}")
@@ -64,7 +67,7 @@ def main():
                 corrected += cur.rowcount
         if a.dry_run: conn.rollback()
         else: conn.commit()
-        print(f"values changed {changed_val}, figure-in-quote failed {changed_gate}, units re-read {changed_unit}, year checks changed {changed_year}, "
+        print(f"values changed {changed_val}, figure-in-quote failed {changed_gate}, all-employees rows released {released}, units re-read {changed_unit}, year checks changed {changed_year}, "
               f"published rows corrected {corrected}, withdrawn {withdrawn}" + (" (dry run)" if a.dry_run else ""))
 
 if __name__ == "__main__":

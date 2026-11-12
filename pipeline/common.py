@@ -332,6 +332,10 @@ def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed
         gate = (not allowed) or any(_norm(a) == key for a in allowed) or (not key and len(allowed_canon) == 1)
         if not key and len(allowed_canon) == 1:        # unit not printed (e.g. a headcount column): assume the datapoint's unit
             return v * m, next(iter(allowed_canon)), None
+        # headcount datapoints: any people word the list does not know (pegawai, participants, personnel, volunteers) is a count.
+        # A percentage, a currency or hours is a known unit and still fails above.
+        if allowed_canon == {"count"} and not re.search(r"[%\d]", key) and not re.search(r"\b(rp|idr|usd|rupiah|dollar)\b", key):
+            return v * m, "count", None
         return v * m, (unit_as_printed or "").strip(), gate
     gate = (not allowed) or canon in allowed_canon
     return v * factor * m, canon, gate
@@ -349,6 +353,22 @@ def _squash(s: str) -> str:
 def quote_on_page(quote: str, page_text: str) -> bool:
     if not quote or len(quote.strip()) < 8: return False
     return _squash(quote) in _squash(page_text)
+
+
+# "All employees are enrolled in BPJS" -> 100, where the methodology says to record 100 for such a statement.
+ALL_PHRASE = re.compile(r"\b(all|every|each|seluruh|semua|setiap)\s+(?:[\w&'’-]+\s+){0,2}?(employees?|workers?|staff|personnel|karyawan|pekerja|pegawai|insan)\b", re.I)
+PROGRAMME = {"J07": re.compile(r"bpjs|jamsostek|social security|jaminan sosial", re.I),
+             "P02": re.compile(r"performance|kinerja|appraisal|penilaian|evaluat|review", re.I)}
+
+
+def stated_all(ind: dict, value_as_printed, quote: str) -> bool:
+    """True when the value is 100, the datapoint's rule says to record 100 for an 'all employees' statement, and the quote says
+    'all employees' with the programme named within 100 characters of it."""
+    iid = ind.get("indicator_id")
+    if iid not in PROGRAMME or "record 100" not in (ind.get("scoring_rule") or "").lower(): return False
+    if parse_number(value_as_printed) != 100: return False
+    q = re.sub(r"\s+", " ", quote or "")
+    return any(PROGRAMME[iid].search(q[max(0, m.start() - 100): m.end() + 100]) for m in ALL_PHRASE.finditer(q))
 
 
 def quote_lines_on_page(quote: str, *texts: str) -> bool:

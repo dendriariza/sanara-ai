@@ -21,7 +21,7 @@ import argparse, base64, json, os, re, sys, uuid, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL,  # noqa: E402
-                    calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page)
+                    calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page, stated_all)
 from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
 from layout import year_of_value  # noqa: E402
@@ -260,14 +260,15 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes,
                 if ind["value_type"] == "numeric":
                     # a calculation read from the image must be allowed and valid; its inputs are checked against the page, not the wording
                     ok_calc = calc is None or calc["ok"] or calc["why"].startswith("calculation input not in quote")
-                    gate_quote = (figures_on_page(res, target) and ok_calc) if has_text else None
+                    gate_quote = ((figures_on_page(res, target) or stated_all(ind, res.get("value_as_printed"), res.get("quote"))) and ok_calc) if has_text else None
                 else:
                     gate_quote = True if gate_quote else None
                 res["quote_check"] = "figures on page" if has_text else "image only"
             elif disclosed and calc is not None:
                 gate_quote = bool(gate_quote and calc["ok"])       # every input in the quote, quote on the page, calculation allowed
             elif disclosed and gate_quote and ind["value_type"] == "numeric" and not number_in_quote(res.get("value_as_printed"), res.get("quote")):
-                gate_quote = False; res["why_not"] = (res.get("why_not") or "") + " [figure not in quote]"
+                if stated_all(ind, res.get("value_as_printed"), res.get("quote")): res["stated_all"] = True
+                else: gate_quote = False; res["why_not"] = (res.get("why_not") or "") + " [figure not in quote]"
             per = (res.get("period_as_printed") or "").strip()
             # numeric values must sit under the right year column; an undated Y/N or text statement has no year to check
             gate_period = (period_matches(per, fy) if (per or ind["value_type"] == "numeric") else None) if disclosed else None

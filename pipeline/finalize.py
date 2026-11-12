@@ -27,20 +27,29 @@ TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be 
 def rank_candidates(cur, run_id):
     cur.execute("""select e.pair_id::text, e.ticker, e.indicator_id, e.period_fy, e.page, e.pass_no, e.disclosed, e.agreement,
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
-                          i.value_type, e.doc_id, d.page_count, e.raw_json, e.quote, i.unit_default
-                   from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
+                          i.value_type, e.doc_id, d.page_count, e.raw_json, e.quote, i.unit_default, x.prompt_version
+                   from extractions e join indicators i using (indicator_id) join documents d using (doc_id) join extraction_runs x using (run_id)
                    where e.doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s) and e.source_kind='page' and e.qc_status='pending'
                    order by e.pair_id, e.pass_no""", (run_id,))
     pairs = {}
     for r in cur.fetchall():
         p = pairs.setdefault(r[0], {"pair_id": r[0], "ticker": r[1], "iid": r[2], "fy": r[3], "page": r[4], "vt": r[15],
-                                    "doc": r[16], "n_pages": r[17] or 300, "rec_unit": r[20], "passes": {}})
+                                    "doc": r[16], "n_pages": r[17] or 300, "rec_unit": r[20], "pv": r[21] or "", "passes": {}})
         raw = r[18] if isinstance(r[18], dict) else (json.loads(r[18]) if r[18] else {})
         p["passes"][r[5]] = {"disclosed": r[6], "agreement": r[7], "gq": r[8], "gp": r[9], "gu": r[10], "conf": r[11],
                              "num": r[12], "text": r[13], "bool": r[14], "pass_no": r[5],
                              "calc": raw.get("calc"), "den_parts": len(raw.get("calc_denominator") or []),
                              "n_inputs": len(raw.get("calc_numerator") or []) + len(raw.get("calc_denominator") or []), "quote": r[19],
                              "transcribed": bool(raw.get("quote_check"))}
+    # A page read again with a newer method: the newer reading stands, the older one is no longer a candidate.
+    newest = {}
+    for p in pairs.values():
+        k = (p["doc"], p["page"], p["iid"]); newest[k] = max(newest.get(k, ""), p["pv"])
+    stale = [pid for pid, p in pairs.items() if p["pv"] < newest[(p["doc"], p["page"], p["iid"])]]
+    if stale:
+        cur.execute("""update extractions set qc_primary=false, qc_rank=null, qc_rank_reason='replaced by a newer reading of the same page'
+                       where pair_id = any(%s::uuid[])""", (stale,))
+        for pid in stale: del pairs[pid]
     # Both passes report the same figure but only the second pass quoted it verbatim: the verified quote stands for the pair.
     for p in pairs.values():
         a, b = p["passes"].get(1), p["passes"].get(2)
@@ -105,6 +114,13 @@ def rank_candidates(cur, run_id):
                                      boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s""",
                                 (f" [denominator {c['den_total']:g} is not a total-employees figure found in the report ({', '.join(f'{t:g}' for t in sorted(known))})]",
                                  p["pair_id"], ps["pass_no"]))
+    # Total employees: a figure equal to permanent + contract from the same report is the workforce total, not some other count.
+    parts = collections.defaultdict(lambda: {"J01": set(), "J02": set()})
+    for (ticker, iid, fy), cands in groups.items():
+        if iid in ("J01", "J02"):
+            for p in cands:
+                if p["lead"]["gq"] and p["lead"]["num"] is not None: parts[(ticker, fy)][iid].add(float(p["lead"]["num"]))
+    sums = {k: {a + b for a in v["J01"] for b in v["J02"]} for k, v in parts.items()}
     page_text = {}
     def tscore(doc, page):
         if (doc, page) not in page_text:
@@ -132,6 +148,8 @@ def rank_candidates(cur, run_id):
             if p1["gq"] is False: why.append("CALCULATION CHECK FAILED" if p1.get("calc") else "QUOTE NOT ON PAGE")
             if p1.get("calc") and p1["gq"]: s -= 0.5; why.append("calculated from printed inputs")   # a printed figure wins a tie
             if p1.get("tied"): s += 1; why.append("parts sum to total employees")
+            if p["iid"] == "G10" and p1["num"] is not None and any(abs(float(p1["num"]) - t) < 0.5 for t in sums.get((p["ticker"], p["fy"]), ())):
+                s += 1; why.append("equals permanent + contract"); p1["anchored"] = True
             ts = tscore(p["doc"], p["page"])
             if p["vt"] == "numeric":
                 s += 1.5 * ts; why.append(f"table-likeness {ts:.2f}")
@@ -144,12 +162,13 @@ def rank_candidates(cur, run_id):
         # A calculated figure that another page contradicts: held back when the gap is material and the parts do not tie to the total.
         top = scored[0][2]; lead = top["lead"]
         if lead.get("calc") and lead["gq"] and not lead.get("tied"):
+            anchored = bool(lead.get("anchored"))
             v0 = float(value_of(top))
             others = [(q["page"], float(value_of(q))) for _, _, q, _ in scored[1:]
                       if q["lead"]["gq"] and q["page"] != top["page"] and value_of(q) is not None and abs(float(value_of(q)) - v0) > 1e-9]
             if others:
                 note = "other pages give " + ", ".join(f"{v:g} (p.{pg})" for pg, v in sorted(set(others)))
-                if any(abs(v - v0) > max(0.5, 0.01 * abs(v0)) for _, v in others):
+                if not anchored and any(abs(v - v0) > max(0.5, 0.01 * abs(v0)) for _, v in others):
                     cur.execute("update extractions set gate_quote=false, boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s",
                                 (f" [not published: {note}]", top["pair_id"]))
                     scored[0] = (scored[0][0], scored[0][1], top, scored[0][3] + "; CALCULATION CHECK FAILED: " + note)
