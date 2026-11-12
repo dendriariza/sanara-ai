@@ -19,6 +19,7 @@ def main():
                        where e.qc_status='pending' and e.source_kind='page' and e.disclosed and i.value_type='numeric'""")
         changed_val = changed_gate = withdrawn = corrected = 0
         for eid, ticker, iid, raw, quote, vnorm, gq in cur.fetchall():
+            vnorm = float(vnorm) if vnorm is not None else None
             ind = tax.get(iid)
             if not ind: continue
             r = raw if isinstance(raw, dict) else json.loads(raw or "{}")
