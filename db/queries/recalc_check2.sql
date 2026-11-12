@@ -1,10 +1,7 @@
 \pset pager off
 \pset format unaligned
-\pset fieldsep ' | '
-select 'MEGA', e.run_id, e.page, e.pass_no, e.value_normalised, e.agreement, e.gate_quote, e.qc_primary, jsonb_array_length(coalesce(e.raw_json::jsonb->'calc_numerator','[]'::jsonb)) nnum,
-       jsonb_array_length(coalesce(e.raw_json::jsonb->'calc_denominator','[]'::jsonb)) nden, jsonb_typeof(e.raw_json::jsonb) typ, right(regexp_replace(coalesce(e.boundary_note,''), '\s+', ' ', 'g'), 260)
-from extractions e where e.ticker='MEGA' and e.indicator_id='I02' and e.disclosed order by e.created_at, e.page, e.pass_no;
-select 'BDMN', e.run_id, r.prompt_version, e.indicator_id, e.page, e.pass_no, e.value_normalised, e.unit_normalised, e.agreement, e.gate_quote, e.gate_period, e.gate_unit, e.qc_primary, e.qc_rank, left(e.qc_rank_reason,150)
-from extractions e join extraction_runs r using (run_id) where e.ticker='BDMN' and e.indicator_id in ('G14a') and e.disclosed order by e.created_at, e.page, e.pass_no;
-select 'BDMN-OBS', o.indicator_id, o.value_num, o.review_state, o.disclosure_status, o.created_at from observations o where o.ticker='BDMN' and o.indicator_id in ('G14a','I01') order by o.created_at;
-select 'G10J', o.ticker, o.indicator_id, o.value_num, o.review_state from observations o where o.ticker in ('BBCA','BBTN','AADI','ITMG','MBAP','KKGI') and o.indicator_id in ('G10','J01','J02') and o.superseded_by is null and o.review_state<>'withdrawn' order by 2,3;
+select 'PAGE BDMN481 ' || regexp_replace(substring(text from greatest(1, position('31.2%' in text) - 900) for 1500), '\s+', ' ', 'g') from document_pages where doc_id='BDMN_SR_2025_1520297d' and page=481;
+select 'PAGE GEMS191 ' || regexp_replace(substring(text from greatest(1, position('7 3 1 21 12 17' in text) - 700) for 1300), '\s+', ' ', 'g') from document_pages where doc_id='GEMS_SR_2025_d184d650' and page=191;
+select 'PAGE BYAN105 ' || regexp_replace(substring(text from greatest(1, position('Average Training Hours of Each Employee' in text) - 900) for 1400), '\s+', ' ', 'g') from document_pages where doc_id='BYAN_SR_2025_a4774b3d' and page=105;
+select 'PAGE MEGA68 ' || regexp_replace(substring(text from greatest(1, position('S-01' in text) - 200) for 1200), '\s+', ' ', 'g') from document_pages where doc_id='MEGA_SR_2025_aa68e02e' and page=68;
+select 'PAGE BRIS175 ' || regexp_replace(substring(text from greatest(1, position('Senior Manager' in text) - 900) for 1700), '\s+', ' ', 'g') from document_pages where doc_id='BRIS_SR_2025_b8dd071e' and page=175;
