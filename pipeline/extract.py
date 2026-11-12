@@ -179,16 +179,18 @@ def figures_on_page(res, page_text: str) -> bool:
 
 
 def year_by_position(res, layout, fy):
-    """True / False when the table view places the value (or every calculation input) under a year header; None when it cannot say."""
+    """(True, how) when the table view places the value (or every calculation input) under the requested year;
+    (False, how) only when a firm position says another year; (None, how) when the table view cannot say."""
     if not layout: return None, None
     vals = list(res.get("calc_numerator") or []) + list(res.get("calc_denominator") or []) if res.get("calc") else [res.get("value_as_printed")]
-    seen, how = set(), None
+    seen, firm, how = set(), True, None
     for v in vals:
-        y, h = year_of_value(layout, v, res.get("quote") or "")
+        y, h, strong = year_of_value(layout, v, res.get("quote") or "")
         if y is None: return None, h
-        seen.add(y); how = h
-    if len(seen) != 1: return False, "inputs under different years"
-    return (next(iter(seen)) == fy), f"{how}: {next(iter(seen))}"
+        seen.add(y); firm = firm and strong; how = h
+    if seen == {fy}: return True, f"{how}: {fy}"
+    if firm: return False, f"{how}: {', '.join(str(y) for y in sorted(seen))}"
+    return None, f"position unclear ({how}: {', '.join(str(y) for y in sorted(seen))})"
 
 
 def page_renderer(cur, doc_id, long_side=1568):

@@ -62,23 +62,32 @@ def _squash(s: str) -> str:
     return re.sub(r"[\s\-–—]+", "", s or "").lower()
 
 
-def _year_tokens(line: str):
-    """[(year, centre)] for year headers on a line; [] when the line is a title with a year range or a row of data."""
-    if RANGE.search(line): return []
+DATES = re.compile(r"\b\d{1,2}\s+(?:jan|feb|mar|apr|mei|may|jun|jul|agu|aug|sep|okt|oct|nov|des|dec)[a-z]*\.?", re.I)
+REFS = re.compile(r"\[[^\]]{1,40}\]|\([^)]{0,12}\d[^)]{0,12}\)")          # [GRI 2-7], [IDX S-03], (S-01)
+
+
+def _year_line(line: str):
+    """'header' + [(year, centre)] when the line is a clean row of year headers; 'title' + [...] when it is a caption that ends
+    with a single year; 'other' when it carries a year in any other way (a range, or years mixed with data); None when no year."""
     ys = [(int(m.group(1)), (m.start(1) + m.end(1)) / 2) for m in YEAR.finditer(line)]
-    if not ys: return []
-    others = [t for t in NUM.findall(line) if not re.fullmatch(r"20[1-3]\d", t)]
-    if len(others) > len(ys): return []                  # a data row that happens to hold a year-like number
-    return ys
+    if not ys: return None, []
+    bare = REFS.sub(" ", line)
+    if RANGE.search(bare): return "other", []
+    words = len(re.findall(r"[A-Za-z]{3,}", bare))
+    others = [t for t in NUM.findall(DATES.sub(" ", bare)) if not re.fullmatch(r"20[1-3]\d", t)]
+    if not others and words <= 6: return "header", ys
+    if not others and len({y for y, _ in ys}) == 1 and re.search(r"20[1-3]\d\W*$", bare.strip()): return "title", ys
+    return "other", []
 
 
 CELL = re.compile(r"\d[\d.,]*\d|\d|(?<=\s)[-–—](?=\s|$)")     # a number, or a lone dash standing for an empty cell
 
 
 def _assign(line: str, c: float, headers):
-    """Year for the cell centred at `c` on `line`, given [(year, centre)] headers. (year, how) or (None, why)."""
+    """Year for the cell centred at `c` on `line`, given [(year, centre)] headers.
+    (year, strong): strong = the row's cells split into equal groups under the headers, or every header is the same year."""
     hs = sorted(headers, key=lambda t: t[1]); k = len(hs)
-    if len({y for y, _ in hs}) == 1: return hs[0][0], "column header"
+    if len({y for y, _ in hs}) == 1: return hs[0][0], True
     gaps = [b[1] - a[1] for a, b in zip(hs, hs[1:])]
     spacing = statistics.median(gaps) or 1
     cells = [(m.start() + m.end()) / 2 for m in CELL.finditer(line)]
@@ -89,19 +98,19 @@ def _assign(line: str, c: float, headers):
             m = n // k
             offs = [sum(cand[g * m:(g + 1) * m]) / m - hs[g][1] for g in range(k)]
             if max(offs) - min(offs) <= 0.5 * spacing:
-                return hs[cand.index(c) // m][0], "column header"
-    # 2. by distance to the nearest header, refused when two headers are about equally near
+                return hs[cand.index(c) // m][0], True
+    # 2. by distance to the nearest header: weak evidence, and none at all when two headers are about equally near
     ranked = sorted(hs, key=lambda t: abs(t[1] - c))
-    if ranked[0][0] != ranked[1][0]:
-        if (abs(ranked[1][1] - c) - abs(ranked[0][1] - c)) < 0.3 * spacing: return None, "between two year headers"
-    return ranked[0][0], "column header"
+    if ranked[0][0] != ranked[1][0] and (abs(ranked[1][1] - c) - abs(ranked[0][1] - c)) < 0.3 * spacing: return None, False
+    return ranked[0][0], False
 
 
-def year_of_value(layout: str, value, quote: str, max_up: int = 45):
-    """Year header the value sits under, by position. Returns (year or None, how).
-    None = not decidable on the grid (no table view, value not located, no year header, or two headers equally near)."""
+def year_of_value(layout: str, value, quote: str, max_up: int = 40):
+    """Year header the value sits under, by position on the table view. Returns (year or None, how, strong).
+    strong=True means the position is firm enough to overrule the model's own year label. None = the table view cannot say:
+    no table view, value not located, the row is prose, no clean year header above it, or another table starts in between."""
     d = _digits(value)
-    if not layout or not d: return None, "no table view"
+    if not layout or not d: return None, "no table view", False
     lines = layout.split("\n")
     qls = [q for q in (_squash(x) for x in (quote or "").split("\n")) if q]
     whole = _squash(quote)
@@ -110,32 +119,41 @@ def year_of_value(layout: str, value, quote: str, max_up: int = 45):
         for q in qls + [whole]:
             if ls == q or q in ls or (len(ls) >= 6 and ls in q) or (len(q) >= 12 and (q[:12] in ls or q[-12:] in ls)): return True
         return False
+    alpha = lambda l: len(re.findall(r"[A-Za-z]{3,}", REFS.sub(" ", l)))
+    ncells = lambda l: len(CELL.findall(REFS.sub(" ", l)))
     found = []
     for r, line in enumerate(lines):
         if not matches(_squash(line)): continue
         for m in NUM.finditer(line):
             if _digits(m.group()) == d: found.append((r, (m.start() + m.end()) / 2))
-    if not found: return None, "value not located in the table view"
-    years = set()
+    if not found: return None, "value not located in the table view", False
+    results = set()
     for r, c in found:
-        y, how = None, ""
+        if alpha(lines[r]) > 8: return None, "the value is in a sentence, not a table row", False
         first = re.match(r"\s*(?:FY\s?)?(20[1-3]\d)\b", lines[r])
+        if first and ncells(lines[r]) >= 2:               # rows are years
+            results.add((int(first.group(1)), "row label", True)); continue
+        y = None; header_text = False; crossed = False
+        cm = CELL.search(REFS.sub(lambda m: " " * len(m.group()), lines[r]))
+        first_col = cm.start() if cm else 0
         for up in range(r - 1, max(-1, r - max_up - 1), -1):
-            ys = _year_tokens(lines[up])
-            if not ys: continue
-            words = len(re.findall(r"[A-Za-z]{3,}", lines[up]))
-            distinct = {yy for yy, _ in ys}
-            if words > 6:                                 # a title line: usable only when it names a single year
-                if len(distinct) == 1 and not first: y, how = ys[0][0], "table title"
-                break
-            if len(ys) == 1 and first: break              # rows are years: the header year is not a column
-            y, how = _assign(lines[r], c, ys)
-            if y is None: return None, how
+            l = lines[up]
+            if not l.strip(): continue
+            kind, ys = _year_line(l)
+            if kind is None:
+                # going up: this table's rows, then its header text; data rows above that header text belong to another table
+                if ncells(l) >= 2: crossed = crossed or header_text
+                elif alpha(l) >= 3 and ncells(l) == 0 and len(l.rstrip()) > first_col: header_text = True
+                continue
+            if kind == "other": return None, "no clean year header above the value", False
+            if crossed: return None, "another table starts between the year header and the value", False
+            if kind == "title": y, how, strong = ys[0][0], "table title", ncells(lines[r]) >= 2
+            else:
+                y, strong = _assign(lines[r], c, ys); how = "column header"
+                if y is None: return None, "between two year headers", False
             break
-        if y is None and first and len(NUM.findall(lines[r])) >= 2:
-            y, how = int(first.group(1)), "row label"
-        if y is None: return None, "no year header above the value"
-        years.add((y, how))
-    if len({y for y, _ in years}) != 1: return None, "value appears under more than one year"
-    y, how = next(iter(years))
-    return y, how
+        if y is None: return None, "no year header above the value", False
+        results.add((y, how, strong))
+    if len({y for y, _, _ in results}) != 1: return None, "value appears under more than one year", False
+    y = next(iter(results))[0]
+    return y, next(h for yy, h, _ in results), all(st for _, _, st in results)

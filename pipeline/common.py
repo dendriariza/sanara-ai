@@ -141,6 +141,8 @@ UNIT_ALIASES = {
     "rp": ("IDR", 1), "idr": ("IDR", 1), "rupiah": ("IDR", 1), "usd": ("USD", 1), "us$": ("USD", 1),
     "rp ribu": ("IDR", 1e3), "ribu rupiah": ("IDR", 1e3), "idr thousand": ("IDR", 1e3), "rp juta": ("IDR", 1e6), "juta rupiah": ("IDR", 1e6),
     "idr million": ("IDR", 1e6), "rp miliar": ("IDR", 1e9), "miliar rupiah": ("IDR", 1e9), "idr billion": ("IDR", 1e9),
+    "rp million": ("IDR", 1e6), "million rupiah": ("IDR", 1e6), "rp billion": ("IDR", 1e9), "billion rupiah": ("IDR", 1e9),
+    "rp trillion": ("IDR", 1e12), "trillion rupiah": ("IDR", 1e12), "rp milyar": ("IDR", 1e9), "milyar rupiah": ("IDR", 1e9),
     "rp triliun": ("IDR", 1e12), "triliun rupiah": ("IDR", 1e12), "idr trillion": ("IDR", 1e12),
     "jam": ("hours", 1), "hours": ("hours", 1), "hour": ("hours", 1),
     "%": ("%", 1), "persen": ("%", 1), "percent": ("%", 1),
@@ -178,7 +180,8 @@ def recording_scale(unit: str) -> float:
 
 
 def parse_ratio(s: str):
-    """'1 : 1.000' -> 1.0, '1:1' -> 1.0, '1 : 0,97' -> 0.97 (second term over first). None if not an a:b ratio."""
+    """'1 : 1.000' -> 1.0, '1:1' -> 1.0, '1 : 0,97' -> 0.97, '1,1 : 1,0' -> 1.1 (the term that is not 1; otherwise second over first).
+    None if not an a:b ratio."""
     m = re.fullmatch(r"\s*([\d.,]+)\s*:\s*([\d.,]+)\s*", s or "")
     if not m: return None
     def dec(x):
@@ -186,7 +189,10 @@ def parse_ratio(s: str):
         if re.fullmatch(r"\d+[.,]\d+", x) and len(re.split(r"[.,]", x)) == 2: return float(x.replace(",", "."))
         return parse_number(x)
     a, b = dec(m.group(1)), dec(m.group(2))
-    return round(b / a, 6) if a not in (None, 0) and b is not None else None
+    if a in (None, 0) or b is None: return None
+    if a == 1: return round(b, 6)                 # 1 : 1.05
+    if b == 1: return round(a, 6)                 # 1,1 : 1,0  (the same ratio written the other way round)
+    return round(b / a, 6)
 
 
 _NUM_TOKEN = re.compile(r"\d[\d.,]*\d|\d")
