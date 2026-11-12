@@ -230,7 +230,8 @@ def main():
                         (run_id, doc_id, a.min_conf))
             page_sets = cur.fetchall()
             if a.limit: page_sets = page_sets[:a.limit]
-            cur.execute("select page, text from document_pages where doc_id=%s", (doc_id,)); text = dict(cur.fetchall())
+            cur.execute("select page, coalesce(text_clean, text), text from document_pages where doc_id=%s", (doc_id,))
+            _pt = cur.fetchall(); text = {p: c for p, c, _ in _pt}; raw_text = {p: r for p, _, r in _pt}   # model reads clean, quotes are checked against raw
             jobs = []
             for page, iids in page_sets:
                 done = already_extracted(cur, doc_id, page, version)
@@ -258,7 +259,7 @@ def main():
                         if "credit balance" in str(e).lower(): budget_hit = True
                         else: submit_next()
                         continue
-                    agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, job[3], job[6], passes)
+                    agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, raw_text.get(page) or job[3], job[6], passes)
                     for pass_no, _, usage in passes:
                         cur.execute("update extraction_runs set input_tokens = input_tokens + %s, output_tokens = output_tokens + %s, n_calls = n_calls + 1 where run_id=%s",
                                     (usage["input"] + usage["cache_read"] + usage["cache_write"], usage["output"], run_id))

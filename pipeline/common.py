@@ -2,7 +2,8 @@
 import os, re, sys, unicodedata
 import psycopg
 
-PROMPT_VERSION = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
+PROMPT_VERSION = "p1.1"   # p1.1: English keywords + cleaned page text (prompts unchanged)
+_OLD = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
 
 # Datapoints that are not on a report page: derived from the documents table (rule) or entered by the reviewer (manual)
 DOC_LEVEL = {"G01": "rule", "G02": "rule"}          # never on a page: derived from the documents table
@@ -47,7 +48,13 @@ def load_taxonomy(cur):
                           extraction_notes, gri, ojk_pojk51, theme, scope, allowed_values, scoring_rule
                    from indicators where status = 'active' order by sort_order""")
     cols = [d[0] for d in cur.description]
-    return version, [dict(zip(cols, row)) for row in cur.fetchall()]
+    tax = [dict(zip(cols, row)) for row in cur.fetchall()]
+    from keywords_en import KEYWORDS_EN
+    for ind in tax:      # the QC team's keywords first, then the built-in English set (never replacing theirs)
+        have = [k for k in (ind.get("keywords_en") or [])]
+        low = {k.lower() for k in have + (ind.get("keywords_id") or [])}
+        ind["keywords_en"] = have + [k for k in KEYWORDS_EN.get(ind["indicator_id"], []) if k.lower() not in low]
+    return version, tax
 
 
 # ---------------------------------------------------------------------------

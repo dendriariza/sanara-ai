@@ -32,6 +32,7 @@ import pymupdf as fitz  # PyMuPDF
 import psycopg
 sys.path.insert(0, os.path.dirname(__file__))
 from common import page_kind  # noqa: E402
+from pagetext import clean_document  # noqa: E402
 from supabase import create_client
 
 TYPE_MAP = {"AR": "annual_report", "SR": "sustainability_report", "FIN": "idx_financials"}
@@ -92,10 +93,10 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     n_pages = pdf.page_count
     sample_text = ""
     rows = []
-    for i, page in enumerate(pdf, start=1):
-        text = page.get_text("text") or ""
+    for p in clean_document(pdf):
+        i, text = p["page"], p["raw"]
         cc = len(text.strip())
-        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text), page_kind(text)))
+        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text), page_kind(text), p["clean"], p["mode"]))
         if i <= 5: sample_text += text
     pdf.close()
 
@@ -115,10 +116,11 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     """, (ticker, TYPE_MAP[dtype], fy, doc_id))
 
     cur.executemany("""
-      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess, page_kind)
-      values (%s, %s, %s, %s, %s, %s, %s, %s)
+      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess, page_kind, text_clean, clean_mode)
+      values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
       on conflict (doc_id, page) do update set text = excluded.text, char_count = excluded.char_count,
-        has_tables = excluded.has_tables, needs_ocr = excluded.needs_ocr, lang_guess = excluded.lang_guess, page_kind = excluded.page_kind
+        has_tables = excluded.has_tables, needs_ocr = excluded.needs_ocr, lang_guess = excluded.lang_guess, page_kind = excluded.page_kind,
+        text_clean = excluded.text_clean, clean_mode = excluded.clean_mode
     """, rows)
 
     ocr = sum(1 for r in rows if r[5])

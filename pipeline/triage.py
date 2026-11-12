@@ -72,7 +72,7 @@ def candidates_for_page(text, taxonomy, threshold=1.0):
 
 
 def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
-    cur.execute("select page, text, char_count, page_kind from document_pages where doc_id=%s order by page", (doc_id,))
+    cur.execute("select page, coalesce(text_clean, text), char_count, page_kind from document_pages where doc_id=%s order by page", (doc_id,))
     pages = cur.fetchall()
     if not pages: sys.exit(f"{doc_id}: no document_pages — run ingest.py first")
     taxonomy = [i for i in taxonomy if i["indicator_id"] not in DOC_LEVEL]    # document-level datapoints are not on a page
