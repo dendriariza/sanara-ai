@@ -18,7 +18,7 @@ Everything else becomes supporting (qc_primary=false) and is listed on the prima
 """
 import argparse, json, os, sys, uuid, collections
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, table_score, DOC_LEVEL, MANUAL_FALLBACK  # noqa: E402
+from common import db, load_taxonomy, table_score, recording_scale, DOC_LEVEL, MANUAL_FALLBACK  # noqa: E402
 
 MAX_CALC_INPUTS = 12
 TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be a total-employees figure found in the same report
@@ -27,14 +27,14 @@ TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be 
 def rank_candidates(cur, run_id):
     cur.execute("""select e.pair_id::text, e.ticker, e.indicator_id, e.period_fy, e.page, e.pass_no, e.disclosed, e.agreement,
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
-                          i.value_type, e.doc_id, d.page_count, e.raw_json, e.quote
+                          i.value_type, e.doc_id, d.page_count, e.raw_json, e.quote, i.unit_default
                    from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
                    where e.doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s) and e.source_kind='page' and e.qc_status='pending'
                    order by e.pair_id, e.pass_no""", (run_id,))
     pairs = {}
     for r in cur.fetchall():
         p = pairs.setdefault(r[0], {"pair_id": r[0], "ticker": r[1], "iid": r[2], "fy": r[3], "page": r[4], "vt": r[15],
-                                    "doc": r[16], "n_pages": r[17] or 300, "passes": {}})
+                                    "doc": r[16], "n_pages": r[17] or 300, "rec_unit": r[20], "passes": {}})
         raw = r[18] if isinstance(r[18], dict) else (json.loads(r[18]) if r[18] else {})
         p["passes"][r[5]] = {"disclosed": r[6], "agreement": r[7], "gq": r[8], "gp": r[9], "gu": r[10], "conf": r[11],
                              "num": r[12], "text": r[13], "bool": r[14], "pass_no": r[5],
@@ -55,6 +55,16 @@ def rank_candidates(cur, run_id):
         if not p1["disclosed"] and not (p2 and p2["disclosed"]): continue
         p["lead"] = p1 if p1["disclosed"] else p2          # the pass whose values are shown; pass 2 only when pass 1 found nothing
         groups[(p["ticker"], p["iid"], p["fy"])].append(p)
+    # Money recorded in millions or billions: a figure smaller than one recording unit means the scale word was missed.
+    for p in pairs.values():
+        scale = recording_scale(p.get("rec_unit") or "") if p["vt"] == "numeric" else 1.0
+        if scale <= 1: continue
+        for ps in p["passes"].values():
+            if ps["disclosed"] and ps["num"] is not None and 0 < abs(float(ps["num"])) < scale and ps["gu"] is not False:
+                ps["gu"] = False
+                cur.execute("update extractions set gate_unit=false, boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s",
+                            (f" [not published: {float(ps['num']):g} is below one unit of the recording scale ({p['rec_unit']}); a scale word was probably missed]",
+                             p["pair_id"], ps["pass_no"]))
     # Calculated figures: both passes must reach the same figure, and the calculation must be small enough to check by eye.
     for p in pairs.values():
         for ps in p["passes"].values():
