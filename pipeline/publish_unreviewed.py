@@ -46,6 +46,10 @@ def main():
                 is_num = prior[1] == "unreviewed" and prior[2] not in ("not_disclosed", "not_applicable") and prior[3] is not None
                 if kind == "page" and is_gap: replace_gap = prior[0]
                 elif kind == "page" and is_num and a.replace_values and vtype == "numeric" and prior[4] != eid: replace_val = prior
+                elif kind == "gap" and a.replace_values and prior[1] == "unreviewed" and not is_gap:
+                    # the newer reading found nothing where an older machine value was published: the value gives way to "not found"
+                    c.setdefault("to_not_found", []).append(iid)
+                    if not a.dry_run: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (prior[0],))
                 else: c["already"] += 1; continue
             if kind == "manual": c["held_back"] += 1; continue
             if kind == "gap":

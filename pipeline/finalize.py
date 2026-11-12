@@ -212,7 +212,8 @@ def add_gap_and_doc_rows(cur, run_id, taxonomy):
         ticker, fy, dtype, title, url, tier = cur.fetchone()
         if tier == 2: continue          # website only fills gaps; the report run already produced gap and document rows
         cur.execute("""select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary and qc_status in ('pending','approved','corrected')
-                       union select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null""",
+                       union select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null
+                                                                         and review_state='reviewed'""",
                     (ticker, fy, ticker, fy))
         covered = {r[0] for r in cur.fetchall()}
         for ind in taxonomy:
