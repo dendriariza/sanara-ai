@@ -33,9 +33,13 @@ def main():
             c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0})
             if (ticker, iid, fy) in seen: continue            # newest primary row wins
             seen.add((ticker, iid, fy))
-            cur.execute("""select 1 from observations where ticker=%s and indicator_id=%s and period_fy=%s
+            cur.execute("""select obs_id, review_state, disclosure_status from observations where ticker=%s and indicator_id=%s and period_fy=%s
                            and superseded_by is null and is_sample=false and review_state <> 'withdrawn' limit 1""", (ticker, iid, fy))
-            if cur.fetchone(): c["already"] += 1; continue
+            prior = cur.fetchone(); replace_gap = None
+            if prior:
+                # a machine "not found" row gives way when a later run finds a value that passes every check; nothing else is replaced
+                if not (prior[1] == "unreviewed" and prior[2] == "not_disclosed" and kind == "page"): c["already"] += 1; continue
+                replace_gap = prior[0]
             if kind == "manual": c["held_back"] += 1; continue
             if kind == "gap":
                 c["gap"] += 1
@@ -53,9 +57,11 @@ def main():
                 o_num, o_text, o_bool, unit = None, (vtext or None), None, None
             has_value = o_num is not None or o_bool is not None or bool(o_text)
             checks_ok = kind == "rule" or (gq is True and gp is not False and gu is not False)
-            if not has_value or not checks_ok or not (quote or kind == "rule"): c["held_back"] += 1; continue
-            c["value"] += 1
+            if not has_value or not checks_ok or not (quote or kind == "rule"):
+                c["already" if replace_gap else "held_back"] += 1; continue
+            c["value"] += 1; c["replaced_gap"] = c.get("replaced_gap", 0) + (1 if replace_gap else 0)
             if a.dry_run: continue
+            if replace_gap: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (replace_gap,))
             status = "disclosed_quantitative" if vtype in ("numeric", "boolean") else "disclosed_qualitative"
             note = "Machine-read, not reviewed" + (f". {boundary}" if boundary else "")
             cur.execute("""insert into observations (ticker, indicator_id, period_fy, value_num, value_text, value_bool, unit, doc_id, page, quote,

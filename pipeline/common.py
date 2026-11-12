@@ -2,7 +2,7 @@
 import os, re, sys, unicodedata
 import psycopg
 
-PROMPT_VERSION = "p1.1"   # p1.1: English keywords + cleaned page text (prompts unchanged)
+PROMPT_VERSION = "p1.2"   # p1.2: calculated values returned as printed inputs, arithmetic and checks done in code (p1.1: English keywords + cleaned page text)
 _OLD = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
 
 # Datapoints that are not on a report page: derived from the documents table (rule) or entered by the reviewer (manual)
@@ -196,6 +196,71 @@ def number_in_quote(value_as_printed: str, quote: str) -> bool:
     if not runs: return False
     q = re.sub(r"(?<=\d)[.,\s](?=\d)", "", quote or "")
     return all(r in q for r in runs)
+
+
+# ---------------------------------------------------------------------------
+# Calculated values: the model returns the printed inputs, the code does the arithmetic and the checks
+# ---------------------------------------------------------------------------
+SPLIT_SUM_OK = {"G10", "J01", "J02"}     # headcounts often printed only as a male / female split on one table row
+CALC_NOTES = {
+    "I02": "When calculating from a table of employees by level and gender: management = mid-level and above "
+           "(mid-level / manager, senior, executive). Entry level, staff and non-staff are not management. "
+           "Name the levels counted in boundary_note.",
+}
+
+
+def calc_mode(ind: dict):
+    """'share' (numerator / denominator x 100), 'sum', or None when the methodology does not allow a calculation."""
+    rule = (ind.get("scoring_rule") or "").lower()
+    canon = canon_of(((ind.get("unit_allowed") or [""])[0]) or "")[0]
+    if "calculat" in rule:
+        return "share" if canon == "%" else ("sum" if canon == "count" else None)
+    return "sum" if ind.get("indicator_id") in SPLIT_SUM_OK else None
+
+
+def _digits(x) -> str:
+    return re.sub(r"\D", "", str(x or ""))
+
+
+def component_in_quote(comp, quote: str) -> bool:
+    """A printed input must be in the quote as a whole number token ('92' does not match '1.920')."""
+    d = _digits(comp)
+    if not d: return False
+    q = quote or ""
+    tokens = {_digits(t) for t in re.findall(r"\d[\d.,]*\d|\d", q)}
+    if d in tokens: return True
+    # '1 968' printed with a space as the thousands separator
+    return len(d) >= 4 and d in {_digits(t) for t in re.findall(r"\d{1,3}(?: \d{3})+", q)}
+
+
+def calc_value(res: dict, ind: dict):
+    """None when the model gave no calculation inputs. Otherwise
+    {value, expr, ok, why, num_total, den_total}: ok only when the calculation is allowed for the datapoint,
+    every input is readable and inside the quote, and the arithmetic is valid."""
+    num = [str(x).strip() for x in (res.get("calc_numerator") or []) if str(x).strip()]
+    den = [str(x).strip() for x in (res.get("calc_denominator") or []) if str(x).strip()]
+    if not num: return None
+    out = {"value": None, "expr": "", "ok": False, "why": "", "num_total": None, "den_total": None}
+    mode = calc_mode(ind)
+    n, d = [parse_number(x) for x in num], [parse_number(x) for x in den]
+    if any(v is None or v < 0 for v in n + d): out["why"] = "calculation input not a readable number"; return out
+    plus = lambda xs: " + ".join(xs) if len(xs) == 1 else "(" + " + ".join(xs) + ")"
+    out["num_total"] = sum(n); out["den_total"] = sum(d) if d else None
+    if mode == "sum" or (mode is None and not den):
+        if den: out["why"] = "a sum takes no denominator"; return out
+        if len(n) < 2: out["why"] = "a sum needs at least two printed inputs"; return out
+        v = sum(n); out["value"] = int(v) if float(v).is_integer() else round(v, 4)
+        out["expr"] = f"{' + '.join(num)} = {out['value']:g}"
+    else:
+        if not den or sum(d) <= 0: out["why"] = "a share needs a denominator"; return out
+        v = round(sum(n) / sum(d) * 100, 2)
+        if v > 100: out["why"] = "share above 100%"; return out
+        out["value"] = v; out["expr"] = f"{plus(num)} ÷ {plus(den)} × 100 = {v:g}"
+    if mode is None: out["why"] = "calculation not allowed for this datapoint"; return out
+    missing = [x for x in num + den if not component_in_quote(x, res.get("quote") or "")]
+    if missing: out["why"] = "calculation input not in quote: " + ", ".join(missing); return out
+    out["ok"] = True
+    return out
 
 
 def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed: str, ind: dict):

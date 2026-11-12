@@ -7,21 +7,25 @@ Ranking (higher first), per candidate pair with pass-1 disclosed:
   +1  model confidence               -2  page is a highlights/summary section (first 15% of the report) for numeric datapoints
   -1.5 found by the auditor pass only (pass 1 said not disclosed)
   -1  value differs from the majority of other candidates (outlier)
+  +1  calculated share whose printed parts (e.g. men + women) sum to the report's total employees
+A calculated share of total employees whose denominator is not a total-employees figure found in the report fails the check.
 Ties: later page (appendix data tables usually sit at the back) wins for numeric; earlier page for Y/N and text.
 Everything else becomes supporting (qc_primary=false) and is listed on the primary's QC row.
 
   export DATABASE_URL=...
   python3 -I pipeline/finalize.py --run run_xxx
 """
-import argparse, os, sys, uuid, collections
+import argparse, json, os, sys, uuid, collections
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, load_taxonomy, table_score, DOC_LEVEL, MANUAL_FALLBACK  # noqa: E402
+
+TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be a total-employees figure found in the same report
 
 
 def rank_candidates(cur, run_id):
     cur.execute("""select e.pair_id::text, e.ticker, e.indicator_id, e.period_fy, e.page, e.pass_no, e.disclosed, e.agreement,
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
-                          i.value_type, e.doc_id, d.page_count
+                          i.value_type, e.doc_id, d.page_count, e.raw_json
                    from extractions e join indicators i using (indicator_id) join documents d using (doc_id)
                    where e.doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s) and e.source_kind='page' and e.qc_status='pending'
                    order by e.pair_id, e.pass_no""", (run_id,))
@@ -29,8 +33,10 @@ def rank_candidates(cur, run_id):
     for r in cur.fetchall():
         p = pairs.setdefault(r[0], {"pair_id": r[0], "ticker": r[1], "iid": r[2], "fy": r[3], "page": r[4], "vt": r[15],
                                     "doc": r[16], "n_pages": r[17] or 300, "passes": {}})
+        raw = r[18] if isinstance(r[18], dict) else (json.loads(r[18]) if r[18] else {})
         p["passes"][r[5]] = {"disclosed": r[6], "agreement": r[7], "gq": r[8], "gp": r[9], "gu": r[10], "conf": r[11],
-                             "num": r[12], "text": r[13], "bool": r[14]}
+                             "num": r[12], "text": r[13], "bool": r[14], "pass_no": r[5],
+                             "calc": raw.get("calc"), "den_parts": len(raw.get("calc_denominator") or [])}
     groups = collections.defaultdict(list)
     for p in pairs.values():
         p1 = p["passes"].get(1) or next(iter(p["passes"].values()))
@@ -38,6 +44,27 @@ def rank_candidates(cur, run_id):
         if not p1["disclosed"] and not (p2 and p2["disclosed"]): continue
         p["lead"] = p1 if p1["disclosed"] else p2          # the pass whose values are shown; pass 2 only when pass 1 found nothing
         groups[(p["ticker"], p["iid"], p["fy"])].append(p)
+    # Tie-out: a calculated share of total employees must divide by a reported total-employees figure for the same document.
+    totals = collections.defaultdict(set)
+    for (ticker, iid, fy), cands in groups.items():
+        if iid != "G10": continue
+        for p in cands:
+            if p["lead"]["gq"] and p["lead"]["num"] is not None: totals[p["doc"]].add(float(p["lead"]["num"]))
+    for (ticker, iid, fy), cands in groups.items():
+        if iid not in TIE_TO_TOTAL: continue
+        for p in cands:
+            known = totals.get(p["doc"]) or set()
+            for ps in p["passes"].values():
+                c = ps.get("calc")
+                if not (ps["disclosed"] and c and c.get("den_total") is not None and known): continue
+                if any(abs(float(c["den_total"]) - t) < 0.5 for t in known):
+                    ps["tied"] = ps["den_parts"] >= 2
+                elif ps["gq"]:
+                    ps["gq"] = False
+                    cur.execute("""update extractions set gate_quote=false,
+                                     boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s""",
+                                (f" [denominator {c['den_total']:g} is not a total-employees figure found in the report ({', '.join(f'{t:g}' for t in sorted(known))})]",
+                                 p["pair_id"], ps["pass_no"]))
     page_text = {}
     def tscore(doc, page):
         if (doc, page) not in page_text:
@@ -62,7 +89,9 @@ def rank_candidates(cur, run_id):
             if p1["gq"]: s += 2; why.append("quote verified")
             if p1["gp"]: s += 1; why.append("year ok")
             if p1["gu"]: s += 1; why.append("unit ok")
-            if p1["gq"] is False: why.append("QUOTE NOT ON PAGE")
+            if p1["gq"] is False: why.append("CALCULATION CHECK FAILED" if p1.get("calc") else "QUOTE NOT ON PAGE")
+            if p1.get("calc") and p1["gq"]: why.append("calculated from printed inputs")
+            if p1.get("tied"): s += 1; why.append("parts sum to total employees")
             ts = tscore(p["doc"], p["page"])
             if p["vt"] == "numeric":
                 s += 1.5 * ts; why.append(f"table-likeness {ts:.2f}")

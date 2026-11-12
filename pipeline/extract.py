@@ -20,7 +20,8 @@ Nothing here writes to `observations`. That happens only on QC approval (qc_impo
 import argparse, json, os, re, sys, uuid, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL  # noqa: E402
+from common import (db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL,  # noqa: E402
+                    calc_mode, calc_value, canon_of, CALC_NOTES)
 from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
 
@@ -33,10 +34,18 @@ disclosed on it. Return one result per datapoint, in the same order, each with t
 Hard rules
 1. Only report a value that is printed on the TARGET page. Context pages are for understanding headers and units, never a source.
 2. `quote` must be copied VERBATIM from the target page, including the number, in the original language. Do not translate, do not
-   paraphrase, do not fix typos. 8–60 words. If you cannot find a verbatim sentence or table line, set disclosed=false.
-3. `value_as_printed` is the number exactly as it appears (keep '1.234.567,8' style). Never compute, sum, convert or round —
-   except where the datapoint's HOW TO SCORE rule explicitly allows a calculation from figures in the same table; then put the
-   printed inputs in `quote`, the result in `value_as_printed`, and say "calculated" in `boundary_note`.
+   paraphrase, do not fix typos. 8–60 words (a table line may be shorter). If you cannot find a verbatim sentence or table
+   line, set disclosed=false. Table text is often flattened: copy one continuous run of characters exactly as it appears in
+   the page text you were given, in that order, without re-ordering cells or inserting labels from elsewhere.
+3. `value_as_printed` is the number exactly as it appears (keep '1.234.567,8' style). Never compute, sum, convert or round.
+   CALCULATED VALUES. Only where the datapoint says CALCULATION ALLOWED, and only when the value itself is not printed but its
+   inputs are printed together in ONE table or ONE sentence on the target page: leave `value_as_printed` empty and give the
+   inputs exactly as printed in `calc_numerator` (the numbers that add up to the top) and `calc_denominator` (the numbers that
+   add up to the bottom; leave it empty for a plain sum). The arithmetic is done by code, not by you. Every input must be inside
+   `quote` and must come from the requested year's column. For a share of a total, when the table prints the parts (for example
+   men and women), list the parts in `calc_denominator` instead of the total, so the total can be checked. Say in
+   `boundary_note` what was added up (which rows, levels or categories). If the percentage or total itself is printed, report it
+   as printed and give no calculation inputs.
 4. `period_as_printed` is the column/row label the value belongs to (e.g. '2025', 'FY2025', 'Tahun 2025'). If several years are shown,
    pick the one matching the requested reporting year; if that year is absent, set disclosed=false.
 5. `unit_as_printed` and `multiplier_as_printed` are the unit and any scaling words as printed ('orang', 'dalam juta Rupiah', '%').
@@ -68,6 +77,8 @@ ITEM = {
         "period_as_printed": {"type": "string"},
         "boundary_note": {"type": "string"},
         "quote": {"type": "string"},
+        "calc_numerator": {"type": "array", "items": {"type": "string"}},
+        "calc_denominator": {"type": "array", "items": {"type": "string"}},
         "confidence": {"type": "number", "minimum": 0, "maximum": 1},
     },
     "required": ["indicator_id", "disclosed", "confidence"],
@@ -85,13 +96,20 @@ def coerce_bool(text):
     return not bool(NEG_WORDS.search(t))
 
 
+CALC_TEXT = {"share": "CALCULATION ALLOWED: share = numerator ÷ denominator × 100, from counts printed in one table",
+             "sum": "CALCULATION ALLOWED: sum of the parts printed on one table row or in one sentence (e.g. men + women)",
+             None: "CALCULATION: not allowed, record only a printed value"}
+
+
 def datapoint_block(ind, examples):
     ex = "\n".join(f"    - {e}" for e in examples) if examples else "    (none yet)"
+    calc = CALC_TEXT[calc_mode(ind)] + (". " + CALC_NOTES[ind["indicator_id"]] if ind["indicator_id"] in CALC_NOTES else "")
     return f"""DATAPOINT {ind['indicator_id']} — {ind['label']}
   type: {ind['value_type']}   unit: {', '.join(ind.get('unit_allowed') or []) or 'n/a'}   allowed values: {ind.get('allowed_values') or '-'}
   scope: {ind.get('scope') or '-'}
   definition: {ind['definition']}
   HOW TO SCORE / RECORD: {ind.get('scoring_rule') or ind.get('extraction_notes') or '-'}
+  {calc}
   examples of accepted disclosures:
 {ex}"""
 
@@ -144,14 +162,28 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes)
             res = per_ind[iid][pass_no]
             disclosed = bool(res.get("disclosed"))
             vnorm, unorm, gate_unit, value_num = None, None, None, None
+            calc = None
             if disclosed and ind["value_type"] == "numeric":
-                vnorm, unorm, gate_unit = normalise(res.get("value_as_printed"), res.get("unit_as_printed"), res.get("multiplier_as_printed"), ind)
+                printed_ok = number_in_quote(res.get("value_as_printed"), res.get("quote"))
+                calc = None if printed_ok else calc_value(res, ind)     # a printed figure always wins over a calculation
+                if calc is not None and calc["value"] is not None:
+                    # calculated from printed inputs: the code's arithmetic is the value, in the datapoint's own unit
+                    vnorm = float(calc["value"]); unorm = canon_of(((ind.get("unit_allowed") or [""])[0]) or "")[0]; gate_unit = None
+                    note = f"Calculated: {calc['expr']}." + ("" if calc["ok"] else f" [{calc['why']}]")
+                    res["boundary_note"] = (note + " " + (res.get("boundary_note") or "")).strip()
+                    res["calc"] = {k: calc[k] for k in ("value", "expr", "ok", "why", "num_total", "den_total")}
+                else:
+                    if calc is not None: res["why_not"] = (res.get("why_not") or "") + f" [{calc['why']}]"
+                    calc = None
+                    vnorm, unorm, gate_unit = normalise(res.get("value_as_printed"), res.get("unit_as_printed"), res.get("multiplier_as_printed"), ind)
                 value_num = vnorm
                 if vnorm is None: disclosed = False; res["why_not"] = (res.get("why_not") or "") + " [no parseable number]"
             if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:
                 res["value_bool"] = coerce_bool(res.get("value_text") or res.get("value_as_printed"))
             gate_quote = quote_on_page(res.get("quote", ""), target) if disclosed else None
-            if disclosed and gate_quote and ind["value_type"] == "numeric" and not number_in_quote(res.get("value_as_printed"), res.get("quote")):
+            if disclosed and calc is not None:
+                gate_quote = bool(gate_quote and calc["ok"])       # every input in the quote, quote on the page, calculation allowed
+            elif disclosed and gate_quote and ind["value_type"] == "numeric" and not number_in_quote(res.get("value_as_printed"), res.get("quote")):
                 gate_quote = False; res["why_not"] = (res.get("why_not") or "") + " [figure not in quote]"
             per = (res.get("period_as_printed") or "").strip()
             # numeric values must sit under the right year column; an undated Y/N or text statement has no year to check
