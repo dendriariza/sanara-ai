@@ -128,11 +128,36 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     return n_pages
 
 
+GENERIC = set("pt tbk persero bank indonesia indonesian the of and resources energy energi group sumber daya mineral tambang mining coal".split())
+TYPE_WORDS = {"SR": ("sustainability report", "laporan keberlanjutan"), "AR": ("annual report", "laporan tahunan"), "FIN": ("laporan keuangan", "financial statement")}
+
+
+def check_document(cur, path: Path, ticker: str, dtype: str, fy: int, min_pages: int = 40):
+    """Before ingesting a fetched file: is this the right company, year and report type, and a full report?
+    Returns a list of problems (empty = passed)."""
+    cur.execute("select name, coalesce(former_name,''), coalesce(array_to_string(aliases,' '),'') from issuers where ticker=%s", (ticker,))
+    r = cur.fetchone()
+    if not r: return [f"{ticker} is not in the issuers table"]
+    pdf = fitz.open(path); n = pdf.page_count
+    head = " ".join((pdf[i].get_text("text") or "") for i in range(min(n, 12))).lower()
+    pdf.close()
+    problems = []
+    if n < min_pages: problems.append(f"only {n} pages (a summary, not the full report?)")
+    names = re.findall(r"[a-z]+", " ".join(r).lower())
+    distinctive = [w for w in names if w not in GENERIC and len(w) >= 3]
+    if not (ticker.lower() in head or any(w in head for w in distinctive)):
+        problems.append(f"company name not found on the first pages (looked for {distinctive[:6]})")
+    if str(fy) not in head: problems.append(f"year {fy} not found on the first pages")
+    if not any(w in head for w in TYPE_WORDS.get(dtype, ())): problems.append(f"'{TYPE_WORDS[dtype][0]}' not found on the first pages")
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file"); ap.add_argument("--ticker"); ap.add_argument("--type", choices=TYPE_MAP.keys())
     ap.add_argument("--fy", type=int); ap.add_argument("--url", help="issuer/IDX source URL of the PDF")
     ap.add_argument("--dir", help="folder of TICKER_TYPE_FY.pdf files")
+    ap.add_argument("--check", action="store_true", help="refuse the file unless company, year, report type and length look right")
     a = ap.parse_args()
 
     db_url = os.environ.get("DATABASE_URL") or sys.exit("DATABASE_URL not set")
@@ -157,6 +182,12 @@ def main():
         cur.execute("insert into ingest_runs (run_id, tool_version) values (%s, %s)", (run_id, TOOL_VERSION))
         conn.commit()
         for ticker, dtype, fy, path, url in jobs:
+            if a.check:
+                problems = check_document(cur, path, ticker, dtype, fy)
+                if problems:
+                    print(f"CHECK FAILED {ticker} {dtype} {fy}: " + "; ".join(problems))
+                    sys.exit(2)
+                print(f"CHECK PASSED {ticker} {dtype} {fy}")
             total_pages += ingest_one(cur, sb, run_id, ticker, dtype, fy, path, url)
             conn.commit()
         cur.execute("update ingest_runs set finished_at = now(), n_documents = %s, n_pages = %s where run_id = %s",

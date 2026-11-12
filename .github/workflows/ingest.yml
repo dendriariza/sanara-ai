@@ -35,5 +35,5 @@ jobs:
       - name: Ingest
         run: |
           f="reports/${{ inputs.ticker }}_${{ inputs.type }}_${{ inputs.fy }}.pdf"
-          extra=(); [ -n "${{ inputs.url }}" ] && extra+=(--url "${{ inputs.url }}")
+          extra=(); [ -n "${{ inputs.url }}" ] && extra+=(--url "${{ inputs.url }}" --check)
           python3 -I pipeline/ingest.py --ticker "${{ inputs.ticker }}" --type "${{ inputs.type }}" --fy "${{ inputs.fy }}" --file "$f" "${extra[@]}"
