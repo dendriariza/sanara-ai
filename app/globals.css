@@ -24,7 +24,7 @@
   --st-none: #c9c5be;
 
   --serif: "Geist", "Helvetica Neue", Arial, sans-serif;   /* body */
-  --display: "Instrument Serif", Georgia, serif;                   /* emphasis words only */
+  --display: "Archivo Display", "Helvetica Neue", Arial, sans-serif;   /* emphasis words only: ExtraBold, slightly wide */
   --teal: #0f2a2c; --teal-2: #143538; --teal-rule: #2a4a4c; --lime: #e4e97a; --ground: #f3f5ee;
   --sans: "Geist", "Helvetica Neue", Arial, sans-serif;
   --mono: "Geist Mono", "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -242,7 +242,7 @@ footer.wrap { font-family: var(--sans); color: var(--ink-3); }
 .ev .vl.dim { color: var(--ink-3); font-family: var(--sans); }
 .ev .pg { font-family: var(--mono); font-size: 13px; text-align: right; color: var(--ink-3); letter-spacing: 0; }
 .ev .drawer { background: var(--ground); border-radius: 12px; padding: 18px 20px; margin: 0 0 16px; }
-.ev .drawer .q { font-family: var(--display); font-size: 21px; line-height: 1.35; }
+.ev .drawer .q { font-family: var(--serif); font-size: 18px; line-height: 1.45; letter-spacing: -0.01em; }
 .ev .drawer .s { font-size: 13px; color: var(--ink-2); margin-top: 10px; line-height: 1.5; }
 .b-pill { display: inline-block; text-decoration: none; font-size: 16px; padding: 13px 26px; border-radius: 999px; background: var(--teal); color: var(--lime); }
 .b-pill:hover { color: #fff; }
@@ -528,7 +528,7 @@ html.nav-open, html.sheet-open { overflow: hidden; }
   .ev summary:hover { padding-left: 0; padding-right: 0; background: none; }
   .ev .id { display: none; } .ev .nm { grid-column: 1 / -1; font-size: 16px; line-height: 1.3; }
   .ev .vl { grid-column: 1; text-align: left; font-size: 14px; max-width: none; } .ev .pg { grid-column: 2; }
-  .ev .drawer { padding: 16px; } .ev .drawer .q { font-size: 18px; }
+  .ev .drawer { padding: 16px; } .ev .drawer .q { font-size: 16px; }
   .steps { grid-template-columns: 1fr; gap: 0; margin: 24px 0; } .steps li { flex-direction: row; align-items: center; border-top: 0; border-left: 2px solid #dfe5de; padding: 10px 0 10px 16px; }
   .b-head .in { padding-top: 36px; padding-bottom: 40px; } .b-headmeta { text-align: left; } .b-inner { padding-top: 24px; }
   .b-prose { padding: 24px 20px; } .b-prose h2 { font-size: 21px; } .b-prose table.data { display: block; overflow-x: auto; }
@@ -684,3 +684,17 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
 .ds-shell .st { font-size: 15px; color: var(--ink-2); margin: 0 0 26px; }
 @media (max-width: 760px) { .ds-shell { padding: 22px 20px; } .ds-grid, .ds-grid:first-of-type { grid-template-columns: 1fr; } }
 .ds-card dt { white-space: nowrap; }
+
+
+/* ---------- Emphasis face ----------
+   Stand-in for Pablo Grotesk ExtraBold (Blaze Type, paid licence): Archivo ExtraBold at 110% width, self-hosted (SIL OFL).
+   To switch: put PabloGrotesk-ExtraBold.woff2 in /public/fonts, add an @font-face named "Pablo Grotesk" below,
+   put it first in --display, and drop the font-stretch lines. */
+@font-face {
+  font-family: "Archivo Display"; src: url("/fonts/archivo-latin-wdth.woff2") format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap;
+}
+.topbar .wordmark span, .b-em, .nav-sheet nav a.active, .chat-empty .wordmark span {
+  font-family: var(--display); font-weight: 800; font-stretch: 110%; font-style: normal; letter-spacing: -0.03em;
+}
+.topbar .wordmark span { margin-left: 0.04em; }
