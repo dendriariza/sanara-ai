@@ -1,0 +1,3 @@
+select ticker, statement, count(distinct source_label) as lines, string_agg(distinct source_label, ' | ') filter (where source_label in
+ ('Total Revenue','Interest Income','Net Interest Income','Gross Profit','Operating Income','Pretax Income','Net Income','Total Assets','Net Loan','Gross Loan','Current Assets','Total Liabilities Net Minority Interest','Total Equity Gross Minority Interest','Operating Cash Flow','Investing Cash Flow','Financing Cash Flow','End Cash Position')) as key_lines
+from company_financials where ticker in ('BBRI','PTBA') and statement is not null group by 1,2 order by 1,2;
