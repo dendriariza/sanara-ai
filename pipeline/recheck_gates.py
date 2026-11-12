@@ -23,6 +23,7 @@ def main():
             ind = tax.get(iid)
             if not ind: continue
             r = raw if isinstance(raw, dict) else json.loads(raw or "{}")
+            if r.get("calc"): continue          # calculated rows are checked on their inputs at extraction time
             vp = r.get("value_as_printed")
             nv, _, _ = normalise(vp, r.get("unit_as_printed"), r.get("multiplier_as_printed"), ind)
             ngq = gq

@@ -189,13 +189,31 @@ def parse_ratio(s: str):
     return round(b / a, 6) if a not in (None, 0) and b is not None else None
 
 
+_NUM_TOKEN = re.compile(r"\d[\d.,]*\d|\d")
+_SPACED = re.compile(r"\d{1,3}(?: \d{3})+")       # '1 968': a space as the thousands separator
+
+
+def _digits(x) -> str:
+    return re.sub(r"\D", "", str(x or ""))
+
+
+def _token_in_quote(tok: str, quote: str) -> bool:
+    """One printed number is in the quote as a whole number, not as part of another number or of two neighbouring table cells."""
+    d, v = _digits(tok), parse_number(tok)
+    if not d: return False
+    q = quote or ""
+    for t in _NUM_TOKEN.findall(q):
+        if _digits(t) == d: return True
+        tv = parse_number(t)
+        if v is not None and tv is not None and abs(tv - v) <= 1e-9 * max(1.0, abs(v)): return True      # 7.4 = 7.40, 52 = 52,0
+    return len(d) >= 4 and any(_digits(t) == d for t in _SPACED.findall(q))
+
+
 def number_in_quote(value_as_printed: str, quote: str) -> bool:
-    """The figure itself must be in the quote: every digit run of the printed value appears in the quote's digits."""
-    v = re.sub(r"(?<=\d)[.,]0+(?!\d)", "", value_as_printed or "")          # 1.00 -> 1, 52,0 -> 52
-    runs = re.findall(r"\d+", re.sub(r"(?<=\d)[.,\s](?=\d)", "", v))
-    if not runs: return False
-    q = re.sub(r"(?<=\d)[.,\s](?=\d)", "", quote or "")
-    return all(r in q for r in runs)
+    """The figure itself must be in the quote: every number in the printed value appears in the quote as a whole number.
+    (Until p1.2 this compared digit strings with spaces removed, which could match across two table cells.)"""
+    toks = _NUM_TOKEN.findall(value_as_printed or "")
+    return bool(toks) and all(_token_in_quote(t, quote) for t in toks)
 
 
 # ---------------------------------------------------------------------------
@@ -218,19 +236,10 @@ def calc_mode(ind: dict):
     return "sum" if ind.get("indicator_id") in SPLIT_SUM_OK else None
 
 
-def _digits(x) -> str:
-    return re.sub(r"\D", "", str(x or ""))
-
-
 def component_in_quote(comp, quote: str) -> bool:
-    """A printed input must be in the quote as a whole number token ('92' does not match '1.920')."""
-    d = _digits(comp)
-    if not d: return False
-    q = quote or ""
-    tokens = {_digits(t) for t in re.findall(r"\d[\d.,]*\d|\d", q)}
-    if d in tokens: return True
-    # '1 968' printed with a space as the thousands separator
-    return len(d) >= 4 and d in {_digits(t) for t in re.findall(r"\d{1,3}(?: \d{3})+", q)}
+    """A printed calculation input must be in the quote as a whole number ('92' does not match '1.920')."""
+    toks = _NUM_TOKEN.findall(str(comp or ""))
+    return len(toks) == 1 and _token_in_quote(toks[0], quote)
 
 
 def calc_value(res: dict, ind: dict):
