@@ -1,6 +1,7 @@
 \pset pager off
 \pset format unaligned
-select E'LAYOUT BDMN481\n' || text_layout from document_pages where doc_id='BDMN_SR_2025_1520297d' and page=481;
-select E'LAYOUT GEMS94\n' || text_layout from document_pages where doc_id='GEMS_SR_2025_d184d650' and page=94;
-select E'LAYOUT KKGI23\n' || text_layout from document_pages where doc_id='KKGI_SR_2025_c5f421ac' and page=23;
-select E'LAYOUT GEMS173\n' || text_layout from document_pages where doc_id='GEMS_SR_2025_d184d650' and page=173;
+\pset fieldsep ' | '
+select 'DOC', d.ticker, d.doc_id, d.page_count, (select count(*) from document_pages p where p.doc_id=d.doc_id and p.text_layout is not null) as with_view
+from documents d where d.storage_path is not null and d.doc_type <> 'web_snapshot' and d.fiscal_year=2025
+  and d.ticker = any(string_to_array('BBCA,BBTN,BBNI,BMRI,BRIS,NISP,MEGA,BJTM,AADI,BYAN,PTBA,ITMG,BUMI,INDY,HRUM,MBAP', ','))
+  and exists (select 1 from extractions e where e.doc_id=d.doc_id and e.qc_status='pending') order by 2;
