@@ -191,7 +191,8 @@ def parse_ratio(s: str):
 
 def number_in_quote(value_as_printed: str, quote: str) -> bool:
     """The figure itself must be in the quote: every digit run of the printed value appears in the quote's digits."""
-    runs = re.findall(r"\d+", re.sub(r"(?<=\d)[.,\s](?=\d)", "", value_as_printed or ""))
+    v = re.sub(r"(?<=\d)[.,]0+(?!\d)", "", value_as_printed or "")          # 1.00 -> 1, 52,0 -> 52
+    runs = re.findall(r"\d+", re.sub(r"(?<=\d)[.,\s](?=\d)", "", v))
     if not runs: return False
     q = re.sub(r"(?<=\d)[.,\s](?=\d)", "", quote or "")
     return all(r in q for r in runs)
