@@ -39,12 +39,13 @@ def rank_candidates(cur, run_id):
         p["passes"][r[5]] = {"disclosed": r[6], "agreement": r[7], "gq": r[8], "gp": r[9], "gu": r[10], "conf": r[11],
                              "num": r[12], "text": r[13], "bool": r[14], "pass_no": r[5],
                              "calc": raw.get("calc"), "den_parts": len(raw.get("calc_denominator") or []),
-                             "n_inputs": len(raw.get("calc_numerator") or []) + len(raw.get("calc_denominator") or []), "quote": r[19]}
+                             "n_inputs": len(raw.get("calc_numerator") or []) + len(raw.get("calc_denominator") or []), "quote": r[19],
+                             "transcribed": bool(raw.get("quote_check"))}
     # Both passes report the same figure but only the second pass quoted it verbatim: the verified quote stands for the pair.
     for p in pairs.values():
         a, b = p["passes"].get(1), p["passes"].get(2)
         if not (a and b and p["vt"] == "numeric" and a["disclosed"] and b["disclosed"] and a["agreement"] == "agree"): continue
-        if a["gq"] is False and b["gq"] is True and not a.get("calc") and not b.get("calc") and b.get("quote"):
+        if a["gq"] is False and b["gq"] is True and not a.get("calc") and not b.get("calc") and b.get("quote") and not b.get("transcribed"):
             cur.execute("""update extractions set quote=%s, gate_quote=true, boundary_note = coalesce(boundary_note,'') || ' [quote from the second pass]'
                            where pair_id=%s and pass_no=1""", (b["quote"], p["pair_id"]))
             a["gq"] = True; a["quote"] = b["quote"]

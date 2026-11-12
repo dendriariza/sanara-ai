@@ -96,7 +96,7 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     for p in clean_document(pdf):
         i, text = p["page"], p["raw"]
         cc = len(text.strip())
-        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text), page_kind(text), p["clean"], p["mode"]))
+        rows.append((doc_id, i, text, cc, looks_tabular(text), cc < 40, guess_lang(text), page_kind(text), p["clean"], p["mode"], p["layout"]))
         if i <= 5: sample_text += text
     pdf.close()
 
@@ -116,11 +116,11 @@ def ingest_one(cur, sb, run_id: str, ticker: str, dtype: str, fy: int, path: Pat
     """, (ticker, TYPE_MAP[dtype], fy, doc_id))
 
     cur.executemany("""
-      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess, page_kind, text_clean, clean_mode)
-      values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+      insert into document_pages (doc_id, page, text, char_count, has_tables, needs_ocr, lang_guess, page_kind, text_clean, clean_mode, text_layout)
+      values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
       on conflict (doc_id, page) do update set text = excluded.text, char_count = excluded.char_count,
         has_tables = excluded.has_tables, needs_ocr = excluded.needs_ocr, lang_guess = excluded.lang_guess, page_kind = excluded.page_kind,
-        text_clean = excluded.text_clean, clean_mode = excluded.clean_mode
+        text_clean = excluded.text_clean, clean_mode = excluded.clean_mode, text_layout = excluded.text_layout
     """, rows)
 
     ocr = sum(1 for r in rows if r[5])

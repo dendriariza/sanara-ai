@@ -106,7 +106,7 @@ def main():
                     elif not stop: submit()
                     continue
                 agrs = gate_and_insert(cur, run_id, doc_id, job[0], job[1], page, raw_page or job[3], job[6], passes)
-                for _, _, usage in passes:
+                for _, _, usage, *_ in passes:
                     cur.execute("update extraction_runs set input_tokens = input_tokens + %s, output_tokens = output_tokens + %s, n_calls = n_calls + 1 where run_id=%s",
                                 (usage["input"] + usage["cache_read"] + usage["cache_write"], usage["output"], run_id))
                     add_cost(cur, run_id, MODEL_EXTRACT, usage)

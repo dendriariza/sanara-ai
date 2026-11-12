@@ -2,7 +2,7 @@
 import os, re, sys, unicodedata
 import psycopg
 
-PROMPT_VERSION = "p1.2"   # p1.2: calculated values returned as printed inputs, arithmetic and checks done in code (p1.1: English keywords + cleaned page text)
+PROMPT_VERSION = "p1.3"   # p1.3: table view (words kept in place), year checked by column position, second pass reads the page image. p1.2: calculated values returned as printed inputs, arithmetic and checks done in code (p1.1: English keywords + cleaned page text)
 _OLD = "p1.0"   # bump when any prompt text in triage.py / extract.py changes
 
 # Datapoints that are not on a report page: derived from the documents table (rule) or entered by the reviewer (manual)
@@ -343,6 +343,15 @@ def _squash(s: str) -> str:
 def quote_on_page(quote: str, page_text: str) -> bool:
     if not quote or len(quote.strip()) < 8: return False
     return _squash(quote) in _squash(page_text)
+
+
+def quote_lines_on_page(quote: str, *texts: str) -> bool:
+    """The quote may hold several lines (rows of a table). Each line must be on the page, in the raw text or in the table view."""
+    if not quote or len(_squash(quote)) < 8: return False
+    pages = [_squash(t) for t in texts if t]
+    segs = [x for x in (_squash(l) for l in quote.split("\n")) if x]
+    if _squash(quote) and any(_squash(quote) in p for p in pages): return True
+    return bool(segs) and all(len(x) >= 3 and any(x in p for p in pages) for x in segs)
 
 
 def period_matches(period_as_printed: str, fy: int) -> bool:

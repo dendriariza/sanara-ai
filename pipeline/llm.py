@@ -108,7 +108,8 @@ def structured_call(model: str, system_static: str, system_dynamic: str, user: s
             # retry once with a larger budget and a JSON-only user nudge
             if attempt == 0:
                 max_tokens = max_tokens * 4
-                user = user + "\n\nReply with ONLY the JSON object. No prose."
+                nudge = "\n\nReply with ONLY the JSON object. No prose."
+                user = user + nudge if isinstance(user, str) else list(user) + [{"type": "text", "text": nudge}]
                 continue
             last = RuntimeError(f"no tool_use block and no JSON in response (stop_reason={resp.stop_reason}, blocks={kinds})")
         except anthropic.RateLimitError as e:

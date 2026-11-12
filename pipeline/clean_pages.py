@@ -23,14 +23,15 @@ def main():
             with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
                 f.write(data); f.flush()
                 pdf = fitz.open(f.name); pages = clean_document(pdf); pdf.close()
-            cur.executemany("update document_pages set text_clean=%s, clean_mode=%s where doc_id=%s and page=%s",
-                            [(p["clean"], p["mode"], doc_id, p["page"]) for p in pages])
+            cur.executemany("update document_pages set text_clean=%s, clean_mode=%s, text_layout=%s where doc_id=%s and page=%s",
+                            [(p["clean"], p["mode"], p["layout"], doc_id, p["page"]) for p in pages])
             raw = sum(p["raw_chars"] for p in pages); cl = sum(p["clean_chars"] for p in pages)
             split = sum(1 for p in pages if p["mode"] == "split")
             for p in [p for p in pages if p["mode"] == "split"][10:10 + a.show]:
                 dropped = [l.strip() for l in p["raw"].split("\n") if l.strip() and l.strip() not in p["clean"]]
                 print(f"  -- page {p['page']}: {p['raw_chars']} -> {p['clean_chars']} chars; dropped sample: " + " / ".join(dropped[:8])[:600], flush=True)
-            print(f"{doc_id}: {len(pages)} pages, {split} bilingual pages split, text {raw:,} -> {cl:,} chars ({100 * (1 - cl / max(1, raw)):.0f}% less)", flush=True)
+            print(f"{doc_id}: {len(pages)} pages, {split} bilingual pages split, text {raw:,} -> {cl:,} chars ({100 * (1 - cl / max(1, raw)):.0f}% less); "
+                  f"table view on {sum(1 for p in pages if p['layout'])} pages ({sum(len(p['layout'] or '') for p in pages):,} chars)", flush=True)
         conn.commit()
 
 if __name__ == "__main__":

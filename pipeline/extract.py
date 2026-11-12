@@ -17,13 +17,14 @@ Nothing here writes to `observations`. That happens only on QC approval (qc_impo
   export DATABASE_URL=... ANTHROPIC_API_KEY=...
   python3 -I pipeline/extract.py --doc BBRI_SR_2025_xxxxxxxx [--budget 25] [--limit N] [--skip-triage --run run_...]
 """
-import argparse, json, os, re, sys, uuid, threading
+import argparse, base64, json, os, re, sys, uuid, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL,  # noqa: E402
-                    calc_mode, calc_value, canon_of, CALC_NOTES)
+                    calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page)
 from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
+from layout import year_of_value  # noqa: E402
 
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 8)
 
@@ -53,9 +54,22 @@ Hard rules
 7. If the page discusses the topic but does not disclose the datapoint for the company (policy text, targets, GRI index, table of
    contents, a different scope), set disclosed=false and explain in `why_not`. A datapoint not on this page is disclosed=false.
 8. confidence: 0.95+ only when label, year column, unit and value are all unambiguous.
+   TABLE VIEW. For pages with tables you also get a TABLE VIEW of the same target page: its words kept in place, so each row
+   is one line and each header sits above its column. Read tables from the TABLE VIEW, find the column under the requested
+   year's header, and copy `quote` as ONE line of the TABLE VIEW exactly as it appears (the row that holds the value). When
+   the figures you need sit on different rows (inputs of a calculation), put each row on its own line of `quote`. Read
+   sentences from the normal page text.
 9. Y/N datapoints: always set `value_bool` and put the supporting wording in `value_text`.
    Category datapoints: `value_text` must be exactly one of the allowed values listed for the datapoint.
    Text datapoints (lists): `value_text` is the semicolon-separated list as the rule asks, items as written on the page."""
+
+IMAGE_FRAME = """You are given an IMAGE of the target page instead of its text. Read every value from the image itself: find the
+row and the column under the requested year's header by looking at the table. `quote` is the row or sentence as you read it in
+the image, numbers exactly as printed. Everything else in the rules applies unchanged.
+
+"""
+
+FAMILY = ["G10", "J01", "J02", "I01", "I02"]      # workforce datapoints printed in the same tables: asked together
 
 PASS2_FRAME = """SECOND-OPINION MODE. Another analyst has already extracted from this page. Your job is to find the reasons their most
 obvious reading would be WRONG: the number under the wrong year column, a restated prior-year figure, a parent-only figure where
@@ -129,25 +143,81 @@ def already_extracted(cur, doc_id, page, taxonomy_version):
 
 def call_page(job):
     """Runs in a worker thread: both passes for one page. No DB access here."""
-    ticker, fy, page, target, prev_, next_, inds, examples = job
+    ticker, fy, page, target, prev_, next_, inds, examples = job[:8]
+    layout, render = (job[8], job[9]) if len(job) > 9 else (None, None)
     blocks = "\n\n".join(datapoint_block(i, examples.get(i["indicator_id"], [])) for i in inds)
     ctx = f"REQUESTED REPORTING YEAR: {fy}\nCOMPANY TICKER: {ticker}\n\nDATAPOINTS TO LOOK FOR ON THE TARGET PAGE ({len(inds)}):\n\n{blocks}\n\n"
+    view = f"\n\nTABLE VIEW OF TARGET PAGE {page} (same page, words kept in place):\n<<<\n{layout[:18000]}\n>>>" if layout else ""
     body = (f"PREVIOUS PAGE {page-1} (context only):\n<<<\n{prev_[:2500]}\n>>>\n\n"
-            f"TARGET PAGE {page}:\n<<<\n{target[:14000]}\n>>>\n\n"
+            f"TARGET PAGE {page}:\n<<<\n{target[:14000]}\n>>>{view}\n\n"
             f"NEXT PAGE {page+1} (context only):\n<<<\n{next_[:2500]}\n>>>")
     out = []
     max_tokens = 1200 + 500 * len(inds)
-    for pass_no, dyn in ((1, ""), (2, PASS2_FRAME)):
-        res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, dyn, ctx + body, "page_extraction", SCHEMA, max_tokens=max_tokens)
-        out.append((pass_no, res.get("results") or [], usage))
+    res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, "", ctx + body, "page_extraction", SCHEMA, max_tokens=max_tokens)
+    out.append((1, res.get("results") or [], usage, "text"))
+    # second pass: an independent reading of the page image when the PDF is available, otherwise the same text
+    img = None
+    if render is not None:
+        try: img = render(page)
+        except Exception as e: print(f"  page {page}: image not rendered ({type(e).__name__}: {e}); second pass reads the text", file=sys.stderr, flush=True)
+    if img:
+        content = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(img).decode()}},
+                   {"type": "text", "text": ctx + f"The image above is TARGET PAGE {page}."}]
+        res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, IMAGE_FRAME + PASS2_FRAME, content, "page_extraction", SCHEMA, max_tokens=max_tokens)
+        out.append((2, res.get("results") or [], usage, "image"))
+    else:
+        res, usage = structured_call(MODEL_EXTRACT, SYSTEM_STATIC, PASS2_FRAME, ctx + body, "page_extraction", SCHEMA, max_tokens=max_tokens)
+        out.append((2, res.get("results") or [], usage, "text"))
     return page, out
 
 
-def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes):
-    """Main thread: apply gates and write one pair per datapoint."""
+def figures_on_page(res, page_text: str) -> bool:
+    """Image pass: every figure the model read (the value, or each calculation input) is a whole number somewhere in the page text."""
+    vals = [res.get("value_as_printed")] if (res.get("value_as_printed") or "").strip() else []
+    vals += list(res.get("calc_numerator") or []) + list(res.get("calc_denominator") or [])
+    return bool(vals) and all(number_in_quote(str(v), page_text) for v in vals)
+
+
+def year_by_position(res, layout, fy):
+    """True / False when the table view places the value (or every calculation input) under a year header; None when it cannot say."""
+    if not layout: return None, None
+    vals = list(res.get("calc_numerator") or []) + list(res.get("calc_denominator") or []) if res.get("calc") else [res.get("value_as_printed")]
+    seen, how = set(), None
+    for v in vals:
+        y, h = year_of_value(layout, v, res.get("quote") or "")
+        if y is None: return None, h
+        seen.add(y); how = h
+    if len(seen) != 1: return False, "inputs under different years"
+    return (next(iter(seen)) == fy), f"{how}: {next(iter(seen))}"
+
+
+def page_renderer(cur, doc_id, long_side=1568):
+    """-> render(page) giving a JPEG of the PDF page, or None when the PDF cannot be fetched. Rendering is serialised (PyMuPDF)."""
+    cur.execute("select storage_path from documents where doc_id=%s", (doc_id,))
+    r = cur.fetchone()
+    if not r or not r[0] or not (os.environ.get("SUPABASE_URL") and os.environ.get("SUPABASE_SECRET_KEY")): return None
+    try:
+        import pymupdf as fitz
+        from supabase import create_client
+        data = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"]).storage.from_("source-docs").download(r[0])
+        pdf = fitz.open(stream=data, filetype="pdf")
+    except Exception as e:
+        print(f"{doc_id}: PDF not available for images ({type(e).__name__}: {e})", file=sys.stderr, flush=True); return None
+    lock = threading.Lock()
+    def render(page_no):
+        with lock:
+            pg = pdf[page_no - 1]
+            z = long_side / max(pg.rect.width, pg.rect.height, 1)
+            return pg.get_pixmap(matrix=fitz.Matrix(z, z), alpha=False).tobytes("jpeg", jpg_quality=88)
+    return render
+
+
+def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes, layout=None):
+    """Main thread: apply gates and write one pair per datapoint. `target` is the raw page text, `layout` its table view."""
     by_id = {i["indicator_id"]: i for i in inds}
     per_ind = {iid: {} for iid in by_id}
-    for pass_no, results, usage in passes:
+    mode_of = {p[0]: (p[3] if len(p) > 3 else "text") for p in passes}
+    for pass_no, results, usage, *_ in passes:
         seen = set()
         for res in results:
             iid = (res.get("indicator_id") or "").strip()
@@ -180,14 +250,29 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes)
                 if vnorm is None: disclosed = False; res["why_not"] = (res.get("why_not") or "") + " [no parseable number]"
             if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:
                 res["value_bool"] = coerce_bool(res.get("value_text") or res.get("value_as_printed"))
-            gate_quote = quote_on_page(res.get("quote", ""), target) if disclosed else None
-            if disclosed and calc is not None:
+            image_pass = mode_of.get(pass_no) == "image"
+            gate_quote = quote_lines_on_page(res.get("quote", ""), target, layout or "") if disclosed else None
+            if disclosed and image_pass:
+                # read from the picture: the wording is a transcription, so the check is that every figure is on the page as text
+                has_text = len((target or "").strip()) >= 40
+                if ind["value_type"] == "numeric":
+                    # a calculation read from the image must be allowed and valid; its inputs are checked against the page, not the wording
+                    ok_calc = calc is None or calc["ok"] or calc["why"].startswith("calculation input not in quote")
+                    gate_quote = (figures_on_page(res, target) and ok_calc) if has_text else None
+                else:
+                    gate_quote = True if gate_quote else None
+                res["quote_check"] = "figures on page" if has_text else "image only"
+            elif disclosed and calc is not None:
                 gate_quote = bool(gate_quote and calc["ok"])       # every input in the quote, quote on the page, calculation allowed
             elif disclosed and gate_quote and ind["value_type"] == "numeric" and not number_in_quote(res.get("value_as_printed"), res.get("quote")):
                 gate_quote = False; res["why_not"] = (res.get("why_not") or "") + " [figure not in quote]"
             per = (res.get("period_as_printed") or "").strip()
             # numeric values must sit under the right year column; an undated Y/N or text statement has no year to check
             gate_period = (period_matches(per, fy) if (per or ind["value_type"] == "numeric") else None) if disclosed else None
+            if disclosed and ind["value_type"] == "numeric":
+                pos, how = year_by_position(res, layout, fy)        # position on the table view overrides the model's own label
+                if pos is not None: gate_period = pos; res["year_check"] = how
+                else: res["year_check"] = f"model label ({how})" if how else "model label"
             if disclosed and ind["value_type"] == "categorical":
                 allowed = [a.lower() for a in (ind.get("unit_allowed") or [])]
                 gate_unit = (res.get("value_text") or "").strip().lower() in allowed if allowed else None
@@ -220,6 +305,8 @@ def main():
     ap.add_argument("--min-conf", type=float, default=0.5); ap.add_argument("--run", help="reuse an existing triage run")
     ap.add_argument("--skip-triage", action="store_true"); ap.add_argument("--limit", type=int, help="max pages per doc (testing)")
     ap.add_argument("--budget", type=float, default=float(os.environ.get("RUN_BUDGET_USD") or 25), help="stop when estimated spend reaches this (USD)")
+    ap.add_argument("--no-images", action="store_true", help="second pass reads the text again instead of the page image")
+    ap.add_argument("--no-family", action="store_true", help="do not ask workforce datapoints together")
     ap.add_argument("--fallback-pages", type=int, default=3, help="datapoints the triage model confirmed nowhere: send their top-N keyword pages anyway")
     a = ap.parse_args()
     with db() as conn, conn.cursor() as cur:
@@ -264,15 +351,28 @@ def main():
                         (run_id, doc_id, a.min_conf))
             page_sets = cur.fetchall()
             if a.limit: page_sets = page_sets[:a.limit]
-            cur.execute("select page, coalesce(text_clean, text), text from document_pages where doc_id=%s", (doc_id,))
-            _pt = cur.fetchall(); text = {p: c for p, c, _ in _pt}; raw_text = {p: r for p, _, r in _pt}   # model reads clean, quotes are checked against raw
+            if not a.no_family:
+                # workforce datapoints sit in the same tables, which rarely carry each datapoint's keywords: ask for all of them together
+                cur.execute("""insert into page_triage (run_id, doc_id, page, indicator_id, source, confidence)
+                               select distinct p.run_id, p.doc_id, p.page, f.iid, 'fallback', %s
+                               from page_triage p cross join unnest(%s::text[]) as f(iid)
+                               where p.run_id=%s and p.doc_id=%s and p.source in ('model','fallback') and p.confidence>=%s and p.indicator_id = any(%s)
+                               on conflict (run_id, doc_id, page, indicator_id) do update set source='fallback', confidence=excluded.confidence
+                                 where page_triage.source='keyword'""",
+                            (a.min_conf, [i for i in FAMILY if i in {x["indicator_id"] for x in doc_tax}], run_id, doc_id, a.min_conf, FAMILY))
+                print(f"{doc_id}: workforce datapoints asked together on {cur.rowcount} more (page, datapoint) pairs", flush=True)
+            cur.execute("select page, coalesce(text_clean, text), text, text_layout from document_pages where doc_id=%s", (doc_id,))
+            _pt = cur.fetchall(); text = {p: c for p, c, _, _ in _pt}; raw_text = {p: r for p, _, r, _ in _pt}   # model reads clean, quotes are checked against raw
+            layouts = {p: l for p, _, _, l in _pt if l}
+            render = None if a.no_images else page_renderer(cur, doc_id)
+            print(f"{doc_id}: table view on {len(layouts)} pages; second pass reads {'the page image' if render else 'the text (no image)'}", flush=True)
             jobs = []
             for page, iids in page_sets:
                 done = already_extracted(cur, doc_id, page, version)
                 allowed_ids = {i["indicator_id"] for i in doc_tax}
                 inds = [tax[i] for i in iids if i in tax and i in allowed_ids and i not in done]
                 if not inds: continue
-                jobs.append((ticker, fy, page, text.get(page, ""), text.get(page - 1, ""), text.get(page + 1, ""), inds, examples))
+                jobs.append((ticker, fy, page, text.get(page, ""), text.get(page - 1, ""), text.get(page + 1, ""), inds, examples, layouts.get(page), render))
             n_pairs = sum(len(j[6]) for j in jobs)
             print(f"{doc_id}: {len(jobs)} pages / {n_pairs} (page, datapoint) pairs to extract with {MODEL_EXTRACT}, {WORKERS} workers, budget ${a.budget}", flush=True)
             cur.execute("update extraction_runs set n_candidates = n_candidates + %s where run_id=%s", (n_pairs, run_id)); conn.commit()
@@ -293,8 +393,8 @@ def main():
                         if "credit balance" in str(e).lower(): budget_hit = True
                         else: submit_next()
                         continue
-                    agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, raw_text.get(page) or job[3], job[6], passes)
-                    for pass_no, _, usage in passes:
+                    agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, raw_text.get(page) or job[3], job[6], passes, layouts.get(page))
+                    for pass_no, _, usage, *_ in passes:
                         cur.execute("update extraction_runs set input_tokens = input_tokens + %s, output_tokens = output_tokens + %s, n_calls = n_calls + 1 where run_id=%s",
                                     (usage["input"] + usage["cache_read"] + usage["cache_write"], usage["output"], run_id))
                         add_cost(cur, run_id, MODEL_EXTRACT, usage)
