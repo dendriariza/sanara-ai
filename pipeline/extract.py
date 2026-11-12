@@ -346,11 +346,6 @@ def main():
                                  from ranked r where p.run_id=%s and p.doc_id=%s and p.page=r.page and p.indicator_id=r.indicator_id and r.rn<=%s""",
                             (run_id, doc_id, a.min_conf, run_id, doc_id, a.min_conf, run_id, doc_id, a.fallback_pages))
                 print(f"{doc_id}: fallback — {cur.rowcount} (page, datapoint) pairs added for datapoints the triage model confirmed nowhere", flush=True)
-            cur.execute("""select page, array_agg(indicator_id order by indicator_id) from page_triage
-                           where run_id=%s and doc_id=%s and source in ('model','fallback') and confidence>=%s group by page order by page""",
-                        (run_id, doc_id, a.min_conf))
-            page_sets = cur.fetchall()
-            if a.limit: page_sets = page_sets[:a.limit]
             if not a.no_family:
                 # workforce datapoints sit in the same tables, which rarely carry each datapoint's keywords: ask for all of them together
                 cur.execute("""insert into page_triage (run_id, doc_id, page, indicator_id, source, confidence)
@@ -361,6 +356,11 @@ def main():
                                  where page_triage.source='keyword'""",
                             (a.min_conf, [i for i in FAMILY if i in {x["indicator_id"] for x in doc_tax}], run_id, doc_id, a.min_conf, FAMILY))
                 print(f"{doc_id}: workforce datapoints asked together on {cur.rowcount} more (page, datapoint) pairs", flush=True)
+            cur.execute("""select page, array_agg(indicator_id order by indicator_id) from page_triage
+                           where run_id=%s and doc_id=%s and source in ('model','fallback') and confidence>=%s group by page order by page""",
+                        (run_id, doc_id, a.min_conf))
+            page_sets = cur.fetchall()
+            if a.limit: page_sets = page_sets[:a.limit]
             cur.execute("select page, coalesce(text_clean, text), text, text_layout from document_pages where doc_id=%s", (doc_id,))
             _pt = cur.fetchall(); text = {p: c for p, c, _, _ in _pt}; raw_text = {p: r for p, _, r, _ in _pt}   # model reads clean, quotes are checked against raw
             layouts = {p: l for p, _, _, l in _pt if l}
