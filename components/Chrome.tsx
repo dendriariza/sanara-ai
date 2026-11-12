@@ -4,13 +4,13 @@ import UserChip from "./UserChip";
 import MobileNav from "./MobileNav";
 
 const NAV = [
-  { href: "/", label: "Compare" },
-  { href: "/#banks", label: "Banks" },
-  { href: "/indicators/", label: "Datapoints" },
+  { href: "/", label: "Home" },
+  { href: "/companies/", label: "Companies" },
+  { href: "/datasets/", label: "Datasets" },
   { href: "/ask/", label: "Sanara.AI" },
   { href: "/methodology/", label: "Method" },
 ];
-const ALIAS: Record<string, string> = { Coverage: "Compare", Indicators: "Datapoints", Ask: "Sanara.AI", Methodology: "Method", Governance: "Method" };
+const ALIAS: Record<string, string> = { Compare: "Companies", Banks: "Companies", Coverage: "Companies", Datapoints: "Datasets", Indicators: "Datasets", Ask: "Sanara.AI", Methodology: "Method", Governance: "Method" };
 
 export function TopBar({ active, sampleMode }: { active: string; sampleMode?: boolean }) {
   return (
@@ -50,7 +50,7 @@ export function Footer() {
   return (
     <footer className="wrap">
       <div>Sanara Intelligence · a project of SANARA Indonesia, New York</div>
-      <div>Counts of disclosed datapoints, not a rating. Each value cites its report, page and quote. Banks were not consulted. Not investment advice.</div>
+      <div>Counts of disclosed datapoints, not a rating. Each value cites its report, page and quote. Companies were not consulted. Not investment advice.</div>
     </footer>
   );
 }
@@ -82,8 +82,8 @@ export function BrandPage({ active, kicker, title, lede, meta, wide, children }:
       </section>
       <section className={`b-sec b-inner${wide ? " wide" : ""}`}>{children}</section>
       <div className="b-foot">
-        <div>Counts of disclosed datapoints, not a rating. Based on published reports; banks were not consulted.</div>
-        <div><Link href="/">Compare</Link> · <Link href="/indicators/">Datapoints</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
+        <div>Counts of disclosed datapoints, not a rating. Based on published reports; companies were not consulted.</div>
+        <div><Link href="/companies/">Companies</Link> · <Link href="/datasets/">Datasets</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
     </>
   );

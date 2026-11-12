@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
 import CountUp from "@/components/CountUp";
 import { TopBar } from "@/components/Chrome";
-import { cellStatus, fmtValue, groupOf, hasValue, isActive, isReviewed, STATUS_LABEL } from "@/lib/disclosure";
+import { appliesTo, cellStatus, fmtValue, groupOf, hasValue, industryOf, isActive, isReviewed, STATUS_LABEL, type CellStatus } from "@/lib/disclosure";
 
 export const revalidate = 300; // refresh from the database every 5 minutes
 export const dynamicParams = true;
@@ -38,10 +38,14 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
   const anyReviewed = obs.some(isReviewed);
   const nMachine = obs.filter((o) => !isReviewed(o)).length;
 
+  const industry = industryOf(issuer);
   const rows = inds.map((ind) => {
     const o = byId.get(ind.indicator_id);
-    return { ind, o, status: cellStatus(o, anyReviewed ? "reviewed" : reviewed ? "machine" : "awaiting") };
+    const applies = appliesTo(ind, industry);
+    const status: CellStatus = applies ? cellStatus(o, anyReviewed ? "reviewed" : reviewed ? "machine" : "awaiting") : "na";
+    return { ind, o, status, applies };
   });
+  const total = rows.filter((r) => r.applies).length;
   const disclosed = rows.filter((r) => hasValue(r.status)).length;
   const gaps = rows.filter((r) => r.status === "gap").length;
   const usedDocs = Array.from(new Set(obs.map((o) => o.doc_id))).map((id) => docBy.get(id)).filter(Boolean) as typeof docs;
@@ -61,14 +65,14 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
 
   return (
     <>
-      <TopBar active="Banks" />
+      <TopBar active="Companies" />
       <section className="b-dark">
         <div className="in">
           <div className="lead sticky">
-            <div className="b-crumb"><Link href="/">Compare</Link> / {issuer.ticker}</div>
+            <div className="b-crumb"><Link href="/companies/">Companies</Link> / {issuer.ticker} · {industry}</div>
             <h2 style={{ marginTop: 8, viewTransitionName: `bank-${issuer.ticker}` }}>{issuer.name}</h2>
             {reviewed ? (
-              <div className="b-big"><CountUp to={disclosed} /> <small>of {inds.length} {anyReviewed ? "disclosed" : "found"}</small></div>
+              <div className="b-big"><CountUp to={disclosed} /> <small>of {total} {anyReviewed ? "disclosed" : "found"}</small></div>
             ) : (
               <div className="b-big" style={{ fontSize: 32 }}>{ingested ? "In review" : "Not yet covered"}</div>
             )}
@@ -90,7 +94,7 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
           <div className="b-card" style={{ color: "var(--teal)" }}>
             {reviewed && (
               <div className="b-pin issuer-pin">
-                <div className="who"><b>{issuer.ticker}</b><span>{disclosed} of {inds.length} {anyReviewed ? "disclosed" : "found, not reviewed"}</span></div>
+                <div className="who"><b>{issuer.ticker}</b><span>{disclosed} of {total} {anyReviewed ? "disclosed" : "found, not reviewed"}</span></div>
                 <RowSearch />
               </div>
             )}
@@ -107,13 +111,13 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
                     return <li key={t} className={k < at ? "done" : k === at ? "now" : ""}><i>{k < at ? "✓" : k + 1}</i><span>{t}</span></li>;
                   })}
                 </ol>
-                <Link href="/#compare" className="b-pill">Compare banks</Link>
+                <Link href="/companies/" className="b-pill">All companies</Link>
               </div>
             )}
             {reviewed && groups.map((g) => (
               <div className="ev-group" key={g.name} id={slug(g.name)} data-reveal>
                 <h3>{g.name}</h3>
-                {g.rows.map(({ ind, o, status }) => {
+                {g.rows.map(({ ind, o, status, applies }) => {
                   const has = o && hasValue(status);
                   const realQuote = o?.quote && !o.quote.startsWith("[");
                   return (
@@ -130,7 +134,7 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
                           {has && <>{docTitle(o!.doc_id)}{o!.page ? `, page ${o!.page}` : ""} · {status === "machine" ? "not reviewed" : o!.quote_verified ? "quote verified" : "quote not verified"}{status === "partial" ? " · partly disclosed" : ""}{o!.scope_note ? <><br />{o!.scope_note}</> : null}</>}
                           {status === "gap" && <>Not found in the report. Gap confirmed by a reviewer{o?.as_of ? ` on ${day(o.as_of)}` : ""}.</>}
                           {status === "machine_gap" && <>Not found in the report by the extraction pipeline. Not yet reviewed.</>}
-                          {status === "na" && <>Not applicable to this bank, per reviewer.</>}
+                          {status === "na" && <>{applies ? "Not applicable to this company, per reviewer." : "Not applicable to this industry."}</>}
                           {status === "unreviewed" && <>Not reviewed. No figure is published for this datapoint yet.</>}
                           {ind.definition && <><br /><span style={{ color: "var(--ink-3)" }}>Definition: {ind.definition}</span></>}
                         </div>
@@ -145,8 +149,8 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
         </div>
       </section>
       <div className="b-foot">
-        <div>Counts of disclosed datapoints, not a rating. Based on the published report; the bank was not consulted.</div>
-        <div><Link href="/">Compare</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
+        <div>Counts of disclosed datapoints, not a rating. Based on the published report; the company was not consulted.</div>
+        <div><Link href="/companies/">Companies</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
     </>
   );

@@ -2,9 +2,9 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
-/** Page motion, in one place: scroll reveals ([data-reveal]) and the
- *  compact top bar. Pages stay server-rendered; without JavaScript or with reduced motion everything is
- *  simply visible. */
+/** Page motion, in one place: scroll reveals ([data-reveal]) and the compact top bar. Pages stay
+ *  server-rendered; without JavaScript or with reduced motion everything is simply visible.
+ *  Elements added after load (a view switched in, a filtered list) are picked up as they appear. */
 export default function Motion() {
   const path = usePathname();
   useEffect(() => {
@@ -14,21 +14,24 @@ export default function Motion() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
-    const els = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]:not(.shown)"));
-    if (reduce || !("IntersectionObserver" in window)) {
-      els.forEach((e) => e.classList.add("shown"));
-      return () => window.removeEventListener("scroll", onScroll);
-    }
-    const io = new IntersectionObserver((entries) => {
+    const plain = reduce || !("IntersectionObserver" in window);
+    const io = plain ? null : new IntersectionObserver((entries) => {
       for (const en of entries) {
         if (!en.isIntersecting) continue;
-        const el = en.target as HTMLElement;
-        el.classList.add("shown");
-        io.unobserve(el);
+        (en.target as HTMLElement).classList.add("shown");
+        io!.unobserve(en.target);
       }
     }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-    els.forEach((e) => io.observe(e));
-    return () => { io.disconnect(); window.removeEventListener("scroll", onScroll); };
+    const pick = () => {
+      document.querySelectorAll<HTMLElement>("[data-reveal]:not(.shown):not([data-obs])").forEach((e) => {
+        e.dataset.obs = "1";
+        if (io) io.observe(e); else e.classList.add("shown");
+      });
+    };
+    pick();
+    const mo = new MutationObserver(pick);
+    mo.observe(document.body, { childList: true, subtree: true });
+    return () => { mo.disconnect(); io?.disconnect(); window.removeEventListener("scroll", onScroll); };
   }, [path]);
   return null;
 }

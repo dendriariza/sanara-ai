@@ -162,7 +162,7 @@ export default function Matrix({ inds, banks, initial }: { inds: MxInd[]; banks:
 
       {/* Phones: one bank at a time */}
       <div className="mx-m">
-        <div className="mx-tabs" role="tablist" aria-label="Bank">
+        <div className="mx-tabs" role="tablist" aria-label="Company">
           {banks.map((b, k) => (
             <button key={b.ticker} type="button" role="tab" aria-selected={k === mb} className={k === mb ? "on" : ""} onClick={() => setMb(k)}>
               {b.ticker}<small>{b.countLabel}</small>
@@ -190,7 +190,7 @@ export default function Matrix({ inds, banks, initial }: { inds: MxInd[]; banks:
             ))}
           </div>
           <Legend />
-          <div className="mx-hint">Tap a mark for detail. Swipe to change bank.</div>
+          <div className="mx-hint">Tap a mark for detail. Swipe to change company.</div>
         </div>
         <div className={`mx-sheet${sheet ? " open" : ""}`} aria-hidden={!sheet}>
           <button type="button" className="bg" aria-label="Close" tabIndex={-1} onClick={() => setSheet(false)} />

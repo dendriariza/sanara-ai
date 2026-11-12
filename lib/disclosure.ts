@@ -51,3 +51,14 @@ export const isReviewed = (o: Observation) => ((o as any).review_state ?? "revie
 export const hasValue = (s: CellStatus) => s === "disclosed" || s === "partial" || s === "machine";
 export const isActive = (i: Indicator) => ((i as any).status ?? "active") === "active";
 export const isPilot = (tags: string[] | null | undefined) => (tags ?? []).includes("GJ-PILOT");
+
+/** Companies shown on the site: the bank and coal pilots. */
+export const isCovered = (tags: string[] | null | undefined) => (tags ?? []).some((t) => t === "GJ-PILOT" || t === "COAL-PILOT");
+export function industryOf(i: { universe_tag?: string[] | null; subsector_idx?: string | null; sector_idx?: string | null }): string {
+  const tags = i.universe_tag ?? [];
+  if (tags.includes("COAL-PILOT")) return "Coal mining";
+  if (tags.includes("GJ-PILOT")) return "Banking";
+  return i.subsector_idx || i.sector_idx || "Other";
+}
+/** Datapoints written for one industry (label ends "(banks)") do not count for the others. */
+export const appliesTo = (i: Indicator, industry: string) => !/\(banks?\)/i.test(i.label) || industry === "Banking";
