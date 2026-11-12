@@ -103,8 +103,7 @@ export default function FinStatements({ rows, years, currency, source, retrieved
       </div>
       <div className="b-fin-foot">
         <span>
-          Source: <a href={`https://finance.yahoo.com/quote/${symbol}/financials/`} target="_blank" rel="noopener noreferrer">{source}</a>, retrieved {retrieved}.
-          Fiscal years end 31 December. Figures in brackets are negative. Not reviewed by SANARA.
+          Source: <a href={`https://finance.yahoo.com/quote/${symbol}/financials/`} target="_blank" rel="noopener noreferrer">{source}</a>
         </span>
         {extra.length > 0 && <button type="button" onClick={() => setAll(!all)}>{all ? "Key lines only" : `All ${curated.length + extra.length} lines`}</button>}
       </div>
