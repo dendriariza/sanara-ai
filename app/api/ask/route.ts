@@ -35,6 +35,7 @@ export async function POST(req: NextRequest) {
     evidence: evidence.map((e, i) => ({
       tag: `E${i + 1}`, obs_id: e.obs_id, ticker: e.ticker, indicator_id: e.indicator_id, fy: e.period_fy,
       value: e.value_num ?? e.value_text ?? e.value_bool, unit: e.unit, page: e.page, quote: e.quote, doc_id: e.doc_id,
+      reviewed: e.review_state !== "unreviewed",
     })),
     pages: pages.map((p, i) => ({ tag: `P${i + 1}`, doc_id: p.doc_id, page: p.page, ticker: p.ticker })),
     knowledge: knowledge.map((kn, i) => ({ tag: `K${i + 1}`, slug: kn.slug, title: kn.title })),
@@ -50,7 +51,7 @@ export async function POST(req: NextRequest) {
       try {
         if (!evidence.length && !pages.length && !knowledge.length) {
           const who = r.candidates.length ? r.candidates.join("/") : null;
-          raw = `${REFUSAL} ${who ? `${who} has no qualified observations matching this question yet.` : "No covered issuer or SANARA topic matched this question."}`;
+          raw = `${REFUSAL} ${who ? `${who} has no data matching this question yet.` : "No covered issuer or SANARA topic matched this question."}`;
           controller.enqueue(encoder.encode(JSON.stringify({ type: "delta", text: raw }) + "\n"));
         } else {
           const s = anthropic.messages.stream({
@@ -67,7 +68,8 @@ export async function POST(req: NextRequest) {
           const final = await s.finalMessage();
           inTok = final.usage.input_tokens; outTok = final.usage.output_tokens;
         }
-        const v = validateAnswer(raw, evidence.length, pages.length, knowledge.length);
+        const unreviewed = evidence.map((e, i) => (e.review_state === "unreviewed" ? i + 1 : 0)).filter(Boolean);
+        const v = validateAnswer(raw, evidence.length, pages.length, knowledge.length, unreviewed);
         const latency = Date.now() - t0;
         await db.from("conversations").insert({
           user_id: user.id, role: user.role, question: q, ticker: r.ticker, method: r.method,

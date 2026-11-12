@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "next-view-transitions";
 
-type Ev = { tag: string; obs_id: string; ticker: string; indicator_id: string; fy: number; value: any; unit: string | null; page: number; quote: string; doc_id: string };
+type Ev = { tag: string; obs_id: string; ticker: string; indicator_id: string; fy: number; value: any; unit: string | null; page: number; quote: string; doc_id: string; reviewed?: boolean };
 type Pg = { tag: string; doc_id: string; page: number; ticker: string };
 type Kn = { tag: string; slug: string; title: string };
 type Turn = {
@@ -93,7 +93,7 @@ export default function AskClient({ staff }: { staff: boolean }) {
           <button type="submit" disabled={busy || q.trim().length < 3} aria-label="Ask">{busy ? "…" : "↑"}</button>
         </form>
         <div className="chat-foot">
-          Sanara.AI · qualified evidence only · each question stands alone{staff ? " · staff: unreviewed page text may be retrieved" : ""}
+          Sanara.AI · answers cite the report page · figures not yet reviewed are marked · each question stands alone{staff ? " · staff: unreviewed page text may be retrieved" : ""}
         </div>
       </div>
     </div>
@@ -108,7 +108,7 @@ function TurnView({ t, staff }: { t: Turn; staff: boolean }) {
       <div className="turn-q">{t.q}</div>
       <div className="turn-a">
         <div className="turn-meta">
-          {t.meta ? <>Issuer {t.meta.ticker ?? "—"} · retrieval {t.meta.method} · {t.ev.length} qualified rows{t.kn.length ? ` · ${t.kn.length} SANARA notes` : ""}{staff && t.pg.length ? ` · ${t.pg.length} page excerpts` : ""}</> : "Retrieving evidence…"}
+          {t.meta ? <>Issuer {t.meta.ticker ?? "—"} · retrieval {t.meta.method} · {t.ev.length} rows{t.ev.some((e) => e.reviewed === false) ? ` (${t.ev.filter((e) => e.reviewed === false).length} not reviewed)` : ""}{t.kn.length ? ` · ${t.kn.length} SANARA notes` : ""}{staff && t.pg.length ? ` · ${t.pg.length} page excerpts` : ""}</> : "Retrieving evidence…"}
         </div>
         {t.err && <div style={{ fontFamily: "var(--sans)", fontSize: 13, color: "var(--tier-d)" }}>{t.err}</div>}
         <p className="turn-text">
@@ -120,8 +120,8 @@ function TurnView({ t, staff }: { t: Turn; staff: boolean }) {
             const e = byTag.get(`E${m[2]}`);
             if (!e) return null;
             return (
-              <Link key={i} href={`/issuers/${e.ticker}/`} className="tag chip chip-ev" title={`"${e.quote}"`}>
-                {e.ticker} · {e.indicator_id} · FY{e.fy} · {e.page ? `p.${e.page}` : "not found"}
+              <Link key={i} href={`/issuers/${e.ticker}/`} className={`tag chip chip-ev${e.reviewed === false ? " chip-unrev" : ""}`} title={`"${e.quote}"`}>
+                {e.ticker} · {e.indicator_id} · FY{e.fy} · {e.page ? `p.${e.page}` : "not found"}{e.reviewed === false ? " · not reviewed" : ""}
               </Link>
             );
           })}
@@ -129,7 +129,7 @@ function TurnView({ t, staff }: { t: Turn; staff: boolean }) {
         </p>
         {t.final && (
           <div className="turn-meta">
-            {t.final.refused ? "No qualified evidence for this question" : `${t.final.citations_ok} citation${t.final.citations_ok === 1 ? "" : "s"} verified`}
+            {t.final.refused ? "No evidence for this question" : `${t.final.citations_ok} citation${t.final.citations_ok === 1 ? "" : "s"} verified`}
             {t.final.citations_bad ? ` · ${t.final.citations_bad} invalid removed` : ""}
             {t.final.overridden ? " · answer replaced: no verifiable citation" : ""} · {(t.final.latency_ms / 1000).toFixed(1)}s
           </div>

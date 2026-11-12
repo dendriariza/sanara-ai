@@ -4,7 +4,9 @@ export type Evidence = {
   obs_id: string; ticker: string; indicator_id: string; period_fy: number;
   value_num: number | null; value_text: string | null; value_bool: boolean | null;
   unit: string | null; doc_id: string; page: number; quote: string; scope_note: string | null; score: number;
+  label?: string | null; disclosure_status?: string | null; review_state?: "reviewed" | "unreviewed" | null;
 };
+export const isUnreviewed = (e: Evidence) => e.review_state === "unreviewed";
 export type PageHit = { doc_id: string; page: number; ticker: string; fiscal_year: number; excerpt: string; score: number };
 
 const VOYAGE_MODEL = process.env.VOYAGE_MODEL || "voyage-4-large";

@@ -15,7 +15,7 @@ export async function GET(req: NextRequest) {
     question: q, ticker_detected: r.ticker, method: r.method, n: r.evidence.length,
     evidence: r.evidence.map((e) => ({
       score: Number(e.score?.toFixed?.(3) ?? e.score), ticker: e.ticker, indicator: e.indicator_id, fy: e.period_fy,
-      value: e.value_num ?? e.value_text ?? e.value_bool, unit: e.unit, page: e.page, quote: e.quote,
+      value: e.value_num ?? e.value_text ?? e.value_bool, unit: e.unit, page: e.page, quote: e.quote, review_state: e.review_state ?? "reviewed",
     })),
     pages: r.pages.map((p) => ({ score: p.score, doc: p.doc_id, page: p.page, excerpt: p.excerpt.slice(0, 240) })),
   });

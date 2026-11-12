@@ -84,7 +84,7 @@ export default async function Home() {
           <Link className="h-card" href="/ask/">
             <div className="k">Sanara.AI</div>
             <h3>Ask a question</h3>
-            <p>Answers are drawn from reviewed data only, and each one cites the report page it came from.</p>
+            <p>Each answer cites the report page it came from and says when a figure has not been reviewed yet.</p>
             <div className="more">Open Sanara.AI <span aria-hidden>→</span></div>
           </Link>
         </div>

@@ -698,3 +698,6 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
   font-family: var(--display); font-weight: 800; font-stretch: 110%; font-style: normal; letter-spacing: -0.03em;
 }
 .topbar .wordmark span { margin-left: 0.04em; }
+
+/* Sanara.AI: a citation that rests on a not-reviewed figure */
+.chip-unrev { border-style: dashed; opacity: .92; }
