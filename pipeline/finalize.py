@@ -66,6 +66,14 @@ def rank_candidates(cur, run_id):
                 cur.execute("update extractions set gate_unit=false, boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s",
                             (f" [not published: {float(ps['num']):g} is below one unit of the recording scale ({p['rec_unit']}); a scale word was probably missed]",
                              p["pair_id"], ps["pass_no"]))
+    # Rupiah figures above 5,000 trillion are larger than any listed company's balance sheet: a separator was read as thousands.
+    for p in pairs.values():
+        if p["vt"] != "numeric" or "idr" not in (p.get("rec_unit") or "").lower(): continue
+        for ps in p["passes"].values():
+            if ps["disclosed"] and ps["num"] is not None and abs(float(ps["num"])) > 5e15 and ps["gu"] is not False:
+                ps["gu"] = False
+                cur.execute("update extractions set gate_unit=false, boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s",
+                            (" [not published: above 5,000 trillion rupiah; a decimal point was probably read as a thousands separator]", p["pair_id"], ps["pass_no"]))
     # Calculated figures: both passes must reach the same figure, and the calculation must be small enough to check by eye.
     for p in pairs.values():
         for ps in p["passes"].values():
