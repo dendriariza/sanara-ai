@@ -20,7 +20,7 @@ Nothing here writes to `observations`. That happens only on QC approval (qc_impo
 import argparse, json, os, re, sys, uuid, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, normalise, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL  # noqa: E402
+from common import db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL  # noqa: E402
 from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
 
@@ -151,6 +151,8 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes)
             if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:
                 res["value_bool"] = coerce_bool(res.get("value_text") or res.get("value_as_printed"))
             gate_quote = quote_on_page(res.get("quote", ""), target) if disclosed else None
+            if disclosed and gate_quote and ind["value_type"] == "numeric" and not number_in_quote(res.get("value_as_printed"), res.get("quote")):
+                gate_quote = False; res["why_not"] = (res.get("why_not") or "") + " [figure not in quote]"
             per = (res.get("period_as_printed") or "").strip()
             # numeric values must sit under the right year column; an undated Y/N or text statement has no year to check
             gate_period = (period_matches(per, fy) if (per or ind["value_type"] == "numeric") else None) if disclosed else None

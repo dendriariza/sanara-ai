@@ -145,7 +145,7 @@ UNIT_ALIASES = {
     "jam": ("hours", 1), "hours": ("hours", 1), "hour": ("hours", 1),
     "%": ("%", 1), "persen": ("%", 1), "percent": ("%", 1),
 }
-SCALE_WORDS = ("million", "juta", "ribu", "thousand", "miliar", "billion", "triliun", "'000")
+SCALE_WORDS = ("million", "juta", "ribu", "thousand", "miliar", "milyar", "billion", "triliun", "trillion", "'000")
 
 
 def _unit_key(u: str) -> str:
@@ -177,6 +177,26 @@ def recording_scale(unit: str) -> float:
     return 1.0
 
 
+def parse_ratio(s: str):
+    """'1 : 1.000' -> 1.0, '1:1' -> 1.0, '1 : 0,97' -> 0.97 (second term over first). None if not an a:b ratio."""
+    m = re.fullmatch(r"\s*([\d.,]+)\s*:\s*([\d.,]+)\s*", s or "")
+    if not m: return None
+    def dec(x):
+        x = x.strip()
+        if re.fullmatch(r"\d+[.,]\d+", x) and len(re.split(r"[.,]", x)) == 2: return float(x.replace(",", "."))
+        return parse_number(x)
+    a, b = dec(m.group(1)), dec(m.group(2))
+    return round(b / a, 6) if a not in (None, 0) and b is not None else None
+
+
+def number_in_quote(value_as_printed: str, quote: str) -> bool:
+    """The figure itself must be in the quote: every digit run of the printed value appears in the quote's digits."""
+    runs = re.findall(r"\d+", re.sub(r"(?<=\d)[.,\s](?=\d)", "", value_as_printed or ""))
+    if not runs: return False
+    q = re.sub(r"(?<=\d)[.,\s](?=\d)", "", quote or "")
+    return all(r in q for r in runs)
+
+
 def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed: str, ind: dict):
     """-> (value_normalised, unit_normalised, gate_unit)
 
@@ -185,9 +205,15 @@ def normalise(value_as_printed: str, unit_as_printed: str, multiplier_as_printed
     Order: (1) unit alias lookup, which carries its own scale; (2) the separate multiplier word, applied only when
     the unit itself carries no scale word; (3) gate = canonical unit matches the datapoint's allowed unit.
     Ratio / score / rate / hours datapoints: value as printed, gate not applied (None)."""
-    v = parse_number(value_as_printed)
-    if v is None: return None, None, None
     allowed = [a for a in (ind.get("unit_allowed") or []) if a]
+    ratio_like = bool(allowed) and all(_unit_key(a).startswith(UNCHECKED_PREFIXES) for a in allowed)
+    v = parse_ratio(value_as_printed) if ratio_like else None
+    if v is None:
+        raw = (value_as_printed or "").strip()
+        # ratio / score / rate datapoints: "1.000" or "0,970" is a decimal, never a thousand
+        if ratio_like and re.fullmatch(r"\d{1,2}[.,]\d{3}", raw): v = float(raw.replace(",", "."))
+        else: v = parse_number(value_as_printed)
+    if v is None: return None, None, None
     key = _unit_key(unit_as_printed or "")
     canon, factor = canon_of(unit_as_printed)
     unit_has_scale = any(w in key for w in SCALE_WORDS)
