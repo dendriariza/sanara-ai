@@ -666,3 +666,21 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
   .h-card, .ds-card { padding: 22px 20px 20px; border-radius: 18px; }
   .ds-grid { grid-template-columns: 1fr; }
 }
+
+/* datasets: live and in-development cards, shell page */
+.ds-card .k { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ds-card .k em { font-style: normal; font-family: var(--sans); font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--ground); color: var(--ink-2); }
+.ds-card .k em.live { background: var(--teal); color: var(--lime); }
+.ds-card.dev { background: rgba(255,255,255,.72); box-shadow: none; border: 1px solid #e3e8e1; }
+.ds-card.dev:hover { background: #fff; box-shadow: var(--shadow); }
+.ds-card.dev h3 { font-size: 20px; }
+.ds-h { font-size: 22px; font-weight: 500; letter-spacing: -0.02em; text-transform: none; color: var(--teal); margin: 44px 2px 16px; }
+.ds-grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.ds-grid:first-of-type { grid-template-columns: repeat(auto-fill, minmax(320px, 460px)); }
+.ds-shell { padding: 34px 38px; }
+.ds-shell h3 { font-size: 20px; font-weight: 500; letter-spacing: -0.015em; text-transform: none; color: var(--teal); margin: 0 0 12px; }
+.ds-shell ul { margin: 0 0 26px; padding: 0; list-style: none; max-width: 40em; }
+.ds-shell li { padding: 12px 0; border-bottom: 1px solid #eef1ec; font-size: 16.5px; color: var(--teal); }
+.ds-shell .st { font-size: 15px; color: var(--ink-2); margin: 0 0 26px; }
+@media (max-width: 760px) { .ds-shell { padding: 22px 20px; } .ds-grid, .ds-grid:first-of-type { grid-template-columns: 1fr; } }
+.ds-card dt { white-space: nowrap; }

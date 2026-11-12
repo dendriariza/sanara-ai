@@ -22,9 +22,13 @@ export default function Motion() {
         io!.unobserve(en.target);
       }
     }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    // Tracked per effect run, not on the element: after a client-side navigation the previous run's observer is
+    // gone, and anything it had claimed must be observed again or it would stay invisible.
+    const seen = new WeakSet<Element>();
     const pick = () => {
-      document.querySelectorAll<HTMLElement>("[data-reveal]:not(.shown):not([data-obs])").forEach((e) => {
-        e.dataset.obs = "1";
+      document.querySelectorAll<HTMLElement>("[data-reveal]:not(.shown)").forEach((e) => {
+        if (seen.has(e)) return;
+        seen.add(e);
         if (io) io.observe(e); else e.classList.add("shown");
       });
     };
