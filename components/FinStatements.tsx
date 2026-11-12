@@ -42,6 +42,7 @@ const LINES: Record<string, Line[]> = {
   ],
   CF: [
     ["Operating Cash Flow", "Net cash from operating activities", true],
+    ["Cash Flow From Continuing Operating Activities", "Net cash from operating activities", true],
     ["Capital Expenditure", "Capital expenditure", false, true],
     ["Investing Cash Flow", "Net cash from investing activities", true],
     ["Cash Dividends Paid", "Dividends paid", false, true],
@@ -68,7 +69,9 @@ export default function FinStatements({ rows, years, currency, source, retrieved
   };
   const val = (st: string, label: string, y: number) => rows.find((r) => r.statement === st && r.label === label && r.fiscal_year === y)?.value;
   const present = (st: string, label: string) => years.some((y) => val(st, label, y) != null);
-  const curated = LINES[tab].filter(([l]) => present(tab, l));
+  // where the source uses an alternative label for the same line, show only the first one present
+  const seen = new Set<string>();
+  const curated = LINES[tab].filter(([l, name]) => present(tab, l) && !seen.has(name) && (seen.add(name), true));
   const known = new Set(LINES[tab].map(([l]) => l));
   const extra = [...new Set(rows.filter((r) => r.statement === tab && !known.has(r.label)).map((r) => r.label))].sort();
   return (
