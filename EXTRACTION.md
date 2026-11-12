@@ -65,3 +65,12 @@ Changes to prompts or taxonomy are compared on the gold set before use (`eval.py
 - **Checks in `finalize.py`:** a calculated share of total employees must divide by a total-employees figure found in the report; permanent + contract cannot exceed total employees; a calculated figure that another page contradicts by more than 0.5 points is held back; a money figure below one unit of its recording scale is held back; when both passes agree and only the second quoted the figure verbatim, its quote is used.
 - **`recalc.py`** re-reads only the pages needed for datapoints without a published value. Workforce datapoints are asked on every page where any of them was found, because the gender and level tables rarely contain the keywords.
 - **Still held back by design, pending a decision:** "all employees are enrolled" recorded as 100 with no figure printed (J07, P02); headcounts whose printed unit word is not in the unit list.
+
+## p1.3 (12 Nov 2026): reading tables
+
+- **Table view** (`layout.py`, `document_pages.text_layout`). The page's words are placed on a character grid so a table row stays one line and a header sits above its column. It is built after the language filter (the Indonesian prose column is dropped first on bilingual reports) and only for pages with table rows. Pass 1 reads the normal text plus the table view.
+- **Year by column position.** `year_of_value` finds the value's row in the table view and the year header above it. Cells are assigned to headers by order (equal groups per header, which covers two- and three-level headers) and by distance as a weaker fallback. It confirms the requested year, or rejects only on firm evidence; it returns "cannot say" for sentences, tables with no year header, a header mixed with data, or when another table starts in between. Then the model's own label is used, as before.
+- **Second pass reads the page image** rendered from the stored PDF. Its figures must appear in the page text. Agreement now comes from two different readings of the page.
+- **Workforce datapoints** (total, permanent, contract, female employees, women in management) are asked together on any page where one of them was found.
+- **Quotes** may hold several table rows, one per line; each line must be on the page.
+- Pilot (KKGI, GEMS, BDMN): 42 datapoints with a clean value, 38 equal to the published value, 4 new, 1 conflict inside the report (GEMS total employees 596 vs 674). Pilot rows are stored as non-primary candidates; nothing was published from them.
