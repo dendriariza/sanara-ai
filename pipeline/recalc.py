@@ -23,7 +23,7 @@ from finalize import rank_candidates, add_gap_and_doc_rows  # noqa: E402
 FAMILY = ["G10", "J01", "J02", "I01", "I02"]
 
 
-def plan(cur, ticker, tax, family_pages):
+def plan(cur, ticker, tax, family_pages, held_pages=2):
     """-> (doc_id, fy, {page: [indicator_id]}, need)"""
     cur.execute("""select e.indicator_id, e.doc_id, e.period_fy, e.source_kind, e.page, e.gate_quote, e.gate_period, e.gate_unit,
                           e.value_num, e.value_text, e.value_bool, e.value_normalised
@@ -47,7 +47,7 @@ def plan(cur, ticker, tax, family_pages):
         if page and page > 0 and iid not in pages.setdefault(page, []): pages[page].append(iid)
     for iid in sorted(held):
         cur.execute("""select page from extractions where ticker=%s and doc_id=%s and indicator_id=%s and source_kind='page' and disclosed
-                       and qc_status='pending' group by page order by min(qc_rank) nulls last limit 2""", (ticker, doc_id, iid))
+                       and qc_status='pending' group by page order by min(qc_rank) nulls last limit %s""", (ticker, doc_id, iid, held_pages))
         for (pg,) in cur.fetchall(): add(pg, iid)
     fam_need = [i for i in FAMILY if i in need]
     if fam_need:
@@ -63,13 +63,14 @@ def plan(cur, ticker, tax, family_pages):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tickers", required=True); ap.add_argument("--budget", type=float, default=4.0)
-    ap.add_argument("--family-pages", type=int, default=6); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--family-pages", type=int, default=6); ap.add_argument("--held-pages", type=int, default=2)
+    ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(); tickers = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
     with db() as conn, conn.cursor() as cur:
         version, taxonomy = load_taxonomy(cur); tax = {i["indicator_id"]: i for i in taxonomy}
         plans = []
         for t in tickers:
-            doc_id, fy, pages, need = plan(cur, t, tax, a.family_pages)
+            doc_id, fy, pages, need = plan(cur, t, tax, a.family_pages, a.held_pages)
             if not doc_id: print(f"{t}: no pending rows"); continue
             n_pairs = sum(len(v) for v in pages.values())
             print(f"{t} {doc_id}: {len(need)} datapoints without a value ({', '.join(sorted(need))}); {len(pages)} pages, {n_pairs} (page, datapoint) pairs", flush=True)
