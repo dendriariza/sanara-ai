@@ -267,6 +267,7 @@ def calc_value(res: dict, ind: dict):
     if not num: return None
     out = {"value": None, "expr": "", "ok": False, "why": "", "num_total": None, "den_total": None}
     mode = calc_mode(ind)
+    if len(num) + len(den) > 12: out["why"] = "more than 12 calculation inputs: needs a reviewer"; return out
     n, d = [parse_number(x) for x in num], [parse_number(x) for x in den]
     if any(v is None or v < 0 for v in n + d): out["why"] = "calculation input not a readable number"; return out
     plus = lambda xs: " + ".join(xs) if len(xs) == 1 else "(" + " + ".join(xs) + ")"

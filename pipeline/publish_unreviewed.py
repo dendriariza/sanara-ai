@@ -16,7 +16,7 @@ from common import db  # noqa: E402
 SQL = """
 select e.extraction_id, e.ticker, e.indicator_id, e.period_fy, e.doc_id, e.page, e.value_num, e.value_text, e.value_bool,
        e.value_normalised, e.unit_normalised, e.unit_as_printed, i.unit_default, e.quote, e.gate_quote, e.gate_period, e.gate_unit,
-       e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.source_kind, e.boundary_note
+       e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.source_kind, e.boundary_note, e.agreement
 from extractions e join indicators i using (indicator_id) join extraction_runs x using (run_id)
 where e.ticker = any(%s) and e.qc_primary and e.qc_status = 'pending' and e.pass_no = 1 and coalesce(i.status, 'active') = 'active'
 order by e.ticker, e.indicator_id, e.created_at desc
@@ -24,13 +24,14 @@ order by e.ticker, e.indicator_id, e.created_at desc
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tickers", required=True); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--require-agree", action="store_true", help="do not publish a page value the second pass did not confirm")
     a = ap.parse_args(); tickers = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
     out = {}
     with db() as conn, conn.cursor() as cur:
         cur.execute(SQL, (tickers,)); rows = cur.fetchall(); seen = set()
         for (eid, ticker, iid, fy, doc_id, page, vnum, vtext, vbool, vnorm, unorm, uprint, udef, quote, gq, gp, gu,
-             run_id, vtype, taxv, model, kind, boundary) in rows:
-            c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0})
+             run_id, vtype, taxv, model, kind, boundary, agreement) in rows:
+            c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0, "new": []})
             if (ticker, iid, fy) in seen: continue            # newest primary row wins
             seen.add((ticker, iid, fy))
             cur.execute("""select obs_id, review_state, disclosure_status from observations where ticker=%s and indicator_id=%s and period_fy=%s
@@ -57,9 +58,10 @@ def main():
                 o_num, o_text, o_bool, unit = None, (vtext or None), None, None
             has_value = o_num is not None or o_bool is not None or bool(o_text)
             checks_ok = kind == "rule" or (gq is True and gp is not False and gu is not False)
+            if a.require_agree and kind == "page" and agreement != "agree": checks_ok = False
             if not has_value or not checks_ok or not (quote or kind == "rule"):
                 c["already" if replace_gap else "held_back"] += 1; continue
-            c["value"] += 1; c["replaced_gap"] = c.get("replaced_gap", 0) + (1 if replace_gap else 0)
+            c["value"] += 1; c["new"].append(f"{iid}={o_num if o_num is not None else (o_bool if o_bool is not None else (o_text or '')[:20])}"); c["replaced_gap"] = c.get("replaced_gap", 0) + (1 if replace_gap else 0)
             if a.dry_run: continue
             if replace_gap: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (replace_gap,))
             status = "disclosed_quantitative" if vtype in ("numeric", "boolean") else "disclosed_qualitative"

@@ -20,6 +20,7 @@ import argparse, json, os, sys, uuid, collections
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, load_taxonomy, table_score, DOC_LEVEL, MANUAL_FALLBACK  # noqa: E402
 
+MAX_CALC_INPUTS = 12
 TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be a total-employees figure found in the same report
 
 
@@ -37,7 +38,8 @@ def rank_candidates(cur, run_id):
         raw = r[18] if isinstance(r[18], dict) else (json.loads(r[18]) if r[18] else {})
         p["passes"][r[5]] = {"disclosed": r[6], "agreement": r[7], "gq": r[8], "gp": r[9], "gu": r[10], "conf": r[11],
                              "num": r[12], "text": r[13], "bool": r[14], "pass_no": r[5],
-                             "calc": raw.get("calc"), "den_parts": len(raw.get("calc_denominator") or []), "quote": r[19]}
+                             "calc": raw.get("calc"), "den_parts": len(raw.get("calc_denominator") or []),
+                             "n_inputs": len(raw.get("calc_numerator") or []) + len(raw.get("calc_denominator") or []), "quote": r[19]}
     # Both passes report the same figure but only the second pass quoted it verbatim: the verified quote stands for the pair.
     for p in pairs.values():
         a, b = p["passes"].get(1), p["passes"].get(2)
@@ -53,6 +55,16 @@ def rank_candidates(cur, run_id):
         if not p1["disclosed"] and not (p2 and p2["disclosed"]): continue
         p["lead"] = p1 if p1["disclosed"] else p2          # the pass whose values are shown; pass 2 only when pass 1 found nothing
         groups[(p["ticker"], p["iid"], p["fy"])].append(p)
+    # Calculated figures: both passes must reach the same figure, and the calculation must be small enough to check by eye.
+    for p in pairs.values():
+        for ps in p["passes"].values():
+            if not (ps["disclosed"] and ps.get("calc") and ps["gq"]): continue
+            why = (f"{ps['n_inputs']} inputs, more than {MAX_CALC_INPUTS}: needs a reviewer" if ps["n_inputs"] > MAX_CALC_INPUTS
+                   else "the two passes did not calculate the same figure" if ps["agreement"] != "agree" else None)
+            if why:
+                ps["gq"] = False
+                cur.execute("update extractions set gate_quote=false, boundary_note = coalesce(boundary_note,'') || %s where pair_id=%s and pass_no=%s",
+                            (f" [not published: {why}]", p["pair_id"], ps["pass_no"]))
     # Tie-out: a calculated share of total employees must divide by a reported total-employees figure for the same document.
     totals = collections.defaultdict(set)
     for (ticker, iid, fy), cands in groups.items():
