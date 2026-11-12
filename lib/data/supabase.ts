@@ -17,6 +17,10 @@ export function supabaseProvider(): DataProvider {
   };
   return {
     listIssuers: () => q(sb.from("issuers").select("*").order("ticker")),
+    listFinancials: async (t) => {
+      try { return await q(sb.from("company_financials").select("*").eq("ticker", t).order("fiscal_year", { ascending: false })); }
+      catch { return []; }   // the section is optional: never let it break the company page
+    },
     getIssuer: async (t) => {
       const rows = await q<any[]>(sb.from("issuers").select("*").eq("ticker", t).limit(1));
       return rows[0] ?? null;

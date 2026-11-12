@@ -21,7 +21,21 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
   const db = getData();
   const issuer = await db.getIssuer(ticker.toUpperCase());
   if (!issuer) notFound();
-  const [docs, indsAll, obsAll] = await Promise.all([db.listDocuments(issuer.ticker), db.listIndicators(), db.listObservations(issuer.ticker)]);
+  const [docs, indsAll, obsAll, fin] = await Promise.all([db.listDocuments(issuer.ticker), db.listIndicators(), db.listObservations(issuer.ticker), db.listFinancials(issuer.ticker)]);
+  // Financials (Yahoo Finance, attributed): four latest fiscal years, plus latest market cap.
+  const FIN_ROWS: [string, string][] = [["revenue", "Revenue"], ["net_income", "Net profit"], ["total_assets", "Total assets"], ["equity", "Equity"]];
+  const finYears = [...new Set(fin.filter((f) => f.item !== "market_cap" && f.item !== "employees").map((f) => f.fiscal_year))].sort((a, b) => b - a).slice(0, 4);
+  const finCur = fin.find((f) => f.currency && f.item !== "market_cap")?.currency ?? "";
+  const mcap = fin.find((f) => f.item === "market_cap");
+  const finAt = fin.reduce((m, f) => (f.retrieved_at > m ? f.retrieved_at : m), "");
+  const money = (v: number | null | undefined, cur: string) => {
+    if (v == null) return "—";
+    const a = Math.abs(v), sign = v < 0 ? "−" : "";
+    const [d, u] = a >= 1e12 ? [1e12, " tn"] : a >= 1e9 ? [1e9, " bn"] : a >= 1e6 ? [1e6, " mn"] : [1, ""];
+    const pre = cur === "IDR" ? "Rp " : cur === "USD" ? "US$ " : cur ? cur + " " : "";
+    return sign + pre + (a / d).toLocaleString("en-US", { maximumFractionDigits: a / d >= 100 ? 0 : 1 }) + u;
+  };
+  const finVal = (item: string, y: number) => fin.find((f) => f.item === item && f.fiscal_year === y)?.value ?? null;
   const inds = indsAll.filter(isActive);
   const fy = obsAll.length ? Math.max(...obsAll.map((o) => o.period_fy)) : null;
   const obs = obsAll.filter((o) => o.period_fy === fy);
@@ -130,6 +144,30 @@ export default async function BankPage({ params }: { params: Promise<{ ticker: s
           </div>
         </div>
       </section>
+      {finYears.length > 0 && (
+        <section className="b-sec" style={{ paddingTop: 0 }}>
+          <div className="b-card b-fin" data-reveal>
+            <div className="b-fin-head">
+              <h3>Financials</h3>
+              {mcap && <span>Market cap {money(mcap.value, mcap.currency ?? finCur)}</span>}
+            </div>
+            <div className="b-fin-scroll">
+              <table>
+                <thead><tr><th />{finYears.map((y) => <th key={y}>FY{y}</th>)}</tr></thead>
+                <tbody>
+                  {FIN_ROWS.map(([k, label]) => (
+                    <tr key={k}><td>{label}</td>{finYears.map((y) => <td key={y}>{money(finVal(k, y), finCur)}</td>)}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="b-fin-src">
+              Source: <a href={`https://finance.yahoo.com/quote/${fin[0].source_symbol ?? issuer.ticker + ".JK"}/financials/`} target="_blank" rel="noopener noreferrer">Yahoo Finance</a>
+              {finAt && <>, retrieved {day(finAt)}</>}. Reported in {finCur || "the company's reporting currency"}. Not reviewed by SANARA.
+            </p>
+          </div>
+        </section>
+      )}
       <div className="b-foot">
         <div>Counts of disclosed datapoints, not a rating. Based on the published report; the bank was not consulted.</div>
         <div><Link href="/">Compare</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>

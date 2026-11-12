@@ -548,3 +548,16 @@ html.nav-open, html.sheet-open { overflow: hidden; }
 .b-bank .bar.hatch i { background: repeating-linear-gradient(135deg, var(--teal) 0 3px, #9fb3ad 3px 6px); }
 .b-note { font-size: 14px; line-height: 1.5; color: var(--ink-2); background: var(--ground); border-radius: 12px; padding: 12px 16px; margin: 0 0 22px; max-width: none; }
 .mx-row .ct { width: 132px; font-size: 13px; }
+
+/* company financials (Yahoo Finance, attributed) */
+.b-fin-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.b-fin-head h3 { font-size: 22px; text-transform: none; letter-spacing: -0.02em; font-weight: 500; color: var(--teal); margin: 0; }
+.b-fin-head span { font-size: 14px; color: var(--ink-2); font-family: var(--mono); }
+.b-fin-scroll { overflow-x: auto; }
+.b-fin table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 460px; }
+.b-fin th { text-align: right; font-weight: 400; font-family: var(--mono); font-size: 12px; color: var(--ink-3); padding: 0 0 8px 16px; border-bottom: 1px solid #e3e8e1; }
+.b-fin td { text-align: right; padding: 11px 0 11px 16px; border-bottom: 1px solid #eef1ec; font-family: var(--mono); font-size: 14px; white-space: nowrap; }
+.b-fin td:first-child, .b-fin th:first-child { text-align: left; padding-left: 0; font-family: var(--sans); font-size: 15px; color: var(--ink-2); }
+.b-fin tr:last-child td { border-bottom: 0; }
+.b-fin-src { font-size: 13px; color: var(--ink-3); margin: 14px 0 0; }
+@media (max-width: 760px) { .b-fin table { font-size: 14px; } .b-fin td { font-size: 13px; } }

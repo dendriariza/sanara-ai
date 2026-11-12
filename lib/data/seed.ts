@@ -17,6 +17,9 @@ const M = methodology as MethodologyVersion[];
 
 export function seedProvider(): DataProvider {
   return {
+    async listFinancials() {
+      return [];
+    },
     async listIssuers() {
       return [...I].sort((a, b) => a.ticker.localeCompare(b.ticker));
     },

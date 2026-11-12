@@ -93,7 +93,13 @@ export interface MethodologyVersion {
   summary: string;
 }
 
+export interface Financial {
+  ticker: string; fiscal_year: number; item: string; value: number | null; currency: string | null;
+  period_end: string | null; source: string; source_symbol: string | null; source_label: string | null; retrieved_at: string;
+}
+
 export interface DataProvider {
+  listFinancials(ticker: string): Promise<Financial[]>;
   listIssuers(): Promise<Issuer[]>;
   getIssuer(ticker: string): Promise<Issuer | null>;
   listDocuments(ticker?: string): Promise<Document[]>;
