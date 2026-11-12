@@ -24,7 +24,24 @@ MAX_CALC_INPUTS = 12
 TIE_TO_TOTAL = {"I01"}      # share of total employees: the denominator must be a total-employees figure found in the same report
 
 
+def reset_cross_checks(cur, run_id):
+    """Cross-row checks below fail a row by clearing a gate and adding a bracketed note. They depend on the other candidates, so
+    every run starts by undoing them; otherwise each re-run would knock out the current best candidate and promote the next."""
+    docs = "doc_id in (select unnest(doc_ids) from extraction_runs where run_id=%s) and qc_status='pending' and source_kind='page'"
+    q_marks = r" \[(not published: (other pages give|permanent|[0-9]+ inputs|the two passes)[^\]]*|denominator [^\]]*|other pages give [^\]]*)\]"
+    cur.execute(f"""update extractions set gate_quote = case when boundary_note ~ %s then true else gate_quote end,
+                      boundary_note = regexp_replace(boundary_note, %s, '', 'g')
+                    where {docs} and boundary_note ~ %s""",
+                (r" \[(not published: (other pages give|permanent|[0-9]+ inputs|the two passes)|denominator )", q_marks, run_id, q_marks))
+    u_marks = r" \[not published: [^\]]*(recording scale|trillion rupiah)[^\]]*\]"
+    cur.execute(f"update extractions set gate_unit = null, boundary_note = regexp_replace(boundary_note, %s, '', 'g') where {docs} and boundary_note ~ %s",
+                (u_marks, run_id, u_marks))
+    cur.execute(f"update extractions set qc_rank_reason = replace(qc_rank_reason, '; CONSISTENCY CHECK FAILED', '') where {docs} and qc_rank_reason like '%%CONSISTENCY CHECK FAILED%%'",
+                (run_id,))
+
+
 def rank_candidates(cur, run_id):
+    reset_cross_checks(cur, run_id)
     cur.execute("""select e.pair_id::text, e.ticker, e.indicator_id, e.period_fy, e.page, e.pass_no, e.disclosed, e.agreement,
                           e.gate_quote, e.gate_period, e.gate_unit, e.model_confidence, e.value_normalised, e.value_text, e.value_bool,
                           i.value_type, e.doc_id, d.page_count, e.raw_json, e.quote, i.unit_default, x.prompt_version
