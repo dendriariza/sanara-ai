@@ -21,7 +21,7 @@ import argparse, base64, json, os, re, sys, uuid, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL,  # noqa: E402
-                    calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page, stated_all)
+                    calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page, stated_all, stated_zero)
 from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
 from layout import year_of_value  # noqa: E402
@@ -248,6 +248,11 @@ def gate_and_insert(cur, run_id, doc_id, ticker, fy, page, target, inds, passes,
                     if calc is not None: res["why_not"] = (res.get("why_not") or "") + f" [{calc['why']}]"
                     calc = None
                     vnorm, unorm, gate_unit = normalise(res.get("value_as_printed"), res.get("unit_as_printed"), res.get("multiplier_as_printed"), ind)
+                if vnorm is None and calc is None:
+                    w = stated_zero(ind, res)             # "zero", "tidak ada", or a plain statement of none where zero is accepted
+                    if w is not None:
+                        res["value_as_printed"] = f"{w:g}"
+                        vnorm, unorm, gate_unit = normalise(res["value_as_printed"], res.get("unit_as_printed"), res.get("multiplier_as_printed"), ind)
                 value_num = vnorm
                 if vnorm is None: disclosed = False; res["why_not"] = (res.get("why_not") or "") + " [no parseable number]"
             if disclosed and ind["value_type"] == "boolean" and res.get("value_bool") is None:

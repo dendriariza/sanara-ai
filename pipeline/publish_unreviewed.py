@@ -16,7 +16,7 @@ from common import db, PROMPT_VERSION  # noqa: E402
 SQL = """
 select e.extraction_id, e.ticker, e.indicator_id, e.period_fy, e.doc_id, e.page, e.value_num, e.value_text, e.value_bool,
        e.value_normalised, e.unit_normalised, e.unit_as_printed, i.unit_default, e.quote, e.gate_quote, e.gate_period, e.gate_unit,
-       e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.source_kind, e.boundary_note, e.agreement, x.prompt_version
+       e.run_id, i.value_type, x.taxonomy_version, x.model_extract, e.source_kind, e.boundary_note, e.agreement, x.prompt_version, e.qc_rank_reason
 from extractions e join indicators i using (indicator_id) join extraction_runs x using (run_id)
 where e.ticker = any(%s) and e.qc_primary and e.qc_status = 'pending' and e.pass_no = 1 and coalesce(i.status, 'active') = 'active'
 order by e.ticker, e.indicator_id, e.created_at desc
@@ -32,7 +32,7 @@ def main():
     with db() as conn, conn.cursor() as cur:
         cur.execute(SQL, (tickers,)); rows = cur.fetchall(); seen = set()
         for (eid, ticker, iid, fy, doc_id, page, vnum, vtext, vbool, vnorm, unorm, uprint, udef, quote, gq, gp, gu,
-             run_id, vtype, taxv, model, kind, boundary, agreement, pv) in rows:
+             run_id, vtype, taxv, model, kind, boundary, agreement, pv, why_rank) in rows:
             c = out.setdefault(ticker, {"value": 0, "gap": 0, "held_back": 0, "already": 0, "new": []})
             if (ticker, iid, fy) in seen: continue            # newest primary row wins
             seen.add((ticker, iid, fy))
@@ -75,6 +75,16 @@ def main():
             if replace_val is not None:
                 old = float(replace_val[3])
                 if agreement != "agree" or abs(float(o_num) - old) <= 1e-9 * max(1.0, abs(old)): c["already"] += 1; continue     # same figure: nothing to replace
+                # Replace only when the old figure has lost its support (its page was read again and no longer gives it), or the new
+                # figure ties out to another total. Two figures that both still stand are a conflict for the reviewer: the old one stays.
+                cur.execute("""select count(*) from extractions x where x.ticker=%s and x.indicator_id=%s and x.period_fy=%s and x.qc_status='pending'
+                                 and x.source_kind='page' and x.pass_no=1 and x.disclosed and x.qc_rank is not null and x.agreement='agree'
+                                 and x.gate_quote and x.gate_period is not false and x.gate_unit is not false
+                                 and abs(x.value_normalised - %s) <= 1e-9 * greatest(1, abs(%s))""", (ticker, iid, fy, old, old))
+                old_stands = cur.fetchone()[0] > 0
+                tied = any(k in (why_rank or "") for k in ("parts sum to total employees", "equals permanent + contract"))
+                if old_stands and not tied:
+                    c.setdefault("conflict", []).append(f"{iid}: site {old:g}, also {float(o_num):g} (p.{page})"); c["already"] += 1; continue
                 c.setdefault("replaced", []).append(f"{iid}: {old:g} -> {float(o_num):g}")
                 if not a.dry_run: cur.execute("update observations set review_state='withdrawn' where obs_id=%s", (replace_val[0],))
             c["value"] += 1; c["new"].append(f"{iid}={o_num if o_num is not None else (o_bool if o_bool is not None else (o_text or '')[:20])}"); c["replaced_gap"] = c.get("replaced_gap", 0) + (1 if replace_gap else 0)

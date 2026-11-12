@@ -212,6 +212,23 @@ NUMBER_WORDS = {
 }
 
 
+def word_number(text: str):
+    """'zero', 'nol', 'no employees', 'tidak ada', 'two' -> 0.0 / 2.0. None when the text is not a small number written as a word."""
+    t = re.sub(r"\s+", " ", re.sub(r"[^a-z ]", " ", (text or "").lower())).strip()
+    if not t or len(t.split()) > 4: return None
+    for n, ws in NUMBER_WORDS.items():
+        if any(t == w or t.startswith(w + " ") for w in ws): return float(n)
+    return None
+
+
+def stated_zero(ind: dict, res: dict):
+    """The model says the datapoint is disclosed but gave no parseable number: a value written as a word, or a plain statement
+    of none where the methodology accepts zero."""
+    v = word_number(res.get("value_as_printed")) if (res.get("value_as_printed") or "").strip() else word_number(res.get("value_text"))
+    if v is None and "0 is valid" in (ind.get("scoring_rule") or "").lower() and _word_in_quote(0, res.get("quote") or ""): v = 0.0
+    return v
+
+
 def _word_in_quote(v, quote: str) -> bool:
     if v is None or not float(v).is_integer() or int(v) not in NUMBER_WORDS: return False
     q = (quote or "").lower()

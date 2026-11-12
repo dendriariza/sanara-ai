@@ -149,13 +149,13 @@ def rank_candidates(cur, run_id):
             if p1.get("calc") and p1["gq"]: s -= 0.5; why.append("calculated from printed inputs")   # a printed figure wins a tie
             if p1.get("tied"): s += 1; why.append("parts sum to total employees")
             if p["iid"] == "G10" and p1["num"] is not None and any(abs(float(p1["num"]) - t) < 0.5 for t in sums.get((p["ticker"], p["fy"]), ())):
-                s += 1; why.append("equals permanent + contract"); p1["anchored"] = True
+                s += 3; why.append("equals permanent + contract"); p1["anchored"] = True
             ts = tscore(p["doc"], p["page"])
             if p["vt"] == "numeric":
                 s += 1.5 * ts; why.append(f"table-likeness {ts:.2f}")
                 if p["page"] <= 0.15 * p["n_pages"]: s -= 2; why.append("highlights section")
             s += float(p1["conf"] or 0)
-            if maj is not None and value_of(p) != maj: s -= 1; why.append("differs from other pages")
+            if maj is not None and value_of(p) != maj and not p1.get("anchored"): s -= 1; why.append("differs from other pages")
             tie = p["page"] if p["vt"] == "numeric" else -p["page"]
             scored.append((s, tie, p, "; ".join(why)))
         scored.sort(key=lambda x: (x[0], x[1]), reverse=True)

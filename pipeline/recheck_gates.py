@@ -10,7 +10,7 @@ Machine-read observations published from those rows (review_state='unreviewed') 
 """
 import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from common import db, load_taxonomy, normalise, number_in_quote, period_matches, stated_all  # noqa: E402
+from common import db, load_taxonomy, normalise, number_in_quote, period_matches, stated_all, stated_zero, quote_lines_on_page  # noqa: E402
 from extract import year_by_position  # noqa: E402
 
 def main():
@@ -65,6 +65,35 @@ def main():
             elif val_diff:
                 cur.execute("update observations set value_num=%s where extraction_id=%s and review_state='unreviewed'", (nv, eid))
                 corrected += cur.rowcount
+        # rows the model marked disclosed, dropped only because the number was written as a word ("no employees with disabilities")
+        cur.execute("""select e.extraction_id, e.pair_id::text, e.ticker, e.indicator_id, e.raw_json, e.quote, e.period_fy, e.pass_no, p.text, p.text_layout
+                       from extractions e join indicators i using (indicator_id)
+                            left join document_pages p on p.doc_id = e.doc_id and p.page = e.page
+                       where e.qc_status='pending' and e.source_kind='page' and not e.disclosed and i.value_type='numeric'
+                         and e.raw_json::jsonb->>'disclosed' = 'true' and e.raw_json::jsonb->>'why_not' like '%%[no parseable number]%%'""")
+        revived = 0; touched = set()
+        for eid, pair_id, ticker, iid, raw, quote, fy, pass_no, text, layout in cur.fetchall():
+            ind = tax.get(iid); r = raw if isinstance(raw, dict) else json.loads(raw or "{}")
+            if not ind or r.get("calc_numerator"): continue
+            v = stated_zero(ind, r)
+            if v is None: continue
+            vp = f"{v:g}"
+            nv, nu, ngu = normalise(vp, r.get("unit_as_printed"), r.get("multiplier_as_printed"), ind)
+            if nv is None: continue
+            if r.get("quote_check"): gq = number_in_quote(vp, text or "") if len((text or "").strip()) >= 40 else None
+            else: gq = bool(quote_lines_on_page(quote or "", text or "", layout or "") and number_in_quote(vp, quote or ""))
+            gp = period_matches((r.get("period_as_printed") or "").strip(), fy)
+            revived += 1; touched.add(pair_id); print(f"  word   {ticker} {iid} pass {pass_no}: {vp} from {str(quote)[:80]!r} (quote {gq}, year {gp})")
+            if a.dry_run: continue
+            r["value_as_printed"] = vp; r["why_not"] = (r.get("why_not") or "").replace("[no parseable number]", "").strip()
+            cur.execute("""update extractions set disclosed=true, value_num=%s, value_normalised=%s, unit_normalised=%s, gate_quote=%s, gate_period=%s,
+                             gate_unit=%s, raw_json=%s where extraction_id=%s""", (nv, nv, nu, gq, gp, ngu, json.dumps(r), eid))
+        if not a.dry_run:
+            for pid in touched:       # both passes now disclosed with the same figure -> agree
+                cur.execute("""update extractions e set agreement = case when (select count(*) from extractions x where x.pair_id=e.pair_id and x.disclosed) = 2
+                                 and (select count(distinct x.value_normalised) from extractions x where x.pair_id=e.pair_id) = 1 then 'agree' else 'disagree' end
+                               where e.pair_id=%s""", (pid,))
+        print(f"numbers written as words revived {revived}")
         if a.dry_run: conn.rollback()
         else: conn.commit()
         print(f"values changed {changed_val}, figure-in-quote failed {changed_gate}, all-employees rows released {released}, units re-read {changed_unit}, year checks changed {changed_year}, "
