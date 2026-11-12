@@ -197,6 +197,21 @@ def _digits(x) -> str:
     return re.sub(r"\D", "", str(x or ""))
 
 
+# Small counts are often written as words ("zero fatalities", "dua kasus", "no employees with disabilities").
+NUMBER_WORDS = {
+    0: ["zero", "no", "nil", "none", "nihil", "nol", "tidak ada", "tidak terdapat", "tanpa"],
+    1: ["one", "satu", "a single"], 2: ["two", "dua"], 3: ["three", "tiga"], 4: ["four", "empat"], 5: ["five", "lima"],
+    6: ["six", "enam"], 7: ["seven", "tujuh"], 8: ["eight", "delapan"], 9: ["nine", "sembilan"], 10: ["ten", "sepuluh"],
+    11: ["eleven", "sebelas"], 12: ["twelve", "dua belas"],
+}
+
+
+def _word_in_quote(v, quote: str) -> bool:
+    if v is None or not float(v).is_integer() or int(v) not in NUMBER_WORDS: return False
+    q = (quote or "").lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", q) for w in NUMBER_WORDS[int(v)])
+
+
 def _token_in_quote(tok: str, quote: str) -> bool:
     """One printed number is in the quote as a whole number, not as part of another number or of two neighbouring table cells."""
     d, v = _digits(tok), parse_number(tok)
@@ -206,7 +221,8 @@ def _token_in_quote(tok: str, quote: str) -> bool:
         if _digits(t) == d: return True
         tv = parse_number(t)
         if v is not None and tv is not None and abs(tv - v) <= 1e-9 * max(1.0, abs(v)): return True      # 7.4 = 7.40, 52 = 52,0
-    return len(d) >= 4 and any(_digits(t) == d for t in _SPACED.findall(q))
+    if len(d) >= 4 and any(_digits(t) == d for t in _SPACED.findall(q)): return True
+    return _word_in_quote(v, q)
 
 
 def number_in_quote(value_as_printed: str, quote: str) -> bool:
