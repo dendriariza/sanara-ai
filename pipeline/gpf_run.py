@@ -789,6 +789,7 @@ def latest_payloads():
     for f in sorted(RUNS.glob("gpf_*.json")):
         p = json.loads(f.read_text())
         if "pagetext" not in p: print(f"{f.name}: no page texts stored; skipped (re-run that document)", file=sys.stderr); continue
+        if not p["run"].get("pagesRead"): print(f"{f.name}: no pages read; skipped", file=sys.stderr); continue
         by[p["run"]["doc"]] = p
     return list(by.values())
 
@@ -821,7 +822,10 @@ def main():
             print(f"{path}: {len(pages)} pages; {len(ch)} chosen: {sorted(c['page'] for c in ch)}"); continue
         replay = json.loads(Path(a.replay).read_text()) if a.replay else None
         only = [int(x) for x in a.pages.split(",")] if a.pages else None
+        if a.budget <= 0 and replay is None: sys.exit("budget must be above 0 to read a document; use --combine-only to recombine stored runs")
         p = read_doc(path, spec, a.budget, a.max_pages, only, replay)
+        if not p["run"]["pagesRead"]:
+            print(f"{path}: no pages read; the run is not saved and the stored run for this document stays", file=sys.stderr); continue
         if replay is None:
             RUNS.mkdir(parents=True, exist_ok=True)
             (RUNS / f"{p['run']['id']}.json").write_text(json.dumps(p, ensure_ascii=False) + "\n")
@@ -840,6 +844,8 @@ def main():
 def store(docs, inst, alloc, imp, prim, dmap):
     from common import db
     with db() as con, con.cursor() as cur:
+        # the tables hold the runs that make up the current result; earlier runs stay in their files under runs/
+        cur.execute("delete from gpf_runs where not (run_id = any(%s))", ([d["run"]["id"] for d in docs],))
         for d in docs:
             r = d["run"]; rid = r["id"]
             cur.execute("delete from gpf_runs where run_id=%s", (rid,))

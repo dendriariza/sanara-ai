@@ -5,7 +5,7 @@ name: gpf-run
 on:
   workflow_dispatch:
     inputs:
-      doc:       { description: "PDFs under reports/, comma-separated (ticker and year come from the file name); blank = combine stored runs only", required: false, default: "reports/BMRI_SR_2025.pdf" }
+      doc:       { description: "PDFs under reports/, comma-separated (ticker and year come from the file name); blank = combine stored runs only", required: false, default: "" }
       budget:    { description: "spending cap per document, USD", required: true, default: "4" }
       max_pages: { description: "most pages to read per document", required: true, default: "70" }
 
