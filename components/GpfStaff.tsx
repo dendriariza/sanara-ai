@@ -1,5 +1,6 @@
 import staff from "@/lib/gpf/staff.json";
 import pub from "@/lib/gpf/public.json";
+import { GpfRun } from "@/components/GpfRun";
 
 const T = ({ head, rows, num = [] as number[], wide = [] as number[] }: { head: string[]; rows: (string | null)[][]; num?: number[]; wide?: number[] }) => (
   <div className="gp-scroll">
@@ -31,8 +32,10 @@ export function GpfStaff() {
         </div>
         <div className="meta"><a href="/datasets/green-project-financing/">Public page</a></div>
       </div>
-      <p className="gp-warn"><b>Not reviewed.</b> Working material from the scoping read. Figures marked “web reading” have not been checked against the page of the file. Nothing here is in the database or on the public site, and none of it should be quoted.</p>
-      <nav className="gp-toc">{["Decisions", "Figures", "Checks", "Allocation", "Findings", "External", "Instruments", "Datapoints"].map((s) => <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav>
+      <p className="gp-warn"><b>Not reviewed.</b> Working material: the extraction run and the hand-read scoping figures it is scored against. Figures marked “web reading” have not been checked against the page of the file. Nothing here is on the public site, and none of it should be quoted.</p>
+      <nav className="gp-toc">{["Run", "Decisions", "Figures", "Checks", "Allocation", "Findings", "External", "Instruments", "Datapoints"].map((s) => <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav>
+
+      <GpfRun />
 
       <div className="section" id="decisions">
         <h2>Decisions</h2>
@@ -40,7 +43,7 @@ export function GpfStaff() {
       </div>
 
       <div className="section" id="figures">
-        <h2>Figures as printed</h2>
+        <h2>Hand-read figures (the answer key)</h2>
         <p className="note">Typed from the sources with the unit as printed. Blank means not printed in the sources read. Pages are those of the Sustainability Report 2025 unless prefixed AR. “Checked” means matched to the page of the file; “web reading” means read as text and not yet matched.</p>
         <T head={[...main.head.slice(0, 10), "How read"]} rows={short(main.rows)} num={[3, 4, 5, 6, 7]} wide={[1, 9]} />
         <h3 className="gp-h3">Bond impact figures</h3>
@@ -50,7 +53,7 @@ export function GpfStaff() {
       </div>
 
       <div className="section" id="checks">
-        <h2>Consistency checks</h2>
+        <h2>Checks on the hand-read figures</h2>
         <p className="note">Calculated in the workbook from the figures above.</p>
         <T head={["Check", "What it tests", "2025", "2024", "2023", "2022", "Reading"]} rows={staff.checks} num={[2, 3, 4, 5]} wide={[1, 6]} />
         <h3 className="gp-h3">Avoided emissions in the bond reports</h3>

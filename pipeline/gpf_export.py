@@ -18,7 +18,7 @@ OUT = ROOT / "lib/gpf"
 STAGES = [
     ("Definitions", "done", "58 datapoints drafted in eight blocks and agreed for the pilot."),
     ("Documents", "active", "Five documents read for the pilot company. 2022 to 2025 are covered; the reports holding 2020 and 2021 are still to be read."),
-    ("Extraction", "todo", "Not started. Figures are read into the database only after the definitions and documents are settled."),
+    ("Extraction", "active", "First run on one report, the pilot company's 2025 sustainability report, through a pipeline built for this dataset. It is scored against figures read by hand before anything is relied on."),
     ("Review", "todo", "Not started. Every figure is checked against its source page by a reviewer."),
     ("Published", "todo", "Reviewed figures appear here and on the company's page."),
 ]
@@ -133,6 +133,26 @@ def main():
     findings = [{"no": r[0], "what": r[1], "pages": r[2], "meaning": r[3]} for r in rows(wb["FINDINGS"], ncol=4) if r[0]]
     decisions = [{"no": r[0], "decision": r[1], "outcome": r[2], "status": r[3]} for r in rows(wb["DECISIONS"], ncol=4) if r[0]]
 
+    # ---- for the pilot pipeline: definitions with search keywords, and the hand-read figures to score a run against
+    raw = load_workbook(BOOK, data_only=True)
+    defs = []
+    for r in raw["DATAPOINTS"].iter_rows(min_row=2, max_col=17, values_only=True):
+        if not r[0] or not re.fullmatch(r"[A-Z]{2}\d{2}", str(r[0])): continue
+        letter, bname = r[1].split(". ", 1)
+        defs.append({"id": r[0], "block": letter, "blockName": re.sub(r" \(.*\)$", "", bname), "name": r[2], "definition": r[3], "rule": r[4], "type": r[5],
+                     "unit": r[6], "allowed": r[7], "scope": r[8], "keywords": [k.strip() for k in (r[10] or "").split(";") if k.strip()]})
+    ids = {d["id"] for d in defs}; key = []
+    sdw = raw["SCOPING DATA"]; head = [c for c in next(sdw.iter_rows(min_row=1, max_row=1, values_only=True))]
+    for r in sdw.iter_rows(min_row=2, max_col=11, values_only=True):
+        if r[0] == "Ref": break                                   # the bond and press tables below are not datapoints
+        if r[0] not in ids or "local file" not in str(r[10]): continue
+        for col in (3, 4, 5):                                     # 2025, 2024, 2023: the columns read from the local file
+            if isinstance(r[col], (int, float)):
+                key.append({"id": r[0], "year": int(head[col]), "value": r[col], "unit": r[2], "page": str(r[8]), "dash": "dash" in str(r[9]).lower() and r[col] == 0})
+    alloc = [{"instrument": s["instrument"], "asOf": s["asOf"], "unit": s["unit"], "printed": s["printed"],
+              "lines": [{"category": l["category"], "amount": l["amount"]} for l in s["lines"]]} for s in snaps if s["how"].startswith("Local file")]
+    (ROOT / "taxonomy/green-financing/definitions.json").write_text(json.dumps({"version": version, "datapoints": defs, "answerKey": key, "allocationKey": alloc}, ensure_ascii=False, indent=1) + "\n")
+
     public = {
         "version": version, "updated": updated, "pilot": {"ticker": "BMRI", "name": "Bank Mandiri"}, "window": "2020 to 2025",
         "stages": [{"name": n, "state": s, "note": t} for n, s, t in STAGES],
@@ -145,6 +165,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "public.json").write_text(json.dumps(public, ensure_ascii=False, indent=1) + "\n")
     (OUT / "staff.json").write_text(json.dumps(staff, ensure_ascii=False, indent=1) + "\n")
+    print(f"answer key: {len(key)} figures, {len(alloc)} allocation snapshots")
     print(f"v{version}: {total} datapoints in {len(blocks)} blocks; {len(docs)} documents; {len(findings)} findings; {len(snaps)} allocation snapshots; "
           f"{[len(t['rows']) for t in tables]} scoping rows; {len(checks)}+{len(extra)} check rows")
 

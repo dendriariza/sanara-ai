@@ -19,8 +19,8 @@
   },
   {
    "name": "Extraction",
-   "state": "todo",
-   "note": "Not started. Figures are read into the database only after the definitions and documents are settled."
+   "state": "active",
+   "note": "First run on one report, the pilot company's 2025 sustainability report, through a pipeline built for this dataset. It is scored against figures read by hand before anything is relied on."
   },
   {
    "name": "Review",

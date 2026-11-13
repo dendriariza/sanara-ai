@@ -1,0 +1,49 @@
+name: gpf-run
+
+# Green Project Financing pilot pipeline: reads one report that is committed under reports/, writes the gpf_* tables,
+# and commits the results file the staff page shows. Separate from the Workers pipeline.
+on:
+  workflow_dispatch:
+    inputs:
+      doc:       { description: "PDF under reports/", required: true, default: "reports/BMRI_SR_2025.pdf" }
+      ticker:    { description: "ticker", required: true, default: "BMRI" }
+      fy:        { description: "report year", required: true, default: "2025" }
+      budget:    { description: "spending cap in USD", required: true, default: "5" }
+      max_pages: { description: "most pages to read", required: true, default: "60" }
+
+concurrency: { group: gpf-run, cancel-in-progress: false }
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODEL_EXTRACT: ${{ vars.MODEL_EXTRACT }}
+      EXTRACT_WORKERS: "6"
+      DOC: ${{ inputs.doc }}
+      TICKER: ${{ inputs.ticker }}
+      FY: ${{ inputs.fy }}
+      BUDGET: ${{ inputs.budget }}
+      MAX_PAGES: ${{ inputs.max_pages }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - name: Run
+        run: |
+          set -euo pipefail
+          case "$DOC" in reports/*.pdf) ;; *) echo "doc must be a PDF under reports/"; exit 1;; esac
+          case "$DOC" in *..*) echo "bad path"; exit 1;; esac
+          python3 -I pipeline/gpf_run.py --doc "$DOC" --ticker "$TICKER" --fy "$FY" --budget "$BUDGET" --max-pages "$MAX_PAGES" 2>&1 | tee run.log
+      - name: Commit results
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add lib/gpf/run.json taxonomy/green-financing/runs
+          git diff --cached --quiet && exit 0
+          git commit -m "gpf: pilot run on $DOC"
+          git pull --rebase && git push

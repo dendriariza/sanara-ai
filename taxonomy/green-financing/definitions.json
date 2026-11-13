@@ -1,0 +1,1936 @@
+{
+ "version": "0.2",
+ "datapoints": [
+  {
+   "id": "SF01",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Total sustainable financing (KKUB)",
+   "definition": "Outstanding loans the bank classifies under the twelve Sustainable Business Activity Categories of POJK 51/2017, at year end.",
+   "rule": "Record the total as printed in the data table, for each year column. Bank only; if only a consolidated figure is given, record it and write 'Consolidated' in Notes. If printed in trillions, convert to billions and write 'Converted' in Notes. The twelve categories (KC01 to KC12) must add up to this figure; if they do not, record both and set Confidence = Low.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "kategori kegiatan usaha berkelanjutan",
+    "KKUB",
+    "pembiayaan berkelanjutan",
+    "sustainable financing",
+    "sustainable business activity"
+   ]
+  },
+  {
+   "id": "SF02",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Sustainable financing target for the year",
+   "definition": "The bank's stated target for SF01 for the reporting year.",
+   "rule": "Record the target as printed. If the target is a growth rate or a share, record it in Notes and leave Result blank.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "target",
+    "realisasi",
+    "target KKUB"
+   ]
+  },
+  {
+   "id": "SF03",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Sustainable financing as % of total loans",
+   "definition": "SF01 as a share of the bank's total loans, as the bank prints it.",
+   "rule": "Record the percentage as printed. Do not calculate it. If two pages print different figures, record the one from the data table and list the other in Notes.",
+   "type": "Number",
+   "unit": "% of total loans",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "persentase",
+    "porsi",
+    "share of sustainable financing",
+    "total kredit"
+   ]
+  },
+  {
+   "id": "SF04",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Green portfolio",
+   "definition": "The part of SF01 the bank labels green.",
+   "rule": "Record the most precise printed figure (for example 166.2 trillion, not the rounded 166). Write in Notes which categories the bank counts as green if the report says or the arithmetic shows it. Do not calculate it from the categories.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "portofolio hijau",
+    "green portfolio",
+    "pembiayaan hijau",
+    "green financing"
+   ]
+  },
+  {
+   "id": "SF05",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Green portfolio as % of total loans",
+   "definition": "SF04 as a share of total loans, as the bank prints it.",
+   "rule": "Record the percentage as printed. Do not calculate it.",
+   "type": "Number",
+   "unit": "% of total loans",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "green activities",
+    "% of total credit",
+    "porsi hijau"
+   ]
+  },
+  {
+   "id": "SF06",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Social portfolio",
+   "definition": "The part of SF01 the bank labels social.",
+   "rule": "Same rule as SF04. Write in Notes what it consists of (for Mandiri: MSME lending plus 'other environmentally friendly activities').",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "portofolio sosial",
+    "social portfolio",
+    "UMKM",
+    "MSME"
+   ]
+  },
+  {
+   "id": "SF07",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Loans to certified sustainable palm oil customers",
+   "definition": "Outstanding loans to customers holding ISPO and/or RSPO certification.",
+   "rule": "Record the 'Certified' total. Record the unit exactly as printed even if it looks wrong, and write the suspected unit in Notes. Record 'In progress' under SF09, not here.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "ISPO",
+    "RSPO",
+    "sertifikasi",
+    "kelapa sawit",
+    "palm oil",
+    "certified"
+   ]
+  },
+  {
+   "id": "SF08",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Number of certified sustainable palm oil customers",
+   "definition": "Number of debtors holding ISPO and/or RSPO certification.",
+   "rule": "Record the 'Certified' total across segments.",
+   "type": "Number",
+   "unit": "Debtors",
+   "allowed": "Whole number",
+   "scope": "Bank only",
+   "keywords": [
+    "ISPO",
+    "RSPO",
+    "jumlah debitur",
+    "certified debtors"
+   ]
+  },
+  {
+   "id": "SF09",
+   "block": "A",
+   "blockName": "Sustainable lending book",
+   "name": "Loans to palm oil customers with certification in progress",
+   "definition": "Outstanding loans to customers whose ISPO/RSPO certification is in progress.",
+   "rule": "Record the 'In progress' total. Same unit rule as SF07.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "in progress",
+    "dalam proses",
+    "ISPO",
+    "RSPO"
+   ]
+  },
+  {
+   "id": "KC01",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Renewable energy",
+   "definition": "Outstanding loans in the official category 'Renewable energy' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "energi terbarukan",
+    "renewable energy"
+   ]
+  },
+  {
+   "id": "KC02",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Energy efficiency",
+   "definition": "Outstanding loans in the official category 'Energy efficiency' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "efisiensi energi",
+    "energy efficiency"
+   ]
+  },
+  {
+   "id": "KC03",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Pollution prevention and control",
+   "definition": "Outstanding loans in the official category 'Pollution prevention and control' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "pencegahan dan pengendalian polusi",
+    "pollution prevention"
+   ]
+  },
+  {
+   "id": "KC04",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Sustainable management of natural resources and land use",
+   "definition": "Outstanding loans in the official category 'Sustainable management of natural resources and land use' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "pengelolaan sumber daya alam hayati",
+    "penggunaan lahan",
+    "natural resources and land use"
+   ]
+  },
+  {
+   "id": "KC05",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Conservation of terrestrial and aquatic biodiversity",
+   "definition": "Outstanding loans in the official category 'Conservation of terrestrial and aquatic biodiversity' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "konservasi keanekaragaman hayati",
+    "biodiversity"
+   ]
+  },
+  {
+   "id": "KC06",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Clean transportation",
+   "definition": "Outstanding loans in the official category 'Clean transportation' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "transportasi ramah lingkungan",
+    "clean transportation"
+   ]
+  },
+  {
+   "id": "KC07",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Sustainable water and wastewater management",
+   "definition": "Outstanding loans in the official category 'Sustainable water and wastewater management' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "pengelolaan air dan air limbah",
+    "water and wastewater"
+   ]
+  },
+  {
+   "id": "KC08",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Climate change adaptation",
+   "definition": "Outstanding loans in the official category 'Climate change adaptation' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "adaptasi perubahan iklim",
+    "climate change adaptation"
+   ]
+  },
+  {
+   "id": "KC09",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Eco-efficient products",
+   "definition": "Outstanding loans in the official category 'Eco-efficient products' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "produk yang mengurangi penggunaan sumber daya",
+    "eco-efficient"
+   ]
+  },
+  {
+   "id": "KC10",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Green buildings meeting recognised standards",
+   "definition": "Outstanding loans in the official category 'Green buildings meeting recognised standards' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "bangunan berwawasan lingkungan",
+    "green building"
+   ]
+  },
+  {
+   "id": "KC11",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Other environmentally friendly business activities",
+   "definition": "Outstanding loans in the official category 'Other environmentally friendly business activities' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "kegiatan usaha berwawasan lingkungan lainnya",
+    "other environmentally friendly"
+   ]
+  },
+  {
+   "id": "KC12",
+   "block": "B",
+   "blockName": "The twelve official categories",
+   "name": "Micro, small and medium enterprise (MSME) activities",
+   "definition": "Outstanding loans in the official category 'Micro, small and medium enterprise (MSME) activities' (POJK 51/2017 technical guidelines).",
+   "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "UMKM",
+    "usaha mikro kecil menengah",
+    "MSME"
+   ]
+  },
+  {
+   "id": "SP01",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Green loans",
+   "definition": "Loans labelled as green loans under the Green Loan Principles.",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "green loan",
+    "kredit hijau"
+   ]
+  },
+  {
+   "id": "SP02",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Social loans",
+   "definition": "Loans labelled as social loans.",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "social loan",
+    "kredit sosial"
+   ]
+  },
+  {
+   "id": "SP03",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Sustainability-linked loans",
+   "definition": "Loans whose pricing depends on the borrower meeting sustainability targets.",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "sustainability-linked loan",
+    "SLL"
+   ]
+  },
+  {
+   "id": "SP04",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Transition financing",
+   "definition": "Financing labelled as transition finance (for Mandiri: Corporate-in-Transition Financing).",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number (0 allowed)",
+   "scope": "Bank only",
+   "keywords": [
+    "transition financing",
+    "corporate-in-transition",
+    "pembiayaan transisi"
+   ]
+  },
+  {
+   "id": "SP05",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Green mortgages",
+   "definition": "Mortgages for certified green buildings.",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "green mortgage",
+    "KPR hijau"
+   ]
+  },
+  {
+   "id": "SP06",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Electric vehicle financing",
+   "definition": "Retail and other financing for battery electric vehicles.",
+   "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "electric vehicle",
+    "kendaraan listrik",
+    "BEV"
+   ]
+  },
+  {
+   "id": "SP07",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Revenue share from sustainable products",
+   "definition": "Share of the bank's revenue that comes from its sustainable financing.",
+   "rule": "Record the percentage as printed and copy the bank's description of what is included into Notes. Do not calculate it.",
+   "type": "Number",
+   "unit": "% of total revenue",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "revenue",
+    "pendapatan",
+    "contribution",
+    "kontribusi pendapatan"
+   ]
+  },
+  {
+   "id": "SP08",
+   "block": "C",
+   "blockName": "Sustainable loan products",
+   "name": "Bad-loan ratio of the sustainable portfolio",
+   "definition": "Non-performing loan ratio the bank reports for its sustainable or green portfolio.",
+   "rule": "Record the ratio as printed. Write in Notes which portfolio it covers; if the sentence does not say, write 'Scope not stated' and set Confidence = Low.",
+   "type": "Number",
+   "unit": "%",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "NPL",
+    "non-performing loan",
+    "kredit bermasalah"
+   ]
+  },
+  {
+   "id": "FU01",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Sustainable funding outstanding",
+   "definition": "Total nominal value of labelled funding (bonds, repos and similar) meeting sustainable activity criteria.",
+   "rule": "Record the 'Funding' total from the data table for each year column. Write the basis in Notes: outstanding at year end, or raised during the year. The 2024 report used amounts raised in the year; the 2025 report uses amounts outstanding.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "sustainable funding",
+    "pendanaan berkelanjutan",
+    "nominal produk"
+   ]
+  },
+  {
+   "id": "FU02",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Sustainable securities issued",
+   "definition": "Nominal value of labelled securities issued by the bank.",
+   "rule": "Record 'Issued Securities' from the data table.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "issued securities",
+    "surat berharga yang diterbitkan"
+   ]
+  },
+  {
+   "id": "FU03",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Sustainable securities as % of securities issued",
+   "definition": "Labelled securities as a share of all securities the bank has issued.",
+   "rule": "Record the percentage as printed.",
+   "type": "Number",
+   "unit": "% of issued securities",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "persentase",
+    "issued securities",
+    "%"
+   ]
+  },
+  {
+   "id": "FU04",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Green sukuk held",
+   "definition": "Green sukuk the bank holds as an investment.",
+   "rule": "Record as printed for each year column.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "green sukuk",
+    "sukuk hijau"
+   ]
+  },
+  {
+   "id": "FU05",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Green bonds held",
+   "definition": "Green bonds issued by others that the bank holds as an investment.",
+   "rule": "Record as printed. Do not confuse with the bank's own green bond issuance.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "green bond",
+    "investasi",
+    "realisasi"
+   ]
+  },
+  {
+   "id": "FU06",
+   "block": "D",
+   "blockName": "Sustainable funding",
+   "name": "Number of sustainable funding instruments",
+   "definition": "Count of labelled funding products the bank reports.",
+   "rule": "Record the count as printed. The names go on INSTRUMENT RECORD.",
+   "type": "Number",
+   "unit": "Instruments",
+   "allowed": "Whole number",
+   "scope": "Bank only",
+   "keywords": [
+    "jumlah produk",
+    "number of products",
+    "sustainable funding"
+   ]
+  },
+  {
+   "id": "FE01",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Total financed emissions",
+   "definition": "Greenhouse gas emissions attributed to the bank's loans and investments (Scope 3 category 15).",
+   "rule": "Record the figure under the report's column year and write the data year in Notes (Mandiri's 2025 column uses financing data as of December 2024). Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+   "type": "Number",
+   "unit": "Million tCO2e",
+   "allowed": "Decimal",
+   "scope": "Bank only",
+   "keywords": [
+    "financed emissions",
+    "emisi pembiayaan",
+    "PCAF"
+   ]
+  },
+  {
+   "id": "FE02",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Financed emissions intensity",
+   "definition": "Financed emissions per rupiah financed.",
+   "rule": "Record the figure under the report's column year and write the data year in Notes (Mandiri's 2025 column uses financing data as of December 2024). Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+   "type": "Number",
+   "unit": "tCO2e / IDR billion",
+   "allowed": "Decimal",
+   "scope": "Bank only",
+   "keywords": [
+    "intensitas emisi",
+    "emissions intensity"
+   ]
+  },
+  {
+   "id": "FE03",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Financed emissions portfolio coverage",
+   "definition": "Share of the loan portfolio included in the financed emissions calculation.",
+   "rule": "Record the percentage as printed.",
+   "type": "Number",
+   "unit": "% of loan portfolio",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "coverage",
+    "cakupan portofolio"
+   ]
+  },
+  {
+   "id": "FE04",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Financed emissions: coal",
+   "definition": "Financed emissions the bank attributes to the coal sector.",
+   "rule": "Record the figure under the report's column year and write the data year in Notes (Mandiri's 2025 column uses financing data as of December 2024). Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes. If the sector is not in the bank's list, set Not disclosed.",
+   "type": "Number",
+   "unit": "Million tCO2e",
+   "allowed": "Decimal",
+   "scope": "Bank only",
+   "keywords": [
+    "coal",
+    "batu bara",
+    "absolute emissions by sector"
+   ]
+  },
+  {
+   "id": "FE05",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Financed emissions: oil and gas",
+   "definition": "Financed emissions attributed to the oil and gas sector.",
+   "rule": "Record the figure under the report's column year and write the data year in Notes (Mandiri's 2025 column uses financing data as of December 2024). Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+   "type": "Number",
+   "unit": "Million tCO2e",
+   "allowed": "Decimal",
+   "scope": "Bank only",
+   "keywords": [
+    "oil and gas",
+    "minyak dan gas"
+   ]
+  },
+  {
+   "id": "FE06",
+   "block": "E",
+   "blockName": "Financed emissions and fossil sectors",
+   "name": "Financed emissions: power generation",
+   "definition": "Financed emissions attributed to power generation.",
+   "rule": "Record the figure under the report's column year and write the data year in Notes (Mandiri's 2025 column uses financing data as of December 2024). Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+   "type": "Number",
+   "unit": "Million tCO2e",
+   "allowed": "Decimal",
+   "scope": "Bank only",
+   "keywords": [
+    "power generation",
+    "pembangkit listrik"
+   ]
+  },
+  {
+   "id": "PO01",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Policy: no financing of new coal mining",
+   "definition": "Whether the bank states it does not finance new coal mining operations.",
+   "rule": "Y only if the report states an exclusion in so many words; copy the sentence. A list of conditions that still permits the financing is N.",
+   "type": "Y/N",
+   "unit": "—",
+   "allowed": "Y; N",
+   "scope": "Bank",
+   "keywords": [
+    "coal",
+    "batu bara",
+    "tidak membiayai",
+    "exclusion",
+    "new mining"
+   ]
+  },
+  {
+   "id": "PO02",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Policy on new coal-fired power plants",
+   "definition": "The bank's stated position on financing new coal-fired power plants.",
+   "rule": "Choose the value that matches the report's wording and copy the sentence. 'Conditional' when financing is permitted subject to stated conditions.",
+   "type": "Category",
+   "unit": "—",
+   "allowed": "Excluded; Conditional; No restriction stated",
+   "scope": "Bank",
+   "keywords": [
+    "PLTU",
+    "coal-fired power plant",
+    "phase-out",
+    "RUPTL"
+   ]
+  },
+  {
+   "id": "PO03",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Coal sector loan exposure",
+   "definition": "Outstanding loans to the coal sector, in rupiah or as a share of loans.",
+   "rule": "Record only a figure the bank itself prints for coal. Do not use the mining sector total as a substitute; if only that is printed, set Not disclosed. The mining figure goes under FN08, labelled as mining.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "coal exposure",
+    "eksposur batu bara",
+    "sektor pertambangan"
+   ]
+  },
+  {
+   "id": "PO04",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Net zero target year for financing",
+   "definition": "The year by which the bank targets net zero financed emissions.",
+   "rule": "Record the year as printed.",
+   "type": "Number",
+   "unit": "Year",
+   "allowed": "Year",
+   "scope": "Bank",
+   "keywords": [
+    "net zero",
+    "NZE",
+    "2060"
+   ]
+  },
+  {
+   "id": "PO05",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Interim targets for financed emissions",
+   "definition": "Whether the bank states dated interim targets for financed emissions or for high-emitting sectors.",
+   "rule": "Y only if a target has both a number and a year before the net zero year; copy it into Notes.",
+   "type": "Y/N",
+   "unit": "—",
+   "allowed": "Y; N",
+   "scope": "Bank",
+   "keywords": [
+    "interim target",
+    "sector target",
+    "2030"
+   ]
+  },
+  {
+   "id": "PO06",
+   "block": "F",
+   "blockName": "Policy and targets",
+   "name": "Sustainable financing linked to Board pay",
+   "definition": "Whether sustainable financing is a KPI linked to the Board of Directors' remuneration.",
+   "rule": "Y only if the report links the KPI to remuneration; copy the wording.",
+   "type": "Y/N",
+   "unit": "—",
+   "allowed": "Y; N",
+   "scope": "Bank",
+   "keywords": [
+    "KPI",
+    "remunerasi",
+    "Direksi",
+    "compensation"
+   ]
+  },
+  {
+   "id": "FW01",
+   "block": "G",
+   "blockName": "Classification and external review",
+   "name": "Classification basis for sustainable financing",
+   "definition": "The rules or frameworks the bank says it uses to classify financing as sustainable.",
+   "rule": "List every basis named, separated by semicolons, with the year where given.",
+   "type": "Text",
+   "unit": "—",
+   "allowed": "List",
+   "scope": "Bank",
+   "keywords": [
+    "framework",
+    "taksonomi",
+    "POJK 51",
+    "TKBI",
+    "classification"
+   ]
+  },
+  {
+   "id": "FW02",
+   "block": "G",
+   "blockName": "Classification and external review",
+   "name": "Second-party opinion on the framework",
+   "definition": "Provider of an independent opinion on the bank's sustainable finance or bond framework.",
+   "rule": "Record the provider's name for each framework. If none is named, N.",
+   "type": "Text",
+   "unit": "—",
+   "allowed": "Name or N",
+   "scope": "Bank",
+   "keywords": [
+    "second party opinion",
+    "SPO"
+   ]
+  },
+  {
+   "id": "FW03",
+   "block": "G",
+   "blockName": "Classification and external review",
+   "name": "External review of allocation and impact reports",
+   "definition": "Who reviewed the bank's reports on the use and impact of bond proceeds.",
+   "rule": "Record each reviewer and the instrument it covers.",
+   "type": "Text",
+   "unit": "—",
+   "allowed": "Name or N",
+   "scope": "Bank",
+   "keywords": [
+    "external review",
+    "annual review",
+    "verifikasi"
+   ]
+  },
+  {
+   "id": "FN01",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Total loans (bank only)",
+   "definition": "Gross loans of the bank without subsidiaries, at year end.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo. This is the denominator behind SF03 and SF05. If the annual report prints only the consolidated figure, set Not disclosed and keep any press figure in Notes with its source.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "total kredit",
+    "loans",
+    "bank only"
+   ]
+  },
+  {
+   "id": "FN02",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Total assets (consolidated)",
+   "definition": "Total consolidated assets at year end.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Consolidated",
+   "keywords": [
+    "total aset",
+    "total assets"
+   ]
+  },
+  {
+   "id": "FN03",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Net profit (consolidated)",
+   "definition": "Consolidated net profit for the year attributable to the parent.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "Consolidated",
+   "keywords": [
+    "laba bersih",
+    "net profit"
+   ]
+  },
+  {
+   "id": "FN04",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Gross bad-loan ratio (bank only)",
+   "definition": "Gross non-performing loan ratio of the bank.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+   "type": "Number",
+   "unit": "%",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "NPL gross"
+   ]
+  },
+  {
+   "id": "FN05",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Net interest margin",
+   "definition": "Net interest margin of the bank.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+   "type": "Number",
+   "unit": "%",
+   "allowed": "0–100",
+   "scope": "Bank only",
+   "keywords": [
+    "NIM",
+    "marjin bunga bersih"
+   ]
+  },
+  {
+   "id": "FN06",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Return on assets",
+   "definition": "Return on assets of the bank.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+   "type": "Number",
+   "unit": "%",
+   "allowed": "Number",
+   "scope": "Bank only",
+   "keywords": [
+    "ROA"
+   ]
+  },
+  {
+   "id": "FN07",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Total securities issued",
+   "definition": "Value of all securities the bank has issued. Denominator behind FU03.",
+   "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo. Write the basis in Notes: bank only or consolidated, nominal or net.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "As printed",
+   "keywords": [
+    "surat berharga yang diterbitkan",
+    "securities issued"
+   ]
+  },
+  {
+   "id": "FN08",
+   "block": "H",
+   "blockName": "Financial context",
+   "name": "Mining sector loans",
+   "definition": "Outstanding loans to the mining sector from the annual report's table of loans by economic sector. Not a coal figure.",
+   "rule": "Record the mining line as printed, with its basis (bank only or consolidated). Always label it mining and never present it as coal exposure. This is where the mining figure goes when PO03 is Not disclosed.",
+   "type": "Number",
+   "unit": "IDR billion",
+   "allowed": "Number",
+   "scope": "As printed",
+   "keywords": [
+    "pertambangan",
+    "mining",
+    "sektor ekonomi",
+    "economic sector"
+   ]
+  }
+ ],
+ "answerKey": [
+  {
+   "id": "SF01",
+   "year": 2025,
+   "value": 315841,
+   "unit": "IDR billion",
+   "page": "406, 407",
+   "dash": false
+  },
+  {
+   "id": "SF01",
+   "year": 2024,
+   "value": 292507,
+   "unit": "IDR billion",
+   "page": "406, 407",
+   "dash": false
+  },
+  {
+   "id": "SF01",
+   "year": 2023,
+   "value": 264080,
+   "unit": "IDR billion",
+   "page": "406, 407",
+   "dash": false
+  },
+  {
+   "id": "SF02",
+   "year": 2025,
+   "value": 294250,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "SF03",
+   "year": 2025,
+   "value": 21.11,
+   "unit": "%",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "SF03",
+   "year": 2024,
+   "value": 22.32,
+   "unit": "%",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "SF03",
+   "year": 2023,
+   "value": 24.3,
+   "unit": "%",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "SF04",
+   "year": 2025,
+   "value": 166,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF04",
+   "year": 2024,
+   "value": 149,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF04",
+   "year": 2023,
+   "value": 129,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF06",
+   "year": 2025,
+   "value": 150,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF06",
+   "year": 2024,
+   "value": 144,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF06",
+   "year": 2023,
+   "value": 135,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "KC01",
+   "year": 2025,
+   "value": 12876,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC01",
+   "year": 2024,
+   "value": 11773,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC01",
+   "year": 2023,
+   "value": 9727,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC02",
+   "year": 2025,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC02",
+   "year": 2024,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC02",
+   "year": 2023,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC03",
+   "year": 2025,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC03",
+   "year": 2024,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC03",
+   "year": 2023,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC04",
+   "year": 2025,
+   "value": 115662,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC04",
+   "year": 2024,
+   "value": 111432,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC04",
+   "year": 2023,
+   "value": 102413,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC05",
+   "year": 2025,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC05",
+   "year": 2024,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC05",
+   "year": 2023,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC06",
+   "year": 2025,
+   "value": 10299,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC06",
+   "year": 2024,
+   "value": 7545,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC06",
+   "year": 2023,
+   "value": 3926,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC07",
+   "year": 2025,
+   "value": 5789,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC07",
+   "year": 2024,
+   "value": 1176,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC07",
+   "year": 2023,
+   "value": 1171,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC08",
+   "year": 2025,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC08",
+   "year": 2024,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC08",
+   "year": 2023,
+   "value": 0,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": true
+  },
+  {
+   "id": "KC09",
+   "year": 2025,
+   "value": 15047,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC09",
+   "year": 2024,
+   "value": 10621,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC09",
+   "year": 2023,
+   "value": 5354,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC10",
+   "year": 2025,
+   "value": 6539,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC10",
+   "year": 2024,
+   "value": 6268,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC10",
+   "year": 2023,
+   "value": 6612,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC11",
+   "year": 2025,
+   "value": 9557,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC11",
+   "year": 2024,
+   "value": 9644,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC11",
+   "year": 2023,
+   "value": 8776,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "KC12",
+   "year": 2025,
+   "value": 140072,
+   "unit": "IDR billion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "KC12",
+   "year": 2024,
+   "value": 133548,
+   "unit": "IDR billion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "KC12",
+   "year": 2023,
+   "value": 126101,
+   "unit": "IDR billion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SF07",
+   "year": 2025,
+   "value": 67964,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF07",
+   "year": 2024,
+   "value": 89666,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF07",
+   "year": 2023,
+   "value": 97309,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF09",
+   "year": 2025,
+   "value": 7118,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF09",
+   "year": 2024,
+   "value": 20520,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF09",
+   "year": 2023,
+   "value": 13281,
+   "unit": "IDR million (as printed)",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF08",
+   "year": 2025,
+   "value": 199,
+   "unit": "Debtors",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF08",
+   "year": 2024,
+   "value": 211,
+   "unit": "Debtors",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SF08",
+   "year": 2023,
+   "value": 307,
+   "unit": "Debtors",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SP01",
+   "year": 2025,
+   "value": 3.8,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP01",
+   "year": 2024,
+   "value": 3.78,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP01",
+   "year": 2023,
+   "value": 3.5,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP03",
+   "year": 2025,
+   "value": 4.11,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP03",
+   "year": 2024,
+   "value": 3.02,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP03",
+   "year": 2023,
+   "value": 0.65,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP05",
+   "year": 2025,
+   "value": 0.71,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP05",
+   "year": 2024,
+   "value": 0.58,
+   "unit": "IDR trillion",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "SP06",
+   "year": 2025,
+   "value": 1282,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SP06",
+   "year": 2024,
+   "value": 910,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SP06",
+   "year": 2023,
+   "value": 393,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "SP07",
+   "year": 2025,
+   "value": 12.9,
+   "unit": "%",
+   "page": "208",
+   "dash": false
+  },
+  {
+   "id": "SP07",
+   "year": 2024,
+   "value": 7.4,
+   "unit": "%",
+   "page": "208",
+   "dash": false
+  },
+  {
+   "id": "SP08",
+   "year": 2025,
+   "value": 0.01,
+   "unit": "%",
+   "page": "208",
+   "dash": false
+  },
+  {
+   "id": "FU01",
+   "year": 2025,
+   "value": 28341,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU01",
+   "year": 2024,
+   "value": 17876,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU01",
+   "year": 2023,
+   "value": 17318,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU02",
+   "year": 2025,
+   "value": 20003,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU02",
+   "year": 2024,
+   "value": 9829,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU02",
+   "year": 2023,
+   "value": 9619,
+   "unit": "IDR billion",
+   "page": "406",
+   "dash": false
+  },
+  {
+   "id": "FU03",
+   "year": 2025,
+   "value": 47.07,
+   "unit": "%",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "FU03",
+   "year": 2024,
+   "value": 36.13,
+   "unit": "%",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "FU03",
+   "year": 2023,
+   "value": 23.47,
+   "unit": "%",
+   "page": "407",
+   "dash": false
+  },
+  {
+   "id": "FU04",
+   "year": 2025,
+   "value": 4483,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FU04",
+   "year": 2024,
+   "value": 3116,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FU04",
+   "year": 2023,
+   "value": 3047,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FU05",
+   "year": 2025,
+   "value": 88,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FU05",
+   "year": 2024,
+   "value": 292,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FU05",
+   "year": 2023,
+   "value": 180,
+   "unit": "IDR billion",
+   "page": "408",
+   "dash": false
+  },
+  {
+   "id": "FE01",
+   "year": 2025,
+   "value": 20.3,
+   "unit": "Million tCO2e",
+   "page": "165, 411",
+   "dash": false
+  },
+  {
+   "id": "FE01",
+   "year": 2024,
+   "value": 19.4,
+   "unit": "Million tCO2e",
+   "page": "165, 411",
+   "dash": false
+  },
+  {
+   "id": "FE01",
+   "year": 2023,
+   "value": 18.1,
+   "unit": "Million tCO2e",
+   "page": "165, 411",
+   "dash": false
+  },
+  {
+   "id": "FE02",
+   "year": 2025,
+   "value": 23.12,
+   "unit": "tCO2e / IDR billion",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE02",
+   "year": 2024,
+   "value": 26.4,
+   "unit": "tCO2e / IDR billion",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE02",
+   "year": 2023,
+   "value": 31.83,
+   "unit": "tCO2e / IDR billion",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE03",
+   "year": 2025,
+   "value": 60.9,
+   "unit": "%",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE03",
+   "year": 2024,
+   "value": 56.1,
+   "unit": "%",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE03",
+   "year": 2023,
+   "value": 44.4,
+   "unit": "%",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE04",
+   "year": 2025,
+   "value": 1.04,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE04",
+   "year": 2024,
+   "value": 0.63,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE04",
+   "year": 2023,
+   "value": 0.55,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE05",
+   "year": 2025,
+   "value": 3.14,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE05",
+   "year": 2024,
+   "value": 1.22,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE05",
+   "year": 2023,
+   "value": 1.38,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE06",
+   "year": 2025,
+   "value": 2.27,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE06",
+   "year": 2024,
+   "value": 2.23,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FE06",
+   "year": 2023,
+   "value": 2.38,
+   "unit": "Million tCO2e",
+   "page": "411",
+   "dash": false
+  },
+  {
+   "id": "FN02",
+   "year": 2025,
+   "value": 2829.95,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  },
+  {
+   "id": "FN02",
+   "year": 2024,
+   "value": 2427.22,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  },
+  {
+   "id": "FN02",
+   "year": 2023,
+   "value": 2174.21,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  },
+  {
+   "id": "FN03",
+   "year": 2025,
+   "value": 56.3,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  },
+  {
+   "id": "FN03",
+   "year": 2024,
+   "value": 55.78,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  },
+  {
+   "id": "FN03",
+   "year": 2023,
+   "value": 55.06,
+   "unit": "IDR trillion",
+   "page": "8",
+   "dash": false
+  }
+ ],
+ "allocationKey": [
+  {
+   "instrument": "Sustainability Bond USD (2021)",
+   "asOf": "31 October 2025",
+   "unit": "USD million",
+   "printed": "300",
+   "lines": [
+    {
+     "category": "Renewable energy (hydro)",
+     "amount": "93"
+    },
+    {
+     "category": "Clean transportation",
+     "amount": "15"
+    },
+    {
+     "category": "Sustainable water and wastewater management",
+     "amount": "11"
+    },
+    {
+     "category": "Sustainable cities and communities",
+     "amount": "147"
+    },
+    {
+     "category": "Healthcare",
+     "amount": "19"
+    },
+    {
+     "category": "Decent work and economic growth",
+     "amount": "15"
+    }
+   ]
+  },
+  {
+   "instrument": "Green Bond I Phase I (2023)",
+   "asOf": "October 2025",
+   "unit": "IDR billion",
+   "printed": "4,988",
+   "lines": [
+    {
+     "category": "Renewable energy (hydro)",
+     "amount": "2,810"
+    },
+    {
+     "category": "Natural resources and land use (certified palm oil)",
+     "amount": "2,178"
+    }
+   ]
+  },
+  {
+   "instrument": "Green Bond I Phase II (2025)",
+   "asOf": "October 2025",
+   "unit": "IDR billion",
+   "printed": "4,993",
+   "lines": [
+    {
+     "category": "Clean transportation (electric vehicles, battery cells)",
+     "amount": "1,404"
+    },
+    {
+     "category": "Natural resources and land use (certified palm oil)",
+     "amount": "3,589"
+    }
+   ]
+  }
+ ]
+}

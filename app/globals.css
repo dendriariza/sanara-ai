@@ -784,3 +784,19 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
 .gp-h3 { font-family: var(--sans); font-size: var(--fs-16); font-weight: 600; margin: 26px 0 6px; }
 .gp-snap { margin-bottom: 8px; } .gp-snapnote { font-family: var(--sans); font-size: var(--fs-13); color: var(--ink-2); margin: 8px 0 0; }
 .gp-press { margin: 6px 0 0; padding-left: 18px; font-size: var(--fs-14); } .gp-press li { margin-bottom: 6px; } .gp-press span { color: var(--ink-3); font-size: var(--fs-13); }
+/* pilot run: score strip, grid by block and year */
+.gp-score { display: grid; grid-template-columns: 1.5fr repeat(6, minmax(0, 1fr)); gap: 0 18px; margin: 14px 0 10px; padding: 16px 18px; background: var(--paper); border: 1px solid var(--rule); }
+.gp-score dt { font-family: var(--sans); font-size: var(--fs-11); text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-3); line-height: 1.3; min-height: 2.6em; }
+.gp-score dd { margin: 4px 0 0; font-family: var(--mono); font-size: var(--fs-22); color: var(--ink); }
+.gp-score dd small { font-size: var(--fs-13); color: var(--ink-3); } .gp-score .big dd { font-size: var(--fs-28); } .gp-score dd.bad, .gp-bad { color: var(--tier-d); }
+.gp-fold { margin: 10px 0; border: 1px solid var(--rule); background: var(--paper); padding: 0 14px; }
+.gp-fold > summary { cursor: pointer; padding: 10px 0; font-family: var(--sans); font-size: var(--fs-14); font-weight: 500; }
+.gp-fold[open] { padding-bottom: 12px; }
+.gp-grid td.gp-c { min-width: 104px; line-height: 1.25; } .gp-grid td.gp-c span { display: block; }
+.gp-grid td.gp-c small { display: block; font-family: var(--sans); font-size: var(--fs-11); color: var(--ink-3); white-space: normal; }
+.gp-grid td.gp-c.flag span { box-shadow: inset 0 -2px 0 var(--tier-c); display: inline-block; }
+.gp-grid td.gp-c.held span { color: var(--tier-d); font-family: var(--sans); } .gp-grid td.gp-c.none { color: var(--st-none); }
+.gp-grid tr.chk td.tk { box-shadow: inset 3px 0 0 var(--tier-d); padding-left: 8px; }
+.gp-flag { display: block; font-style: normal; font-family: var(--sans); font-size: var(--fs-11); color: var(--tier-d); }
+.gp-st b { font-weight: 600; margin-right: 8px; } .gp-st q { color: var(--ink-2); } .gp-st small { margin-left: 8px; color: var(--ink-3); font-family: var(--sans); font-size: var(--fs-11); }
+@media (max-width: 900px) { .gp-score { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; } .gp-score dt { min-height: 0; } }
