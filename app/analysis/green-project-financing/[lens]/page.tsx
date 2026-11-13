@@ -29,7 +29,7 @@ export default async function LensPage({ params }: { params: Promise<{ lens: str
         {l.charts.map((id) => { const c = charts.find((x) => x.id === id); return c ? <ChartCard key={id} c={c} lensKey={l.key} /> : null; })}
       </div>
       <div className="gp-foot">
-        <p>Figures are unreviewed and shown as printed in the bank’s reports.</p>
+        <p>Figures are unreviewed and shown as printed in the bank’s reports, except where a chart is marked as a third-party estimate.</p>
         <div><Link href="/analysis/" className="b-pill">All lenses</Link> <Link href="/datasets/green-project-financing/" className="gp-back">Definitions</Link></div>
       </div>
     </BrandPage>

@@ -9,7 +9,7 @@ export type Lens = { emph?: string[]; pins?: Pin[]; reading?: string };
 export type Series = { key: string; label: string; slot: number; values: (number | null)[] };
 export type Chart = {
   id: string; title: string; kind: string; unit: string; x: string[]; series: Series[]; method: string; caveat?: string | null;
-  sources: { label: string; url: string | null }[]; lenses: Record<string, Lens>;
+  sources: { label: string; url: string | null }[]; badge?: string; lenses: Record<string, Lens>;
   stats?: { label: string; value: string; note: string }[];
   rows?: { id: string; name: string; answer: string; quote: string | null; ref: string | null }[];
   arith?: { name: string; year: number; result: string; detail: string }[];
@@ -204,7 +204,7 @@ function HBarChart({ c, lens }: { c: Chart; lens: Lens }) {
             <span className="l">{lab}</span>
             <span className="b">
               <i style={{ width: `calc((100% - 92px) * ${(v / hi).toFixed(4)})`, background: col(s, lens) }} title={`${lab}: ${fmt(v)} ${c.unit}`} />
-              <em>{fmt(v)}×</em>
+              <em>{fmt(v)}{c.unit.startsWith("Times") ? "×" : ""}</em>
               {pin && <b className="an-pin">{pin.n}</b>}
             </span>
           </div>
@@ -221,7 +221,7 @@ export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
   return (
     <section className={`b-card an-card${["checks", "table", "multi"].includes(c.kind) ? " an-wide" : ""}`} id={c.id}>
       <header>
-        <div className="an-k"><span>{c.unit || "As printed"}</span><em>Not reviewed</em></div>
+        <div className="an-k"><span>{c.unit || "As printed"}</span><em>{c.badge ?? "Not reviewed"}</em></div>
         <h3>{c.title}</h3>
         {lens.reading && <p className="an-reading">{lens.reading}</p>}
       </header>

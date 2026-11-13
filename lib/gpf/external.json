@@ -1,0 +1,114 @@
+{
+ "bank": "Bank Mandiri",
+ "from": 2016,
+ "to": 2026,
+ "unit": "USD million",
+ "lending": 8486.9,
+ "underwriting": 1248.0,
+ "groups": 22,
+ "top": [
+  {
+   "name": "Sinar Mas Group",
+   "amount": 3858.0
+  },
+  {
+   "name": "Salim Group",
+   "amount": 1252.1
+  },
+  {
+   "name": "Perkebunan Nusantara Group",
+   "amount": 1202.3
+  },
+  {
+   "name": "Sungai Budi Group",
+   "amount": 599.7
+  },
+  {
+   "name": "Jardine Matheson Group",
+   "amount": 385.1
+  },
+  {
+   "name": "Triputra Group",
+   "amount": 265.1
+  },
+  {
+   "name": "Jhonlin Group",
+   "amount": 242.4
+  },
+  {
+   "name": "Permata Hijau",
+   "amount": 183.2
+  },
+  {
+   "name": "Rajawali Group",
+   "amount": 114.4
+  },
+  {
+   "name": "R E A Holdings",
+   "amount": 105.6
+  }
+ ],
+ "rest": 279.2,
+ "years": [
+  {
+   "year": 2016,
+   "Palm oil": 552.9,
+   "Pulp & paper": 200.0,
+   "Other": 89.2
+  },
+  {
+   "year": 2017,
+   "Palm oil": 399.5,
+   "Pulp & paper": 225.2,
+   "Other": 58.8
+  },
+  {
+   "year": 2018,
+   "Palm oil": 680.9,
+   "Pulp & paper": 112.1,
+   "Other": 34.8
+  },
+  {
+   "year": 2019,
+   "Palm oil": 411.5,
+   "Pulp & paper": 208.3,
+   "Other": 22.0
+  },
+  {
+   "year": 2020,
+   "Palm oil": 249.6,
+   "Pulp & paper": 996.6,
+   "Other": 11.1
+  },
+  {
+   "year": 2021,
+   "Palm oil": 787.2,
+   "Pulp & paper": 836.7,
+   "Other": 0
+  },
+  {
+   "year": 2022,
+   "Palm oil": 115.5,
+   "Pulp & paper": 0,
+   "Other": 18.3
+  },
+  {
+   "year": 2023,
+   "Palm oil": 258.2,
+   "Pulp & paper": 494.1,
+   "Other": 3.8
+  },
+  {
+   "year": 2024,
+   "Palm oil": 443.1,
+   "Pulp & paper": 542.4,
+   "Other": 16.3
+  },
+  {
+   "year": 2025,
+   "Palm oil": 442.9,
+   "Pulp & paper": 231.5,
+   "Other": 44.5
+  }
+ ]
+}

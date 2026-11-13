@@ -7,6 +7,7 @@ cannot drift from the data. Marks state what the reports print; they do not judg
 
 Called by gpf_run.py after the documents are combined; writes lib/gpf/analysis.json.
 """
+import json, pathlib
 import re
 
 DOC_URL = {
@@ -357,7 +358,29 @@ def build(ctx, dmap, result):
         f = min(y for y in Y if V("FE04", y) is not None); H.append({"label": "Coal financed emissions", "value": f"{n2(V('FE04', t))} Mt", "note": f"{t} · {n2(V('FE04', f))} Mt in {f}", "lens": "sustainability"})
     H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)}", "note": f"{len(conf)} figures printed two ways", "lens": "disclosure"})
 
-    order = {"lending": ["growth", "share", "composition", "products", "financials", "fundingbook", "emissions"],
+    # ------------------------------------------------------------------ lending by borrower: third-party estimates, not read from the bank's reports
+    ext_path = pathlib.Path(__file__).resolve().parent.parent / "lib" / "gpf" / "external.json"
+    if ext_path.exists():
+        e = json.loads(ext_path.read_text()); tp = e["top"]; tot = e["lending"]; span = f"{e['from']} to {e['to']}"
+        third = {"badge": "Third-party estimate", "sources": [{"label": "Third-party source", "url": None}]}
+        note = ("Estimates from a third-party source, not figures printed by the bank and not read by SANARA from its reports. Amounts are new loans and credit facilities "
+                "added up over the period, not balances outstanding. Where the split of a deal between banks was not public, the bank's part was estimated.")
+        three = sum(g["amount"] for g in tp[:3])
+        chart("borrowers", f"Forest-risk commodity lending by borrower group, {span}", "hbars", "USD million", [g["name"] for g in tp],
+              [{"key": "x", "label": "Loans and credit facilities", "slot": 1, "values": [g["amount"] for g in tp]}],
+              f"Loans and revolving credit facilities to company groups in palm oil, pulp and paper, rubber and timber, summed by group for {span}. Bond and share underwriting is left out. The ten largest of {e['groups']} groups are shown.",
+              {"lending": lens(emph=["x"], pins=[pin(tp[0]["name"], "x", f"{tp[0]['name']}: USD{tp[0]['amount']:,.0f} million, {pct(100 * tp[0]['amount'] / tot, 0)} of the total."),
+                                                 pin(tp[2]["name"], "x", f"The three largest groups account for {pct(100 * three / tot, 0)} of USD{tot:,.0f} million.")],
+                               reading=f"A third-party estimate puts lending to {e['groups']} forest-risk commodity groups at USD{tot:,.0f} million over {span}.")}, caveat=note, extra=third)
+        yy = e["years"]; SEC = [("Palm oil", 1), ("Pulp & paper", 2), ("Other", 3)]
+        peak = max(yy, key=lambda r: sum(r[k] for k, _ in SEC))
+        chart("borrowers-year", "Forest-risk commodity lending by year and sector", "stack", "USD million", [r["year"] for r in yy],
+              [{"key": k, "label": k if k != "Other" else "Rubber, timber and other", "slot": sl, "values": [r[k] or None for r in yy]} for k, sl in SEC],
+              f"The same loans and credit facilities by the year the facility was arranged and the commodity the borrower's business is attributed to. {e['to']} is a part year and is left out.",
+              {"lending": lens(emph=[k for k, _ in SEC], pins=[pin(peak["year"], None, f"{peak['year']}: USD{sum(peak[k] for k, _ in SEC):,.0f} million, the largest year.")],
+                               reading=f"Pulp and paper and palm oil carry almost all of the estimate; the largest year is {peak['year']}.")}, caveat=note, extra=third)
+
+    order = {"lending": ["growth", "share", "composition", "products", "financials", "fundingbook", "emissions", "borrowers", "borrowers-year"],
              "funding": ["fundingbook", "oversub", "maturity"] + [c["id"] for c in charts if c["id"].startswith("alloc-")] + ["composition"],
              "sustainability": ["share", "composition", "products", "customers", "emissions", "intensity"] + [c["id"] for c in charts if c["id"].startswith("alloc-")] + ["policy"],
              "disclosure": ["checks", "composition", "growth", "fundingbook", "emissions", "policy"]}

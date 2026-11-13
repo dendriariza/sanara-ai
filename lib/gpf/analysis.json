@@ -21,7 +21,9 @@
     "products",
     "financials",
     "fundingbook",
-    "emissions"
+    "emissions",
+    "borrowers",
+    "borrowers-year"
    ]
   },
   {
@@ -1673,6 +1675,172 @@
      "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=449"
     }
    ]
+  },
+  {
+   "id": "borrowers",
+   "title": "Forest-risk commodity lending by borrower group, 2016 to 2026",
+   "kind": "hbars",
+   "unit": "USD million",
+   "x": [
+    "Sinar Mas Group",
+    "Salim Group",
+    "Perkebunan Nusantara Group",
+    "Sungai Budi Group",
+    "Jardine Matheson Group",
+    "Triputra Group",
+    "Jhonlin Group",
+    "Permata Hijau",
+    "Rajawali Group",
+    "R E A Holdings"
+   ],
+   "series": [
+    {
+     "key": "x",
+     "label": "Loans and credit facilities",
+     "slot": 1,
+     "values": [
+      3858.0,
+      1252.1,
+      1202.3,
+      599.7,
+      385.1,
+      265.1,
+      242.4,
+      183.2,
+      114.4,
+      105.6
+     ]
+    }
+   ],
+   "method": "Loans and revolving credit facilities to company groups in palm oil, pulp and paper, rubber and timber, summed by group for 2016 to 2026. Bond and share underwriting is left out. The ten largest of 22 groups are shown.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "x"
+     ],
+     "pins": [
+      {
+       "x": "Sinar Mas Group",
+       "series": "x",
+       "text": "Sinar Mas Group: USD3,858 million, 45% of the total.",
+       "n": 1
+      },
+      {
+       "x": "Perkebunan Nusantara Group",
+       "series": "x",
+       "text": "The three largest groups account for 74% of USD8,487 million.",
+       "n": 2
+      }
+     ],
+     "reading": "A third-party estimate puts lending to 22 forest-risk commodity groups at USD8,487 million over 2016 to 2026."
+    }
+   },
+   "caveat": "Estimates from a third-party source, not figures printed by the bank and not read by SANARA from its reports. Amounts are new loans and credit facilities added up over the period, not balances outstanding. Where the split of a deal between banks was not public, the bank's part was estimated.",
+   "sources": [
+    {
+     "label": "Third-party source",
+     "url": null
+    }
+   ],
+   "badge": "Third-party estimate"
+  },
+  {
+   "id": "borrowers-year",
+   "title": "Forest-risk commodity lending by year and sector",
+   "kind": "stack",
+   "unit": "USD million",
+   "x": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "Palm oil",
+     "label": "Palm oil",
+     "slot": 1,
+     "values": [
+      552.9,
+      399.5,
+      680.9,
+      411.5,
+      249.6,
+      787.2,
+      115.5,
+      258.2,
+      443.1,
+      442.9
+     ]
+    },
+    {
+     "key": "Pulp & paper",
+     "label": "Pulp & paper",
+     "slot": 2,
+     "values": [
+      200.0,
+      225.2,
+      112.1,
+      208.3,
+      996.6,
+      836.7,
+      null,
+      494.1,
+      542.4,
+      231.5
+     ]
+    },
+    {
+     "key": "Other",
+     "label": "Rubber, timber and other",
+     "slot": 3,
+     "values": [
+      89.2,
+      58.8,
+      34.8,
+      22.0,
+      11.1,
+      null,
+      18.3,
+      3.8,
+      16.3,
+      44.5
+     ]
+    }
+   ],
+   "method": "The same loans and credit facilities by the year the facility was arranged and the commodity the borrower's business is attributed to. 2026 is a part year and is left out.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "Palm oil",
+      "Pulp & paper",
+      "Other"
+     ],
+     "pins": [
+      {
+       "x": "2021",
+       "series": null,
+       "text": "2021: USD1,624 million, the largest year.",
+       "n": 1
+      }
+     ],
+     "reading": "Pulp and paper and palm oil carry almost all of the estimate; the largest year is 2021."
+    }
+   },
+   "caveat": "Estimates from a third-party source, not figures printed by the bank and not read by SANARA from its reports. Amounts are new loans and credit facilities added up over the period, not balances outstanding. Where the split of a deal between banks was not public, the bank's part was estimated.",
+   "sources": [
+    {
+     "label": "Third-party source",
+     "url": null
+    }
+   ],
+   "badge": "Third-party estimate"
   }
  ],
  "bonds": [
