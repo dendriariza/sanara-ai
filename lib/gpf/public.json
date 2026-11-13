@@ -1,0 +1,1046 @@
+{
+ "version": "0.2",
+ "updated": "12 November 2026",
+ "pilot": {
+  "ticker": "BMRI",
+  "name": "Bank Mandiri"
+ },
+ "window": "2020 to 2025",
+ "stages": [
+  {
+   "name": "Definitions",
+   "state": "done",
+   "note": "58 datapoints drafted in eight blocks and agreed for the pilot."
+  },
+  {
+   "name": "Documents",
+   "state": "active",
+   "note": "Five documents read for the pilot company. 2022 to 2025 are covered; the reports holding 2020 and 2021 are still to be read."
+  },
+  {
+   "name": "Extraction",
+   "state": "todo",
+   "note": "Not started. Figures are read into the database only after the definitions and documents are settled."
+  },
+  {
+   "name": "Review",
+   "state": "todo",
+   "note": "Not started. Every figure is checked against its source page by a reviewer."
+  },
+  {
+   "name": "Published",
+   "state": "todo",
+   "note": "Reviewed figures appear here and on the company's page."
+  }
+ ],
+ "counts": {
+  "total": 58,
+  "byStatus": {
+   "Located, page-checked": 50,
+   "Not located yet": 3,
+   "Located, check pending": 5
+  },
+  "core": 25,
+  "docsRead": 5,
+  "docsTotal": 11
+ },
+ "blocks": [
+  {
+   "letter": "A",
+   "name": "Sustainable lending book",
+   "datapoints": [
+    {
+     "id": "SF01",
+     "name": "Total sustainable financing (KKUB)",
+     "definition": "Outstanding loans the bank classifies under the twelve Sustainable Business Activity Categories of POJK 51/2017, at year end.",
+     "rule": "Record the total as printed in the data table, for each year column. Bank only; if only a consolidated figure is given, record it and write 'Consolidated' in Notes. If printed in trillions, convert to billions and write 'Converted' in Notes. The twelve categories (KC01 to KC12) must add up to this figure; if they do not, record both and set Confidence = Low.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF02",
+     "name": "Sustainable financing target for the year",
+     "definition": "The bank's stated target for SF01 for the reporting year.",
+     "rule": "Record the target as printed. If the target is a growth rate or a share, record it in Notes and leave Result blank.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK F.3; IFRS S2 metrics and targets",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF03",
+     "name": "Sustainable financing as % of total loans",
+     "definition": "SF01 as a share of the bank's total loans, as the bank prints it.",
+     "rule": "Record the percentage as printed. Do not calculate it. If two pages print different figures, record the one from the data table and list the other in Notes.",
+     "type": "Number",
+     "unit": "% of total loans",
+     "scope": "Bank only",
+     "reference": "OJK B.1",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF04",
+     "name": "Green portfolio",
+     "definition": "The part of SF01 the bank labels green.",
+     "rule": "Record the most precise printed figure. Write in Notes which categories the bank counts as green if the report says or the arithmetic shows it. Do not calculate it from the categories.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS8",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF05",
+     "name": "Green portfolio as % of total loans",
+     "definition": "SF04 as a share of total loans, as the bank prints it.",
+     "rule": "Record the percentage as printed. Do not calculate it.",
+     "type": "Number",
+     "unit": "% of total loans",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS8",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF06",
+     "name": "Social portfolio",
+     "definition": "The part of SF01 the bank labels social.",
+     "rule": "Same rule as SF04. Write in Notes what it consists of.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS7",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF07",
+     "name": "Loans to certified sustainable palm oil customers",
+     "definition": "Outstanding loans to customers holding ISPO and/or RSPO certification.",
+     "rule": "Record the 'Certified' total. Record the unit exactly as printed even if it looks wrong, and write the suspected unit in Notes. Record 'In progress' under SF09, not here.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS11",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF08",
+     "name": "Number of certified sustainable palm oil customers",
+     "definition": "Number of debtors holding ISPO and/or RSPO certification.",
+     "rule": "Record the 'Certified' total across segments.",
+     "type": "Number",
+     "unit": "Debtors",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS10",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SF09",
+     "name": "Loans to palm oil customers with certification in progress",
+     "definition": "Outstanding loans to customers whose ISPO/RSPO certification is in progress.",
+     "rule": "Record the 'In progress' total. Same unit rule as SF07.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "GRI G4 FS11",
+     "core": false,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "B",
+   "name": "The twelve official categories",
+   "datapoints": [
+    {
+     "id": "KC01",
+     "name": "Renewable energy",
+     "definition": "Outstanding loans in the official category 'Renewable energy' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC02",
+     "name": "Energy efficiency",
+     "definition": "Outstanding loans in the official category 'Energy efficiency' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC03",
+     "name": "Pollution prevention and control",
+     "definition": "Outstanding loans in the official category 'Pollution prevention and control' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC04",
+     "name": "Sustainable management of natural resources and land use",
+     "definition": "Outstanding loans in the official category 'Sustainable management of natural resources and land use' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC05",
+     "name": "Conservation of terrestrial and aquatic biodiversity",
+     "definition": "Outstanding loans in the official category 'Conservation of terrestrial and aquatic biodiversity' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC06",
+     "name": "Clean transportation",
+     "definition": "Outstanding loans in the official category 'Clean transportation' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC07",
+     "name": "Sustainable water and wastewater management",
+     "definition": "Outstanding loans in the official category 'Sustainable water and wastewater management' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC08",
+     "name": "Climate change adaptation",
+     "definition": "Outstanding loans in the official category 'Climate change adaptation' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC09",
+     "name": "Eco-efficient products",
+     "definition": "Outstanding loans in the official category 'Eco-efficient products' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC10",
+     "name": "Green buildings meeting recognised standards",
+     "definition": "Outstanding loans in the official category 'Green buildings meeting recognised standards' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC11",
+     "name": "Other environmentally friendly business activities",
+     "definition": "Outstanding loans in the official category 'Other environmentally friendly business activities' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "KC12",
+     "name": "Micro, small and medium enterprise (MSME) activities",
+     "definition": "Outstanding loans in the official category 'Micro, small and medium enterprise (MSME) activities' (POJK 51/2017 technical guidelines).",
+     "rule": "Record the amount in the bank's table of Sustainable Business Activity Categories for each year column. A dash printed in the table is recorded as 0 with 'Printed as dash' in Notes; a missing row is Not disclosed. Bank only.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "POJK 51/2017; OJK B.1, F.3, F.26",
+     "core": true,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "C",
+   "name": "Sustainable loan products",
+   "datapoints": [
+    {
+     "id": "SP01",
+     "name": "Green loans",
+     "definition": "Loans labelled as green loans under the Green Loan Principles.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "LMA Green Loan Principles; OJK F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP02",
+     "name": "Social loans",
+     "definition": "Loans labelled as social loans.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "LMA Social Loan Principles",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP03",
+     "name": "Sustainability-linked loans",
+     "definition": "Loans whose pricing depends on the borrower meeting sustainability targets.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "LMA Sustainability-Linked Loan Principles",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP04",
+     "name": "Transition financing",
+     "definition": "Financing labelled as transition finance.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "ICMA Climate Transition Finance Handbook; TKBI",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP05",
+     "name": "Green mortgages",
+     "definition": "Mortgages for certified green buildings.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP06",
+     "name": "Electric vehicle financing",
+     "definition": "Retail and other financing for battery electric vehicles.",
+     "rule": "Record the amount for each year column and write the basis in Notes: limit, outstanding or disbursed. If two pages give different amounts, record the data-table figure and list the other in Notes.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP07",
+     "name": "Revenue share from sustainable products",
+     "definition": "Share of the bank's revenue that comes from its sustainable financing.",
+     "rule": "Record the percentage as printed and copy the bank's description of what is included into Notes. Do not calculate it.",
+     "type": "Number",
+     "unit": "% of total revenue",
+     "scope": "Bank only",
+     "reference": "SASB FN-CB; IFRS S2",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "SP08",
+     "name": "Bad-loan ratio of the sustainable portfolio",
+     "definition": "Non-performing loan ratio the bank reports for its sustainable or green portfolio.",
+     "rule": "Record the ratio as printed. Write in Notes which portfolio it covers; if the sentence does not say, write 'Scope not stated' and set Confidence = Low.",
+     "type": "Number",
+     "unit": "%",
+     "scope": "Bank only",
+     "reference": "OJK F.3",
+     "core": true,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "D",
+   "name": "Sustainable funding",
+   "datapoints": [
+    {
+     "id": "FU01",
+     "name": "Sustainable funding outstanding",
+     "definition": "Total nominal value of labelled funding (bonds, repos and similar) meeting sustainable activity criteria.",
+     "rule": "Record the 'Funding' total from the data table for each year column. Write the basis in Notes: outstanding at year end, or raised during the year.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK B.1, C.4, F.3",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FU02",
+     "name": "Sustainable securities issued",
+     "definition": "Nominal value of labelled securities issued by the bank.",
+     "rule": "Record 'Issued Securities' from the data table.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK B.1",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FU03",
+     "name": "Sustainable securities as % of securities issued",
+     "definition": "Labelled securities as a share of all securities the bank has issued.",
+     "rule": "Record the percentage as printed.",
+     "type": "Number",
+     "unit": "% of issued securities",
+     "scope": "Bank only",
+     "reference": "OJK B.1",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FU04",
+     "name": "Green sukuk held",
+     "definition": "Green sukuk the bank holds as an investment.",
+     "rule": "Record as printed for each year column.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FU05",
+     "name": "Green bonds held",
+     "definition": "Green bonds issued by others that the bank holds as an investment.",
+     "rule": "Record as printed. Do not confuse with the bank's own green bond issuance.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "OJK F.26",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FU06",
+     "name": "Number of sustainable funding instruments",
+     "definition": "Count of labelled funding products the bank reports.",
+     "rule": "Record the count as printed. The names go on INSTRUMENT RECORD.",
+     "type": "Number",
+     "unit": "Instruments",
+     "scope": "Bank only",
+     "reference": "OJK B.1",
+     "core": false,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "E",
+   "name": "Financed emissions and fossil sectors",
+   "datapoints": [
+    {
+     "id": "FE01",
+     "name": "Total financed emissions",
+     "definition": "Greenhouse gas emissions attributed to the bank's loans and investments (Scope 3 category 15).",
+     "rule": "Record the figure under the report's column year and write the data year in Notes. Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+     "type": "Number",
+     "unit": "Million tCO2e",
+     "scope": "Bank only",
+     "reference": "GRI 305-3; SASB FN-CB-410b; PCAF",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FE02",
+     "name": "Financed emissions intensity",
+     "definition": "Financed emissions per rupiah financed.",
+     "rule": "Record the figure under the report's column year and write the data year in Notes. Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+     "type": "Number",
+     "unit": "tCO2e / IDR billion",
+     "scope": "Bank only",
+     "reference": "GRI 305-4",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FE03",
+     "name": "Financed emissions portfolio coverage",
+     "definition": "Share of the loan portfolio included in the financed emissions calculation.",
+     "rule": "Record the percentage as printed.",
+     "type": "Number",
+     "unit": "% of loan portfolio",
+     "scope": "Bank only",
+     "reference": "PCAF",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FE04",
+     "name": "Financed emissions: coal",
+     "definition": "Financed emissions the bank attributes to the coal sector.",
+     "rule": "Record the figure under the report's column year and write the data year in Notes. Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes. If the sector is not in the bank's list, set Not disclosed.",
+     "type": "Number",
+     "unit": "Million tCO2e",
+     "scope": "Bank only",
+     "reference": "SASB FN-CB-410b.2",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FE05",
+     "name": "Financed emissions: oil and gas",
+     "definition": "Financed emissions attributed to the oil and gas sector.",
+     "rule": "Record the figure under the report's column year and write the data year in Notes. Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+     "type": "Number",
+     "unit": "Million tCO2e",
+     "scope": "Bank only",
+     "reference": "SASB FN-CB-410b.2",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FE06",
+     "name": "Financed emissions: power generation",
+     "definition": "Financed emissions attributed to power generation.",
+     "rule": "Record the figure under the report's column year and write the data year in Notes. Where a later report prints a different figure for the same year, record the later report's figure and keep the earlier one in Notes.",
+     "type": "Number",
+     "unit": "Million tCO2e",
+     "scope": "Bank only",
+     "reference": "SASB FN-CB-410b.2",
+     "core": false,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "F",
+   "name": "Policy and targets",
+   "datapoints": [
+    {
+     "id": "PO01",
+     "name": "Policy: no financing of new coal mining",
+     "definition": "Whether the bank states it does not finance new coal mining operations.",
+     "rule": "Y only if the report states an exclusion in so many words; copy the sentence. A list of conditions that still permits the financing is N.",
+     "type": "Y/N",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "OJK credit policy; SASB FN-CB-410a",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "PO02",
+     "name": "Policy on new coal-fired power plants",
+     "definition": "The bank's stated position on financing new coal-fired power plants.",
+     "rule": "Choose the value that matches the report's wording and copy the sentence. 'Conditional' when financing is permitted subject to stated conditions.",
+     "type": "Category",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "SASB FN-CB-410a",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "PO03",
+     "name": "Coal sector loan exposure",
+     "definition": "Outstanding loans to the coal sector, in rupiah or as a share of loans.",
+     "rule": "Record only a figure the bank itself prints for coal. Do not use the mining sector total as a substitute; if only that is printed, set Not disclosed. The mining figure goes under FN08, labelled as mining.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "SASB FN-CB-410a.1",
+     "core": true,
+     "status": "Not located yet"
+    },
+    {
+     "id": "PO04",
+     "name": "Net zero target year for financing",
+     "definition": "The year by which the bank targets net zero financed emissions.",
+     "rule": "Record the year as printed.",
+     "type": "Number",
+     "unit": "Year",
+     "scope": "Bank",
+     "reference": "IFRS S2",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "PO05",
+     "name": "Interim targets for financed emissions",
+     "definition": "Whether the bank states dated interim targets for financed emissions or for high-emitting sectors.",
+     "rule": "Y only if a target has both a number and a year before the net zero year; copy it into Notes.",
+     "type": "Y/N",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "IFRS S2",
+     "core": false,
+     "status": "Not located yet"
+    },
+    {
+     "id": "PO06",
+     "name": "Sustainable financing linked to Board pay",
+     "definition": "Whether sustainable financing is a KPI linked to the Board of Directors' remuneration.",
+     "rule": "Y only if the report links the KPI to remuneration; copy the wording.",
+     "type": "Y/N",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "GRI 2-19",
+     "core": false,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "G",
+   "name": "Classification and external review",
+   "datapoints": [
+    {
+     "id": "FW01",
+     "name": "Classification basis for sustainable financing",
+     "definition": "The rules or frameworks the bank says it uses to classify financing as sustainable.",
+     "rule": "List every basis named, separated by semicolons, with the year where given.",
+     "type": "Text",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "POJK 51/2017; TKBI",
+     "core": true,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FW02",
+     "name": "Second-party opinion on the framework",
+     "definition": "Provider of an independent opinion on the bank's sustainable finance or bond framework.",
+     "rule": "Record the provider's name for each framework. If none is named, N.",
+     "type": "Text",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "ICMA external review guidelines",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FW03",
+     "name": "External review of allocation and impact reports",
+     "definition": "Who reviewed the bank's reports on the use and impact of bond proceeds.",
+     "rule": "Record each reviewer and the instrument it covers.",
+     "type": "Text",
+     "unit": "—",
+     "scope": "Bank",
+     "reference": "POJK 18/2023; POJK 60/2017",
+     "core": false,
+     "status": "Located, page-checked"
+    }
+   ]
+  },
+  {
+   "letter": "H",
+   "name": "Financial context",
+   "datapoints": [
+    {
+     "id": "FN01",
+     "name": "Total loans (bank only)",
+     "definition": "Gross loans of the bank without subsidiaries, at year end.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo. This is the denominator behind SF03 and SF05. If the annual report prints only the consolidated figure, set Not disclosed and keep any press figure in Notes with its source.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Bank only",
+     "reference": "Annual report key figures",
+     "core": true,
+     "status": "Located, check pending"
+    },
+    {
+     "id": "FN02",
+     "name": "Total assets (consolidated)",
+     "definition": "Total consolidated assets at year end.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Consolidated",
+     "reference": "Annual report key figures",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FN03",
+     "name": "Net profit (consolidated)",
+     "definition": "Consolidated net profit for the year attributable to the parent.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "Consolidated",
+     "reference": "Annual report key figures",
+     "core": false,
+     "status": "Located, page-checked"
+    },
+    {
+     "id": "FN04",
+     "name": "Gross bad-loan ratio (bank only)",
+     "definition": "Gross non-performing loan ratio of the bank.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+     "type": "Number",
+     "unit": "%",
+     "scope": "Bank only",
+     "reference": "Annual report key ratios",
+     "core": true,
+     "status": "Located, check pending"
+    },
+    {
+     "id": "FN05",
+     "name": "Net interest margin",
+     "definition": "Net interest margin of the bank.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+     "type": "Number",
+     "unit": "%",
+     "scope": "Bank only",
+     "reference": "Annual report key ratios",
+     "core": false,
+     "status": "Located, check pending"
+    },
+    {
+     "id": "FN06",
+     "name": "Return on assets",
+     "definition": "Return on assets of the bank.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo.",
+     "type": "Number",
+     "unit": "%",
+     "scope": "Bank only",
+     "reference": "Annual report key ratios",
+     "core": false,
+     "status": "Located, check pending"
+    },
+    {
+     "id": "FN07",
+     "name": "Total securities issued",
+     "definition": "Value of all securities the bank has issued. Denominator behind FU03.",
+     "rule": "Record from the annual report's key figures table for each year column. Not from Yahoo. Write the basis in Notes: bank only or consolidated, nominal or net.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "As printed",
+     "reference": "Annual report notes",
+     "core": false,
+     "status": "Located, check pending"
+    },
+    {
+     "id": "FN08",
+     "name": "Mining sector loans",
+     "definition": "Outstanding loans to the mining sector from the annual report's table of loans by economic sector. Not a coal figure.",
+     "rule": "Record the mining line as printed, with its basis (bank only or consolidated). Always label it mining and never present it as coal exposure. This is where the mining figure goes when PO03 is Not disclosed.",
+     "type": "Number",
+     "unit": "IDR billion",
+     "scope": "As printed",
+     "reference": "Annual report notes: loans by economic sector",
+     "core": false,
+     "status": "Not located yet"
+    }
+   ]
+  }
+ ],
+ "instrumentFields": [
+  {
+   "field": "Instrument name",
+   "how": "As the issuer names it."
+  },
+  {
+   "field": "Type",
+   "how": "Green bond; Social bond; Sustainability bond; Sustainability-linked; Repo; Loan facility."
+  },
+  {
+   "field": "Year issued",
+   "how": ""
+  },
+  {
+   "field": "Nominal",
+   "how": "Amount and currency as printed."
+  },
+  {
+   "field": "Issue date",
+   "how": ""
+  },
+  {
+   "field": "Maturity",
+   "how": "Each series."
+  },
+  {
+   "field": "Series, tenor and coupon",
+   "how": ""
+  },
+  {
+   "field": "Oversubscription",
+   "how": ""
+  },
+  {
+   "field": "Framework and rule it follows",
+   "how": ""
+  },
+  {
+   "field": "Minimum allocation commitment",
+   "how": "What the issuer promised at issue."
+  },
+  {
+   "field": "Second-party opinion on framework",
+   "how": "Provider."
+  },
+  {
+   "field": "Net proceeds",
+   "how": "After issuance costs."
+  },
+  {
+   "field": "Allocation snapshots",
+   "how": "One per report, each with its as-of date. An earlier snapshot is never overwritten. Detail on ALLOCATION HISTORY."
+  },
+  {
+   "field": "Share allocated at latest snapshot",
+   "how": ""
+  },
+  {
+   "field": "Allocation by category at latest snapshot",
+   "how": "Category, amount, share. One line each."
+  },
+  {
+   "field": "Green and social split",
+   "how": "For sustainability instruments, with the as-of date."
+  },
+  {
+   "field": "New lending or refinancing",
+   "how": "Share refinanced, and the years the refinanced loans were made."
+  },
+  {
+   "field": "Impact indicators",
+   "how": "Indicator, figure, unit, per project where given, with the as-of date."
+  },
+  {
+   "field": "External review of the report",
+   "how": "Reviewer, date, type, conclusion, exceptions."
+  },
+  {
+   "field": "Source and page",
+   "how": ""
+  }
+ ],
+ "externalChecks": [
+  {
+   "id": "DD01",
+   "question": "Is there an allocation report and an impact report for every labelled instrument, for every year since issue?",
+   "where": "1. Issuer's investor relations pages. 2. Stock exchange disclosures.",
+   "record": "Report title, year, link, date retrieved. Missing years."
+  },
+  {
+   "id": "DD02",
+   "question": "Who reviewed each report, and did the reviewer note any exception?",
+   "where": "1. The review letter itself. 2. Reviewer's website.",
+   "record": "Reviewer, type of review, conclusion in the reviewer's words, exceptions."
+  },
+  {
+   "id": "DD03",
+   "question": "How much of the proceeds refinanced existing loans, and how old were those loans?",
+   "where": "The allocation report.",
+   "record": "Share refinanced; earliest loan year; whether the framework sets a look-back limit."
+  },
+  {
+   "id": "DD04",
+   "question": "Do the impact figures hold together across reports?",
+   "where": "Impact reports; grid emission factors published by the energy ministry.",
+   "record": "tCO2e per MWh implied by each project; the factor and method the report cites."
+  },
+  {
+   "id": "DD05",
+   "question": "Can the named or described projects be found, and are they operating?",
+   "where": "1. Energy ministry and PLN lists of power plants. 2. Company announcements.",
+   "record": "Project name, capacity, status, source. 'Not identifiable' when the report gives no name."
+  },
+  {
+   "id": "DD06",
+   "question": "What is behind the largest green category?",
+   "where": "1. ISPO and RSPO member and certificate lists. 2. The bank's own table of certified customers.",
+   "record": "Share of the category that is certified; trend."
+  },
+  {
+   "id": "DD07",
+   "question": "What fossil fuel financing do outside trackers report for the bank in the window?",
+   "where": "1. Syndicated loan and bond records cited by the tracker. 2. NGO trackers. 3. Major news outlets.",
+   "record": "Deal, date, amount, bank's role, tracker and its source. Always 'reported by'."
+  },
+  {
+   "id": "DD08",
+   "question": "Has the bank responded publicly to those reports?",
+   "where": "Bank statements; press coverage quoting the bank.",
+   "record": "The response, date, source."
+  },
+  {
+   "id": "DD09",
+   "question": "Any regulator sanction or enforcement on the bank related to lending or disclosure?",
+   "where": "1. OJK announcements. 2. Stock exchange notices.",
+   "record": "Action, date, source. 'None found' with the date searched."
+  },
+  {
+   "id": "DD10",
+   "question": "Any litigation or formal complaint about the bank's financing?",
+   "where": "1. Court records. 2. Filings published by the parties. 3. Major news outlets.",
+   "record": "Case, forum, status, source. Never a conclusion about merits."
+  },
+  {
+   "id": "DD11",
+   "question": "Which classification rule was in force for each year, and did the bank change its own definitions?",
+   "where": "OJK publications; the bank's framework documents.",
+   "record": "Rule and version by year; any restatement."
+  },
+  {
+   "id": "DD12",
+   "question": "Does the bank's sustainability report carry external assurance, and does it cover the financing figures?",
+   "where": "The assurance statement in the report.",
+   "record": "Provider, level, whether sustainable financing figures are in scope."
+  }
+ ],
+ "externalRules": [
+  "It is stored separately from disclosure data and never overwrites a disclosed figure.",
+  "Sources rank: regulator, court and official registry; then the issuer's own documents; then major news outlets; then NGO reports. The rank is shown with every item.",
+  "Every item carries its link, publisher, publication date, date retrieved and a short quote. Wording is 'reported by', not a statement of fact.",
+  "A saved copy of each source is kept, because pages change.",
+  "Anything adverse about a named company is reviewed by a person before it is shown publicly."
+ ],
+ "documents": [
+  {
+   "title": "Sustainability Report 2025",
+   "publisher": "Bank Mandiri",
+   "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475",
+   "state": "checked",
+   "label": "Read, page-checked",
+   "use": "Most datapoints; 2023 to 2025 columns; instruments; allocation at October 2025; assurance scope"
+  },
+  {
+   "title": "Sustainability Report 2024",
+   "publisher": "Bank Mandiri; copy hosted by BankTrack",
+   "url": "https://www.banktrack.org/download/sustainability_report_2024_3",
+   "state": "part",
+   "label": "Read, page check pending",
+   "use": "2022 column; green bond allocation at October 2024; prior-year figures; 2024 assurance scope"
+  },
+  {
+   "title": "Annual Report 2025",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/%5BFINAL+-+2904%5D+ANNUAL+REPORT+BMRI+2025+%281%29.pdf/da87ca86-a02b-f394-b2e4-1ff3f268c0ee?t=1777514285182",
+   "state": "part",
+   "label": "Read, page check pending",
+   "use": "Key figures and ratios 2021 to 2025; bank-only MSME line"
+  },
+  {
+   "title": "Sustainability Bond Report 2022",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2022.pdf/f8add340-cbb9-3a49-e125-3b255d09a312?t=1650521571569",
+   "state": "part",
+   "label": "Read, page check pending",
+   "use": "Allocation and impact at 31 December 2021"
+  },
+  {
+   "title": "Annual Review of the Sustainability Bond, 13 April 2022",
+   "publisher": "Sustainalytics",
+   "url": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/bank-mandiri_annual_review.pdf",
+   "state": "part",
+   "label": "Read, page check pending",
+   "use": "Reviewer's conclusion and caveats"
+  },
+  {
+   "title": "Sustainability Report 2022",
+   "publisher": "Bank Mandiri",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "Needed for the 2020 and 2021 columns"
+  },
+  {
+   "title": "Sustainability Report 2021",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Sustainability+Report+Bank+Mandiri+2021+-+June+2022+-+lowres+%281%29.pdf/0d5fdc19-0160-2bc6-31b5-0014522c701b?t=1664252120461",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "Alternative source for 2019 to 2021"
+  },
+  {
+   "title": "Green Bond Report 2023",
+   "publisher": "Bank Mandiri",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "First allocation snapshot of Green Bond Phase I"
+  },
+  {
+   "title": "Sustainability Bond Report 2023",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "Allocation snapshot between 2021 and 2025"
+  },
+  {
+   "title": "Sustainability Bond Report 2024",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "Allocation snapshot between 2021 and 2025"
+  },
+  {
+   "title": "Sustainability Bond Report 2025, Annual Review",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529",
+   "state": "none",
+   "label": "Not read yet",
+   "use": "Latest reviewer conclusion"
+  }
+ ]
+}

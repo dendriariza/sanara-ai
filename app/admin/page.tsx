@@ -4,6 +4,7 @@ import { currentUser } from "@/lib/supabase/server";
 export const dynamic = "force-dynamic";
 
 const AREAS = [
+  ["Green Project Financing pilot", "/admin/datasets/green-project-financing/", "Pilot figures, checks, bond allocation history and findings for the dataset in development", "open"],
   ["Review queue", "/admin/review", "Approve, correct or reject extracted rows beside the source page", "step 3"],
   ["Extraction runs", "/admin/runs", "Run status, agreement rates, token cost; start a run for a document", "step 6"],
   ["Taxonomy", "/admin/taxonomy", "Upload the indicator workbook, see the gold-set delta, activate a version", "step 6"],
@@ -27,7 +28,7 @@ export default async function Admin() {
           <tbody>
             {AREAS.map(([name, path, what, status]) => (
               <tr key={path}>
-                <td>{name}</td><td className="mono" style={{ fontSize: 13 }}>{path}</td>
+                <td>{name}</td><td className="mono" style={{ fontSize: 13 }}>{status === "open" ? <a href={path}>{path}</a> : path}</td>
                 <td style={{ fontSize: 14, color: "var(--ink-2)" }}>{what}</td>
                 <td><span className="tag">{status}</span></td>
               </tr>

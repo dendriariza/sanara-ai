@@ -1,9 +1,13 @@
 /** Datasets: each is a set of datapoints on one subject, extracted for every company it applies to.
  *  One is live. The others are shells: name, scope and industries, with definitions still to be written.
  *  The registry lives here until a second set has datapoints; then it moves to the database. */
+import gpf from "@/lib/gpf/public.json";
+
 export type Dataset = {
   slug: string; name: string; summary: string; covers: string[]; industries: string[];
   status: "live" | "development"; href: string;
+  /** Set while a dataset is being piloted on one company: its page shows progress instead of the planned scope. */
+  pilot?: { datapoints: number; company: string };
 };
 
 const shell = (slug: string, name: string, summary: string, covers: string[], industries: string[]): Dataset =>
@@ -22,9 +26,16 @@ export const DATASETS: Dataset[] = [
   shell("climate-emissions", "Climate and Emissions",
     "Greenhouse gas emissions, energy use, reduction targets and the company's transition plan.",
     ["Scope 1, 2 and 3 emissions", "Energy use and renewable share", "Reduction targets and progress", "Transition plan", "Climate risk assessment"], ["All industries"]),
-  shell("financed-emissions-coal-exposure", "Financed Emissions and Coal Exposure",
-    "What banks finance: lending by sector, exposure to coal and other fossil fuels, and green financing.",
-    ["Lending by economic sector", "Coal and fossil fuel exposure", "Financed emissions", "Green and sustainable financing", "Sector exclusion policies"], ["Banking"]),
+  {
+    slug: "green-project-financing",
+    name: "Green Project Financing",
+    summary: "What banks count as green and sustainable lending, how they fund it, what they report on coal and financed emissions, and whether the figures agree from one report to the next.",
+    covers: ["Sustainable and green lending by official category", "Green and sustainability bonds: use of proceeds and impact", "Financed emissions and fossil sector exposure", "Coal and sector lending policies", "Classification, external review and assurance"],
+    industries: ["Banking"],
+    status: "development",
+    href: "/datasets/green-project-financing/",
+    pilot: { datapoints: gpf.counts.total, company: gpf.pilot.name },
+  },
   shell("coal-transition-mine-closure", "Coal Transition and Mine Closure",
     "How coal companies are preparing for the end of mining: diversification, reclamation and closure.",
     ["Production and reserve life", "Revenue from non-coal business", "Land reclamation", "Mine closure plans and funds", "Workforce transition"], ["Coal mining"]),
@@ -50,3 +61,6 @@ export const DATASETS: Dataset[] = [
     "What the company pays to the state.",
     ["Corporate income tax", "Royalties and levies", "Dividends to the state", "Tax disputes"], ["All industries"]),
 ];
+
+/** Slugs that were renamed. The old address forwards to the new one. */
+export const MOVED: Record<string, string> = { "financed-emissions-coal-exposure": "green-project-financing" };

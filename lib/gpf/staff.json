@@ -1,0 +1,2228 @@
+{
+ "version": "0.2",
+ "updated": "12 November 2026",
+ "datapoints": {
+  "SF01": {
+   "seenAt": "p. 406, 407",
+   "value": "315,841",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF02": {
+   "seenAt": "p. 166, 406",
+   "value": "294,250",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF03": {
+   "seenAt": "p. 203, 406, 407",
+   "value": "21.11",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF04": {
+   "seenAt": "p. 9, 203, 407",
+   "value": "IDR166.2 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF05": {
+   "seenAt": "p. 203",
+   "value": "11.1",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF06": {
+   "seenAt": "p. 9, 203, 407",
+   "value": "IDR149.6 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF07": {
+   "seenAt": "p. 408",
+   "value": "67,964 (printed unit: IDR million)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF08": {
+   "seenAt": "p. 408",
+   "value": "199",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SF09": {
+   "seenAt": "p. 408",
+   "value": "7,118 (printed unit: IDR million)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC01": {
+   "seenAt": "p. 406",
+   "value": "12,876",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC02": {
+   "seenAt": "p. 406",
+   "value": "– (dash)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC03": {
+   "seenAt": "p. 406",
+   "value": "– (dash)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC04": {
+   "seenAt": "p. 406",
+   "value": "115,662",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC05": {
+   "seenAt": "p. 406",
+   "value": "– (dash)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC06": {
+   "seenAt": "p. 406",
+   "value": "10,299",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC07": {
+   "seenAt": "p. 406",
+   "value": "5,789",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC08": {
+   "seenAt": "p. 406",
+   "value": "– (dash)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC09": {
+   "seenAt": "p. 406",
+   "value": "15,047",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC10": {
+   "seenAt": "p. 406",
+   "value": "6,539",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC11": {
+   "seenAt": "p. 406",
+   "value": "9,557",
+   "decision": "Keep",
+   "comment": null
+  },
+  "KC12": {
+   "seenAt": "p. 407",
+   "value": "140,072",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP01": {
+   "seenAt": "p. 8, 208, 407",
+   "value": "IDR3.80 trillion (limit)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP02": {
+   "seenAt": "p. 208, 407",
+   "value": "IDR0.25 trillion (limit)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP03": {
+   "seenAt": "p. 8, 208, 407",
+   "value": "IDR4.11 trillion (limit)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP04": {
+   "seenAt": "p. 209, 407",
+   "value": "– (dash); 0.74 trillion in 2023",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP05": {
+   "seenAt": "p. 8, 214, 407",
+   "value": "IDR0.71 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP06": {
+   "seenAt": "p. 208, 214, 408",
+   "value": "1,282 (p. 408); IDR1.8 trillion (p. 208, 214)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP07": {
+   "seenAt": "p. 208",
+   "value": "12.9 (2024: 7.4)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "SP08": {
+   "seenAt": "p. 208",
+   "value": "0.01 (scope not stated)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU01": {
+   "seenAt": "p. 202, 406",
+   "value": "28,341",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU02": {
+   "seenAt": "p. 406",
+   "value": "20,003",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU03": {
+   "seenAt": "p. 407",
+   "value": "47.07",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU04": {
+   "seenAt": "p. 208, 408",
+   "value": "4,483",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU05": {
+   "seenAt": "p. 208, 408",
+   "value": "88",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FU06": {
+   "seenAt": "p. 405",
+   "value": "5",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE01": {
+   "seenAt": "p. 164, 165, 411",
+   "value": "20.3",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE02": {
+   "seenAt": "p. 164, 411",
+   "value": "23.12",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE03": {
+   "seenAt": "p. 164, 411",
+   "value": "60.9",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE04": {
+   "seenAt": "p. 166, 411",
+   "value": "1.04",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE05": {
+   "seenAt": "p. 166, 411",
+   "value": "3.14",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FE06": {
+   "seenAt": "p. 166, 411",
+   "value": "2.27",
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO01": {
+   "seenAt": "p. 187",
+   "value": "Y: 'Not providing financing to new mining operations (exploration phase)'",
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO02": {
+   "seenAt": "p. 187",
+   "value": "Conditional (term must consider PLN's coal phase-out plan)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO03": {
+   "seenAt": "Searched all 490 pages: no rupiah figure for coal lending",
+   "value": null,
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO04": {
+   "seenAt": "p. 164, 165",
+   "value": "2060",
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO05": {
+   "seenAt": "No dated interim target found on the pages read",
+   "value": null,
+   "decision": "Keep",
+   "comment": null
+  },
+  "PO06": {
+   "seenAt": "p. 120",
+   "value": "Y",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FW01": {
+   "seenAt": "p. 166, 178, 180, 202",
+   "value": "POJK 51/2017 categories; Sustainable Finance Framework (2024); TKBI and THI quarterly reporting",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FW02": {
+   "seenAt": "p. 179, 211",
+   "value": "S&P Global Ratings (2024 framework); Sustainalytics (2021 bond framework)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FW03": {
+   "seenAt": "p. 211, 460",
+   "value": "SDGs Hub, University of Indonesia (Green Bond Phase I)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN01": {
+   "seenAt": "Annual Report 2025 p. 17 and 34 print consolidated loans only. Bank only comes from a director's statement in the press, 5 February 2026",
+   "value": "IDR1,497 trillion (press). Implied by SF01 ÷ SF03: 1,496 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN02": {
+   "seenAt": "p. 8. Annual Report 2025 p. 34 agrees (web reading)",
+   "value": "IDR2,829.95 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN03": {
+   "seenAt": "p. 8. Annual Report 2025 p. 36 agrees (web reading)",
+   "value": "IDR56.3 trillion",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN04": {
+   "seenAt": "Annual Report 2025 p. 37",
+   "value": "0.96",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN05": {
+   "seenAt": "Annual Report 2025 p. 37",
+   "value": "4.59",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN06": {
+   "seenAt": "Annual Report 2025 p. 37",
+   "value": "3.19",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN07": {
+   "seenAt": "Annual Report 2025 p. 35 prints the consolidated net figure. The bank-only nominal behind FU03 is not confirmed",
+   "value": "62,205,231 (IDR million, consolidated, net)",
+   "decision": "Keep",
+   "comment": null
+  },
+  "FN08": {
+   "seenAt": "Annual Report 2025: the loans note was not reached. Press reports IDR86 trillion for the corporate segment's mining services portfolio, September 2025",
+   "value": null,
+   "decision": null,
+   "comment": "New in v0.2. Follows from your decision on coal exposure. Keep, Change or Drop?"
+  }
+ },
+ "tables": [
+  {
+   "head": [
+    "Ref",
+    "Item (as labelled in the source)",
+    "Unit as printed",
+    "2025",
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "Page",
+    "Note",
+    "Source and how read"
+   ],
+   "rows": [
+    [
+     "SF01",
+     "Total KKUB portfolio",
+     "IDR billion",
+     "315,841",
+     "292,507",
+     "264,080",
+     "228,764",
+     "",
+     "406, 407",
+     "Press reports IDR228.8 trillion for December 2022",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SF02",
+     "Target: total loans for sustainable business activities",
+     "IDR billion",
+     "294,250",
+     "",
+     "",
+     "",
+     "",
+     "406",
+     "Only the 2025 target is printed",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SF03",
+     "% of sustainable financing to total bank loans (data table, p. 406)",
+     "%",
+     "21.11",
+     "22.32",
+     "24.30",
+     "24.50",
+     "",
+     "406",
+     "Printed with decimal commas for 2024 and 2023. Press reports 24.5% for December 2022",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SF03b",
+     "% share of sustainable financing (second table, p. 407)",
+     "%",
+     "21.11",
+     "22.31",
+     "24.32",
+     "",
+     "",
+     "407",
+     "Differs from p. 406 for 2024 and 2023",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SF04",
+     "Green portfolio (p. 407; 2022 from the 2024 report)",
+     "IDR trillion",
+     "166",
+     "149",
+     "129",
+     "106.40",
+     "",
+     "407",
+     "p. 9 and 203 print 166.2 for 2025. The 2024 report prints 129.20 for 2023",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SF06",
+     "Social portfolio (p. 407; 2022 from the 2024 report)",
+     "IDR trillion",
+     "150",
+     "144",
+     "135",
+     "122.40",
+     "",
+     "407",
+     "p. 9 and 203 print 149.6 for 2025. The 2024 report prints 134.87 for 2023",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC01",
+     "Renewable energy",
+     "IDR billion",
+     "12,876",
+     "11,773",
+     "9,727",
+     "6,149",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC02",
+     "Energy efficiency",
+     "IDR billion",
+     "0",
+     "0",
+     "0",
+     "0",
+     "",
+     "406",
+     "Printed as dash",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC03",
+     "Pollution prevention and control",
+     "IDR billion",
+     "0",
+     "0",
+     "0",
+     "0",
+     "",
+     "406",
+     "Printed as dash",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC04",
+     "Sustainable management of natural resources and land use",
+     "IDR billion",
+     "115,662",
+     "111,432",
+     "102,413",
+     "92,956",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC05",
+     "Conservation of terrestrial and aquatic biodiversity",
+     "IDR billion",
+     "0",
+     "0",
+     "0",
+     "0",
+     "",
+     "406",
+     "Printed as dash",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC06",
+     "Clean transportation",
+     "IDR billion",
+     "10,299",
+     "7,545",
+     "3,926",
+     "3,107",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC07",
+     "Water and wastewater treatment",
+     "IDR billion",
+     "5,789",
+     "1,176",
+     "1,171",
+     "867",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC08",
+     "Climate change adaptation",
+     "IDR billion",
+     "0",
+     "0",
+     "0",
+     "0",
+     "",
+     "406",
+     "Printed as dash",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC09",
+     "Eco-efficient products that reduce resource use and pollution",
+     "IDR billion",
+     "15,047",
+     "10,621",
+     "5,354",
+     "3,307",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC10",
+     "Green buildings meeting standards/certifications",
+     "IDR billion",
+     "6,539",
+     "6,268",
+     "6,612",
+     "16",
+     "",
+     "406",
+     "16 in 2022, 6,612 in 2023",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC11",
+     "Other environmentally friendly business activities",
+     "IDR billion",
+     "9,557",
+     "9,644",
+     "8,776",
+     "5,067",
+     "",
+     "406",
+     "",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "KC12",
+     "MSME activities (KKUB table)",
+     "IDR billion",
+     "140,072",
+     "133,548",
+     "126,101",
+     "117,295",
+     "",
+     "407",
+     "The MSME breakdown table on the same page totals 125,488 for 2023",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SF07",
+     "Outstanding loans, ISPO/RSPO certified, total",
+     "IDR million (as printed)",
+     "67,964",
+     "89,666",
+     "97,309",
+     "",
+     "",
+     "408",
+     "Magnitude suggests IDR billion",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SF09",
+     "Outstanding loans, ISPO/RSPO in progress, total",
+     "IDR million (as printed)",
+     "7,118",
+     "20,520",
+     "13,281",
+     "",
+     "",
+     "408",
+     "Magnitude suggests IDR billion",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SF08",
+     "Customers with ISPO/RSPO certification, total",
+     "Debtors",
+     "199",
+     "211",
+     "307",
+     "",
+     "",
+     "408",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SP01",
+     "Green loan",
+     "IDR trillion",
+     "3.80",
+     "3.78",
+     "3.50",
+     "4.67",
+     "",
+     "407",
+     "p. 208 calls it a limit",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SP03",
+     "Sustainability-linked loan",
+     "IDR trillion",
+     "4.11",
+     "3.02",
+     "0.65",
+     "1.49",
+     "",
+     "407",
+     "p. 208 calls it a limit",
+     "2023 to 2025: Sustainability Report 2025, local file, page-checked. 2022: Sustainability Report 2024 p. 283 to 286, web reading, page not checked"
+    ],
+    [
+     "SP05",
+     "Green mortgage",
+     "IDR trillion",
+     "0.71",
+     "0.58",
+     "",
+     "",
+     "",
+     "407",
+     "2023 printed as dash",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SP06",
+     "Electric vehicle financing",
+     "IDR billion",
+     "1,282",
+     "910",
+     "393",
+     "",
+     "",
+     "408",
+     "p. 208 and 214 print IDR1.8 trillion for 2025",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SP07",
+     "Revenue from sustainable products, % of total revenue",
+     "%",
+     "12.90",
+     "7.40",
+     "",
+     "",
+     "",
+     "208",
+     "Bank only",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "SP08",
+     "NPL ratio (sustainable products sentence)",
+     "%",
+     "0.01",
+     "",
+     "",
+     "",
+     "",
+     "208",
+     "Scope not stated",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FU01",
+     "Sustainable funding, nominal value",
+     "IDR billion",
+     "28,341",
+     "17,876",
+     "17,318",
+     "",
+     "",
+     "406",
+     "The 2024 report prints 18,000, 5,000 and 12,454 for 2024, 2023 and 2022 under 'fundraising': amounts raised in the year, not outstanding",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FU02",
+     "Issued securities meeting the criteria",
+     "IDR billion",
+     "20,003",
+     "9,829",
+     "9,619",
+     "",
+     "",
+     "406",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FU03",
+     "Issued securities, % of total",
+     "%",
+     "47.07",
+     "36.13",
+     "23.47",
+     "",
+     "",
+     "407",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FU04",
+     "Green sukuk held",
+     "IDR billion",
+     "4,483",
+     "3,116",
+     "3,047",
+     "",
+     "",
+     "408",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FU05",
+     "Green bond held",
+     "IDR billion",
+     "88",
+     "292",
+     "180",
+     "",
+     "",
+     "408",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE01",
+     "Total financed emissions",
+     "Million tCO2e",
+     "20.30",
+     "19.40",
+     "18.10",
+     "",
+     "",
+     "165, 411",
+     "Each column uses the prior December's financing data",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE02",
+     "Financed emissions intensity",
+     "tCO2e / IDR billion",
+     "23.12",
+     "26.40",
+     "31.83",
+     "",
+     "",
+     "411",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE03",
+     "Financed emissions portfolio coverage",
+     "%",
+     "60.90",
+     "56.10",
+     "44.40",
+     "",
+     "",
+     "411",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE04",
+     "Absolute emissions: coal",
+     "Million tCO2e",
+     "1.04",
+     "0.63",
+     "0.55",
+     "",
+     "",
+     "411",
+     "The 2024 report prints 0.62 for 2024 (web reading)",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE05",
+     "Absolute emissions: oil and gas",
+     "Million tCO2e",
+     "3.14",
+     "1.22",
+     "1.38",
+     "",
+     "",
+     "411",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FE06",
+     "Absolute emissions: power generation",
+     "Million tCO2e",
+     "2.27",
+     "2.23",
+     "2.38",
+     "",
+     "",
+     "411",
+     "The 2024 report prints 2.40 for 2023 (web reading)",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FN02",
+     "Total consolidated assets",
+     "IDR trillion",
+     "2,830",
+     "2,427",
+     "2,174",
+     "",
+     "",
+     "8",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "FN03",
+     "Net consolidated profit",
+     "IDR trillion",
+     "56.30",
+     "55.78",
+     "55.06",
+     "",
+     "",
+     "8",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "AR1",
+     "Loans and sharia receivables/financing, consolidated",
+     "IDR million",
+     "1,849,967,956",
+     "1,623,216,612",
+     "1,359,832,195",
+     "1,172,599,882",
+     "1,026,224,827",
+     "AR 34",
+     "The chart on AR p. 17 and the press give IDR1,895 trillion consolidated for 2025. The basis of the difference was not read",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "AR2",
+     "Total assets, consolidated",
+     "IDR million",
+     "2,829,948,026",
+     "2,427,223,262",
+     "2,174,219,449",
+     "1,992,544,687",
+     "1,725,611,128",
+     "AR 34",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "AR3",
+     "Net income attributable to parent",
+     "IDR million",
+     "56,293,950",
+     "55,782,742",
+     "55,060,057",
+     "41,170,637",
+     "28,028,155",
+     "AR 36",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "AR4",
+     "Debt securities issued, net, consolidated",
+     "IDR million",
+     "62,205,231",
+     "41,141,067",
+     "50,317,764",
+     "45,774,139",
+     "45,138,342",
+     "AR 35",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "FN04",
+     "Gross NPL ratio, bank only",
+     "%",
+     "0.96",
+     "0.97",
+     "1.02",
+     "1.88",
+     "2.81",
+     "AR 37",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "FN05",
+     "Net interest margin, bank only",
+     "%",
+     "4.59",
+     "4.93",
+     "5.25",
+     "5.16",
+     "4.73",
+     "AR 37",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "FN06",
+     "Return on assets, bank only",
+     "%",
+     "3.19",
+     "3.59",
+     "4.03",
+     "3.30",
+     "2.53",
+     "AR 37",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "AR5",
+     "MSME loans, individual (bank only), asset quality table",
+     "IDR million",
+     "140,071,800",
+     "",
+     "",
+     "",
+     "",
+     "AR 405",
+     "",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "AR6",
+     "Non-MSME loans, individual (bank only), asset quality table",
+     "IDR million",
+     "1,342,898,565",
+     "",
+     "",
+     "",
+     "",
+     "AR 405",
+     "MSME plus non-MSME is 1,482,970 billion, below the 1,497 trillion in the press. Basis of the gap not read",
+     "Annual Report 2025, web reading, page not checked"
+    ],
+    [
+     "PR1",
+     "Bank-only loans, December 2025 (director's statement)",
+     "IDR trillion",
+     "1,497",
+     "",
+     "",
+     "",
+     "",
+     "Press",
+     "Reported by CNBC Indonesia, 5 February 2026, and IQPlus via BCA Sekuritas, 6 February 2026. A Kontan article of 5 February 2026 labels 1,894 trillion as bank only; that is the consolidated figure",
+     "Press, web search"
+    ]
+   ]
+  },
+  {
+   "head": [
+    "Ref",
+    "Project (as labelled)",
+    "Instrument and report",
+    "Energy generated (MWh per year)",
+    "Emissions avoided (tCO2e per year)",
+    "",
+    "",
+    "",
+    "Page",
+    "Note",
+    "Source and how read"
+   ],
+   "rows": [
+    [
+     "IM0",
+     "Hydro power plant",
+     "Green Bond Phase I, report as of October 2024",
+     "533,038",
+     "58,364",
+     "",
+     "",
+     "",
+     "SR 2024 p. 328",
+     "Report says 'minimum avoided'",
+     "Sustainability Report 2024, web reading, page not checked"
+    ],
+    [
+     "IM1",
+     "Hydro power plant",
+     "Green Bond Phase I, report as of October 2025",
+     "524,218",
+     "58,364",
+     "",
+     "",
+     "",
+     "459",
+     "Report says 'minimum avoided'",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "IM2",
+     "Hydro Power Plant Project #1",
+     "Sustainability Bond USD, report as of October 2025",
+     "104,317",
+     "83,975",
+     "",
+     "",
+     "",
+     "484",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "IM3",
+     "Hydro Power Plant Project #2",
+     "Sustainability Bond USD, report as of October 2025",
+     "29,587",
+     "27,812",
+     "",
+     "",
+     "",
+     "484",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "IM4",
+     "Hydro Power Plant Project #3",
+     "Sustainability Bond USD, report as of October 2025",
+     "73,624",
+     "69,943",
+     "",
+     "",
+     "",
+     "484",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "IM5",
+     "Hydro Power Plant Project #4",
+     "Sustainability Bond USD, report as of October 2025",
+     "137,957",
+     "129,680",
+     "",
+     "",
+     "",
+     "484",
+     "",
+     "Sustainability Report 2025, local file, page-checked"
+    ],
+    [
+     "EF1",
+     "Emission factor cited: Sumatra Selatan interconnection grid (tCO2e per MWh)",
+     "Green Bond Phase I, report as of October 2024",
+     "0.95",
+     "",
+     "",
+     "",
+     "",
+     "SR 2024 p. 328",
+     "Source cited by the report: energy ministry electricity emission factors, 2019",
+     "Sustainability Report 2024, web reading, page not checked"
+    ],
+    [
+     "EF2",
+     "Second factor cited, labelled as the hydro plant factor (tCO2e per MWh)",
+     "Green Bond Phase I, report as of October 2024",
+     "0.84",
+     "",
+     "",
+     "",
+     "",
+     "SR 2024 p. 328",
+     "Source cited by the report: energy ministry electricity emission factors, 2019",
+     "Sustainability Report 2024, web reading, page not checked"
+    ]
+   ]
+  },
+  {
+   "head": [
+    "Ref",
+    "Item",
+    "Unit",
+    "Value",
+    "Share of total loans, %",
+    "",
+    "",
+    "",
+    "Date of figure",
+    "Note",
+    "Source"
+   ],
+   "rows": [
+    [
+     "PX1",
+     "Sustainable financing (KKUB)",
+     "IDR trillion",
+     "148.19",
+     "20.4",
+     "",
+     "",
+     "",
+     "December 2019",
+     "Described in the article as green lending; MSME was the largest part",
+     "Bisnis, 4 February 2020"
+    ],
+    [
+     "PX2",
+     "Sustainable financing (KKUB)",
+     "IDR trillion",
+     "156.80",
+     "20.9",
+     "",
+     "",
+     "",
+     "September 2020",
+     "",
+     "Kontan, 12 January 2021"
+    ],
+    [
+     "PX3",
+     "Sustainable financing (KKUB)",
+     "IDR trillion",
+     "187.40",
+     "23.0",
+     "",
+     "",
+     "",
+     "September 2021",
+     "",
+     "Kontan, 7 December 2021"
+    ],
+    [
+     "PX4",
+     "Sustainable financing (KKUB)",
+     "IDR trillion",
+     "228.80",
+     "24.5",
+     "",
+     "",
+     "",
+     "December 2022",
+     "Agrees with SF01 and SF03 for 2022. Green: 106.4 trillion, 11.4%",
+     "Bisnis, 15 March 2023"
+    ],
+    [
+     "PX5",
+     "Mining services, corporate segment portfolio",
+     "IDR trillion",
+     "86.00",
+     "",
+     "",
+     "",
+     "",
+     "September 2025",
+     "Not year end. Corporate segment only. Not coal-specific",
+     "Bisnis, 1 December 2025"
+    ]
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1. Categories add up",
+   "Sum of the twelve categories",
+   "315,841",
+   "292,007",
+   "264,080",
+   "228,764",
+   ""
+  ],
+  [
+   "",
+   "Sum minus the printed total (SF01). Should be 0",
+   "0",
+   "-500",
+   "0",
+   "0",
+   "2024 is off by 500: one printed figure for 2024 is wrong. The green side ties (next check), so the error is in MSME, in 'other', or in the total. 2022 ties."
+  ],
+  [
+   "2. What 'green' contains",
+   "Categories 1 to 10 (all green categories except 'other'), IDR billion",
+   "166,212",
+   "148,815",
+   "129,203",
+   "106,402",
+   ""
+  ],
+  [
+   "",
+   "Printed green portfolio, converted to IDR billion",
+   "166,000",
+   "149,000",
+   "129,000",
+   "106,400",
+   "Matches categories 1 to 10 within rounding in all four years, so 'other environmentally friendly' is not in the green figure and the grouping did not change between 2022 and 2025."
+  ],
+  [
+   "",
+   "MSME + 'other environmentally friendly', IDR billion",
+   "149,629",
+   "143,192",
+   "134,877",
+   "122,362",
+   ""
+  ],
+  [
+   "",
+   "Printed social portfolio, converted to IDR billion",
+   "150,000",
+   "144,000",
+   "135,000",
+   "122,400",
+   "2025, 2023 and 2022 match within rounding. 2024 is short by about 800, which the missing 500 would close."
+  ],
+  [
+   "3. Make-up of the green book",
+   "Renewable energy as % of categories 1 to 10",
+   "7.7%",
+   "7.9%",
+   "7.5%",
+   "5.8%",
+   ""
+  ],
+  [
+   "",
+   "Natural resources and land use as % of categories 1 to 10",
+   "69.6%",
+   "74.9%",
+   "79.3%",
+   "87.4%",
+   "One category is 70% to 87% of the green book. Its share falls each year as other categories grow."
+  ],
+  [
+   "4. Certified palm oil inside land use",
+   "Certified palm oil loans ÷ land use category (if the printed 'IDR million' is really IDR billion)",
+   "58.8%",
+   "80.5%",
+   "95.0%",
+   "",
+   "Falls sharply. Either the unit reading is wrong or a growing part of the category is not certified. Due diligence item."
+  ],
+  [
+   "5. Implied total loans",
+   "SF01 ÷ SF03, IDR billion",
+   "1,496,168",
+   "1,310,515",
+   "1,086,749",
+   "933,731",
+   "2025 is confirmed by check 8."
+  ],
+  [
+   "",
+   "Year-on-year growth of implied total loans",
+   "14.2%",
+   "20.6%",
+   "16.4%",
+   "",
+   "Total loans grow faster than sustainable loans from 2023, which is why the share falls."
+  ],
+  [
+   "",
+   "Year-on-year growth of sustainable financing",
+   "8.0%",
+   "10.8%",
+   "15.4%",
+   "",
+   ""
+  ],
+  [
+   "6. Funding against lending",
+   "Sustainable funding ÷ green portfolio (categories 1 to 10)",
+   "17.1%",
+   "12.0%",
+   "13.4%",
+   "",
+   "Labelled funding covers a small part of the green book; most green lending is funded from general deposits."
+  ],
+  [
+   "7. Implied securities issued",
+   "FU02 ÷ FU03, IDR billion",
+   "42,496",
+   "27,205",
+   "40,984",
+   "",
+   ""
+  ],
+  [
+   "",
+   "Annual report: debt securities issued, net, consolidated, IDR billion",
+   "62,205",
+   "41,141",
+   "50,318",
+   "45,774",
+   ""
+  ],
+  [
+   "",
+   "Implied ÷ annual report figure",
+   "68.3%",
+   "66.1%",
+   "81.5%",
+   "",
+   "Two-thirds to four-fifths of the consolidated net figure. The bases differ (bank only against consolidated), so the denominator of FU03 is still unconfirmed."
+  ],
+  [
+   "8. Bank-only loans",
+   "Reported in the press for December 2025, IDR billion",
+   "1,497,000",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "Implied (check 5) minus reported, as % of reported",
+   "-0.06%",
+   "",
+   "",
+   "",
+   "Within 0.1%. The share in SF03 is measured against bank-only loans of about IDR1,497 trillion."
+  ],
+  [
+   "9. MSME ties to the annual report",
+   "KKUB MSME category minus MSME loans in the annual report's bank-only table, IDR billion",
+   "0.2",
+   "",
+   "",
+   "",
+   "Difference under IDR1 billion: the MSME category is the bank's whole MSME book."
+  ],
+  [
+   "10. Sustainability report ties to annual report",
+   "Total assets: sustainability report (trillion) minus annual report, IDR billion",
+   "2.0",
+   "-3.3",
+   "-9.4",
+   "",
+   "Rounding only."
+  ],
+  [
+   "",
+   "Net profit: sustainability report (trillion) minus annual report, IDR billion",
+   "6.1",
+   "-2.7",
+   "-0.1",
+   "",
+   "Rounding only."
+  ],
+  [
+   "11. Ratios against the sustainable share",
+   "Gross NPL, bank only, % (annual report)",
+   "0.96",
+   "0.97",
+   "1.02",
+   "1.88",
+   "Context for the analysis stage: NPL falls and the sustainable share falls over the same years. No conclusion is drawn here."
+  ]
+ ],
+ "checksExtra": [
+  [
+   "12. Avoided emissions per MWh",
+   "Emissions avoided ÷ energy generated, for each hydro project in the bond reports",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Project",
+   "Instrument and report",
+   "tCO2e per MWh",
+   "",
+   "",
+   "",
+   "Reading"
+  ],
+  [
+   "Hydro power plant",
+   "Green Bond Phase I, report as of October 2024",
+   "0.109",
+   "",
+   "",
+   "",
+   "The Green Bond figure is about one-eighth of the Sustainability Bond figures. The two reports use different methods."
+  ],
+  [
+   "Hydro power plant",
+   "Green Bond Phase I, report as of October 2025",
+   "0.111",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hydro Power Plant Project #1",
+   "Sustainability Bond USD, report as of October 2025",
+   "0.805",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hydro Power Plant Project #2",
+   "Sustainability Bond USD, report as of October 2025",
+   "0.940",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hydro Power Plant Project #3",
+   "Sustainability Bond USD, report as of October 2025",
+   "0.950",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hydro Power Plant Project #4",
+   "Sustainability Bond USD, report as of October 2025",
+   "0.940",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Green Bond hydro plant: rebuild from the factors cited",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "Step",
+   "Report as of October 2024",
+   "Report as of October 2025",
+   "",
+   "",
+   "Reading"
+  ],
+  [
+   "",
+   "Difference between the two factors cited, tCO2e per MWh",
+   "0.11",
+   "0.11",
+   "",
+   "",
+   "Equals the 0.11 per MWh in the table above."
+  ],
+  [
+   "",
+   "Factor difference × energy generated, tCO2e",
+   "58,634",
+   "57,664",
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "Printed emissions avoided, tCO2e",
+   "58,364",
+   "58,364",
+   "",
+   "",
+   "The same figure is printed in both reports although the energy figure changed."
+  ],
+  [
+   "",
+   "Printed minus rebuilt, tCO2e",
+   "-270",
+   "700",
+   "",
+   "",
+   "Small in both years. The 2024 figures are a web reading and need a page check before this is relied on."
+  ]
+ ],
+ "allocation": [
+  {
+   "instrument": "Sustainability Bond USD (2021)",
+   "source": "Sustainability Bond Report 2022, p. 4",
+   "asOf": "31 December 2021",
+   "unit": "USD million",
+   "how": "Web reading, page not checked",
+   "lines": [
+    {
+     "category": "Renewable energy (geothermal)",
+     "basis": "Financed (2021)",
+     "amount": "105",
+     "share": "35%"
+    },
+    {
+     "category": "Sustainable water and wastewater management",
+     "basis": "Refinanced (2020)",
+     "amount": "34",
+     "share": "11%"
+    },
+    {
+     "category": "Healthcare",
+     "basis": "Refinanced (2019)",
+     "amount": "50",
+     "share": "17%"
+    },
+    {
+     "category": "Gender equality (women-owned micro lending)",
+     "basis": "Refinanced (2019)",
+     "amount": "68",
+     "share": "23%"
+    },
+    {
+     "category": "Decent work and economic growth",
+     "basis": "Financed and refinanced (2021 and 2019)",
+     "amount": "28",
+     "share": "9%"
+    },
+    {
+     "category": "Sustainable cities and communities (affordable housing)",
+     "basis": "Refinanced (2019)",
+     "amount": "14",
+     "share": "5%"
+    }
+   ],
+   "sum": "299",
+   "printed": "300",
+   "note": "Printed split: green 46% (USD139 million), social 54% (USD161 million). A chart prints 60% and 40%; the 2022 annual review's figures fit 60% refinanced. The rows add to 299."
+  },
+  {
+   "instrument": "Sustainability Bond USD (2021)",
+   "source": "Sustainability Report 2025, p. 482, 483",
+   "asOf": "31 October 2025",
+   "unit": "USD million",
+   "how": "Local file, page-checked",
+   "lines": [
+    {
+     "category": "Renewable energy (hydro)",
+     "basis": "Financed and refinanced (2020 to 2024)",
+     "amount": "93",
+     "share": "31%"
+    },
+    {
+     "category": "Clean transportation",
+     "basis": "Financed and refinanced (2020, 2022, 2023)",
+     "amount": "15",
+     "share": "5%"
+    },
+    {
+     "category": "Sustainable water and wastewater management",
+     "basis": "Financed (2023)",
+     "amount": "11",
+     "share": "4%"
+    },
+    {
+     "category": "Sustainable cities and communities",
+     "basis": "Financed (2022 to 2025)",
+     "amount": "147",
+     "share": "49%"
+    },
+    {
+     "category": "Healthcare",
+     "basis": "Financed and refinanced (2019, 2020, 2021, 2023)",
+     "amount": "19",
+     "share": "6%"
+    },
+    {
+     "category": "Decent work and economic growth",
+     "basis": "Financed (2022 to 2025)",
+     "amount": "15",
+     "share": "5%"
+    }
+   ],
+   "sum": "300",
+   "printed": "300",
+   "note": "Printed split: green 40% (USD119 million), social 60% (USD181 million); refinanced 9%, financed 91%. Geothermal and gender equality, 58% of the December 2021 allocation, no longer appear."
+  },
+  {
+   "instrument": "Green Bond I Phase I (2023)",
+   "source": "Sustainability Report 2024, p. 327",
+   "asOf": "October 2024",
+   "unit": "IDR billion",
+   "how": "Web reading, page not checked",
+   "lines": [
+    {
+     "category": "Renewable energy (hydro)",
+     "basis": "Refinanced (2023)",
+     "amount": "3,030",
+     "share": "61%"
+    },
+    {
+     "category": "Natural resources and land use (certified palm oil)",
+     "basis": "Refinanced (2019, 2023)",
+     "amount": "1,958",
+     "share": "39%"
+    }
+   ],
+   "sum": "4,988",
+   "printed": "4,988",
+   "note": ""
+  },
+  {
+   "instrument": "Green Bond I Phase I (2023)",
+   "source": "Sustainability Report 2025, p. 458",
+   "asOf": "October 2025",
+   "unit": "IDR billion",
+   "how": "Local file, page-checked",
+   "lines": [
+    {
+     "category": "Renewable energy (hydro)",
+     "basis": "Refinanced (2023)",
+     "amount": "2,810",
+     "share": "56%"
+    },
+    {
+     "category": "Natural resources and land use (certified palm oil)",
+     "basis": "Refinanced (2019, 2023)",
+     "amount": "2,178",
+     "share": "44%"
+    }
+   ],
+   "sum": "4,988",
+   "printed": "4,988",
+   "note": "IDR220 billion moved from renewable energy to certified palm oil between the two reports."
+  },
+  {
+   "instrument": "Green Bond I Phase II (2025)",
+   "source": "Sustainability Report 2025, p. 470",
+   "asOf": "October 2025",
+   "unit": "IDR billion",
+   "how": "Local file, page-checked",
+   "lines": [
+    {
+     "category": "Clean transportation (electric vehicles, battery cells)",
+     "basis": "Refinanced and financed (2024, 2025)",
+     "amount": "1,404",
+     "share": "28%"
+    },
+    {
+     "category": "Natural resources and land use (certified palm oil)",
+     "basis": "Refinanced and financed (2023 to 2025)",
+     "amount": "3,589",
+     "share": "72%"
+    }
+   ],
+   "sum": "4,993",
+   "printed": "4,993",
+   "note": ""
+  }
+ ],
+ "findings": [
+  {
+   "no": "1",
+   "what": "The twelve categories for 2024 add up to 292,007, but the printed total is 292,507.",
+   "pages": "406, 407",
+   "meaning": "Rule in SF01: categories must add up; if not, record both and mark Low. See CHECKS 1."
+  },
+  {
+   "no": "2",
+   "what": "MSME for 2023 is 126,101 in the category table and 125,488 in the MSME breakdown on the same page.",
+   "pages": "407",
+   "meaning": "Rule: the category table is the source for KC12."
+  },
+  {
+   "no": "3",
+   "what": "The share of sustainable financing is 22.32 and 24.30 on one page and 22.31 and 24.32 on the next.",
+   "pages": "406, 407",
+   "meaning": "Rule in SF03: record the data-table figure and note the other."
+  },
+  {
+   "no": "4",
+   "what": "Green Bond Phase I and II are listed as '5' under the unit 'IDR billion'. The amount is IDR5 trillion.",
+   "pages": "408",
+   "meaning": "Rule: record units as printed and flag; instrument amounts come from the instrument pages."
+  },
+  {
+   "no": "5",
+   "what": "Certified palm oil loan balances are printed in 'IDR million' (67,964). With 199 corporate and commercial debtors the figure reads as IDR billion.",
+   "pages": "408",
+   "meaning": "Rule in SF07: record the unit as printed and the suspected unit in Notes. Reviewer to confirm."
+  },
+  {
+   "no": "6",
+   "what": "The oversubscription of 2.55 times is given for Green Bond Phase II on one page and for the Sustainability Bond IDR on another, which elsewhere shows 3.10 times.",
+   "pages": "210, 212",
+   "meaning": "Instrument fields come from the instrument table; text that disagrees is noted."
+  },
+  {
+   "no": "7",
+   "what": "Electric vehicle financing is IDR1.8 trillion in the text and 1,282 billion in the data table.",
+   "pages": "208, 214, 408",
+   "meaning": "Rule in section C: record the data-table figure and note the other, with the basis (outstanding or disbursed)."
+  },
+  {
+   "no": "8",
+   "what": "The printed green portfolio equals categories 1 to 10. 'Other environmentally friendly activities' (9,557) sits in the social portfolio with MSME.",
+   "pages": "9, 203, 406, 407",
+   "meaning": "Green and social are recorded as printed and never built from categories. See CHECKS 2."
+  },
+  {
+   "no": "9",
+   "what": "Avoided emissions per MWh are about 0.11 for the Green Bond hydro plant and 0.81 to 0.95 for the Sustainability Bond hydro plants.",
+   "pages": "459, 484",
+   "meaning": "Impact figures are recorded per project with the method note. See CHECKS 12 and DD04."
+  },
+  {
+   "no": "10",
+   "what": "Certified palm oil loans fall from 97,309 to 67,964 while the land use category rises from 102,413 to 115,662.",
+   "pages": "406, 408",
+   "meaning": "SF07 is in the core set. See CHECKS 4 and DD06."
+  },
+  {
+   "no": "11",
+   "what": "All Green Bond Phase I proceeds refinanced existing loans, some made in 2019.",
+   "pages": "458",
+   "meaning": "Instrument record has 'new lending or refinancing' with loan years. See DD03."
+  },
+  {
+   "no": "12",
+   "what": "Financed emissions columns labelled 2023, 2024 and 2025 use financing data from the December before.",
+   "pages": "165",
+   "meaning": "Rule in section E: record under the column year and write the data year in Notes."
+  },
+  {
+   "no": "13",
+   "what": "Sustainable financing grows every year, but its share of total loans falls: 24.3%, 22.3%, 21.1%.",
+   "pages": "406",
+   "meaning": "Both the amount and the share are datapoints. See CHECKS 5."
+  },
+  {
+   "no": "14",
+   "what": "The 2021 Sustainability Bond is 46% green and 54% social in the summary, and 40% green and 60% social in its allocation report.",
+   "pages": "8, 483",
+   "meaning": "Explained by finding 15: the summary page still prints the December 2021 split."
+  },
+  {
+   "no": "15",
+   "what": "The 2021 Sustainability Bond's allocation was replaced between reports. December 2021: geothermal 105, women-owned micro lending 68, healthcare 50. October 2025: sustainable cities 147, hydro 93; geothermal and gender equality are gone.",
+   "pages": "482, 483; Sustainability Bond Report 2022 p. 4 (web reading)",
+   "meaning": "Allocation is a snapshot with an as-of date; each report adds one. New sheet ALLOCATION HISTORY."
+  },
+  {
+   "no": "16",
+   "what": "Green Bond Phase I: renewable energy fell from 3,030 to 2,810 and certified palm oil rose from 1,958 to 2,178 between October 2024 and October 2025.",
+   "pages": "458; Sustainability Report 2024 p. 327 (web reading)",
+   "meaning": "Same rule as finding 15. See DD06."
+  },
+  {
+   "no": "17",
+   "what": "The green bond hydro figure is built from the difference of two factors (0.95 and 0.84). The same 58,364 tCO2e is printed in 2024 and 2025 although the energy figure changed.",
+   "pages": "459; Sustainability Report 2024 p. 328 (web reading)",
+   "meaning": "Impact indicators carry their as-of date and the method cited. See CHECKS 12."
+  },
+  {
+   "no": "18",
+   "what": "'Sustainable funding' was the amount raised in the year in the 2024 report (18,000; 5,000; 12,454) and is the amount outstanding in the 2025 report (28,341; 17,876; 17,318).",
+   "pages": "406; Sustainability Report 2024 p. 283 (web reading)",
+   "meaning": "Rule added to FU01: write the basis in Notes."
+  },
+  {
+   "no": "19",
+   "what": "Prior-year figures change between reports: coal financed emissions for 2024 are 0.62 in the 2024 report and 0.63 in the 2025 report; power generation for 2023 is 2.40 and 2.38.",
+   "pages": "411; Sustainability Report 2024 p. 286 to 288 (web reading)",
+   "meaning": "General rule 4: the later report's figure is recorded, the earlier kept in Notes."
+  },
+  {
+   "no": "20",
+   "what": "Green buildings go from 16 in 2022 to 6,612 in 2023.",
+   "pages": "406; Sustainability Report 2024 p. 283 (web reading)",
+   "meaning": "A step this size points to reclassification. Reviewer to check the 2023 report's explanation before the series is used."
+  },
+  {
+   "no": "21",
+   "what": "The assurance statement covers training, diversity, local communities and customer privacy. The sustainable financing figures are outside its scope.",
+   "pages": "449, 450",
+   "meaning": "DD12 answered. The financing figures in this dataset are unassured company figures and should be labelled so."
+  },
+  {
+   "no": "22",
+   "what": "The annual report's highlight pages print consolidated loans only. Bank-only loans of IDR1,497 trillion come from the press and agree with the figure implied by SF01 and SF03.",
+   "pages": "Annual Report 2025 p. 17, 34 (web reading); press",
+   "meaning": "FN01 rule: Not disclosed when only the consolidated figure is printed; press figure in Notes. See CHECKS 8."
+  },
+  {
+   "no": "23",
+   "what": "The MSME category equals the MSME line of the annual report's bank-only asset quality table (140,072 against 140,071.8).",
+   "pages": "407; Annual Report 2025 p. 405 (web reading)",
+   "meaning": "The MSME category is the bank's whole MSME book, not a selected part. Relevant to how 'social' is read. See CHECKS 9."
+  }
+ ],
+ "decisions": [
+  {
+   "no": "1",
+   "decision": "57 datapoints, or the core set?",
+   "outcome": "All datapoints kept for the Mandiri pilot. FN08 (mining sector loans) added as a consequence of decision 2.",
+   "status": "Agreed 12 November 2026"
+  },
+  {
+   "no": "2",
+   "decision": "Coal exposure (PO03) is not printed by Mandiri. Use mining-sector loans as a stand-in?",
+   "outcome": "No. PO03 stays 'Not disclosed'. Mining is recorded under FN08 and always labelled mining.",
+   "status": "Agreed 12 November 2026"
+  },
+  {
+   "no": "3",
+   "decision": "Units: record as printed, or correct obvious errors?",
+   "outcome": "Record as printed, suspected unit in Notes, reviewer corrects. General rule 1 on READ ME.",
+   "status": "Agreed 12 November 2026"
+  },
+  {
+   "no": "4",
+   "decision": "Next reading: annual report 2025, sustainability report 2022, bond reports.",
+   "outcome": "Done in part. Read: Annual Report 2025 (highlights and one section), Sustainability Report 2024, Sustainability Bond Report 2022, Sustainalytics review 2022. Not opened: Sustainability Report 2022 and the other bond reports. See SOURCES.",
+   "status": "Agreed 12 November 2026; partly complete"
+  },
+  {
+   "no": "5",
+   "decision": "Bank only or consolidated?",
+   "outcome": "Bank only for the lending book; consolidated only for total assets and profit. Applied as recommended.",
+   "status": "Assumed. Say if you disagree"
+  },
+  {
+   "no": "6",
+   "decision": "Instruments the bank arranges for others?",
+   "outcome": "Out of scope. Only instruments where the bank is the issuer or borrower. Applied as recommended.",
+   "status": "Assumed. Say if you disagree"
+  },
+  {
+   "no": "7",
+   "decision": "How to get the documents that could not be opened (2020 and 2021 columns, loans by sector, later bond reports)?",
+   "outcome": "Either attach the PDFs here, or approve loading them through the ingest job by link. Nothing has been ingested.",
+   "status": "Open"
+  }
+ ],
+ "dueDiligence": [
+  {
+   "id": "DD01",
+   "question": "Is there an allocation report and an impact report for every labelled instrument, for every year since issue?",
+   "why": "The website lists Sustainability Bond Reports for 2022 to 2025. The ESG Repo has no report on the pages read.",
+   "found": "Sustainability Bond: a report and a review are listed for each of 2022, 2023, 2024 and 2025; only 2022 was opened. Green Bond: a 2023 report is listed; the 2024 and 2025 reports are printed inside the sustainability reports. ESG Repo: no report found."
+  },
+  {
+   "id": "DD02",
+   "question": "Who reviewed each report, and did the reviewer note any exception?",
+   "why": "Sustainalytics for the 2021 bond; SDGs Hub University of Indonesia for Green Bond Phase I.",
+   "found": "Sustainalytics annual review, 13 April 2022: limited assurance, no site visits, conformance stated, no exceptions listed. SDGs Hub, University of Indonesia reviewed the green bond report (24 December 2024) and is also named as the opinion provider on the framework (Sustainability Report 2024 p. 322, 331). All web reading."
+  },
+  {
+   "id": "DD03",
+   "question": "How much of the proceeds refinanced existing loans, and how old were those loans?",
+   "why": "Green Bond Phase I is 100% refinancing, including loans from 2019, four years before issue.",
+   "found": "2021 bond: 60% refinanced at December 2021 with loans from 2019 and 2020; 9% refinanced at October 2025. Green Bond Phase I: 100% refinanced. No look-back limit found in the 2022 report."
+  },
+  {
+   "id": "DD04",
+   "question": "Do the impact figures hold together across reports?",
+   "why": "0.11 for the Green Bond hydro plant against 0.81 to 0.95 for the Sustainability Bond hydro plants (CHECKS 12).",
+   "found": "Partly explained. The green bond report cites two factors, 0.95 and 0.84 tCO2e per MWh, and the result equals their difference times the energy generated. The same 58,364 tCO2e is printed for 533,038 MWh (2024) and 524,218 MWh (2025). See CHECKS 12."
+  },
+  {
+   "id": "DD05",
+   "question": "Can the named or described projects be found, and are they operating?",
+   "why": "The reports describe projects by type and capacity, not by name.",
+   "found": "The December 2021 allocation gives a project type and capacity (geothermal, 672 MW own-operated and 1,205 MW joint operation). No project is named in any report read."
+  },
+  {
+   "id": "DD06",
+   "question": "What is behind the largest green category?",
+   "why": "Land use is about 70% of the green book. Certified palm oil loans fall while the category grows (CHECKS 4).",
+   "found": "The 2024 green bond report gives 19 certified operations (14 ISPO, 5 RSPO) and 142,805 hectares (web reading). The bond allocation to certified palm oil rose by IDR220 billion between October 2024 and October 2025."
+  },
+  {
+   "id": "DD07",
+   "question": "What fossil fuel financing do outside trackers report for the bank in the window?",
+   "why": "Trackers report the 2023 Adaro smelter and coal plant loan and give totals for coal lending. The bank prints no rupiah figure for coal (PO03).",
+   "found": "Not run. Context only: the press reports the corporate segment's mining services portfolio at IDR86 trillion, September 2025."
+  },
+  {
+   "id": "DD08",
+   "question": "Has the bank responded publicly to those reports?",
+   "why": "Needed for balance before anything adverse is shown.",
+   "found": "Not run."
+  },
+  {
+   "id": "DD09",
+   "question": "Any regulator sanction or enforcement on the bank related to lending or disclosure?",
+   "why": null,
+   "found": "Not run."
+  },
+  {
+   "id": "DD10",
+   "question": "Any litigation or formal complaint about the bank's financing?",
+   "why": "Not yet searched for Mandiri.",
+   "found": "Not run."
+  },
+  {
+   "id": "DD11",
+   "question": "Which classification rule was in force for each year, and did the bank change its own definitions?",
+   "why": "Green taxonomy 2022, sustainable finance taxonomy 2024 and 2025; the bank's own framework dates from 2024.",
+   "found": "The green and social figures follow the same category grouping in 2022, 2023, 2024 and 2025 (CHECKS 2). Earlier years not read."
+  },
+  {
+   "id": "DD12",
+   "question": "Does the bank's sustainability report carry external assurance, and does it cover the financing figures?",
+   "why": "Not yet read for Mandiri.",
+   "found": "PT Sucofindo, AA1000AS v3 Type 2, statement dated 23 February 2026. Scope: GRI 404, 405, 413 and 418. The sustainable financing figures are not in scope (Sustainability Report 2025 p. 449, 450, read from the page image). The 2024 statement's scope also excludes them (web reading)."
+  }
+ ],
+ "instrumentExamples": [
+  {
+   "field": "Instrument name",
+   "values": [
+    "Sustainability Bond USD",
+    "ESG Repo",
+    "Green Bond I Phase I",
+    "Green Bond I Phase II",
+    "Sustainability Bond IDR Phase I"
+   ]
+  },
+  {
+   "field": "Type",
+   "values": [
+    "Sustainability bond",
+    "Repo",
+    "Green bond",
+    "Green bond",
+    "Sustainability bond"
+   ]
+  },
+  {
+   "field": "Year issued",
+   "values": [
+    "2021",
+    "2022",
+    "2023",
+    "2025",
+    "2025"
+   ]
+  },
+  {
+   "field": "Nominal",
+   "values": [
+    "USD300 million",
+    "USD500 million",
+    "IDR5 trillion",
+    "IDR5 trillion",
+    "IDR5 trillion"
+   ]
+  },
+  {
+   "field": "Issue date",
+   "values": [
+    "19 April 2021",
+    "22 and 25 February 2022",
+    "4 July 2023",
+    "25 March 2025",
+    "19 December 2025"
+   ]
+  },
+  {
+   "field": "Maturity",
+   "values": [
+    "19 April 2026",
+    "Not printed (tenor 4 to 5 years)",
+    "A: 4 July 2026; B: 4 July 2028",
+    "A: 5 April 2026; B: 25 March 2028",
+    "A: 29 December 2026; B: 19 December 2028; C: 19 December 2030"
+   ]
+  },
+  {
+   "field": "Series, tenor and coupon",
+   "values": [
+    "5 years, 2.00%",
+    "Counterparty A USD225 million; B USD275 million",
+    "A: 3 years, 5.80%, IDR1.95 trillion; B: 5 years, 6.10%, IDR3.05 trillion",
+    "A: 370 days, 6.35%; B: 3 years, 6.65%",
+    "A: 370 days, 4.85%; B: 3 years, 5.45%; C: 5 years, 5.95%"
+   ]
+  },
+  {
+   "field": "Oversubscription",
+   "values": [
+    "8.3 times",
+    "Not printed",
+    "3.7 times (final order book IDR18.70 trillion)",
+    "2.55 times",
+    "3.10 times"
+   ]
+  },
+  {
+   "field": "Framework and rule it follows",
+   "values": [
+    "Sustainability Bond Framework; ICMA guidelines; ASEAN standards",
+    "Sustainability Bond and ESG Repo Framework",
+    "Green Bond Framework; POJK 60/2017",
+    "Green Bond Framework; POJK 60/2017",
+    "Sustainability Bond Framework 2025 IDR"
+   ]
+  },
+  {
+   "field": "Minimum allocation commitment",
+   "values": [
+    "Not seen",
+    "Not seen",
+    "At least 70% to eligible green activities",
+    "Not read (p. 469)",
+    "Not seen"
+   ]
+  },
+  {
+   "field": "Second-party opinion on framework",
+   "values": [
+    "Sustainalytics",
+    "Not seen",
+    "SDGs Hub, University of Indonesia (Sustainability Report 2024 p. 322, web reading)",
+    "Same framework as Phase I",
+    "Not seen"
+   ]
+  },
+  {
+   "field": "Net proceeds",
+   "values": [
+    "USD300 million (eq. IDR4,985 billion)",
+    "Not seen",
+    "IDR4,988 billion",
+    "IDR4,993 billion",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Allocation snapshots",
+   "values": [
+    "31 December 2021; 31 October 2025. The 2023 and 2024 reports were not opened",
+    "None found",
+    "October 2024; October 2025. The 2023 report was not opened",
+    "October 2025",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Share allocated at latest snapshot",
+   "values": [
+    "100%",
+    "Not seen",
+    "100%",
+    "100%",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Allocation by category at latest snapshot",
+   "values": [
+    "Renewable energy 93 (31%); Clean transportation 15 (5%); Water and wastewater 11 (4%); Sustainable cities 147 (49%); Healthcare 19 (6%); Decent work 15 (5%) (USD million)",
+    "Green 74%; Social 26%",
+    "Renewable energy 2,810 (56%); Natural resources and land use 2,178 (44%) (IDR billion)",
+    "Clean transportation 1,404 (28%); Natural resources and land use 3,589 (72%) (IDR billion)",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Green and social split",
+   "values": [
+    "40% and 60% at 31 October 2025 (p. 483). 46% and 54% at 31 December 2021; p. 8 of the 2025 report still prints the 2021 split",
+    "Green 74%; Social 26%",
+    "100% green",
+    "100% green",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "New lending or refinancing",
+   "values": [
+    "9% refinanced, 91% financed at 31 October 2025 (chart, p. 483). 60% refinanced at 31 December 2021, loans from 2019 and 2020 (web reading)",
+    "Not seen",
+    "100% refinanced. Renewable energy: loans from 2023. Land use: loans from 2019 and 2023",
+    "Refinanced and financed. Clean transportation: 2024 and 2025. Land use: 2023 to 2025",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Impact indicators",
+   "values": [
+    "October 2025: four hydro plants, 18, 6, 10 and 21 MW (further pages not read). December 2021: geothermal, 672 MW own-operated, about 1,804,071 tonnes CO2 per year (web reading)",
+    "Not seen",
+    "Hydro: 524,218 MWh per year; at least 58,364 tCO2e avoided per year; about 123,316 houses. Palm oil: certified (ISPO/RSPO); the 2024 report gives 19 operations and 142,805 hectares (web reading)",
+    "1,990 electric vehicles; about 2,388 tCO2e per year; battery plant 10,000 MWh per year, 32.6 million cells. Palm oil: certified, no figure",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "External review of the report",
+   "values": [
+    "Sustainalytics annual review, 13 April 2022: limited assurance, no site visits, conformance stated, no exceptions listed (web reading). Later reviews not opened",
+    "Not seen",
+    "SDGs Hub, University of Indonesia; review dated 24 December 2024 for the 2024 report (web reading)",
+    "Not read",
+    "Not yet reported"
+   ]
+  },
+  {
+   "field": "Source and page",
+   "values": [
+    "Bank Mandiri Sustainability Report 2025, p. 8, 210, 211, 482 to 484; Sustainability Bond Report 2022",
+    "Bank Mandiri Sustainability Report 2025, p. 8, 210, 211",
+    "Bank Mandiri Sustainability Report 2025, p. 8, 210, 212, 457 to 460; Sustainability Report 2024 p. 319 to 333",
+    "Bank Mandiri Sustainability Report 2025, p. 8, 210, 470, 471",
+    "Bank Mandiri Sustainability Report 2025, p. 8, 210, 212, 213"
+   ]
+  }
+ ],
+ "press": [
+  {
+   "title": "Bank-only loans IDR1,497 trillion, December 2025",
+   "publisher": "CNBC Indonesia, 5 February 2026",
+   "url": "https://www.cnbcindonesia.com/market/20260205165950-17-708571/bocoran-target-bisnis-bank-mandiri--bmri--tahun-ini",
+   "use": "FN01; CHECKS 8"
+  },
+  {
+   "title": "Consolidated loans IDR1,895 trillion, bank only IDR1,497 trillion",
+   "publisher": "IQPlus via BCA Sekuritas, 6 February 2026",
+   "url": "https://bcasekuritas.co.id/en/latest-news/news/kredit-bank-mandiri-tembus-rp1895-triliun-hingga-desember-2025",
+   "use": "FN01; CHECKS 8"
+  },
+  {
+   "title": "Corporate segment: mining services IDR86 trillion, September 2025",
+   "publisher": "Bisnis, 1 December 2025",
+   "url": "https://finansial.bisnis.com/read/20251201/90/1933155/kredit-korporasi-bank-mandiri-bmri-rp557-triliun-sumbang-32-dari-total",
+   "use": "Context for FN08 and DD07"
+  },
+  {
+   "title": "Sustainable financing IDR228.8 trillion, 24.5% of bank-only loans; green IDR106.4 trillion, December 2022",
+   "publisher": "Bisnis, 15 March 2023",
+   "url": "https://finansial.bisnis.com/read/20230315/90/1637494/dukung-transisi-energi-pembiayaan-hijau-bank-mandiri-capai-rp106-triliun",
+   "use": "Agrees with the 2022 column"
+  },
+  {
+   "title": "Sustainable financing IDR187.4 trillion, 23%, September 2021; IDR157 trillion, 20.9%, September 2020",
+   "publisher": "Kontan, 7 December 2021",
+   "url": "https://keuangan.kontan.co.id/news/bank-mandiri-catat-pertumbuhan-1936-yoy-pembiayaan-sektor-berkelanjutan",
+   "use": "Only figures found for 2020 and 2021"
+  },
+  {
+   "title": "Sustainable financing IDR156.8 trillion, 20.9%, September 2020",
+   "publisher": "Kontan, 12 January 2021",
+   "url": "https://keuangan.kontan.co.id/news/pembiayaan-berkelanjutan-bank-mandiri-sudah-tembus-rp-1568-triliun",
+   "use": "Only figures found for 2020"
+  },
+  {
+   "title": "Green lending IDR148.19 trillion, 20.4%, 2019",
+   "publisher": "Bisnis, 4 February 2020",
+   "url": "https://finansial.bisnis.com/read/20200204/90/1197324/2019-bank-mandiri-kucurkan-kredit-hijau-rp14819-triliun-",
+   "use": "Context before the window"
+  }
+ ]
+}

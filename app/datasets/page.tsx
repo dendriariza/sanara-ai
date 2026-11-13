@@ -10,7 +10,8 @@ export const metadata = { title: "Datasets — Sanara Intelligence" };
 export default async function Datasets() {
   const inds = (await getData().listIndicators()).filter(isActive);
   const groups = [...new Set(inds.map(groupOf))];
-  const live = DATASETS.filter((d) => d.status === "live"), dev = DATASETS.filter((d) => d.status !== "live");
+  const live = DATASETS.filter((d) => d.status === "live");
+  const dev = DATASETS.filter((d) => d.status !== "live").sort((a, b) => Number(!!b.pilot) - Number(!!a.pilot));
   return (
     <BrandPage active="Datasets" kicker="Datasets" wide
       title={<>What we <span className="b-em" style={{ color: "var(--lime)" }}>collect</span></>}
@@ -35,15 +36,17 @@ export default async function Datasets() {
       <div className="ds-grid" data-reveal="stagger">
         {dev.map((d) => (
           <Link className="ds-card dev" href={d.href} key={d.slug}>
-            <div className="k"><span>Dataset</span><em>In development</em></div>
+            <div className="k"><span>Dataset</span><em className={d.pilot ? "pilot" : undefined}>{d.pilot ? "Pilot under way" : "In development"}</em></div>
             <h3>{d.name}</h3>
             <p>{d.summary}</p>
-            <dl><div><dt>Applies to</dt><dd>{d.industries.join(", ")}</dd></div></dl>
-            <div className="more">Planned scope <span aria-hidden>→</span></div>
+            {d.pilot
+              ? <dl><div><dt>Datapoints drafted</dt><dd>{d.pilot.datapoints}</dd></div><div><dt>Pilot company</dt><dd>{d.pilot.company}</dd></div><div><dt>Applies to</dt><dd>{d.industries.join(", ")}</dd></div></dl>
+              : <dl><div><dt>Applies to</dt><dd>{d.industries.join(", ")}</dd></div></dl>}
+            <div className="more">{d.pilot ? "View progress" : "Planned scope"} <span aria-hidden>→</span></div>
           </Link>
         ))}
       </div>
-      <p className="ds-note">Datasets in development have no datapoints or company data yet. Each is published with its definitions first.</p>
+      <p className="ds-note">Datasets in development have no published company data yet. Each is published with its definitions first; a dataset under pilot shows its definitions and progress while one company is worked through.</p>
     </BrandPage>
   );
 }

@@ -1,0 +1,153 @@
+"""Green Project Financing: turn the definitions workbook into the two files the site reads.
+
+  lib/gpf/public.json  definitions, stages, documents (shown on /datasets/green-project-financing/)
+  lib/gpf/staff.json   pilot figures, checks, findings (shown only on /admin/datasets/green-project-financing/)
+
+Run after the workbook changes:  python3 -I pipeline/gpf_export.py
+The workbook must have been recalculated (cached formula values) before it is read.
+"""
+import json, re, sys
+from pathlib import Path
+from openpyxl import load_workbook
+
+ROOT = Path(__file__).resolve().parent.parent
+BOOK = ROOT / "taxonomy/green-financing/SANARA_Green_Financing_Datapoints_v0.2.xlsx"
+OUT = ROOT / "lib/gpf"
+
+# Stage notes are written by hand: they say where the work stands, which the workbook cannot.
+STAGES = [
+    ("Definitions", "done", "58 datapoints drafted in eight blocks and agreed for the pilot."),
+    ("Documents", "active", "Five documents read for the pilot company. 2022 to 2025 are covered; the reports holding 2020 and 2021 are still to be read."),
+    ("Extraction", "todo", "Not started. Figures are read into the database only after the definitions and documents are settled."),
+    ("Review", "todo", "Not started. Every figure is checked against its source page by a reviewer."),
+    ("Published", "todo", "Reviewed figures appear here and on the company's page."),
+]
+# Public wording says where the work stands, not what the company did or did not disclose: that is a finding, and findings wait for review.
+PUBLIC_STATUS = {"Seen": "Located, page-checked", "Seen (web reading)": "Located, check pending", "Seen (press only)": "Located, check pending",
+                 "Not yet seen": "Not located yet", "Not seen in this report": "Not located yet"}
+
+
+# Definitions on the public page are company-neutral: examples taken from the pilot company's reports are removed.
+NEUTRAL = [(r"\s*\([^()]*Mandiri[^()]*\)", ""), (r"\s*\(for example 166\.2 trillion, not the rounded 166\)", ""),
+           (r"\s*The 2024 report used amounts raised in the year; the 2025 report uses amounts outstanding\.", "")]
+
+
+def neutral(t):
+    for a, b in NEUTRAL: t = re.sub(a, b, t or "")
+    return t
+
+
+def fmt(cell):
+    v = cell.value
+    if v is None or v == "": return None
+    if isinstance(v, str): return v.strip()
+    f = cell.number_format or ""
+    if "%" in f:
+        d = len(f.split(".")[1].rstrip("%")) if "." in f else 0
+        return f"{v * 100:.{d}f}%"
+    if "." in f.split(";")[0]:
+        d = len(re.sub(r"[^0]", "", f.split(";")[0].split(".")[1]))
+        return f"{v:,.{d}f}"
+    if isinstance(v, float) and not v.is_integer() and "#,##0" not in f: return f"{v:g}"
+    return f"{v:,.0f}"
+
+
+def rows(ws, first=2, ncol=None):
+    for r in ws.iter_rows(min_row=first, max_col=ncol or ws.max_column):
+        yield [fmt(c) for c in r]
+
+
+def main():
+    wb = load_workbook(BOOK, data_only=True)
+    version = re.search(r"v(\d+\.\d+)", wb["READ ME"]["A2"].value).group(1)
+    updated = re.search(r"· (\d+ \w+ \d{4}) ·", wb["READ ME"]["A2"].value).group(1)
+
+    # ---- datapoints
+    blocks, staff_dp = [], {}
+    for r in rows(wb["DATAPOINTS"], ncol=17):
+        if not r[0] or not re.fullmatch(r"[A-Z]{2}\d{2}", r[0]): continue
+        letter, name = r[1].split(". ", 1)
+        name = re.sub(r" \(.*\)$", "", name)
+        if not blocks or blocks[-1]["letter"] != letter: blocks.append({"letter": letter, "name": name, "datapoints": []})
+        blocks[-1]["datapoints"].append({"id": r[0], "name": r[2], "definition": neutral(r[3]), "rule": neutral(r[4]), "type": r[5], "unit": r[6],
+                                         "scope": r[8], "reference": r[9], "core": r[11] == "Y", "status": PUBLIC_STATUS[r[12]]})
+        staff_dp[r[0]] = {"seenAt": r[13], "value": r[14], "decision": r[15], "comment": r[16]}
+    counts = {}
+    for b in blocks:
+        for d in b["datapoints"]: counts[d["status"]] = counts.get(d["status"], 0) + 1
+    total = sum(counts.values())
+
+    # ---- instrument record
+    fields, examples = [], []
+    for r in rows(wb["INSTRUMENT RECORD"], ncol=7):
+        if not r[0] or r[1] is None and not r[2]: continue
+        if r[0].startswith("The five examples"): continue
+        fields.append({"field": r[0], "how": r[1] or ""}); examples.append({"field": r[0], "values": r[2:7]})
+
+    # ---- due diligence
+    dd_pub, dd_staff, rules = [], [], []
+    for r in rows(wb["DUE DILIGENCE"], ncol=6):
+        if r[0] and re.fullmatch(r"DD\d\d", r[0]):
+            dd_pub.append({"id": r[0], "question": r[1], "where": r[2], "record": r[3]})
+            dd_staff.append({"id": r[0], "question": r[1], "why": r[4], "found": r[5]})
+        elif r[0] and re.match(r"\d\. ", r[0]): rules.append(r[0][3:])
+
+    # ---- sources
+    docs, press = [], []
+    for row in wb["SOURCES"].iter_rows(min_row=2, max_col=5):
+        r = [fmt(c) for c in row]
+        if not r[0] or r[0].startswith("All links"): continue
+        how = r[3]
+        if how.startswith("Press"): press.append({"title": r[0], "publisher": r[1], "url": r[2], "use": r[4]}); continue
+        if how == "Web page": continue
+        state = "checked" if how.startswith("Local file") else "none" if how.startswith("Not opened") else "part"
+        label = {"checked": "Read, page-checked", "part": "Read, page check pending", "none": "Not read yet"}[state]
+        docs.append({"title": r[0], "publisher": r[1], "url": r[2], "state": state, "label": label, "use": r[4]})
+
+    # ---- scoping data (three tables on one sheet, each under a header row that starts with "Ref")
+    tables, cur = [], None
+    for r in rows(wb["SCOPING DATA"], first=1, ncol=11):
+        if r[0] == "Ref": cur = {"head": [h or "" for h in r], "rows": []}; tables.append(cur); continue
+        if cur is None or not r[0]: continue
+        if len(r[0]) > 6: continue          # a note or a title line, not a data row
+        cur["rows"].append([x or "" for x in r])
+
+    # ---- checks
+    ck = wb["CHECKS"]; checks, extra, part = [], [], 0
+    for r in rows(ck, first=2, ncol=7):
+        if not any(r): part += 1 if (checks and part == 0) or extra else 0; continue
+        (checks if part == 0 else extra).append([x or "" for x in r])
+
+    # ---- allocation history
+    snaps, cur = [], None
+    for r in rows(wb["ALLOCATION HISTORY"], ncol=10):
+        if r[0]:
+            key = (r[0], r[1], r[2])
+            if cur is None or cur["key"] != key: cur = {"key": key, "instrument": r[0], "source": r[1], "asOf": r[2], "unit": r[6], "how": r[9], "lines": [], "sum": None, "printed": None, "note": ""}; snaps.append(cur)
+            cur["lines"].append({"category": r[3], "basis": r[4], "amount": r[5], "share": r[7]})
+        elif cur and r[3] == "Sum of rows": cur["sum"] = r[5]
+        elif cur and r[3] == "Printed total": cur["printed"] = r[5]
+        elif cur and r[3] and r[3] != "Sum minus printed total": cur["note"] = r[3]
+    for s in snaps: del s["key"]
+
+    findings = [{"no": r[0], "what": r[1], "pages": r[2], "meaning": r[3]} for r in rows(wb["FINDINGS"], ncol=4) if r[0]]
+    decisions = [{"no": r[0], "decision": r[1], "outcome": r[2], "status": r[3]} for r in rows(wb["DECISIONS"], ncol=4) if r[0]]
+
+    public = {
+        "version": version, "updated": updated, "pilot": {"ticker": "BMRI", "name": "Bank Mandiri"}, "window": "2020 to 2025",
+        "stages": [{"name": n, "state": s, "note": t} for n, s, t in STAGES],
+        "counts": {"total": total, "byStatus": counts, "core": sum(d["core"] for b in blocks for d in b["datapoints"]),
+                   "docsRead": sum(d["state"] != "none" for d in docs), "docsTotal": len(docs)},
+        "blocks": blocks, "instrumentFields": fields, "externalChecks": dd_pub, "externalRules": rules, "documents": docs,
+    }
+    staff = {"version": version, "updated": updated, "datapoints": staff_dp, "tables": tables, "checks": checks, "checksExtra": extra,
+             "allocation": snaps, "findings": findings, "decisions": decisions, "dueDiligence": dd_staff, "instrumentExamples": examples, "press": press}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "public.json").write_text(json.dumps(public, ensure_ascii=False, indent=1) + "\n")
+    (OUT / "staff.json").write_text(json.dumps(staff, ensure_ascii=False, indent=1) + "\n")
+    print(f"v{version}: {total} datapoints in {len(blocks)} blocks; {len(docs)} documents; {len(findings)} findings; {len(snaps)} allocation snapshots; "
+          f"{[len(t['rows']) for t in tables]} scoping rows; {len(checks)}+{len(extra)} check rows")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
