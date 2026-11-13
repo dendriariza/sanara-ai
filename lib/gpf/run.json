@@ -1,6 +1,6 @@
 {
  "run": {
-  "combined": "2026-11-13T02:35:42Z",
+  "combined": "2026-11-13T02:50:33Z",
   "docs": 9,
   "cost": 7.47,
   "pagesRead": 201,
@@ -148,13 +148,13 @@
   }
  ],
  "totals": {
-  "cells": 479,
-  "agree": 468,
+  "cells": 451,
+  "agree": 440,
   "differ": 1,
   "one": 10,
   "notOnPage": 0,
   "yearCheckFailed": 0,
-  "primary": 191,
+  "primary": 190,
   "held": 3,
   "datapointsWithValue": 54
  },
@@ -172,7 +172,8 @@
    "snapshot": "Sustainability Bond USD (2021) as of 31 October 2025",
    "found": true,
    "refs": [
-    "SR 2025 p. 482"
+    "SR 2025 p. 482",
+    "SR 2025 p. 483"
    ]
   },
   {
@@ -279,12 +280,9 @@
        "kind": "table",
        "label": "Total Productive Assets for Sustainable Business Activities - a. Total Loans/Financing for Sustainable Business Activities",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
+       "flags": [],
        "others": [
-        "228.7 Rp trillion (SR 2022 p. 17) earlier report",
-        "228.7 Rp Tn (SR 2022 p. 337) earlier report"
+        "228.7 Rp trillion (SR 2022 p. 17, SR 2022 p. 337) · earlier report, outside a table"
        ],
        "refs": [
         "SR 2024 p. 283",
@@ -541,12 +539,8 @@
        "kind": "table",
        "label": "a. Green Portfolio",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "Rp106 Tn (SR 2022 p. 7, SR 2022 p. 77) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 284",
         "SR 2022 p. 17",
@@ -676,12 +670,8 @@
        "kind": "table",
        "label": "b. Social Portfolio",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "Rp122Tn (SR 2022 p. 7) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 284",
         "SR 2022 p. 17",
@@ -719,12 +709,8 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "20,520 In Million Rupiah (SR 2024 p. 154) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2025 p. 408",
         "SR 2024 p. 154"
@@ -738,12 +724,8 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "13,281 In Million Rupiah (SR 2024 p. 154) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2025 p. 408",
         "SR 2024 p. 154"
@@ -757,12 +739,8 @@
        "kind": "table",
        "label": "Total",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "7,649 In Million Rupiah (SR 2024 p. 154)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 154"
        ]
@@ -797,12 +775,8 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "118 in number of debtors (SR 2024 p. 154) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2025 p. 408",
         "SR 2024 p. 154"
@@ -816,33 +790,10 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "71 in number of debtors (SR 2024 p. 154) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2025 p. 408",
-        "SR 2024 p. 154"
-       ]
-      },
-      "2022": {
-       "state": "ok",
-       "value": "257",
-       "unit": "in number of debtors",
-       "ref": "SR 2024 p. 154",
-       "kind": "table",
-       "label": "Total",
-       "dash": false,
-       "flags": [
-        "printed differently elsewhere",
-        "unit as printed: in number of debtors"
-       ],
-       "others": [
-        "63 in number of debtors (SR 2024 p. 154)"
-       ],
-       "refs": [
         "SR 2024 p. 154"
        ]
       }
@@ -968,13 +919,8 @@
        "kind": "table",
        "label": "Renewable Energy",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "0,66% (SR 2022 p. 105) earlier report",
-        "6,1Tn (SR 2022 p. 7) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2022 p. 105",
@@ -984,36 +930,28 @@
       },
       "2021": {
        "state": "ok",
-       "value": "0,52%",
+       "value": "4.281",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Renewable energy",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "4.281 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
       },
       "2020": {
        "state": "ok",
-       "value": "0,33%",
+       "value": "2.540",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Renewable energy",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "2.540 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -1171,18 +1109,14 @@
       },
       "2020": {
        "state": "ok",
-       "value": "0,00%",
+       "value": "21",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Pollution Prevention & Control",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "21 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -1253,12 +1187,9 @@
        "kind": "table",
        "label": "Environmentally Sustainable Management of Living Natural Resources and Land Use",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
+       "flags": [],
        "others": [
-        "9,97% (SR 2022 p. 105) earlier report",
-        "92,9Tn (SR 2022 p. 7) earlier report"
+        "92,9Tn (SR 2022 p. 7) · earlier report, outside a table"
        ],
        "refs": [
         "SR 2024 p. 283",
@@ -1269,36 +1200,28 @@
       },
       "2021": {
        "state": "ok",
-       "value": "10.69%",
+       "value": "88.537",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Environmentally sustainable management of living natural resources and land use",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "88.537 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
       },
       "2020": {
        "state": "ok",
-       "value": "9.82%",
+       "value": "74.948",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Environmentally sustainable management of living natural resources and land use",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "74.948 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -1437,13 +1360,8 @@
        "kind": "table",
        "label": "Clean Transportation",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "0,33% (SR 2022 p. 105) earlier report",
-        "3,1Tn (SR 2022 p. 7) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2022 p. 105",
@@ -1453,36 +1371,28 @@
       },
       "2021": {
        "state": "ok",
-       "value": "0,24%",
+       "value": "2.028",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Clean transportation",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "2.028 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
       },
       "2020": {
        "state": "ok",
-       "value": "0,18%",
+       "value": "1.408",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Clean transportation",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "1.408 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -1520,11 +1430,10 @@
        "label": "Water and Wastewater Treatment",
        "dash": false,
        "flags": [
-        "restated: an earlier report printed a different figure",
         "in a failed check"
        ],
        "others": [
-        "1.1 IDR trillion (SR 2024 p. 151, SR 2024 p. 9) earlier report"
+        "1.1 IDR trillion (SR 2024 p. 151, SR 2024 p. 9) · earlier report, outside a table"
        ],
        "refs": [
         "SR 2025 p. 406",
@@ -1556,12 +1465,8 @@
        "kind": "table",
        "label": "Sustainable Waste and Wastewater Management",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "0,09% (SR 2022 p. 105) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2022 p. 105",
@@ -1570,36 +1475,28 @@
       },
       "2021": {
        "state": "ok",
-       "value": "0,15%",
+       "value": "1.214",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Sustainable water & wastewater management",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "1.214 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
       },
       "2020": {
        "state": "ok",
-       "value": "0,16%",
+       "value": "1.200",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Sustainable water & wastewater management",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "1.200 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -1738,13 +1635,8 @@
        "kind": "table",
        "label": "Eco-efficient and/or Circular Economy Adapted Products, Production Technologies and Processes",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "0.35% (SR 2022 p. 105) earlier report",
-        "3,3Tn (SR 2022 p. 7) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2022 p. 105",
@@ -1844,12 +1736,8 @@
        "kind": "table",
        "label": "Green Buildings",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "0,00% (SR 2022 p. 105) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2022 p. 105",
@@ -1858,36 +1746,28 @@
       },
       "2021": {
        "state": "ok",
-       "value": "0,02%",
+       "value": "205",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Green Buildings",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "205 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
       },
       "2020": {
        "state": "ok",
-       "value": "0,04%",
+       "value": "307",
        "unit": "Rp Billion",
        "ref": "SR 2022 p. 105",
        "kind": "table",
        "label": "Green Buildings",
        "dash": false,
-       "flags": [
-        "printed differently elsewhere"
-       ],
-       "others": [
-        "307 Rp Billion (SR 2022 p. 105)"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2022 p. 105"
        ]
@@ -2014,7 +1894,7 @@
         "restated: an earlier report printed a different figure"
        ],
        "others": [
-        "125,494 Rp billion (SR 2024 p. 284) earlier report"
+        "125,494 Rp billion (SR 2024 p. 284) · earlier report"
        ],
        "refs": [
         "SR 2025 p. 407",
@@ -2030,12 +1910,8 @@
        "kind": "table",
        "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
-       "others": [
-        "117Tn (SR 2022 p. 7) earlier report"
-       ],
+       "flags": [],
+       "others": [],
        "refs": [
         "SR 2024 p. 283",
         "SR 2024 p. 284",
@@ -2080,11 +1956,9 @@
        "kind": "table",
        "label": "Green Loan",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
+       "flags": [],
        "others": [
-        "3.5 IDR trillion (SR 2024 p. 110) earlier report"
+        "3.5 IDR trillion (SR 2024 p. 110) · earlier report, outside a table"
        ],
        "refs": [
         "SR 2025 p. 407",
@@ -2337,11 +2211,9 @@
        "kind": "table",
        "label": "Green Mortgage (KPR Hijau)",
        "dash": false,
-       "flags": [
-        "restated: an earlier report printed a different figure"
-       ],
+       "flags": [],
        "others": [
-        "587 Rp billion (SR 2024 p. 157, SR 2024 p. 22, SR 2024 p. 8) earlier report"
+        "587 Rp billion (SR 2024 p. 157, SR 2024 p. 22, SR 2024 p. 8) · earlier report, outside a table"
        ],
        "refs": [
         "SR 2025 p. 407",
@@ -2550,7 +2422,7 @@
         "restated: an earlier report printed a different figure"
        ],
        "others": [
-        "18,000 Rp billion (SR 2024 p. 283) earlier report"
+        "18,000 Rp billion (SR 2024 p. 283) · earlier report"
        ],
        "refs": [
         "SR 2025 p. 406",
@@ -2570,7 +2442,7 @@
         "restated: an earlier report printed a different figure"
        ],
        "others": [
-        "5,000 Rp billion (SR 2024 p. 283) earlier report"
+        "5,000 Rp billion (SR 2024 p. 283) · earlier report"
        ],
        "refs": [
         "SR 2025 p. 406",
@@ -3094,7 +2966,7 @@
         "restated: an earlier report printed a different figure"
        ],
        "others": [
-        "0.62 million tCO2e (SR 2024 p. 287) earlier report"
+        "0.62 million tCO2e (SR 2024 p. 287) · earlier report"
        ],
        "refs": [
         "SR 2025 p. 411",
@@ -3219,7 +3091,7 @@
         "restated: an earlier report printed a different figure"
        ],
        "others": [
-        "2.40 million tCO2e (SR 2024 p. 287) earlier report"
+        "2.40 million tCO2e (SR 2024 p. 287) · earlier report"
        ],
        "refs": [
         "SR 2025 p. 411",
@@ -5186,53 +5058,6 @@
    ]
   },
   {
-   "name": "Sustainability Bond USD",
-   "asOf": "",
-   "unit": "USD million",
-   "total": null,
-   "refs": [
-    "SR 2025 p. 483"
-   ],
-   "lines": [
-    {
-     "category": "Green - Renewable Energy",
-     "basis": "",
-     "amount": 93.0,
-     "share": null
-    },
-    {
-     "category": "Green - Clean Transportation",
-     "basis": "",
-     "amount": 15.0,
-     "share": null
-    },
-    {
-     "category": "Green - Sustainable Water & Wastewater Management",
-     "basis": "",
-     "amount": 11.0,
-     "share": null
-    },
-    {
-     "category": "Social - Healthcare",
-     "basis": "",
-     "amount": 19.0,
-     "share": null
-    },
-    {
-     "category": "Social - Sustainable Cities & Comunities",
-     "basis": "",
-     "amount": 147.0,
-     "share": null
-    },
-    {
-     "category": "Social - Decent Work & Economic Growth",
-     "basis": "",
-     "amount": 15.0,
-     "share": null
-    }
-   ]
-  },
-  {
    "name": "Sustainability Bond USD (2021)",
    "asOf": "31 October 2024",
    "unit": "USD million (eq. in IDR billion)",
@@ -5285,7 +5110,8 @@
    "unit": "USD million (eq. in IDR billion)",
    "total": 300.0,
    "refs": [
-    "SR 2025 p. 482"
+    "SR 2025 p. 482",
+    "SR 2025 p. 483"
    ],
    "lines": [
     {
@@ -5721,204 +5547,6 @@
    ]
   },
   {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC01: primary 0,33% (SR 2022 p. 105); also 2.540 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC01"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2021,
-   "ok": false,
-   "detail": "KC01: primary 0,52% (SR 2022 p. 105); also 4.281 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC01"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC01: 6,149 Rp billion (SR 2024 p. 283); earlier 0,66% (SR 2022 p. 105); 6,1Tn (SR 2022 p. 7)",
-   "cells": [
-    "KC01"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC03: primary 0,00% (SR 2022 p. 105); also 21 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC03"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC04: primary 9.82% (SR 2022 p. 105); also 74.948 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC04"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2021,
-   "ok": false,
-   "detail": "KC04: primary 10.69% (SR 2022 p. 105); also 88.537 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC04"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC04: 92,956 Rp billion (SR 2024 p. 283); earlier 9,97% (SR 2022 p. 105); 92,9Tn (SR 2022 p. 7)",
-   "cells": [
-    "KC04"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC06: primary 0,18% (SR 2022 p. 105); also 1.408 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC06"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2021,
-   "ok": false,
-   "detail": "KC06: primary 0,24% (SR 2022 p. 105); also 2.028 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC06"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC06: 3,107 Rp billion (SR 2024 p. 283); earlier 0,33% (SR 2022 p. 105); 3,1Tn (SR 2022 p. 7)",
-   "cells": [
-    "KC06"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC07: primary 0,16% (SR 2022 p. 105); also 1.200 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC07"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2021,
-   "ok": false,
-   "detail": "KC07: primary 0,15% (SR 2022 p. 105); also 1.214 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC07"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC07: 867 Rp billion (SR 2024 p. 283); earlier 0,09% (SR 2022 p. 105)",
-   "cells": [
-    "KC07"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2024,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC07: 1,176 IDR billion (SR 2025 p. 406); earlier 1.1 IDR trillion (SR 2024 p. 151, SR 2024 p. 9)",
-   "cells": [
-    "KC07"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC09: 3,307 Rp billion (SR 2024 p. 283); earlier 0.35% (SR 2022 p. 105); 3,3Tn (SR 2022 p. 7)",
-   "cells": [
-    "KC09"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2020,
-   "ok": false,
-   "detail": "KC10: primary 0,04% (SR 2022 p. 105); also 307 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC10"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2021,
-   "ok": false,
-   "detail": "KC10: primary 0,02% (SR 2022 p. 105); also 205 Rp Billion (SR 2022 p. 105)",
-   "cells": [
-    "KC10"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC10: 16 Rp billion (SR 2024 p. 283); earlier 0,00% (SR 2022 p. 105)",
-   "cells": [
-    "KC10"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "KC12: 117,295 Rp billion (SR 2024 p. 283); earlier 117Tn (SR 2022 p. 7)",
-   "cells": [
-    "KC12"
-   ]
-  },
-  {
    "id": "C4",
    "name": "Figure restated in a later report",
    "year": 2023,
@@ -5927,17 +5555,6 @@
    "detail": "KC12: 126,101 IDR billion (SR 2025 p. 407); earlier 125,494 Rp billion (SR 2024 p. 284)",
    "cells": [
     "KC12"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF01: 228,764 Rp billion (SR 2024 p. 283); earlier 228.7 Rp trillion (SR 2022 p. 17); 228.7 Rp Tn (SR 2022 p. 337)",
-   "cells": [
-    "SF01"
    ]
   },
   {
@@ -5968,114 +5585,6 @@
    "detail": "SF03: primary 22,32 % (SR 2025 p. 406); also 22,31 % (SR 2025 p. 407)",
    "cells": [
     "SF03"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF04: 106.4 Rp trillion (SR 2024 p. 284); earlier Rp106 Tn (SR 2022 p. 7, SR 2022 p. 77)",
-   "cells": [
-    "SF04"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2022,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF06: 122.4 Rp trillion (SR 2024 p. 284); earlier Rp122Tn (SR 2022 p. 7)",
-   "cells": [
-    "SF06"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2022,
-   "ok": false,
-   "detail": "SF07: primary 89,747 In Million Rupiah (SR 2024 p. 154); also 7,649 In Million Rupiah (SR 2024 p. 154)",
-   "cells": [
-    "SF07"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2023,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF07: 97,309 IDR million (SR 2025 p. 408); earlier 13,281 In Million Rupiah (SR 2024 p. 154)",
-   "cells": [
-    "SF07"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2024,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF07: 89,666 IDR million (SR 2025 p. 408); earlier 20,520 In Million Rupiah (SR 2024 p. 154)",
-   "cells": [
-    "SF07"
-   ]
-  },
-  {
-   "id": "C3",
-   "name": "One figure, printed differently in the same report or a report of the same year",
-   "year": 2022,
-   "ok": false,
-   "detail": "SF08: primary 257 in number of debtors (SR 2024 p. 154); also 63 in number of debtors (SR 2024 p. 154)",
-   "cells": [
-    "SF08"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2023,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF08: 307 Debtors (SR 2025 p. 408); earlier 71 in number of debtors (SR 2024 p. 154)",
-   "cells": [
-    "SF08"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2024,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SF08: 211 Debtors (SR 2025 p. 408); earlier 118 in number of debtors (SR 2024 p. 154)",
-   "cells": [
-    "SF08"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2024,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SP01: 3.78 IDR trillion (SR 2025 p. 407); earlier 3.5 IDR trillion (SR 2024 p. 110)",
-   "cells": [
-    "SP01"
-   ]
-  },
-  {
-   "id": "C4",
-   "name": "Figure restated in a later report",
-   "year": 2024,
-   "ok": null,
-   "result": "Restated",
-   "detail": "SP05: 0.58 IDR trillion (SR 2025 p. 407); earlier 587 Rp billion (SR 2024 p. 157, SR 2024 p. 22, SR 2024 p. 8)",
-   "cells": [
-    "SP05"
    ]
   },
   {
@@ -6861,6 +6370,15 @@
    "page": 154,
    "table": "Number of ISPO and/or RSPO certified debtors (in number of debtors)",
    "label": "Commercial",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 154"
+  },
+  {
+   "page": 154,
+   "table": "Number of ISPO and/or RSPO certified debtors (in number of debtors)",
+   "label": "Total (2022: 2 columns, not attributed to SF08)",
    "src": "SR 2024",
    "fy": 2024,
    "run_id": "gpf_20261113T023133_b150fc",

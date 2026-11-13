@@ -195,10 +195,19 @@ def col_year(header):
     return (int(m.group(1)) if m else None), bool(re.search(r"target", header or "", re.I))
 
 
+ABBR = [(re.compile(r"\btn\b"), "trillion"), (re.compile(r"\bbn\b"), "billion"), (re.compile(r"\bmn\b"), "million")]
+
+
+def scale_words(u):
+    u = _low(u)
+    for rx, w in ABBR: u = rx.sub(w, u)
+    return u
+
+
 def to_unit(value, printed_unit, want_unit):
     """Value in the datapoint's unit when both are rupiah amounts with a scale word; otherwise the value as printed."""
     if value is None: return None
-    pu, wu = _low(printed_unit), _low(want_unit)
+    pu, wu = scale_words(printed_unit), scale_words(want_unit)
     ps = next((f for w, f in SCALE.items() if w in pu), None); ws = next((f for w, f in SCALE.items() if w in wu), None)
     if ps is None or ws is None or ("usd" in pu) != ("usd" in wu): return value
     return value * ps / ws
@@ -229,25 +238,54 @@ def shown(raw, unit):
     return raw if re.search(r"[A-Za-z%]", raw or "") or not unit else f"{raw} {unit}"
 
 
+def ukind(unit, raw):
+    """'pct', 'money' or None, from a unit or column header and the printed cell."""
+    u = scale_words(unit)
+    if "%" in (raw or "") or "%" in u or "percent" in u or "persen" in u: return "pct"
+    if re.search(r"\b(idr|rp|usd)\b|rupiah|billion|million|trillion|miliar|milyar|juta|triliun", u): return "money"
+    return None
+
+
+def head_words(head):
+    return [w for w in (squash(x) for x in re.sub(r"20\d\d\*?\)?", " ", head or "").split()) if w]
+
+
 def flatten(page, res, dmap, fy):
     """One reading of a page -> lists of plain records."""
     cells, stmts, inst, alloc, imp, unmapped = [], [], [], [], [], []
     for t in res.get("tables") or []:
-        cols = [col_year(c) for c in (t.get("columns") or [])]
+        heads = [h or "" for h in (t.get("columns") or [])]
+        cols = [col_year(c) for c in heads]
         for r in t.get("rows") or []:
             dp = r.get("datapoint_id"); label = (r.get("label") or "").strip()
             if dp not in dmap:
                 if dp is None and any(parse_number(c) is not None for c in r.get("cells") or []): unmapped.append({"page": page, "table": t.get("title") or "", "label": label})
                 continue
-            for (yr, is_target), raw in zip(cols, r.get("cells") or []):
+            unit = (r.get("unit") or "").strip()
+            want = ukind(dmap[dp]["unit"], "")
+            cand = {}
+            for (yr, is_target), head, raw in zip(cols, heads, r.get("cells") or []):
                 raw = (raw or "").strip()
                 if not raw or yr is None: continue
                 if is_target and dp != "SF02": continue          # a target column belongs to the target datapoint only
                 dash = bool(DASH.match(raw))
+                # a percentage cell under a rupiah datapoint (or the reverse) is another measure printed beside it: "Value (Rp Billion)" and "% of total"
+                got = ukind(head + " " + unit if not DASH.match(raw) and "%" not in raw else head, raw)
+                if want and got and got != want and not dash: continue
+                if want and dash and ukind(head, "") not in (None, want): continue
                 val = 0.0 if dash else parse_number(raw)
                 if val is None and not dash: continue            # "N/A" and the like: nothing to record
-                cells.append({"dp": dp, "year": yr, "value": val, "raw": raw, "unit": (r.get("unit") or "").strip(), "label": label,
-                              "table": t.get("title") or "", "page": page, "kind": "table", "dash": dash, "quote": ""})
+                cand.setdefault(yr, []).append({"dp": dp, "year": yr, "value": val, "raw": raw, "unit": unit, "label": label, "head": head,
+                                                "table": t.get("title") or "", "page": page, "kind": "table", "dash": dash, "quote": ""})
+            for yr, cs in cand.items():
+                if len(cs) > 1:
+                    # two columns for one year ("Certified" and "On progress"): keep the column whose header words are in the datapoint's name
+                    name = squash(dmap[dp]["name"])
+                    fit = [c for c in cs if any(len(w) >= 5 and w in name for w in head_words(c["head"]))]
+                    if len(fit) != 1:
+                        unmapped.append({"page": page, "table": t.get("title") or "", "label": f"{label} ({yr}: {len(cs)} columns, not attributed to {dp})"}); continue
+                    cs = fit
+                cells.append(cs[0])
     for f in res.get("figures") or []:
         dp = f.get("datapoint_id")
         if dp not in dmap or not f.get("year"): continue
@@ -398,10 +436,14 @@ def choose(cells, dmap):
             prim = sorted(group, key=lambda c: (-c["fy"], step(c), c["kind"] not in ("table", "calculated"), c["page"]))[0]
             top = max(x["fy"] for x in group)
             for g in distinct[1:]:
-                restated = max(x["fy"] for x in g) < top
-                others.append({"value": g[0]["value"], "raw": g[0]["raw"], "unit": g[0]["unit"], "refs": refs(g), "restated": restated, "label": g[0]["label"] or g[0]["quote"][:80]})
-            if any(not o["restated"] for o in others): flags.append("printed differently elsewhere")
-            if any(o["restated"] for o in others): flags.append("restated: an earlier report printed a different figure")
+                earlier = max(x["fy"] for x in g) < top
+                in_table = any(x["kind"] in ("table", "calculated") for x in g)
+                # an earlier report's rounded headline ("IDR1.1 trillion") beside a later table figure is context, not a restatement
+                kind = ("restated" if in_table else "context") if earlier else "conflict"
+                others.append({"value": g[0]["value"], "raw": g[0]["raw"], "unit": g[0]["unit"], "refs": refs(g), "restated": kind == "restated", "kind": kind,
+                               "label": g[0]["label"] or g[0]["quote"][:80]})
+            if any(o["kind"] == "conflict" for o in others): flags.append("printed differently elsewhere")
+            if any(o["kind"] == "restated" for o in others): flags.append("restated: an earlier report printed a different figure")
             if prim["kind"] == "calculated": flags.append("calculated: " + " + ".join(prim["parts"]))
             pu, wu = _low(prim["unit"]), _low(want)
             if not prim["unit"] and wu not in ("—", "") and not prim["dash"]: flags.append("no unit printed")
@@ -460,7 +502,7 @@ def run_checks(rows, alloc_snaps, years):
                             "detail": f"parts {sum(pv):,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}", "cells": parts + [dp]})
     for (dp, y), r in sorted(rows.items()):
         p = r["primary"]
-        conf = [o for o in r["others"] if not o["restated"]]; rest = [o for o in r["others"] if o["restated"]]
+        conf = [o for o in r["others"] if o["kind"] == "conflict"]; rest = [o for o in r["others"] if o["kind"] == "restated"]
         alt = lambda os: "; ".join(f"{shown(o['raw'], o['unit'])} ({', '.join(o['refs'])})" for o in os)
         if conf:
             out.append({"id": "C3", "name": "One figure, printed differently in the same report or a report of the same year", "year": y, "ok": False,
@@ -664,7 +706,8 @@ def assemble(payloads, spec):
     # an undated chart restating a dated table is the same snapshot too
     merged = []
     for x in sorted(snaps, key=lambda x: (not x["as_of"], -x["fy"])):
-        twin = next((y for y in merged if y["key"] == x["key"] and amounts(y) == amounts(x) and (not x["as_of"] or squash(y["as_of"]) == squash(x["as_of"]))), None)
+        fits = lambda k1, k2: all(not u or not v or u == v for u, v in zip(k1.split("|"), k2.split("|")))     # "the Sustainability Bond USD" fits "Sustainability Bond USD (2021)"
+        twin = next((y for y in merged if fits(y["key"], x["key"]) and amounts(y) == amounts(x) and (not x["as_of"] or squash(y["as_of"]) == squash(x["as_of"]))), None)
         if twin: twin["refs"] += [r for r in x["refs"] if r not in twin["refs"]]
         else: merged.append(x)
     snaps = merged
@@ -680,7 +723,7 @@ def assemble(payloads, spec):
         if p and (r["dp"], r["year"]) in failing and "in a failed check" not in r["flags"]: r["flags"].append("in a failed check")
         if not p: return {"state": "held", "why": r["held_why"], "tried": sorted({f"{shown(c['raw'], c['unit'])} ({ref(c)})" for c in r["held"]})[:4]}
         return {"state": "ok", "value": p["raw"], "unit": p["unit"], "ref": ref(p), "kind": p["kind"], "label": p["label"] or p["quote"][:140], "dash": p["dash"],
-                "flags": r["flags"], "others": [f"{shown(o['raw'], o['unit'])} ({', '.join(o['refs'])}){' earlier report' if o['restated'] else ''}" for o in r["others"]], "refs": r["refs"]}
+                "flags": r["flags"], "others": [f"{shown(o['raw'], o['unit'])} ({', '.join(o['refs'])}){'' if o['kind'] == 'conflict' else ' · earlier report' + (', outside a table' if o['kind'] == 'context' else '')}" for o in r["others"]], "refs": r["refs"]}
     blocks = []
     best = {}
     for s in sorted(stmts, key=lambda s: (-s["fy"], s["src"], s["page"])):
