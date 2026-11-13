@@ -345,10 +345,10 @@
    "comment": null
   },
   "FN08": {
-   "seenAt": "Annual Report 2025: the loans note was not reached. Press reports IDR86 trillion for the corporate segment's mining services portfolio, September 2025",
+   "seenAt": "Audited financial statements 2025, note 65(k), p. 508 and 509 (rupiah and foreign-currency rows, consolidated)",
    "value": null,
-   "decision": null,
-   "comment": "New in v0.2. Follows from your decision on coal exposure. Keep, Change or Drop?"
+   "decision": "Keep",
+   "comment": "Kept 12 November 2026; source is the audited financial statements"
   }
  },
  "tables": [

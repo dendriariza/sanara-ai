@@ -778,12 +778,12 @@
     {
      "id": "FN08",
      "name": "Mining sector loans",
-     "definition": "Outstanding loans to the mining sector from the annual report's table of loans by economic sector. Not a coal figure.",
-     "rule": "Record the mining line as printed, with its basis (bank only or consolidated). Always label it mining and never present it as coal exposure. This is where the mining figure goes when PO03 is Not disclosed.",
+     "definition": "Outstanding loans to the mining sector from the table of loans by economic sector in the notes to the financial statements. Not a coal figure.",
+     "rule": "Record the mining line as printed, with its basis (bank only or consolidated) in Notes. Where the table prints rupiah and foreign-currency loans as separate rows with no mining total, record both rows and their sum; the sum is calculated, not printed, and is marked as calculated. Always label it mining and never present it as coal exposure. This is where the mining figure goes when PO03 is Not disclosed.",
      "type": "Number",
      "unit": "IDR billion",
      "scope": "As printed",
-     "reference": "Annual report notes: loans by economic sector",
+     "reference": "Notes to the financial statements: loans by economic sector",
      "core": false,
      "status": "Not located yet"
     }

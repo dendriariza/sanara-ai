@@ -1,84 +1,32 @@
 {
  "run": {
-  "id": "gpf_20261113T014722_26a659",
-  "doc": "reports/BMRI_SR_2025.pdf",
-  "ticker": "BMRI",
-  "fy": 2025,
+  "combined": "2026-11-13T02:28:59Z",
+  "docs": 1,
+  "cost": 2.39,
+  "pagesRead": 60,
+  "pagesChosen": 60,
   "model": "claude-sonnet-5-5",
   "prompt": "g1.0",
-  "started": "2026-11-13T01:47:22Z",
-  "finished": "2026-11-13T01:48:50Z",
-  "pagesChosen": 60,
-  "pagesRead": 60,
-  "pagesFailed": [],
-  "cost": 2.39,
-  "budget": 5.0,
-  "status": "complete",
   "definitions": "0.2",
-  "pages": [
-   8,
-   9,
-   23,
-   25,
-   111,
-   120,
-   144,
-   145,
-   164,
-   166,
-   167,
-   168,
-   177,
-   178,
-   179,
-   187,
-   202,
-   203,
-   204,
-   205,
-   206,
-   208,
-   209,
-   210,
-   211,
-   212,
-   213,
-   214,
-   405,
-   406,
-   407,
-   408,
-   409,
-   410,
-   411,
-   412,
-   413,
-   440,
-   445,
-   455,
-   456,
-   457,
-   458,
-   459,
-   460,
-   461,
-   467,
-   468,
-   469,
-   470,
-   471,
-   473,
-   479,
-   482,
-   483,
-   484,
-   485,
-   487,
-   488,
-   489
-  ],
-  "reprocessed": "2026-11-13T01:56:00Z"
+  "status": "complete"
  },
+ "runs": [
+  {
+   "id": "gpf_20261113T014722_26a659",
+   "doc": "reports/BMRI_SR_2025.pdf",
+   "label": "SR 2025",
+   "fy": 2025,
+   "type": "SR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T01:48:50Z",
+   "pagesChosen": 60,
+   "pagesRead": 60,
+   "pagesFailed": [],
+   "cost": 2.39,
+   "budget": 5.0,
+   "status": "complete"
+  }
+ ],
  "totals": {
   "cells": 189,
   "agree": 187,
@@ -102,7 +50,7 @@
     "id": "SP07",
     "year": 2024,
     "status": "held",
-    "key": "7.4 % (p. 208)",
+    "key": "7.4 % (SR 2025 p. 208)",
     "run": "one reading only"
    }
   ]
@@ -111,22 +59,23 @@
   {
    "snapshot": "Sustainability Bond USD (2021) as of 31 October 2025",
    "found": true,
-   "page": [
-    482
+   "refs": [
+    "SR 2025 p. 482",
+    "SR 2025 p. 483"
    ]
   },
   {
    "snapshot": "Green Bond I Phase I (2023) as of October 2025",
    "found": true,
-   "page": [
-    458
+   "refs": [
+    "SR 2025 p. 458"
    ]
   },
   {
    "snapshot": "Green Bond I Phase II (2025) as of October 2025",
    "found": true,
-   "page": [
-    470
+   "refs": [
+    "SR 2025 p. 470"
    ]
   }
  ],
@@ -150,29 +99,29 @@
        "state": "ok",
        "value": "315,841",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Total Loans/Financing for Sustainable Business Activities - Realization",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        23,
-        25,
-        120,
-        166,
-        202,
-        203,
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 120",
+        "SR 2025 p. 166",
+        "SR 2025 p. 202",
+        "SR 2025 p. 203",
+        "SR 2025 p. 23",
+        "SR 2025 p. 25",
+        "SR 2025 p. 406",
+        "SR 2025 p. 407",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "292,507",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Total Loans/Financing for Sustainable Business Activities - Realization",
        "dash": false,
@@ -180,24 +129,24 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 406",
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "264,080",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Total Loans/Financing for Sustainable Business Activities - Realization",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 406",
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -212,17 +161,17 @@
        "state": "ok",
        "value": "294,250",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Total Loans/Financing for Sustainable Business Activities - Target",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        23,
-        120,
-        166,
-        406
+       "refs": [
+        "SR 2025 p. 120",
+        "SR 2025 p. 166",
+        "SR 2025 p. 23",
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -237,23 +186,23 @@
        "state": "ok",
        "value": "21.11",
        "unit": "%",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Percentage of Total Loans/Financing for Sustainable Business Activities to Total Bank Loans/Financing",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        203,
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 407"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "22,32",
        "unit": "%",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Percentage of Total Loans/Financing for Sustainable Business Activities to Total Bank Loans/Financing",
        "dash": false,
@@ -261,18 +210,18 @@
         "printed differently elsewhere"
        ],
        "others": [
-        "22,31 % (p. 407)"
+        "22,31 % (SR 2025 p. 407)"
        ],
-       "pages": [
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 406",
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "24,30",
        "unit": "%",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Percentage of Total Loans/Financing for Sustainable Business Activities to Total Bank Loans/Financing",
        "dash": false,
@@ -280,11 +229,11 @@
         "printed differently elsewhere"
        ],
        "others": [
-        "24,32 % (p. 407)"
+        "24,32 % (SR 2025 p. 407)"
        ],
-       "pages": [
-        406,
-        407
+       "refs": [
+        "SR 2025 p. 406",
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -299,48 +248,48 @@
        "state": "ok",
        "value": "166.2",
        "unit": "IDR trillion",
-       "page": 9,
+       "ref": "SR 2025 p. 9",
        "kind": "figure",
        "label": "IDR166.2 trillion",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        23,
-        25,
-        120,
-        203,
-        204,
-        407
+       "refs": [
+        "SR 2025 p. 120",
+        "SR 2025 p. 203",
+        "SR 2025 p. 204",
+        "SR 2025 p. 23",
+        "SR 2025 p. 25",
+        "SR 2025 p. 407",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "149",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "a. Green Portfolio",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "129",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "a. Green Portfolio",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -355,14 +304,14 @@
        "state": "ok",
        "value": "11.1",
        "unit": "% of total loan portfolio",
-       "page": 203,
+       "ref": "SR 2025 p. 203",
        "kind": "figure",
        "label": "amounted to IDR166.2 trillion, or 11.1%",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        203
+       "refs": [
+        "SR 2025 p. 203"
        ]
       }
      }
@@ -377,25 +326,25 @@
        "state": "ok",
        "value": "149.6",
        "unit": "IDR trillion",
-       "page": 9,
+       "ref": "SR 2025 p. 9",
        "kind": "figure",
        "label": "IDR149.6 trillion",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        25,
-        120,
-        203,
-        407
+       "refs": [
+        "SR 2025 p. 120",
+        "SR 2025 p. 203",
+        "SR 2025 p. 25",
+        "SR 2025 p. 407",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "144",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "b. Social Portfolio",
        "dash": false,
@@ -403,22 +352,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "135",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "b. Social Portfolio",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -433,42 +382,42 @@
        "state": "ok",
        "value": "67,964",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "89,666",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "97,309",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -483,42 +432,42 @@
        "state": "ok",
        "value": "199",
        "unit": "Debtors",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "211",
        "unit": "Debtors",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "307",
        "unit": "Debtors",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -533,42 +482,42 @@
        "state": "ok",
        "value": "7,118",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - In Progress",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "20,520",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - In Progress",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "13,281",
        "unit": "IDR million",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Total - In Progress",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -589,23 +538,23 @@
        "state": "ok",
        "value": "12,876",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Renewable Energy",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "11,773",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Renewable Energy",
        "dash": false,
@@ -613,22 +562,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "9,727",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Renewable Energy",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -643,21 +592,21 @@
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Energy Efficiency",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Energy Efficiency",
        "dash": true,
@@ -665,22 +614,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Energy Efficiency",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -695,21 +644,21 @@
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Pollution Prevention and Control",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Pollution Prevention and Control",
        "dash": true,
@@ -717,22 +666,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Pollution Prevention and Control",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -747,23 +696,23 @@
        "state": "ok",
        "value": "115,662",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Sustainable Management of Natural Resources and Land Use",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "111,432",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Sustainable Management of Natural Resources and Land Use",
        "dash": false,
@@ -771,22 +720,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "102,413",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Sustainable Management of Natural Resources and Land Use",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -801,21 +750,21 @@
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Conservation of Terrestrial and Aquatic Biodiversity",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Conservation of Terrestrial and Aquatic Biodiversity",
        "dash": true,
@@ -823,22 +772,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Conservation of Terrestrial and Aquatic Biodiversity",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -853,23 +802,23 @@
        "state": "ok",
        "value": "10,299",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Clean Transportation",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "7,545",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Clean Transportation",
        "dash": false,
@@ -877,22 +826,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "3,926",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Clean Transportation",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -907,23 +856,23 @@
        "state": "ok",
        "value": "5,789",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Water and Wastewater Treatment",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "1,176",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Water and Wastewater Treatment",
        "dash": false,
@@ -931,22 +880,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "1,171",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Water and Wastewater Treatment",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -961,21 +910,21 @@
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Climate Change Adaptation",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Climate Change Adaptation",
        "dash": true,
@@ -983,22 +932,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Climate Change Adaptation",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1013,23 +962,23 @@
        "state": "ok",
        "value": "15,047",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Eco-Efficient Products that Reduce Resource Use and Pollution",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "10,621",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Eco-Efficient Products that Reduce Resource Use and Pollution",
        "dash": false,
@@ -1037,22 +986,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "5,354",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Eco-Efficient Products that Reduce Resource Use and Pollution",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1067,22 +1016,22 @@
        "state": "ok",
        "value": "6,539",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Green Buildings Meeting Standards/Certifications",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        203,
-        406
+       "refs": [
+        "SR 2025 p. 203",
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "6,268",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Green Buildings Meeting Standards/Certifications",
        "dash": false,
@@ -1090,22 +1039,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "6,612",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Green Buildings Meeting Standards/Certifications",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1120,21 +1069,21 @@
        "state": "ok",
        "value": "9,557",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Other Environmentally Friendly Business Activities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "9,644",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Other Environmentally Friendly Business Activities",
        "dash": false,
@@ -1142,22 +1091,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "8,776",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "Other Environmentally Friendly Business Activities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1172,22 +1121,22 @@
        "state": "ok",
        "value": "140,072",
        "unit": "IDR billion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        9,
-        407
+       "refs": [
+        "SR 2025 p. 407",
+        "SR 2025 p. 9"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "133,548",
        "unit": "IDR billion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
        "dash": false,
@@ -1195,22 +1144,22 @@
         "in a failed check"
        ],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "126,101",
        "unit": "IDR billion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1231,43 +1180,43 @@
        "state": "ok",
        "value": "3.80",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "Green Loan IDR3.80 trillion",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8,
-        407
+       "refs": [
+        "SR 2025 p. 407",
+        "SR 2025 p. 8"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "3.78",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Green Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "3.50",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Green Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1282,42 +1231,42 @@
        "state": "ok",
        "value": "0.25",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Social Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "0.25",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Social Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Social Loan",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1332,43 +1281,43 @@
        "state": "ok",
        "value": "4.11",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Sustainability-Linked Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8,
-        407
+       "refs": [
+        "SR 2025 p. 407",
+        "SR 2025 p. 8"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "3.02",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Sustainability-Linked Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "0.65",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Sustainability-Linked Loan",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1383,42 +1332,42 @@
        "state": "ok",
        "value": "-",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Corporate-in-Transition Financing",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "-",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Corporate-in-Transition Financing",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "0.74",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Corporate-in-Transition Financing",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1433,44 +1382,44 @@
        "state": "ok",
        "value": "0.71",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Green Mortgage (KPR Hijau)",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8,
-        214,
-        407
+       "refs": [
+        "SR 2025 p. 214",
+        "SR 2025 p. 407",
+        "SR 2025 p. 8"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "0.58",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Green Mortgage (KPR Hijau)",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "-",
        "unit": "IDR trillion",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "Green Mortgage (KPR Hijau)",
        "dash": true,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1485,7 +1434,7 @@
        "state": "ok",
        "value": "1,282",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Electric Vehicle Financing",
        "dash": false,
@@ -1493,39 +1442,39 @@
         "printed differently elsewhere"
        ],
        "others": [
-        "1.8 IDR trillion (p. 214)"
+        "1.8 IDR trillion (SR 2025 p. 214)"
        ],
-       "pages": [
-        214,
-        408
+       "refs": [
+        "SR 2025 p. 214",
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "910",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Electric Vehicle Financing",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "393",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Electric Vehicle Financing",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -1540,14 +1489,14 @@
        "state": "ok",
        "value": "12.9",
        "unit": "% of total revenue",
-       "page": 208,
+       "ref": "SR 2025 p. 208",
        "kind": "figure",
        "label": "accounted for approximately 12.9% of total revenue contribution (bank only), increasing by 5.5% compared to 7.4% in 2024",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        208
+       "refs": [
+        "SR 2025 p. 208"
        ]
       },
       "2024": {
@@ -1556,7 +1505,7 @@
         "one reading only"
        ],
        "tried": [
-        "7.4 % of total revenue (p. 208)"
+        "7.4 % of total revenue (SR 2025 p. 208)"
        ]
       }
      }
@@ -1571,14 +1520,14 @@
        "state": "ok",
        "value": "0.01",
        "unit": "%",
-       "page": 208,
+       "ref": "SR 2025 p. 208",
        "kind": "figure",
        "label": "while the Non-Performing Loan (NPL) ratio remained well maintained at 0.01%.",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        208
+       "refs": [
+        "SR 2025 p. 208"
        ]
       }
      }
@@ -1599,43 +1548,43 @@
        "state": "ok",
        "value": "28,341",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        202,
-        406
+       "refs": [
+        "SR 2025 p. 202",
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "17,876",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "17,318",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1650,42 +1599,42 @@
        "state": "ok",
        "value": "20,003",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "9,829",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "9,619",
        "unit": "IDR billion",
-       "page": 406,
+       "ref": "SR 2025 p. 406",
        "kind": "table",
        "label": "a. Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        406
+       "refs": [
+        "SR 2025 p. 406"
        ]
       }
      }
@@ -1700,42 +1649,42 @@
        "state": "ok",
        "value": "47.07",
        "unit": "%",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "a. Sustainable Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "36.13",
        "unit": "%",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "a. Sustainable Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "23.47",
        "unit": "%",
-       "page": 407,
+       "ref": "SR 2025 p. 407",
        "kind": "table",
        "label": "a. Sustainable Funding - 2. Issued Securities",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        407
+       "refs": [
+        "SR 2025 p. 407"
        ]
       }
      }
@@ -1750,42 +1699,42 @@
        "state": "ok",
        "value": "4,483",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Sukuk",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "3,116",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Sukuk",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "3,047",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Sukuk",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -1800,43 +1749,43 @@
        "state": "ok",
        "value": "88",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Bond",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        208,
-        408
+       "refs": [
+        "SR 2025 p. 208",
+        "SR 2025 p. 408"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "292",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Bond",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "180",
        "unit": "IDR billion",
-       "page": 408,
+       "ref": "SR 2025 p. 408",
        "kind": "table",
        "label": "Green Bond",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        408
+       "refs": [
+        "SR 2025 p. 408"
        ]
       }
      }
@@ -1851,7 +1800,7 @@
        "state": "ok",
        "value": "5",
        "unit": "Unit",
-       "page": 405,
+       "ref": "SR 2025 p. 405",
        "kind": "table",
        "label": "a. Sustainable Funding",
        "dash": false,
@@ -1859,15 +1808,15 @@
         "unit as printed: Unit"
        ],
        "others": [],
-       "pages": [
-        405
+       "refs": [
+        "SR 2025 p. 405"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "3",
        "unit": "Unit",
-       "page": 405,
+       "ref": "SR 2025 p. 405",
        "kind": "table",
        "label": "a. Sustainable Funding",
        "dash": false,
@@ -1875,15 +1824,15 @@
         "unit as printed: Unit"
        ],
        "others": [],
-       "pages": [
-        405
+       "refs": [
+        "SR 2025 p. 405"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "3",
        "unit": "Unit",
-       "page": 405,
+       "ref": "SR 2025 p. 405",
        "kind": "table",
        "label": "a. Sustainable Funding",
        "dash": false,
@@ -1891,8 +1840,8 @@
         "unit as printed: Unit"
        ],
        "others": [],
-       "pages": [
-        405
+       "refs": [
+        "SR 2025 p. 405"
        ]
       }
      }
@@ -1913,7 +1862,7 @@
        "state": "ok",
        "value": "20.3",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Total Financed Emissions",
        "dash": false,
@@ -1921,44 +1870,44 @@
         "printed differently elsewhere"
        ],
        "others": [
-        "4,871 ton CO2e (p. 410)"
+        "4,871 ton CO2e (SR 2025 p. 410)"
        ],
-       "pages": [
-        164,
-        410,
-        411,
-        412
+       "refs": [
+        "SR 2025 p. 164",
+        "SR 2025 p. 410",
+        "SR 2025 p. 411",
+        "SR 2025 p. 412"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "19.4",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Total Financed Emissions",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        164,
-        411,
-        412
+       "refs": [
+        "SR 2025 p. 164",
+        "SR 2025 p. 411",
+        "SR 2025 p. 412"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "18.1",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Total Financed Emissions",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411,
-        412
+       "refs": [
+        "SR 2025 p. 411",
+        "SR 2025 p. 412"
        ]
       }
      }
@@ -1973,44 +1922,44 @@
        "state": "ok",
        "value": "23.12",
        "unit": "tCO2e /IDR billion",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Scope 3 Emissions Intensity (Financed Emissions)",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        164,
-        411
+       "refs": [
+        "SR 2025 p. 164",
+        "SR 2025 p. 411"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "26.40",
        "unit": "tCO2e /IDR billion",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Scope 3 Emissions Intensity (Financed Emissions)",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        164,
-        411
+       "refs": [
+        "SR 2025 p. 164",
+        "SR 2025 p. 411"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "31.83",
        "unit": "tCO2e /IDR billion",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Scope 3 Emissions Intensity (Financed Emissions)",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       }
      }
@@ -2025,45 +1974,45 @@
        "state": "ok",
        "value": "60.9",
        "unit": "%",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Financed Emissions Portfolio Coverage",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        111,
-        164,
-        411
+       "refs": [
+        "SR 2025 p. 111",
+        "SR 2025 p. 164",
+        "SR 2025 p. 411"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "56.1",
        "unit": "%",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Financed Emissions Portfolio Coverage",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        164,
-        411
+       "refs": [
+        "SR 2025 p. 164",
+        "SR 2025 p. 411"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "44.4",
        "unit": "%",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Financed Emissions Portfolio Coverage",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       }
      }
@@ -2078,43 +2027,43 @@
        "state": "ok",
        "value": "1.04",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Coal",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        166,
-        411
+       "refs": [
+        "SR 2025 p. 166",
+        "SR 2025 p. 411"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "0.63",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Coal",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "0.55",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Coal",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       }
      }
@@ -2129,43 +2078,43 @@
        "state": "ok",
        "value": "3.14",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Oil & Gas",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        166,
-        411
+       "refs": [
+        "SR 2025 p. 166",
+        "SR 2025 p. 411"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "1.22",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Oil & Gas",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "1.38",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Oil & Gas",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       }
      }
@@ -2180,43 +2129,43 @@
        "state": "ok",
        "value": "2.27",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Power Generation",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        166,
-        411
+       "refs": [
+        "SR 2025 p. 166",
+        "SR 2025 p. 411"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "2.23",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Power Generation",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "2.38",
        "unit": "Million tCO2e",
-       "page": 411,
+       "ref": "SR 2025 p. 411",
        "kind": "table",
        "label": "Power Generation",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        411
+       "refs": [
+        "SR 2025 p. 411"
        ]
       }
      }
@@ -2248,7 +2197,7 @@
       "state": "ok",
       "answer": "Conditional",
       "quote": "For financing the development of new coal-fired power plants (PLTU) with PLN as the off taker, the financing term must consider the alignment with the coal phase-out strategy",
-      "page": 187,
+      "ref": "SR 2025 p. 187",
       "more": [],
       "conflict": false
      }
@@ -2269,7 +2218,7 @@
       "state": "ok",
       "answer": "2060",
       "quote": "Bank Mandiri has committed to achieving NZE in Operations by 2030, Financing by 2060 (or sooner), and empowering Digipreneurship",
-      "page": 111,
+      "ref": "SR 2025 p. 111",
       "more": [],
       "conflict": false
      }
@@ -2290,7 +2239,7 @@
       "state": "ok",
       "answer": "Y",
       "quote": "the targets established for each topic are directly linked to the Board of Directors’ KPIs, which serve as the basis for determining remuneration",
-      "page": 120,
+      "ref": "SR 2025 p. 120",
       "more": [],
       "conflict": false
      }
@@ -2310,42 +2259,42 @@
       "state": "ok",
       "answer": "Sustainable Business Activity Categories (KKUB) under POJK 51/2017",
       "quote": "channeling sustainable financing in accordance with the Sustainable Business Activity Categories (KKUB) as stipulated under POJK 51/2017.",
-      "page": 166,
+      "ref": "SR 2025 p. 166",
       "more": [
        {
         "answer": "Green Loan and Social Loan principles (LMA); POJK 51/2017",
         "quote": "This financing follows the Green Loan and Social Loan principles issued by the Loan Market Association (LMA) and the regulations stipulated under POJK 51/2017.",
-        "page": 167
+        "ref": "SR 2025 p. 167"
        },
        {
         "answer": "Green Bond Principles (2021); Social Bond Principles (2023); Sustainability Bond Principles (2021); Sustainability-Linked Bond Principles (2023) (ICMA); Green Loan Principles (2023); Social Loan Principles (2023); Sustainability-Linked Loan Principles (2023) (LMA); Climate Bonds Taxonomy (2021); European Union Taxonomy (2021 and 2022); ASEAN Green Bond Standards (2018); ASEAN Social Bond Standards (2018); ASEAN Sustainability Bond Standards (2018); ASEAN Sustainability-Linked Bond Standards (2023); ASEAN Sustainable Finance Taxonomy Version 2 (2023); POJK No. 51/2017; POJK No. 18/2023; Indonesian Sustainable Finance Taxonomy (2024)",
         "quote": "POJK No. 51/2017 and POJK No. 18/2023 regulated by the Financial Services Authority (OJK)",
-        "page": 178
+        "ref": "SR 2025 p. 178"
        },
        {
         "answer": "Sustainable Finance Framework; Transition Finance Framework; ASEAN Taxonomy for Sustainable Finance (2023); ASEAN Transition Finance Guidance (2023); Indonesian Taxonomy for Sustainable Finance (2024); Climate Transition Finance Handbook (2023)",
         "quote": "This framework refers to the ASEAN Taxonomy for Sustainable Finance (2023), the ASEAN Transition Finance Guidance (2023), the Indonesian Taxonomy for Sustainable Finance (2024) issued by OJK",
-        "page": 179
+        "ref": "SR 2025 p. 179"
        },
        {
         "answer": "POJK 51/2017; Sustainable Finance Framework",
         "quote": "Based on the Sustainable Finance Framework, Bank Mandiri classifies sustainable activities into three main categories",
-        "page": 202
+        "ref": "SR 2025 p. 202"
        },
        {
         "answer": "OJK Regulation No. 51/POJK.03/2017 (Sustainable Business Activity Categories)",
         "quote": "Financing under the Green Portfolio refers to the Sustainable Business Activities Categories as stipulated in OJK Regulation",
-        "page": 203
+        "ref": "SR 2025 p. 203"
        },
        {
         "answer": "OJK Regulation No. 60/POJK.04/2017 (Green Bond Framework); Sustainability Bond Framework 2025 IDR",
         "quote": "The Green Bond Framework of Bank Mandiri, which supports the issuance of Rupiah-denominated Green Bond, has been developed in alignment with OJK Regulation No. 60/ POJK.04/2017",
-        "page": 212
+        "ref": "SR 2025 p. 212"
        },
        {
         "answer": "POJK No. 60/POJK/04/2017 regarding the Issuance and Requirements of Green Bond (2017)",
         "quote": "in accorandce with the Financial Services Authority Regulation No. 60/POJK/04/2017 regarding the Issuance and Requirements of Green Bond",
-        "page": 455
+        "ref": "SR 2025 p. 455"
        }
       ],
       "conflict": false
@@ -2360,22 +2309,22 @@
       "state": "ok",
       "answer": "S&P Global Ratings",
       "quote": "Bank Mandiri has obtained a Second Party Opinion (SPO) from the renowned independent institution S&P Global Ratings to ensure that the Sustainable Finance Framework aligns with international standards and principles.",
-      "page": 179,
+      "ref": "SR 2025 p. 179",
       "more": [
        {
         "answer": "Sustainalytics",
         "quote": "this framework has received a second party opinion (SPO) from Sustainalytics, and its allocations are reviewed annually.",
-        "page": 211
+        "ref": "SR 2025 p. 211"
        },
        {
         "answer": "SDGs Hub Universitas Indonesia",
         "quote": "engaged SDGs Hub Universitas Indonesia to provide a Second Party Opinion (SPO)",
-        "page": 455
+        "ref": "SR 2025 p. 455"
        },
        {
         "answer": "Sustainalytics",
         "quote": "Bank Mandiri developed the Sustainability Bond Framework (the “framework”) and engaged Sustainalytics to provide a Second Party Opinion (SPO).",
-        "page": 479
+        "ref": "SR 2025 p. 479"
        }
       ],
       "conflict": false
@@ -2390,12 +2339,12 @@
       "state": "ok",
       "answer": "SDGs Hub, University of Indonesia (Green Bonds report)",
       "quote": "this report has undergone an independent external review conducted by the SDGs Hub of the University of Indonesia.",
-      "page": 460,
+      "ref": "SR 2025 p. 460",
       "more": [
        {
         "answer": "Moody's (Sustainability Bond Report)",
         "quote": "this Sustainability Bond Report has undergone an independent external review conducted by Moody’s.",
-        "page": 487
+        "ref": "SR 2025 p. 487"
        }
       ],
       "conflict": false
@@ -2424,42 +2373,42 @@
        "state": "ok",
        "value": "2,829.95",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "Total Consolidated Assets (IDR trillion) 2025 2,829.95",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "2,427.22",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "2024 2,427.22",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "2,174.21",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "2023 2,174.21",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       }
      }
@@ -2474,42 +2423,42 @@
        "state": "ok",
        "value": "56.3",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "Net Consolidated Profit (IDR trillion) 2025 56.3",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       },
       "2024": {
        "state": "ok",
        "value": "55.78",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "2024 55.78",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       },
       "2023": {
        "state": "ok",
        "value": "55.06",
        "unit": "IDR trillion",
-       "page": 8,
+       "ref": "SR 2025 p. 8",
        "kind": "figure",
        "label": "2023 55.06",
        "dash": false,
        "flags": [],
        "others": [],
-       "pages": [
-        8
+       "refs": [
+        "SR 2025 p. 8"
        ]
       }
      }
@@ -2561,10 +2510,10 @@
     {
      "field": "name",
      "value": "Green Bond Phase I",
-     "pages": [
-      25,
-      111,
-      210
+     "refs": [
+      "SR 2025 p. 111",
+      "SR 2025 p. 210",
+      "SR 2025 p. 25"
      ],
      "others": [],
      "held": false
@@ -2572,14 +2521,14 @@
     {
      "field": "nominal",
      "value": "IDR5 trillion",
-     "pages": [
-      8,
-      25,
-      111,
-      208,
-      210,
-      212,
-      457
+     "refs": [
+      "SR 2025 p. 111",
+      "SR 2025 p. 208",
+      "SR 2025 p. 210",
+      "SR 2025 p. 212",
+      "SR 2025 p. 25",
+      "SR 2025 p. 457",
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -2587,9 +2536,9 @@
     {
      "field": "issue date",
      "value": "4 July 2023",
-     "pages": [
-      210,
-      457
+     "refs": [
+      "SR 2025 p. 210",
+      "SR 2025 p. 457"
      ],
      "others": [],
      "held": false
@@ -2597,8 +2546,8 @@
     {
      "field": "maturity",
      "value": "Series A: 4 July 2026; Series B: 4 July 2028",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2606,8 +2555,8 @@
     {
      "field": "series tenor coupon",
      "value": "Series A 5.80% 4-4.5 Years; Series B 6.10% 4-4.5 Years",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2615,26 +2564,26 @@
     {
      "field": "oversubscription",
      "value": "3,7x",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [
-      "3.7 times (p. 212)"
+      "3.7 times (SR 2025 p. 212)"
      ],
      "held": false
     },
     {
      "field": "framework",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "minimum allocation",
      "value": "70%",
-     "pages": [
-      457
+     "refs": [
+      "SR 2025 p. 457"
      ],
      "others": [],
      "held": false
@@ -2650,9 +2599,9 @@
     {
      "field": "name",
      "value": "Green Bond Phase II",
-     "pages": [
-      25,
-      210
+     "refs": [
+      "SR 2025 p. 210",
+      "SR 2025 p. 25"
      ],
      "others": [],
      "held": false
@@ -2660,13 +2609,13 @@
     {
      "field": "nominal",
      "value": "IDR5 trillion",
-     "pages": [
-      8,
-      25,
-      111,
-      208,
-      210,
-      469
+     "refs": [
+      "SR 2025 p. 111",
+      "SR 2025 p. 208",
+      "SR 2025 p. 210",
+      "SR 2025 p. 25",
+      "SR 2025 p. 469",
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -2674,9 +2623,9 @@
     {
      "field": "issue date",
      "value": "25 March 2025",
-     "pages": [
-      210,
-      469
+     "refs": [
+      "SR 2025 p. 210",
+      "SR 2025 p. 469"
      ],
      "others": [],
      "held": false
@@ -2684,8 +2633,8 @@
     {
      "field": "maturity",
      "value": "Series A: 5 April 2026; Series B: 25 March 2028",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2693,8 +2642,8 @@
     {
      "field": "series tenor coupon",
      "value": "Series A 6.35% 370 Days; Series B 6.65% 3 Years",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2702,20 +2651,20 @@
     {
      "field": "oversubscription",
      "value": "2.55 times",
-     "pages": [
-      25,
-      469
+     "refs": [
+      "SR 2025 p. 25",
+      "SR 2025 p. 469"
      ],
      "others": [
-      "2,55x (p. 210)"
+      "2,55x (SR 2025 p. 210)"
      ],
      "held": false
     },
     {
      "field": "minimum allocation",
      "value": "70%",
-     "pages": [
-      469
+     "refs": [
+      "SR 2025 p. 469"
      ],
      "others": [],
      "held": false
@@ -2731,9 +2680,9 @@
     {
      "field": "name",
      "value": "Sustainability Bond IDR Phase I",
-     "pages": [
-      25,
-      210
+     "refs": [
+      "SR 2025 p. 210",
+      "SR 2025 p. 25"
      ],
      "others": [],
      "held": false
@@ -2741,36 +2690,36 @@
     {
      "field": "nominal",
      "value": "IDR5 trillion",
-     "pages": [
-      8,
-      25,
-      111,
-      208,
-      210,
-      212
+     "refs": [
+      "SR 2025 p. 111",
+      "SR 2025 p. 208",
+      "SR 2025 p. 210",
+      "SR 2025 p. 212",
+      "SR 2025 p. 25",
+      "SR 2025 p. 8"
      ],
      "others": [
-      "IDR s5 trillion (p. 213)"
+      "IDR s5 trillion (SR 2025 p. 213)"
      ],
      "held": false
     },
     {
      "field": "issue date",
      "value": "December 2025",
-     "pages": [
-      25,
-      213
+     "refs": [
+      "SR 2025 p. 213",
+      "SR 2025 p. 25"
      ],
      "others": [
-      "19 December 2025 (p. 210)"
+      "19 December 2025 (SR 2025 p. 210)"
      ],
      "held": false
     },
     {
      "field": "maturity",
      "value": "Series A: 29 December 2026; Series B: 19 December 2028; Series C: 19 December 2030",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2778,8 +2727,8 @@
     {
      "field": "series tenor coupon",
      "value": "Series A 4.85% 370 Hari; Series B 5.45% 3 Tahun; Series C 5.95% 5 Years",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2787,20 +2736,20 @@
     {
      "field": "oversubscription",
      "value": "3.10 times",
-     "pages": [
-      25
+     "refs": [
+      "SR 2025 p. 25"
      ],
      "others": [
-      "3,10x (p. 210)",
-      "2.55 times (p. 212)"
+      "3,10x (SR 2025 p. 210)",
+      "2.55 times (SR 2025 p. 212)"
      ],
      "held": false
     },
     {
      "field": "framework",
      "value": "Sustainability Bond Framework 2025 IDR",
-     "pages": [
-      212
+     "refs": [
+      "SR 2025 p. 212"
      ],
      "others": [],
      "held": false
@@ -2808,7 +2757,7 @@
     {
      "field": "external review",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     }
@@ -2823,14 +2772,14 @@
     {
      "field": "name",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "nominal",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     }
@@ -2845,9 +2794,9 @@
     {
      "field": "name",
      "value": "ESG Repo",
-     "pages": [
-      210,
-      211
+     "refs": [
+      "SR 2025 p. 210",
+      "SR 2025 p. 211"
      ],
      "others": [],
      "held": false
@@ -2855,11 +2804,11 @@
     {
      "field": "nominal",
      "value": "USD500 million",
-     "pages": [
-      8,
-      111,
-      210,
-      211
+     "refs": [
+      "SR 2025 p. 111",
+      "SR 2025 p. 210",
+      "SR 2025 p. 211",
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -2867,8 +2816,8 @@
     {
      "field": "issue date",
      "value": "Issuance A: 22 February 2022; Issuance B: 25 February 2022",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2876,8 +2825,8 @@
     {
      "field": "series tenor coupon",
      "value": "Counterparty A USD225 million, 4-5 Years; Counterparty B USD275 million, 4-4.5 Years",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2893,9 +2842,9 @@
     {
      "field": "name",
      "value": "Sustainability Bond",
-     "pages": [
-      25,
-      211
+     "refs": [
+      "SR 2025 p. 211",
+      "SR 2025 p. 25"
      ],
      "others": [],
      "held": false
@@ -2903,12 +2852,12 @@
     {
      "field": "nominal",
      "value": "USD300 million",
-     "pages": [
-      8,
-      25,
-      208,
-      210,
-      211
+     "refs": [
+      "SR 2025 p. 208",
+      "SR 2025 p. 210",
+      "SR 2025 p. 211",
+      "SR 2025 p. 25",
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -2916,19 +2865,19 @@
     {
      "field": "issue date",
      "value": "19 April 2021",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [
-      "April 2021 (p. 479)"
+      "April 2021 (SR 2025 p. 479)"
      ],
      "held": false
     },
     {
      "field": "maturity",
      "value": "19 April 2026",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2936,8 +2885,8 @@
     {
      "field": "series tenor coupon",
      "value": "Coupon 2,00% (Semi annual), 5 Years",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [],
      "held": false
@@ -2945,19 +2894,19 @@
     {
      "field": "oversubscription",
      "value": "8,3x",
-     "pages": [
-      210
+     "refs": [
+      "SR 2025 p. 210"
      ],
      "others": [
-      "8.3 times the target fundraising amount; demand exceeding USD2.5 billion (p. 211)"
+      "8.3 times the target fundraising amount; demand exceeding USD2.5 billion (SR 2025 p. 211)"
      ],
      "held": false
     },
     {
      "field": "framework",
      "value": "Sustainability Bond Framework aligned with GBP 2018, SBP 2020, ASEAN SUS 2018",
-     "pages": [
-      479
+     "refs": [
+      "SR 2025 p. 479"
      ],
      "others": [],
      "held": false
@@ -2965,9 +2914,9 @@
     {
      "field": "second party opinion",
      "value": "Sustainalytics",
-     "pages": [
-      211,
-      479
+     "refs": [
+      "SR 2025 p. 211",
+      "SR 2025 p. 479"
      ],
      "others": [],
      "held": false
@@ -2983,8 +2932,8 @@
     {
      "field": "name",
      "value": "Sustainability-linked Term Loan Facility for Overseas Branches (2025)",
-     "pages": [
-      8
+     "refs": [
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -2992,8 +2941,8 @@
     {
      "field": "nominal",
      "value": "USD339 million",
-     "pages": [
-      8
+     "refs": [
+      "SR 2025 p. 8"
      ],
      "others": [],
      "held": false
@@ -3009,22 +2958,22 @@
     {
      "field": "name",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "nominal",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "framework",
      "value": "Financial Services Authority Regulation No. 60/POJK/04/2017",
-     "pages": [
-      467
+     "refs": [
+      "SR 2025 p. 467"
      ],
      "others": [],
      "held": false
@@ -3032,8 +2981,8 @@
     {
      "field": "minimum allocation",
      "value": "minimum 70% of the proceeds for financing or refinancing Environmentally Friendly Public Activities or Kegiatan Usaha Berwawasan Lingkungan (KUBL)",
-     "pages": [
-      467
+     "refs": [
+      "SR 2025 p. 467"
      ],
      "others": [],
      "held": false
@@ -3041,8 +2990,8 @@
     {
      "field": "second party opinion",
      "value": "SDGs Hub Universitas Indonesia",
-     "pages": [
-      467
+     "refs": [
+      "SR 2025 p. 467"
      ],
      "others": [],
      "held": false
@@ -3058,10 +3007,10 @@
     {
      "field": "name",
      "value": "Sustainability-Linked Term Loan Facility for Overseas Branches",
-     "pages": [
-      167,
-      208,
-      213
+     "refs": [
+      "SR 2025 p. 167",
+      "SR 2025 p. 208",
+      "SR 2025 p. 213"
      ],
      "others": [],
      "held": false
@@ -3069,8 +3018,8 @@
     {
      "field": "nominal",
      "value": "USD339 million",
-     "pages": [
-      208
+     "refs": [
+      "SR 2025 p. 208"
      ],
      "others": [],
      "held": false
@@ -3086,8 +3035,8 @@
     {
      "field": "name",
      "value": "ESG Repo",
-     "pages": [
-      208
+     "refs": [
+      "SR 2025 p. 208"
      ],
      "others": [],
      "held": false
@@ -3095,8 +3044,8 @@
     {
      "field": "nominal",
      "value": "USD500 million",
-     "pages": [
-      208
+     "refs": [
+      "SR 2025 p. 208"
      ],
      "others": [],
      "held": false
@@ -3112,8 +3061,8 @@
     {
      "field": "name",
      "value": "Green Bond",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3121,8 +3070,8 @@
     {
      "field": "framework",
      "value": "Bank Mandiri's Green Bond Framework",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3130,21 +3079,21 @@
     {
      "field": "minimum allocation",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "second party opinion",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     },
     {
      "field": "external review",
      "value": null,
-     "pages": [],
+     "refs": [],
      "others": [],
      "held": true
     }
@@ -3155,42 +3104,42 @@
      "indicator": "Renewable energy produced per Year",
      "value": "524,218",
      "unit": "MWh",
-     "page": 459
+     "ref": "SR 2025 p. 459"
     },
     {
      "project": "Hydro Power Plant",
      "indicator": "The minimum avoided Green House Gas emissions per year",
      "value": "58,364",
      "unit": "tCO2e",
-     "page": 459
+     "ref": "SR 2025 p. 459"
     },
     {
      "project": "Hydro Power Plant",
      "indicator": "The potential of houses served",
      "value": "approx. 123,316",
      "unit": "houses",
-     "page": 459
+     "ref": "SR 2025 p. 459"
     },
     {
      "project": "Purchase of Electric Vehicles (Clean Transportation)",
      "indicator": "Number of Electric Vehicles",
      "value": "1,990",
      "unit": "units",
-     "page": 471
+     "ref": "SR 2025 p. 471"
     },
     {
      "project": "Purchase of Electric Vehicles (Clean Transportation)",
      "indicator": "Potential GHG Emission Reduction from Electric Vehicles",
      "value": "approximately 2,388",
      "unit": "tCO2e per year",
-     "page": 471
+     "ref": "SR 2025 p. 471"
     },
     {
      "project": "Manufaktur Baterai Cells untuk Mobil Listrik (Clean Transportation)",
      "indicator": "Battery Production Capacity",
      "value": "10,000",
      "unit": "MWH per year",
-     "page": 471
+     "ref": "SR 2025 p. 471"
     }
    ]
   },
@@ -3202,8 +3151,8 @@
     {
      "field": "name",
      "value": "ESG Repo",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3211,8 +3160,8 @@
     {
      "field": "framework",
      "value": "Bank Mandiri's Sustainability Bond Framework",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3228,8 +3177,8 @@
     {
      "field": "name",
      "value": "Sustainability Bond",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3237,8 +3186,8 @@
     {
      "field": "framework",
      "value": "Bank Mandiri's Sustainability Bond Framework",
-     "pages": [
-      167
+     "refs": [
+      "SR 2025 p. 167"
      ],
      "others": [],
      "held": false
@@ -3253,7 +3202,9 @@
    "asOf": "October 2025",
    "unit": "IDR Billion",
    "total": 4988.0,
-   "page": 458,
+   "refs": [
+    "SR 2025 p. 458"
+   ],
    "lines": [
     {
      "category": "Renewable Energy",
@@ -3274,7 +3225,9 @@
    "asOf": "October 2025",
    "unit": "IDR Billion",
    "total": 4993.0,
-   "page": 470,
+   "refs": [
+    "SR 2025 p. 470"
+   ],
    "lines": [
     {
      "category": "Clean Transportation",
@@ -3295,7 +3248,10 @@
    "asOf": "31 October 2025",
    "unit": "USD million (eq. in IDR billion)",
    "total": 300.0,
-   "page": 482,
+   "refs": [
+    "SR 2025 p. 482",
+    "SR 2025 p. 483"
+   ],
    "lines": [
     {
      "category": "Renewable Energy",
@@ -3501,40 +3457,40 @@
   },
   {
    "id": "C3",
-   "name": "One figure, printed differently on another page",
+   "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2025,
    "ok": false,
-   "detail": "FE01: primary 20.3 Million tCO2e (p. 411); also 4,871 ton CO2e (p. 410)",
+   "detail": "FE01: primary 20.3 Million tCO2e (SR 2025 p. 411); also 4,871 ton CO2e (SR 2025 p. 410)",
    "cells": [
     "FE01"
    ]
   },
   {
    "id": "C3",
-   "name": "One figure, printed differently on another page",
+   "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2023,
    "ok": false,
-   "detail": "SF03: primary 24,30 % (p. 406); also 24,32 % (p. 407)",
+   "detail": "SF03: primary 24,30 % (SR 2025 p. 406); also 24,32 % (SR 2025 p. 407)",
    "cells": [
     "SF03"
    ]
   },
   {
    "id": "C3",
-   "name": "One figure, printed differently on another page",
+   "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2024,
    "ok": false,
-   "detail": "SF03: primary 22,32 % (p. 406); also 22,31 % (p. 407)",
+   "detail": "SF03: primary 22,32 % (SR 2025 p. 406); also 22,31 % (SR 2025 p. 407)",
    "cells": [
     "SF03"
    ]
   },
   {
    "id": "C3",
-   "name": "One figure, printed differently on another page",
+   "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2025,
    "ok": false,
-   "detail": "SP06: primary 1,282 IDR billion (p. 408); also 1.8 IDR trillion (p. 214)",
+   "detail": "SP06: primary 1,282 IDR billion (SR 2025 p. 408); also 1.8 IDR trillion (SR 2025 p. 214)",
    "cells": [
     "SP06"
    ]
@@ -3544,7 +3500,7 @@
    "name": "Bond allocation lines add up to the printed total",
    "year": null,
    "ok": true,
-   "detail": "Green Bond IDR Phase 1 (2023) as of October 2025: lines 4,988; printed 4,988; difference 0",
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2025 (SR 2025 p. 458): lines 4,988; printed 4,988; difference 0",
    "cells": []
   },
   {
@@ -3552,7 +3508,7 @@
    "name": "Bond allocation shares add up to 100%",
    "year": null,
    "ok": true,
-   "detail": "Green Bond IDR Phase 1 (2023) as of October 2025: shares add to 100%",
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2025 (SR 2025 p. 458): shares add to 100%",
    "cells": []
   },
   {
@@ -3560,7 +3516,7 @@
    "name": "Bond allocation lines add up to the printed total",
    "year": null,
    "ok": true,
-   "detail": "Green Bond IDR Phase 2 (2025) as of October 2025: lines 4,993; printed 4,993; difference 0",
+   "detail": "Green Bond IDR Phase 2 (2025) as of October 2025 (SR 2025 p. 470): lines 4,993; printed 4,993; difference 0",
    "cells": []
   },
   {
@@ -3568,7 +3524,7 @@
    "name": "Bond allocation shares add up to 100%",
    "year": null,
    "ok": true,
-   "detail": "Green Bond IDR Phase 2 (2025) as of October 2025: shares add to 100%",
+   "detail": "Green Bond IDR Phase 2 (2025) as of October 2025 (SR 2025 p. 470): shares add to 100%",
    "cells": []
   },
   {
@@ -3576,7 +3532,7 @@
    "name": "Bond allocation lines add up to the printed total",
    "year": null,
    "ok": true,
-   "detail": "Sustainability Bond USD (2021) as of 31 October 2025: lines 300; printed 300; difference 0",
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2025 (SR 2025 p. 482): lines 300; printed 300; difference 0",
    "cells": []
   },
   {
@@ -3584,360 +3540,640 @@
    "name": "Bond allocation shares add up to 100%",
    "year": null,
    "ok": true,
-   "detail": "Sustainability Bond USD (2021) as of 31 October 2025: shares add to 100%",
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2025 (SR 2025 p. 482): shares add to 100%",
    "cells": []
   }
  ],
  "unmapped": [
   {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "FMCG",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Chemicals & Petrochemicals",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Agriculture",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Iron & Steel",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Non-Ferrous Mining",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Livestock",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 166,
+   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
+   "label": "Construction",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 166"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "a. Sustainable Funding - 1. Deposits (DPK)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "a. Sustainable Funding - 2. Securities",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "a. Sustainable Funding - 3. Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "b. Sustainable Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "b. Sustainable Financing - 1. Loans / Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "b. Sustainable Financing - 2. Securities",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
+   "page": 405,
+   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
+   "label": "b. Sustainable Financing - 3. Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 405"
+  },
+  {
    "page": 406,
    "table": "Total Productive Assets for Sustainable Business Activities",
-   "label": "b. Total Non-Loans/Financing for Sustainable Business Activities - Realization"
+   "label": "b. Total Non-Loans/Financing for Sustainable Business Activities - Realization",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "a. Funding - 1. Deposits (DPK)"
+   "label": "a. Funding - 1. Deposits (DPK)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "a. Funding - 3. Others"
+   "label": "a. Funding - 3. Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "b. Financing"
+   "label": "b. Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "b. Financing - 1. Loans / Financing"
+   "label": "b. Financing - 1. Loans / Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "b. Financing - 2. Securities Held"
+   "label": "b. Financing - 2. Securities Held",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 406,
    "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
-   "label": "b. Financing - 3. Others"
+   "label": "b. Financing - 3. Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 406"
   },
   {
    "page": 407,
    "table": "Percentage of Total Sustainable Business Activity Portfolio to Total Portfolio (%)",
-   "label": "a. Sustainable Funding - 1. Deposits (DPK)"
+   "label": "a. Sustainable Funding - 1. Deposits (DPK)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 407"
   },
   {
    "page": 407,
    "table": "Percentage of Total Sustainable Business Activity Portfolio to Total Portfolio (%)",
-   "label": "b. Financing - 1. Loans / Financing"
+   "label": "b. Financing - 1. Loans / Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 407"
   },
   {
    "page": 407,
    "table": "Percentage of Total Sustainable Business Activity Portfolio to Total Portfolio (%)",
-   "label": "b. Financing - 2. Securities Held"
+   "label": "b. Financing - 2. Securities Held",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 407"
   },
   {
    "page": 408,
    "table": "Sustainable Investments",
-   "label": "ESG-Based Mutual Funds"
+   "label": "ESG-Based Mutual Funds",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Sustainable Investments",
-   "label": "Solar Panel Financing"
+   "label": "Solar Panel Financing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Outstanding Loan Balance of Customers with ISPO and/or RSPO Certification",
-   "label": "Corporate - Certified"
+   "label": "Corporate - Certified",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Outstanding Loan Balance of Customers with ISPO and/or RSPO Certification",
-   "label": "Corporate - In Progress"
+   "label": "Corporate - In Progress",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Outstanding Loan Balance of Customers with ISPO and/or RSPO Certification",
-   "label": "Commercial - Certified"
+   "label": "Commercial - Certified",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Outstanding Loan Balance of Customers with ISPO and/or RSPO Certification",
-   "label": "Commercial - In Progress"
+   "label": "Commercial - In Progress",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Number of Customers with ISPO and/or RSPO Certification",
-   "label": "Corporate - Certified"
+   "label": "Corporate - Certified",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Number of Customers with ISPO and/or RSPO Certification",
-   "label": "Corporate - In Progress"
+   "label": "Corporate - In Progress",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Number of Customers with ISPO and/or RSPO Certification",
-   "label": "Commercial - Certified"
+   "label": "Commercial - Certified",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Number of Customers with ISPO and/or RSPO Certification",
-   "label": "Commercial - In Progress"
+   "label": "Commercial - In Progress",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 408,
    "table": "Number of Customers with ISPO and/or RSPO Certification",
-   "label": "Total - In Progress"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "a. Sustainable Funding - 1. Deposits (DPK)"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "a. Sustainable Funding - 2. Securities"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "a. Sustainable Funding - 3. Others"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "b. Sustainable Financing"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "b. Sustainable Financing - 1. Loans / Financing"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "b. Sustainable Financing - 2. Securities"
-  },
-  {
-   "page": 405,
-   "table": "Number of Products that Meet the Sustainable Business Activity Criteria",
-   "label": "b. Sustainable Financing - 3. Others"
+   "label": "Total - In Progress",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 408"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Commercial – Others"
+   "label": "Commercial – Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Retail – Others"
+   "label": "Retail – Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Manufacturing"
+   "label": "Manufacturing",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Hotels, Restaurants, and Entertainment"
+   "label": "Hotels, Restaurants, and Entertainment",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Agriculture"
+   "label": "Agriculture",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Commercial and Professional Services"
+   "label": "Commercial and Professional Services",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Logistics and Mining"
+   "label": "Logistics and Mining",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Real Estate"
+   "label": "Real Estate",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Transportation"
+   "label": "Transportation",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Services"
+   "label": "Services",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 409,
    "table": "Loan Portfolio by Sector",
-   "label": "Others"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Commercial Real Estate"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Project Finance*"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Business Loans**"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Sovereign Loans"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Mortgages"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Motor Vehicle Loans"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Loan Asset - Total Loan Asset"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Other Asset - Sovereign Bonds"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Other Asset - Corporate Bonds"
-  },
-  {
-   "page": 411,
-   "table": "Financed Emissions by Asset Class",
-   "label": "Other Asset - Total Other Asset"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "FMCG"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Chemicals & Petrochemicals"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Agriculture"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Iron & Steel"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Non-ferrous Mining"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Livestock"
-  },
-  {
-   "page": 411,
-   "table": "Absolute Emissions by Sector",
-   "label": "Construction"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "FMCG"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Chemicals & Petrochemicals"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Agriculture"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Iron & Steel"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Non-Ferrous Mining"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Livestock"
-  },
-  {
-   "page": 166,
-   "table": "Largest Financed Emissions by Sector - By Absolute Emissions in 2025 (Million tCO2e)",
-   "label": "Construction"
+   "label": "Others",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 409"
   },
   {
    "page": 410,
    "table": "Other Indirect Emissions (Scope 3)",
-   "label": "Category 1: Purchased goods and services"
+   "label": "Category 1: Purchased goods and services",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 410"
   },
   {
    "page": 410,
    "table": "Other Indirect Emissions (Scope 3)",
-   "label": "Category 6: Business travel"
+   "label": "Category 6: Business travel",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 410"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Commercial Real Estate",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Project Finance*",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Business Loans**",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Sovereign Loans",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Mortgages",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Motor Vehicle Loans",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Loan Asset - Total Loan Asset",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Other Asset - Sovereign Bonds",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Other Asset - Corporate Bonds",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Financed Emissions by Asset Class",
+   "label": "Other Asset - Total Other Asset",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "FMCG",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Chemicals & Petrochemicals",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Agriculture",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Iron & Steel",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Non-ferrous Mining",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Livestock",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
+  },
+  {
+   "page": 411,
+   "table": "Absolute Emissions by Sector",
+   "label": "Construction",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 411"
   },
   {
    "page": 412,
    "table": "Total GHG Emissions",
-   "label": "Direct GHG Emissions (Scope 1)"
+   "label": "Direct GHG Emissions (Scope 1)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 412"
   },
   {
    "page": 412,
    "table": "Total GHG Emissions",
-   "label": "Indirect GHG Emissions (Scope 2)"
+   "label": "Indirect GHG Emissions (Scope 2)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 412"
   },
   {
    "page": 412,
    "table": "Total GHG Emissions",
-   "label": "Other Indirect GHG Emissions (Scope 3)"
+   "label": "Other Indirect GHG Emissions (Scope 3)",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 412"
   },
   {
    "page": 412,
    "table": "Total GHG Emissions",
-   "label": "Other Indirect GHG Emissions (Scope 3) - Non-Financed Emissions"
+   "label": "Other Indirect GHG Emissions (Scope 3) - Non-Financed Emissions",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 412"
   },
   {
    "page": 412,
    "table": "Total GHG Emissions",
-   "label": "Total GHG Emissions"
+   "label": "Total GHG Emissions",
+   "src": "SR 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T014722_26a659",
+   "ref": "SR 2025 p. 412"
   }
  ]
 }
