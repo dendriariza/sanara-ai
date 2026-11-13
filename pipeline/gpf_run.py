@@ -780,7 +780,8 @@ def assemble(payloads, spec):
         "unmapped": [{**u, "ref": f"{u.get('src', '')} p. {u['page']}"} for d in docs for u in d["unmapped"]][:300],
     }
     prim = {(r["dp"], r["year"], r["primary"]["src"], r["primary"]["page"], r["primary"]["raw"]) for r in rows.values() if r["primary"]}
-    return result, docs, inst, alloc, imp, prim, dmap
+    ctx = {"rows": rows, "snaps": snaps, "checks": checks, "instruments": instruments, "top": top}
+    return result, docs, inst, alloc, imp, prim, dmap, ctx
 
 
 def latest_payloads():
@@ -833,8 +834,13 @@ def main():
     if a.locate_only: return
     payloads = latest_payloads() if not a.replay else new
     if not payloads: sys.exit("no stored runs to combine")
-    result, docs, inst, alloc, imp, prim, dmap = assemble(payloads, spec)
+    result, docs, inst, alloc, imp, prim, dmap, ctx = assemble(payloads, spec)
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
+    if not a.replay:
+        from gpf_analysis import build
+        an = build(ctx, dmap, result)
+        (OUT.parent / "analysis.json").write_text(json.dumps(an, ensure_ascii=False, indent=1) + "\n")
+        print(f"analysis: {len(an['charts'])} charts, {len(an['headline'])} headline indicators, {len(an['heldBack'])} items held back")
     report(result)
     if not a.no_db and not a.replay and os.environ.get("DATABASE_URL"):
         try: store(docs, inst, alloc, imp, prim, dmap)

@@ -7,6 +7,7 @@ const NAV = [
   { href: "/", label: "Home" },
   { href: "/companies/", label: "Companies" },
   { href: "/datasets/", label: "Datasets" },
+  { href: "/analysis/", label: "Analysis" },
   { href: "/ask/", label: "Sanara.AI" },
   { href: "/methodology/", label: "Method" },
 ];
@@ -83,7 +84,7 @@ export function BrandPage({ active, kicker, title, lede, meta, wide, children }:
       <section className={`b-sec b-inner${wide ? " wide" : ""}`}>{children}</section>
       <div className="b-foot">
         <div>Counts of disclosed datapoints, not a rating. Based on published reports; companies were not consulted.</div>
-        <div><Link href="/companies/">Companies</Link> · <Link href="/datasets/">Datasets</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
+        <div><Link href="/companies/">Companies</Link> · <Link href="/datasets/">Datasets</Link> · <Link href="/analysis/">Analysis</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
     </>
   );

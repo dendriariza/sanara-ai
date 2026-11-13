@@ -33,7 +33,7 @@ export function GpfProgress({ d }: { d: Dataset }) {
           <div><dt>Not located yet</dt><dd>{by["Not located yet"] ?? 0}</dd></div>
           <div><dt>Documents read</dt><dd>{gpf.counts.docsRead}<small> of {gpf.counts.docsTotal}</small></dd></div>
         </dl>
-        <p className="gp-note">“Located” means the pilot company’s reports print a figure or statement for the datapoint. It says nothing yet about the figure itself: no company figure is published until a reviewer has checked it against its source page.</p>
+        <p className="gp-note">“Located” means the pilot company’s reports print a figure or statement for the datapoint. Figures read so far are charted in Analysis and marked not reviewed until a reviewer has checked each against its source page.</p>
       </div>
 
       <h3 className="ds-h" data-reveal>Datapoints</h3>
@@ -116,8 +116,8 @@ export function GpfProgress({ d }: { d: Dataset }) {
       </div>
 
       <div className="gp-foot" data-reveal>
-        <p>Pilot figures, consistency checks and findings are held back until they have been reviewed.</p>
-        <div><Link href="/admin/datasets/green-project-financing/" className="b-pill">Staff view</Link> <Link href="/datasets/" className="gp-back">All datasets</Link></div>
+        <p>Unreviewed figures for the pilot company are charted in Analysis, each marked not reviewed. Working notes stay with staff.</p>
+        <div><Link href="/analysis/" className="b-pill">Analysis</Link> <Link href="/admin/datasets/green-project-financing/" className="gp-back">Staff view</Link> <Link href="/datasets/" className="gp-back">All datasets</Link></div>
       </div>
     </BrandPage>
   );

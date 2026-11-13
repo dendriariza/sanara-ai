@@ -1,0 +1,368 @@
+"""Green Project Financing: the analysis layer. One calculation, several views.
+
+Every derived indicator is computed here, once, from the primary figures the pilot run chose. The site draws the same
+charts for every reader; a lens (lending, funding, sustainability, disclosure) only changes which series are emphasised,
+which numbered marks are drawn on the chart and the sentence under it. Mark texts are built from the figures, so they
+cannot drift from the data. Marks state what the reports print; they do not judge it.
+
+Called by gpf_run.py after the documents are combined; writes lib/gpf/analysis.json.
+"""
+import re
+
+DOC_URL = {
+    "SR 2025": ("Sustainability Report 2025", "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475"),
+    "SR 2024": ("Sustainability Report 2024", "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485"),
+    "SR 2022": ("Sustainability Report 2022", "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763"),
+    "GBR 2023": ("Green Bond Report 2023", "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132"),
+    "SBR 2023": ("Sustainability Bond Report 2023", "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247"),
+    "SBR 2024": ("Sustainability Bond Report 2024", "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501"),
+    "SBR 2025": ("Sustainability Bond Report 2025", "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288"),
+    "SBR 2025 review": ("Sustainability Bond Report 2025, Annual Review", "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529"),
+    "FS 2025": ("Audited financial statements 2025", "https://www.bankmandiri.co.id/en/web/ir/audited-financials"),
+}
+LENSES = [("lending", "Lending", "Is this a real business line, and what does it do to the loan book?"),
+          ("funding", "Funding", "What did the bank raise, on what terms, and where did the money go?"),
+          ("sustainability", "Sustainability", "What is inside the green figure, and what sits on the other side?"),
+          ("disclosure", "Disclosure quality", "How far do the reports agree with themselves and with each other?")]
+MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], 1)}
+
+
+def n0(x): return f"{x:,.0f}"
+def n1(x): return f"{x:,.1f}"
+def n2(x): return f"{x:,.2f}"
+def pct(x, d=1): return f"{x:.{d}f}%"
+
+
+def date_key(s):
+    m = re.search(r"(?:(\d{1,2})\s+)?([A-Za-z]+)\s+(20\d\d)", s or "")
+    if not m or m.group(2).lower() not in MONTHS: return None
+    return (int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1) or 0))
+
+
+def build(ctx, dmap, result):
+    rows, snaps, checks, top = ctx["rows"], ctx["snaps"], ctx["checks"], ctx["top"]
+    used = {}                                                            # chart id -> set of (doc label, page)
+
+    def P(dp, y):
+        r = rows.get((dp, y)); return r["primary"] if r and r["primary"] else None
+
+    def V(dp, y, chart=None):
+        p = P(dp, y)
+        if p is None or p.get("norm") is None: return None
+        if chart: used.setdefault(chart, set()).add((p["src"], p["page"]))
+        return p["norm"]
+
+    def flagged(dp, y): return bool(rows.get((dp, y)) and any(f.startswith(("printed differently", "in a failed check")) for f in rows[(dp, y)]["flags"]))
+
+    def sources(chart):
+        by = {}
+        for src, page in used.get(chart, ()): by.setdefault(src, set()).add(page)
+        out = []
+        for src in sorted(by, key=lambda s: (-int(re.search(r"20\d\d", s).group()), s)):
+            name, url = DOC_URL.get(src, (src, None)); pages = sorted(by[src])
+            out.append({"label": f"{name}, p. {', '.join(map(str, pages))}", "url": (url + f"#page={pages[0]}") if url and url.endswith(tuple("0123456789")) else url})
+        return out
+
+    Y = list(range(2020, top + 1))
+    cats = [f"KC{n:02d}" for n in range(1, 13)]
+    L = {}; green = {}; ex_land = {}
+    for y in Y:
+        sf, sh = V("SF01", y), V("SF03", y)
+        if sf and sh: L[y] = sf / (sh / 100)
+        g = [V(c, y) for c in cats[:10]]
+        if all(v is not None for v in g):
+            green[y] = sum(g); ex_land[y] = green[y] - V("KC04", y)
+    charts = []; held = []
+
+    def lens(**k): return {a: b for a, b in k.items() if b is not None and b != ""}
+    def pin(x, series, text): return {"x": str(x), "series": series, "text": text}
+    def chart(cid, title, kind, unit, x, series, method, lenses, caveat=None, extra=None):
+        for l in lenses.values():
+            l["pins"] = [p for p in l.get("pins", []) if p]
+            for i, p in enumerate(l["pins"], 1): p["n"] = i
+        c = {"id": cid, "title": title, "kind": kind, "unit": unit, "x": [str(v) for v in x], "series": series, "method": method, "lenses": lenses,
+             "caveat": caveat, "sources": sources(cid)}
+        if extra: c.update(extra)
+        charts.append(c)
+
+    # ------------------------------------------------------------------ 1 growth
+    yg = [y for y in Y if V("SF01", y) and y in L]
+    if len(yg) >= 3:
+        b = yg[0]; sf = {y: V("SF01", y, "growth") for y in yg}; [V("SF03", y, "growth") for y in yg]
+        isf = {y: sf[y] / sf[b] * 100 for y in yg}; il = {y: L[y] / L[b] * 100 for y in yg}
+        t = yg[-1]; gsf = (sf[t] / sf[yg[-2]] - 1) * 100; gl = (L[t] / L[yg[-2]] - 1) * 100
+        chart("growth", f"Sustainable financing and total loans, {b} = 100", "line", f"Index, {b} = 100", yg,
+              [{"key": "sf", "label": "Sustainable financing", "slot": 1, "values": [round(isf[y], 1) for y in yg]},
+               {"key": "loans", "label": "Total loans (implied)", "slot": 2, "values": [round(il[y], 1) for y in yg]}],
+              "Sustainable financing is the printed KKUB total. Total loans = KKUB total / (KKUB share of total loans / 100), both as printed. Each series is divided by its own first year and multiplied by 100.",
+              {"lending": lens(emph=["sf", "loans"], pins=[pin(t, "sf", f"In {t} sustainable financing grew {pct(gsf)}."), pin(t, "loans", f"In {t} total loans grew {pct(gl)}.")],
+                               reading=f"From {b} to {t}, sustainable financing grew {pct(isf[t] - 100, 0)} and total loans {pct(il[t] - 100, 0)}."),
+               "disclosure": lens(emph=["loans"], pins=[pin(t, "loans", "Total loans are not printed beside the sustainable figure. They are implied from the bank's own share of total loans.")],
+                                  reading="The denominator of the share is not printed in the sustainability reports and is worked out here from the share itself.")})
+
+    # ------------------------------------------------------------------ 2 share
+    ys = [y for y in Y if V("SF03", y)]
+    if len(ys) >= 3:
+        sh = {y: V("SF03", y, "share") for y in ys}
+        gs = {y: (V("SF04", y, "share") / L[y] * 100) if V("SF04", y) and y in L else None for y in ys}
+        xs = {y: (ex_land[y] / L[y] * 100) if y in ex_land and y in L else None for y in ys}
+        [V(c, y, "share") for c in cats[:10] for y in ex_land]
+        peak = max(ys, key=lambda y: sh[y]); t = ys[-1]; fx = next((y for y in ys if xs[y] is not None), None)
+        chart("share", "Share of total loans", "line", "% of total loans", ys,
+              [{"key": "sust", "label": "Sustainable financing", "slot": 1, "values": [round(sh[y], 2) for y in ys]},
+               {"key": "green", "label": "Green portfolio", "slot": 3, "values": [None if gs[y] is None else round(gs[y], 2) for y in ys]},
+               {"key": "exland", "label": "Green outside land use", "slot": 2, "values": [None if xs[y] is None else round(xs[y], 2) for y in ys]}],
+              "Sustainable financing: the share as printed. Green portfolio = printed green portfolio / implied total loans. Green outside land use = (sum of green categories 1 to 10 - natural resources and land use) / implied total loans.",
+              {"lending": lens(emph=["sust"], pins=[pin(peak, "sust", f"The share peaked at {pct(sh[peak])} in {peak}."), pin(t, "sust", f"{pct(sh[t])} in {t}.")],
+                               reading=f"Sustainable financing was {pct(sh[t])} of total loans in {t}, down from {pct(sh[peak])} in {peak}, because total loans grew faster."),
+               "sustainability": lens(emph=["green", "exland"], pins=[xs[t] is not None and pin(t, "exland", f"Green lending outside the land use category is {pct(xs[t])} of loans in {t}" + (f", up from {pct(xs[fx])} in {fx}." if fx and fx != t else ".")),
+                                                                         gs[t] is not None and pin(t, "green", f"The green portfolio is {pct(gs[t])} of loans.")],
+                                      reading=(f"Of the {pct(sh[t])} sustainable share in {t}, the green portfolio is {pct(gs[t])} of loans and green lending outside the land use category is {pct(xs[t])}." if xs[t] is not None and gs[t] is not None else ""))})
+
+    # ------------------------------------------------------------------ 3 composition of the green book
+    yc = sorted(green)
+    CAT = [("KC04", "Natural resources and land use", 1), ("KC01", "Renewable energy", 2), ("KC09", "Eco-efficient products", 3), ("KC06", "Clean transportation", 4),
+           ("KC10", "Green buildings", 5), ("KC07", "Water and wastewater", 6)]
+    if len(yc) >= 2:
+        t, f = yc[-1], yc[0]
+        conc = {y: V("KC04", y, "composition") / green[y] * 100 for y in yc}
+        [V(c, y, "composition") for c in cats[:10] for y in yc]
+        c1 = next((c for c in checks if c["id"] == "C1" and c["ok"] is False), None)
+        fu = V("FU01", t, "composition")
+        gb = [(y, V("KC10", y)) for y in yc]; jump = next(((a, b) for a, b in zip(gb, gb[1:]) if a[1] is not None and b[1] and b[1] > 20 * max(a[1], 1)), None)
+        chart("composition", "The green book by category", "stack", "IDR trillion", yc,
+              [{"key": k, "label": lab, "slot": slot, "values": [round(V(k, y) / 1000, 2) for y in yc]} for k, lab, slot in CAT],
+              "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. Four categories are printed as a dash in every year and are not drawn.",
+              {"lending": lens(emph=["KC04"], pins=[pin(t, "KC04", f"Natural resources and land use is {pct(conc[t], 0)} of the green book in {t} ({pct(conc[f], 0)} in {f}).")],
+                               reading=f"One category makes up {pct(conc[t], 0)} of the green book in {t}, down from {pct(conc[f], 0)} in {f}."),
+               "sustainability": lens(emph=[k for k, _, _ in CAT if k != "KC04"], pins=[pin(t, "KC01", f"Outside land use, the green book is IDR{n1(ex_land[t] / 1000)} trillion in {t}, up from IDR{n1(ex_land[f] / 1000)} trillion in {f}.")],
+                                      reading=f"Green lending outside the land use category grew from IDR{n1(ex_land[f] / 1000)} trillion in {f} to IDR{n1(ex_land[t] / 1000)} trillion in {t}."),
+               "funding": lens(emph=[], pins=[fu and pin(t, None, f"Labelled funding outstanding is IDR{n1(fu / 1000)} trillion in {t}, {pct(fu / green[t] * 100, 0)} of the green book.")],
+                               reading=(f"Labelled funding covers {pct(fu / green[t] * 100, 0)} of the green book in {t}." if fu else "")),
+               "disclosure": lens(emph=[], pins=[c1 and pin(c1["year"], None, f"{c1['year']}: the twelve printed categories add to {c1['detail'].split('categories ')[1].split(';')[0]}; the printed total is {c1['detail'].split('printed total ')[1].split(';')[0]}."),
+                                                  jump and pin(jump[1][0], "KC10", f"Green buildings: IDR{n0(jump[0][1])} billion in {jump[0][0]}, IDR{n0(jump[1][1])} billion in {jump[1][0]}.")],
+                                  reading="Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next.")})
+
+    # ------------------------------------------------------------------ 4 labelled products
+    PR = [("SP03", "Sustainability-linked loans", 1), ("SP01", "Green loans", 2), ("SP06", "Electric vehicle financing", 3), ("SP05", "Green mortgages", 4), ("SP04", "Transition financing", 5), ("SP02", "Social loans", 6)]
+    yp = [y for y in yc if sum(1 for k, _, _ in PR if V(k, y) is not None) >= 3]
+    if yp:
+        tot = {y: sum(V(k, y, "products") or 0 for k, _, _ in PR) for y in yp}; t = yp[-1]
+        chart("products", "Loans sold under a sustainability label", "stack", "IDR trillion", yp,
+              [{"key": k, "label": lab, "slot": slot, "values": [None if V(k, y) is None else round(V(k, y) / 1000, 2) for y in yp]} for k, lab, slot in PR],
+              "Amounts as printed for each labelled product, in IDR trillion. Share of the green book = sum of the products / sum of green categories 1 to 10.",
+              {"lending": lens(emph=[k for k, _, _ in PR], pins=[pin(t, None, f"Labelled products total IDR{n1(tot[t] / 1000)} trillion in {t}, equal to {pct(tot[t] / green[t] * 100, 0)} of the green book.")],
+                               reading=f"Products sold under a green, social or sustainability-linked label total IDR{n1(tot[t] / 1000)} trillion in {t}; the green book by category is IDR{n1(green[t] / 1000)} trillion."),
+               "sustainability": lens(emph=[k for k, _, _ in PR], pins=[pin(t, None, f"Labelled products equal {pct(tot[t] / green[t] * 100, 0)} of the green book; the rest is lending counted under a category.")],
+                                      reading=f"Most of the green book is lending classified under an official category, not lending sold as a labelled product.")},
+              caveat="Green loans and sustainability-linked loans are described in the report as limits, not outstanding balances, so the total is an upper bound.")
+
+    # ------------------------------------------------------------------ 5 funding
+    yf = [y for y in Y if y >= top - 2 and V("FU01", y) and V("FU02", y)]
+    if yf:
+        t, f = yf[-1], yf[0]
+        fu = {y: V("FU01", y, "fundingbook") for y in yf}; sec = {y: V("FU02", y, "fundingbook") for y in yf}; s3 = V("FU03", t, "fundingbook")
+        rest = [o for (dp, y), r in rows.items() if dp == "FU01" and y in yf for o in r["others"] if o["kind"] == "restated"]
+        chart("fundingbook", "Labelled funding outstanding", "stack", "IDR trillion", yf,
+              [{"key": "sec", "label": "Securities issued", "slot": 1, "values": [round(sec[y] / 1000, 2) for y in yf]},
+               {"key": "other", "label": "Other labelled funding", "slot": 2, "values": [round((fu[y] - sec[y]) / 1000, 2) for y in yf]}],
+              "Nominal value of funding meeting the sustainable activity criteria, as printed in the latest report. Other = total - securities issued. Cover of the green book = total / sum of green categories 1 to 10.",
+              {"funding": lens(emph=["sec", "other"], pins=[t in green and pin(t, None, f"Labelled funding is {pct(fu[t] / green[t] * 100, 0)} of the green book in {t}" + (f" ({pct(fu[f] / green[f] * 100, 0)} in {f})." if f in green and f != t else ".")),
+                                                                 s3 and pin(t, "sec", f"Labelled securities are {pct(s3, 2)} of all securities the bank has issued.")],
+                               reading=f"Labelled funding outstanding rose from IDR{n1(fu[f] / 1000)} trillion in {f} to IDR{n1(fu[t] / 1000)} trillion in {t}."),
+               "lending": lens(emph=["sec", "other"], pins=[t in green and pin(t, None, f"IDR{n1(fu[t] / 1000)} trillion of labelled funding against a green book of IDR{n1(green[t] / 1000)} trillion.")],
+                               reading="Most green lending is funded from the bank's general funding, not from labelled instruments."),
+               "disclosure": lens(emph=[], pins=[rest and pin(yf[0], None, "An earlier report printed this line as the amount raised in the year; the latest report prints the amount outstanding. The two are not comparable.")],
+                                  reading="The definition of this line changed between reports.") if rest else {}})
+
+    # ------------------------------------------------------------------ 6 bonds: terms, oversubscription, maturities
+    inst = [i for i in ctx["instruments"] if i["identified"]]
+    def field(i, name): return next((f["value"] for f in i["fields"] if f["field"] == name and f["value"]), None)
+    def year_of(i): return int(i["key"].split("|")[3])
+    def num(s):
+        m = re.search(r"\d+(?:[.,]\d+)?", s or ""); return float(m.group().replace(",", ".")) if m else None
+    bonds = []
+    for i in sorted(inst, key=lambda i: (year_of(i), i["name"])):
+        if not field(i, "nominal") or not field(i, "issue date"): continue          # an instrument without a printed issue date is not confirmed
+        mat = field(i, "maturity") or ""
+        bonds.append({"name": i["name"], "year": year_of(i), "nominal": field(i, "nominal"), "issued": field(i, "issue date"),
+                      "oversub": num(field(i, "oversubscription")), "maturity": mat, "matYears": sorted({int(y) for y in re.findall(r"20\d\d", mat)}),
+                      "refs": sorted({r for f in i["fields"] for r in f["refs"]})[:4]})
+        for f in i["fields"]:
+            cid = {"oversubscription": "oversub", "maturity": "maturity"}.get(f["field"])
+            for r in (f["refs"] if cid and f["value"] else []):
+                m = re.match(r"(.+) p\. (\d+)", r)
+                if m: used.setdefault(cid, set()).add((m.group(1), int(m.group(2))))
+    ov = [b for b in bonds if b["oversub"]]
+    if len(ov) >= 2:
+        hi, lo = max(ov, key=lambda b: b["oversub"]), min(ov, key=lambda b: b["oversub"])
+        chart("oversub", "Demand at issue: orders as a multiple of the amount offered", "hbars", "Times oversubscribed", [f"{b['name']}" for b in ov],
+              [{"key": "x", "label": "Oversubscription", "slot": 1, "values": [b["oversub"] for b in ov]}],
+              "The oversubscription multiple as printed for each issue, in order of issue year.",
+              {"funding": lens(emph=["x"], pins=[pin(hi["name"], "x", f"{hi['name']}: {hi['oversub']:g} times."), pin(lo["name"], "x", f"{lo['name']}: {lo['oversub']:g} times.")],
+                               reading=f"Printed oversubscription ranges from {lo['oversub']:g} times ({lo['year']}) to {hi['oversub']:g} times ({hi['year']}).")})
+    mb = [b for b in bonds if b["matYears"]]
+    if mb:
+        yrs = list(range(min(y for b in mb for y in b["matYears"]), max(y for b in mb for y in b["matYears"]) + 1)); first = yrs[0]
+        nfirst = sum(first in b["matYears"] for b in mb)
+        chart("maturity", "When the labelled instruments fall due", "ladder", "Year a series matures", yrs,
+              [{"key": b["name"], "label": b["name"], "slot": 1, "values": [1 if y in b["matYears"] else None for y in yrs]} for b in mb],
+              "Maturity dates as printed for each instrument or series. A dot marks a year in which at least one series matures.",
+              {"funding": lens(emph=[b["name"] for b in mb], pins=[pin(first, None, f"{nfirst} of {len(mb)} instruments have a series maturing in {first}.")],
+                               reading=f"{nfirst} of the {len(mb)} labelled instruments with a printed maturity have a series falling due in {first}.")})
+
+    # ------------------------------------------------------------------ 7 allocation snapshots per bond
+    CATN = [("renewable", "Renewable energy", 2), ("naturalresources", "Natural resources and land use", 1), ("cleantransport", "Clean transportation", 4), ("water", "Water and wastewater", 6),
+            ("cities", "Sustainable cities and communities", 3), ("health", "Healthcare", 5), ("decentwork", "Decent work and economic growth", 7), ("gender", "Gender equality", 8)]
+    sq = lambda s: re.sub(r"[^a-z]", "", (s or "").lower())
+    def catkey(c): return next(((k, lab, slot) for k, lab, slot in CATN if k in sq(c)), (sq(c)[:16], c, 7))
+    by = {}
+    for s in snaps:
+        if date_key(s["as_of"]): by.setdefault(s["key"], []).append(s)
+    for key, ss in by.items():
+        ss = sorted(ss, key=lambda s: date_key(s["as_of"]))
+        if len(ss) < 2: continue
+        cid = "alloc-" + re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+        full = [s["as_of"] for s in ss]; shares = []; keys = {}
+        labels = [(lambda k: f"{list(MONTHS)[k[1] - 1][:3].capitalize()} {k[0]}")(date_key(s["as_of"])) for s in ss]      # short axis labels; the full dates are in the text
+        for s in ss:
+            tot = sum(l["amount"] for l in s["lines"]); d = {}
+            for l in s["lines"]:
+                k, lab, slot = catkey(l["category"]); keys[k] = (lab, slot); d[k] = d.get(k, 0) + l["amount"] / tot * 100
+            shares.append(d)
+            for r in s["refs"]:
+                m = re.match(r"(.+) p\. (\d+)", r)
+                if m: used.setdefault(cid, set()).add((m.group(1), int(m.group(2))))
+        order = sorted(keys, key=lambda k: keys[k][1])
+        drift = sum(abs(shares[-1].get(k, 0) - shares[0].get(k, 0)) for k in keys) / 2
+        chg = lambda k: shares[-1].get(k, 0) - shares[0].get(k, 0)
+        big = max(keys, key=lambda k: (round(abs(chg(k)), 1), chg(k)))          # the largest shift; on a tie, the category that grew
+        gone = [keys[k][0] for k in keys if shares[0].get(k, 0) > 0 and shares[-1].get(k, 0) == 0]
+        name = ss[0]["name"]
+        chart(cid, f"{name}: where the proceeds are allocated", "share", "% of proceeds", labels,
+              [{"key": k, "label": keys[k][0], "slot": keys[k][1], "values": [round(d.get(k, 0), 1) for d in shares]} for k in order],
+              "Each allocation report's amounts by category, divided by that report's total. Movement between the first and last snapshot = half the sum of the absolute changes in category shares.",
+              {"funding": lens(emph=order, pins=[pin(labels[-1], None, f"Between {full[0]} and {full[-1]}, {pct(drift, 0)} of the allocation moved to different categories.")],
+                               reading=f"The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by {pct(drift, 0)} between {full[0]} and {full[-1]}."),
+               "sustainability": lens(emph=[big] + [k for k in keys if keys[k][0] in gone],
+                                      pins=[pin(labels[-1], big, f"{keys[big][0]}: {pct(shares[0].get(big, 0), 0)} of proceeds at {full[0]}, {pct(shares[-1].get(big, 0), 0)} at {full[-1]}."),
+                                            gone and pin(labels[0], next(k for k in keys if keys[k][0] == gone[0]), f"{', '.join(gone)}: in the first snapshot, not in the last.")],
+                                      reading=f"The largest shift is in {keys[big][0].lower()}, from {pct(shares[0].get(big, 0), 0)} to {pct(shares[-1].get(big, 0), 0)} of proceeds.")},
+              extra={"bond": name})
+
+    # ------------------------------------------------------------------ 8 financed emissions
+    ye = [y for y in Y if V("FE04", y) is not None and V("FE05", y) is not None and V("FE06", y) is not None]
+    if len(ye) >= 2:
+        t, f = ye[-1], ye[0]
+        SE = [("FE04", "Coal", 1), ("FE05", "Oil and gas", 2), ("FE06", "Power generation", 3)]
+        v = {k: {y: V(k, y, "emissions") for y in ye} for k, _, _ in SE}; cov = {y: V("FE03", y, "emissions") for y in ye}; tot = {y: V("FE01", y, "emissions") for y in ye}
+        rs = [(dp, y, o) for (dp, y), r in rows.items() if dp in ("FE04", "FE05", "FE06") and r["primary"] for o in r["others"] if o["kind"] == "restated"]
+        chart("emissions", "Financed emissions in three fossil-linked sectors", "bars", "Million tCO2e", ye,
+              [{"key": k, "label": lab, "slot": slot, "values": [v[k][y] for y in ye]} for k, lab, slot in SE],
+              "Absolute financed emissions attributed to each sector, as printed. Each report year uses financing data from the December before.",
+              {"sustainability": lens(emph=["FE04", "FE05", "FE06"], pins=[pin(t, "FE04", f"Coal: {n2(v['FE04'][t])} million tCO2e in {t}, {n2(v['FE04'][f])} in {f}."),
+                                                                             cov[t] and cov[f] and pin(t, None, f"The share of the loan book measured rose from {pct(cov[f])} to {pct(cov[t])}, so part of any rise is wider measurement.")],
+                                      reading=(f"Total financed emissions are {n1(tot[t])} million tCO2e in {t} ({n1(tot[f])} in {f}), measured on {pct(cov[t])} of the loan book ({pct(cov[f])} in {f})." if tot[t] and tot[f] and cov[t] and cov[f] else "")),
+               "lending": lens(emph=["FE05"], pins=[pin(t, "FE05", f"Oil and gas: {n2(v['FE05'][t])} million tCO2e in {t}, {n2(v['FE05'][f])} in {f}.")],
+                               reading="The bank prints no rupiah exposure for these sectors in the documents read; financed emissions are the only sector figures available."),
+               "disclosure": lens(emph=[], pins=[pin(y, dp, f"{dmap[dp]['name'].split(': ')[-1].capitalize()} for {y}: {o['raw']} in the earlier report, {P(dp, y)['raw']} in the latest.") for dp, y, o in rs[:3]],
+                                  reading="Marks show figures that a later report printed differently from the report before it.") if rs else {}})
+        iy = [y for y in ye if V("FE02", y) is not None]
+        if len(iy) >= 2:
+            chart("intensity", "Financed emissions per rupiah financed", "line", "tCO2e per IDR billion", iy,
+                  [{"key": "int", "label": "Emissions intensity", "slot": 1, "values": [V("FE02", y, "intensity") for y in iy]}],
+                  "Financed emissions intensity as printed.",
+                  {"sustainability": lens(emph=["int"], pins=[pin(iy[-1], "int", f"{n2(V('FE02', iy[-1]))} in {iy[-1]}, {n2(V('FE02', iy[0]))} in {iy[0]}.")],
+                                          reading=f"Intensity fell from {n2(V('FE02', iy[0]))} to {n2(V('FE02', iy[-1]))} tCO2e per IDR billion while absolute financed emissions rose.")})
+
+    # ------------------------------------------------------------------ 9 certified customers
+    yk = [y for y in Y if V("SF08", y) is not None and not flagged("SF08", y)]
+    if len(yk) >= 2:
+        chart("customers", "Palm oil customers holding ISPO or RSPO certification", "bars", "Customers", yk,
+              [{"key": "n", "label": "Certified customers", "slot": 1, "values": [V("SF08", y, "customers") for y in yk]}],
+              "The number of certified debtors as printed, corporate and commercial segments together.",
+              {"sustainability": lens(emph=["n"], pins=[pin(yk[-1], "n", f"{n0(V('SF08', yk[-1]))} certified customers in {yk[-1]}, {n0(V('SF08', yk[0]))} in {yk[0]}.")],
+                                      reading=f"The number of certified palm oil customers went from {n0(V('SF08', yk[0]))} in {yk[0]} to {n0(V('SF08', yk[-1]))} in {yk[-1]}.")})
+
+    # ------------------------------------------------------------------ 10 financial context: small multiples, one measure per panel
+    FM = [("SF03", "Sustainable share of loans", "%"), ("FN04", "Gross bad-loan ratio", "%"), ("FN05", "Net interest margin", "%"), ("FN06", "Return on assets", "%")]
+    yfm = [y for y in Y if sum(V(k, y) is not None for k, _, _ in FM) >= 2]
+    full = [y for y in yfm if all(V(k, y) is not None for k, _, _ in FM)]
+    if len(full) >= 3:
+        rev = [(y, V("SP07", y, "financials")) for y in Y if V("SP07", y) is not None]; npl = V("SP08", top, "financials")
+        chart("financials", "The sustainable share beside the bank's ratios", "multi", "%", yfm,
+              [{"key": k, "label": lab, "slot": 1, "values": [V(k, y, "financials") for y in yfm]} for k, lab, _ in FM],
+              "Each panel is one printed ratio on its own scale. Ratios are bank only. No relationship between the panels is estimated: six yearly points for one bank cannot support one.",
+              {"lending": lens(emph=[k for k, _, _ in FM], pins=[],
+                               reading=f"From {full[0]} to {full[-1]}: sustainable share {pct(V('SF03', full[0]))} to {pct(V('SF03', full[-1]))}; bad-loan ratio {pct(V('FN04', full[0]), 2)} to {pct(V('FN04', full[-1]), 2)}; "
+                                       f"net interest margin {pct(V('FN05', full[0]), 2)} to {pct(V('FN05', full[-1]), 2)}; return on assets {pct(V('FN06', full[0]), 2)} to {pct(V('FN06', full[-1]), 2)}.")},
+              extra={"stats": [s for s in [rev and {"label": f"Revenue from sustainable products, {rev[-1][0]}", "value": pct(rev[-1][1]), "note": "of total revenue, as the bank reports it"},
+                                           npl is not None and {"label": f"Bad-loan ratio the bank reports for its sustainable products, {top}", "value": pct(npl, 2), "note": "the report does not say which portfolio this covers"},
+                                           V("SF02", top) and V("SF01", top) and {"label": f"Sustainable financing against the bank's target, {top}", "value": pct(V("SF01", top, "financials") / V("SF02", top, "financials") * 100, 0),
+                                                                                    "note": f"IDR{n1(V('SF01', top) / 1000)} trillion against a target of IDR{n1(V('SF02', top) / 1000)} trillion"}] if s]})
+
+    # ------------------------------------------------------------------ 11 policy statements
+    pol = []
+    for b in result["blocks"]:
+        for r in b["rows"]:
+            if r["id"] in ("PO01", "PO02", "PO04", "PO05", "PO06", "PO03"):
+                st = r.get("statement")
+                ok = st and st["state"] == "ok"
+                pol.append({"id": r["id"], "name": r["name"], "answer": st["answer"] if ok else "Not located in the documents read" if not st else "Read once only; held until confirmed",
+                            "quote": st.get("quote") if ok else None, "ref": st.get("ref") if ok else None})
+                if ok:
+                    m = re.match(r"(.+) p\. (\d+)", st["ref"]);
+                    if m: used.setdefault("policy", set()).add((m.group(1), int(m.group(2))))
+    if pol:
+        chart("policy", "What the bank states about fossil lending and targets", "table", "", [], [],
+              "Each answer is taken from a sentence in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the bank has no such policy or figure.",
+              {"sustainability": lens(emph=[], pins=[], reading="Statements are shown as printed, beside the figures they relate to in the charts above."),
+               "disclosure": lens(emph=[], pins=[], reading="Items marked 'Not located' are datapoints the documents read do not print.")},
+              extra={"rows": pol})
+
+    # ------------------------------------------------------------------ 12 disclosure checks
+    HOLD = ("FE01", "SF07", "SF09", "FN08")
+    def unlink(d): return re.sub(r"^[A-Z]{2}\d{2}: ", "", d)
+    def subject(c): return dmap[c["cells"][0]]["name"] if c.get("cells") and c["cells"][0] in dmap else ""
+    arith = [{"name": c["name"], "year": c["year"], "result": "Does not tie" if c["ok"] is False else "Ties", "detail": c["detail"]} for c in checks if c["id"] in ("C1", "C2") and c["ok"] is not None]
+    conf = [{"name": subject(c), "year": c["year"], "detail": unlink(c["detail"])} for c in checks if c["id"] == "C3" and c["cells"][0] not in HOLD]
+    rest = [{"name": subject(c), "year": c["year"], "detail": unlink(c["detail"])} for c in checks if c["id"] == "C4" and c["cells"][0] not in HOLD]
+    alloc_ok = [c for c in checks if c["id"] == "C5"]
+    for c in checks:
+        for m in re.finditer(r"\(((?:SR|FS|GBR|SBR)[^()]*?) p\. (\d+)", c["detail"]): used.setdefault("checks", set()).add((m.group(1), int(m.group(2))))
+    chart("checks", "Where the reports agree and disagree with themselves", "checks", "", [], [],
+          "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report. 'Restated' means a later report prints a different figure for the same year in a table.",
+          {"disclosure": lens(emph=[], pins=[], reading=f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {len(conf)} figures are printed two ways; {len(rest)} figures were restated between reports; "
+                                                        f"{sum(c['ok'] for c in alloc_ok)} of {len(alloc_ok)} bond allocation checks tie.")},
+          extra={"arith": arith, "conflicts": conf, "restated": rest,
+                 "notes": [{"text": "The independent assurance statement in the 2025 report covers training, diversity, local communities and customer privacy. The sustainable financing figures are outside its scope.",
+                            "ref": "Sustainability Report 2025, p. 449, 450", "url": DOC_URL["SR 2025"][1] + "#page=449"}]})
+
+    held = [{"item": "Certified palm oil loans as a share of the land use category", "why": "The loan balances are printed in a unit that looks wrong by a factor of a thousand. The ratio is shown once a reviewer has confirmed the unit."},
+            {"item": "Mining sector loans beside green lending", "why": "The mining figure is consolidated and the green figures are bank only, so the two cannot be set side by side yet."},
+            {"item": "A second financed emissions figure printed on another page", "why": "The 2025 report prints a much smaller figure under the same label. It is held until a reviewer has read the row."}]
+
+    # ------------------------------------------------------------------ headline indicators
+    H = []
+    t = top
+    if V("SF03", t): 
+        pk = max((y for y in Y if V("SF03", y)), key=lambda y: V("SF03", y))
+        H.append({"label": "Sustainable share of loans", "value": pct(V("SF03", t)), "note": f"{t} · {pct(V('SF03', pk))} in {pk}", "lens": "lending"})
+    if t in ex_land and t in L:
+        f = min(ex_land); H.append({"label": "Green outside land use", "value": pct(ex_land[t] / L[t] * 100), "note": f"of loans, {t} · {pct(ex_land[f] / L[f] * 100)} in {f}", "lens": "sustainability"})
+    if t in green:
+        f = min(green); H.append({"label": "Largest green category", "value": pct(V("KC04", t) / green[t] * 100, 0), "note": f"land use, {t} · {pct(V('KC04', f) / green[f] * 100, 0)} in {f}", "lens": "lending"})
+    if V("FU01", t) and t in green: H.append({"label": "Green book covered by labelled funding", "value": pct(V("FU01", t) / green[t] * 100, 0), "note": f"{t}", "lens": "funding"})
+    if V("FE04", t) is not None:
+        f = min(y for y in Y if V("FE04", y) is not None); H.append({"label": "Coal financed emissions", "value": f"{n2(V('FE04', t))} Mt", "note": f"{t} · {n2(V('FE04', f))} Mt in {f}", "lens": "sustainability"})
+    H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)}", "note": f"{len(conf)} figures printed two ways", "lens": "disclosure"})
+
+    order = {"lending": ["growth", "share", "composition", "products", "financials", "fundingbook", "emissions"],
+             "funding": ["fundingbook", "oversub", "maturity"] + [c["id"] for c in charts if c["id"].startswith("alloc-")] + ["composition"],
+             "sustainability": ["share", "composition", "products", "customers", "emissions", "intensity"] + [c["id"] for c in charts if c["id"].startswith("alloc-")] + ["policy"],
+             "disclosure": ["checks", "composition", "growth", "fundingbook", "emissions", "policy"]}
+    have = {c["id"]: c for c in charts}
+    order = {l: [i for i in ids if i in have and l in have[i]["lenses"] and have[i]["lenses"][l]] for l, ids in order.items()}
+    return {"company": {"ticker": "BMRI", "name": "Bank Mandiri"}, "years": [Y[0], top], "updated": (lambda d: f"{int(d[8:10])} {list(MONTHS)[int(d[5:7]) - 1].capitalize()} {d[:4]}")(result["run"]["combined"]), "definitions": result["run"]["definitions"],
+            "lenses": [{"key": k, "name": n, "question": q, "charts": order[k]} for k, n, q in LENSES], "headline": H, "charts": charts, "bonds": bonds, "heldBack": held,
+            "documents": [{"label": DOC_URL.get(r["label"], (r["label"],))[0], "url": DOC_URL.get(r["label"], (None, None))[1], "pages": r["pagesRead"]} for r in result["runs"]]}

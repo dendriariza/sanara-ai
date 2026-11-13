@@ -1,0 +1,1828 @@
+{
+ "company": {
+  "ticker": "BMRI",
+  "name": "Bank Mandiri"
+ },
+ "years": [
+  2020,
+  2025
+ ],
+ "updated": "13 November 2026",
+ "definitions": "0.2",
+ "lenses": [
+  {
+   "key": "lending",
+   "name": "Lending",
+   "question": "Is this a real business line, and what does it do to the loan book?",
+   "charts": [
+    "growth",
+    "share",
+    "composition",
+    "products",
+    "financials",
+    "fundingbook",
+    "emissions"
+   ]
+  },
+  {
+   "key": "funding",
+   "name": "Funding",
+   "question": "What did the bank raise, on what terms, and where did the money go?",
+   "charts": [
+    "fundingbook",
+    "oversub",
+    "maturity",
+    "alloc-sustainability-bond-usd-2021",
+    "alloc-green-bond-idr-1-2023",
+    "composition"
+   ]
+  },
+  {
+   "key": "sustainability",
+   "name": "Sustainability",
+   "question": "What is inside the green figure, and what sits on the other side?",
+   "charts": [
+    "share",
+    "composition",
+    "products",
+    "customers",
+    "emissions",
+    "intensity",
+    "alloc-sustainability-bond-usd-2021",
+    "alloc-green-bond-idr-1-2023",
+    "policy"
+   ]
+  },
+  {
+   "key": "disclosure",
+   "name": "Disclosure quality",
+   "question": "How far do the reports agree with themselves and with each other?",
+   "charts": [
+    "checks",
+    "composition",
+    "growth",
+    "fundingbook",
+    "emissions",
+    "policy"
+   ]
+  }
+ ],
+ "headline": [
+  {
+   "label": "Sustainable share of loans",
+   "value": "21.1%",
+   "note": "2025 · 24.8% in 2021",
+   "lens": "lending"
+  },
+  {
+   "label": "Green outside land use",
+   "value": "3.4%",
+   "note": "of loans, 2025 · 1.4% in 2022",
+   "lens": "sustainability"
+  },
+  {
+   "label": "Largest green category",
+   "value": "70%",
+   "note": "land use, 2025 · 87% in 2022",
+   "lens": "lending"
+  },
+  {
+   "label": "Green book covered by labelled funding",
+   "value": "17%",
+   "note": "2025",
+   "lens": "funding"
+  },
+  {
+   "label": "Coal financed emissions",
+   "value": "1.04 Mt",
+   "note": "2025 · 0.55 Mt in 2023",
+   "lens": "sustainability"
+  },
+  {
+   "label": "Arithmetic checks that do not tie",
+   "value": "2 of 12",
+   "note": "4 figures printed two ways",
+   "lens": "disclosure"
+  }
+ ],
+ "charts": [
+  {
+   "id": "growth",
+   "title": "Sustainable financing and total loans, 2020 = 100",
+   "kind": "line",
+   "unit": "Index, 2020 = 100",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "sf",
+     "label": "Sustainable financing",
+     "slot": 1,
+     "values": [
+      100.0,
+      116.6,
+      129.9,
+      149.9,
+      166.1,
+      179.3
+     ]
+    },
+    {
+     "key": "loans",
+     "label": "Total loans (implied)",
+     "slot": 2,
+     "values": [
+      100.0,
+      108.6,
+      122.5,
+      142.5,
+      171.9,
+      196.2
+     ]
+    }
+   ],
+   "method": "Sustainable financing is the printed KKUB total. Total loans = KKUB total / (KKUB share of total loans / 100), both as printed. Each series is divided by its own first year and multiplied by 100.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "sf",
+      "loans"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "sf",
+       "text": "In 2025 sustainable financing grew 8.0%.",
+       "n": 1
+      },
+      {
+       "x": "2025",
+       "series": "loans",
+       "text": "In 2025 total loans grew 14.2%.",
+       "n": 2
+      }
+     ],
+     "reading": "From 2020 to 2025, sustainable financing grew 79% and total loans 96%."
+    },
+    "disclosure": {
+     "emph": [
+      "loans"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "loans",
+       "text": "Total loans are not printed beside the sustainable figure. They are implied from the bank's own share of total loans.",
+       "n": 1
+      }
+     ],
+     "reading": "The denominator of the share is not printed in the sustainability reports and is worked out here from the share itself."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 406",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=406"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 283",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=283"
+    },
+    {
+     "label": "Sustainability Report 2022, p. 99",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763#page=99"
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "title": "Share of total loans",
+   "kind": "line",
+   "unit": "% of total loans",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "sust",
+     "label": "Sustainable financing",
+     "slot": 1,
+     "values": [
+      23.1,
+      24.8,
+      24.5,
+      24.3,
+      22.32,
+      21.11
+     ]
+    },
+    {
+     "key": "green",
+     "label": "Green portfolio",
+     "slot": 3,
+     "values": [
+      null,
+      null,
+      11.4,
+      11.87,
+      11.37,
+      11.11
+     ]
+    },
+    {
+     "key": "exland",
+     "label": "Green outside land use",
+     "slot": 2,
+     "values": [
+      null,
+      null,
+      1.44,
+      2.47,
+      2.85,
+      3.38
+     ]
+    }
+   ],
+   "method": "Sustainable financing: the share as printed. Green portfolio = printed green portfolio / implied total loans. Green outside land use = (sum of green categories 1 to 10 - natural resources and land use) / implied total loans.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "sust"
+     ],
+     "pins": [
+      {
+       "x": "2021",
+       "series": "sust",
+       "text": "The share peaked at 24.8% in 2021.",
+       "n": 1
+      },
+      {
+       "x": "2025",
+       "series": "sust",
+       "text": "21.1% in 2025.",
+       "n": 2
+      }
+     ],
+     "reading": "Sustainable financing was 21.1% of total loans in 2025, down from 24.8% in 2021, because total loans grew faster."
+    },
+    "sustainability": {
+     "emph": [
+      "green",
+      "exland"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "exland",
+       "text": "Green lending outside the land use category is 3.4% of loans in 2025, up from 1.4% in 2022.",
+       "n": 1
+      },
+      {
+       "x": "2025",
+       "series": "green",
+       "text": "The green portfolio is 11.1% of loans.",
+       "n": 2
+      }
+     ],
+     "reading": "Of the 21.1% sustainable share in 2025, the green portfolio is 11.1% of loans and green lending outside the land use category is 3.4%."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 9, 406, 407",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=9"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 283, 284",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=283"
+    },
+    {
+     "label": "Sustainability Report 2022, p. 99",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763#page=99"
+    }
+   ]
+  },
+  {
+   "id": "composition",
+   "title": "The green book by category",
+   "kind": "stack",
+   "unit": "IDR trillion",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "KC04",
+     "label": "Natural resources and land use",
+     "slot": 1,
+     "values": [
+      92.96,
+      102.41,
+      111.43,
+      115.66
+     ]
+    },
+    {
+     "key": "KC01",
+     "label": "Renewable energy",
+     "slot": 2,
+     "values": [
+      6.15,
+      9.73,
+      11.77,
+      12.88
+     ]
+    },
+    {
+     "key": "KC09",
+     "label": "Eco-efficient products",
+     "slot": 3,
+     "values": [
+      3.31,
+      5.35,
+      10.62,
+      15.05
+     ]
+    },
+    {
+     "key": "KC06",
+     "label": "Clean transportation",
+     "slot": 4,
+     "values": [
+      3.11,
+      3.93,
+      7.54,
+      10.3
+     ]
+    },
+    {
+     "key": "KC10",
+     "label": "Green buildings",
+     "slot": 5,
+     "values": [
+      0.02,
+      6.61,
+      6.27,
+      6.54
+     ]
+    },
+    {
+     "key": "KC07",
+     "label": "Water and wastewater",
+     "slot": 6,
+     "values": [
+      0.87,
+      1.17,
+      1.18,
+      5.79
+     ]
+    }
+   ],
+   "method": "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. Four categories are printed as a dash in every year and are not drawn.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "KC04"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "KC04",
+       "text": "Natural resources and land use is 70% of the green book in 2025 (87% in 2022).",
+       "n": 1
+      }
+     ],
+     "reading": "One category makes up 70% of the green book in 2025, down from 87% in 2022."
+    },
+    "sustainability": {
+     "emph": [
+      "KC01",
+      "KC09",
+      "KC06",
+      "KC10",
+      "KC07"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "KC01",
+       "text": "Outside land use, the green book is IDR50.5 trillion in 2025, up from IDR13.4 trillion in 2022.",
+       "n": 1
+      }
+     ],
+     "reading": "Green lending outside the land use category grew from IDR13.4 trillion in 2022 to IDR50.5 trillion in 2025."
+    },
+    "funding": {
+     "emph": [],
+     "pins": [
+      {
+       "x": "2025",
+       "series": null,
+       "text": "Labelled funding outstanding is IDR28.3 trillion in 2025, 17% of the green book.",
+       "n": 1
+      }
+     ],
+     "reading": "Labelled funding covers 17% of the green book in 2025."
+    },
+    "disclosure": {
+     "emph": [],
+     "pins": [
+      {
+       "x": "2024",
+       "series": null,
+       "text": "2024: the twelve printed categories add to 292,007; the printed total is 292,507.",
+       "n": 1
+      },
+      {
+       "x": "2023",
+       "series": "KC10",
+       "text": "Green buildings: IDR16 billion in 2022, IDR6,612 billion in 2023.",
+       "n": 2
+      }
+     ],
+     "reading": "Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 406",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=406"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 283",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=283"
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": "Loans sold under a sustainability label",
+   "kind": "stack",
+   "unit": "IDR trillion",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "SP03",
+     "label": "Sustainability-linked loans",
+     "slot": 1,
+     "values": [
+      1.49,
+      0.65,
+      3.02,
+      4.11
+     ]
+    },
+    {
+     "key": "SP01",
+     "label": "Green loans",
+     "slot": 2,
+     "values": [
+      4.67,
+      3.5,
+      3.78,
+      3.8
+     ]
+    },
+    {
+     "key": "SP06",
+     "label": "Electric vehicle financing",
+     "slot": 3,
+     "values": [
+      0.0,
+      0.39,
+      0.91,
+      1.28
+     ]
+    },
+    {
+     "key": "SP05",
+     "label": "Green mortgages",
+     "slot": 4,
+     "values": [
+      0.0,
+      0.0,
+      0.58,
+      0.71
+     ]
+    },
+    {
+     "key": "SP04",
+     "label": "Transition financing",
+     "slot": 5,
+     "values": [
+      0.0,
+      0.74,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "SP02",
+     "label": "Social loans",
+     "slot": 6,
+     "values": [
+      null,
+      0.0,
+      0.25,
+      0.25
+     ]
+    }
+   ],
+   "method": "Amounts as printed for each labelled product, in IDR trillion. Share of the green book = sum of the products / sum of green categories 1 to 10.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "SP03",
+      "SP01",
+      "SP06",
+      "SP05",
+      "SP04",
+      "SP02"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": null,
+       "text": "Labelled products total IDR10.2 trillion in 2025, equal to 6% of the green book.",
+       "n": 1
+      }
+     ],
+     "reading": "Products sold under a green, social or sustainability-linked label total IDR10.2 trillion in 2025; the green book by category is IDR166.2 trillion."
+    },
+    "sustainability": {
+     "emph": [
+      "SP03",
+      "SP01",
+      "SP06",
+      "SP05",
+      "SP04",
+      "SP02"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": null,
+       "text": "Labelled products equal 6% of the green book; the rest is lending counted under a category.",
+       "n": 1
+      }
+     ],
+     "reading": "Most of the green book is lending classified under an official category, not lending sold as a labelled product."
+    }
+   },
+   "caveat": "Green loans and sustainability-linked loans are described in the report as limits, not outstanding balances, so the total is an upper bound.",
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 8, 407, 408",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=8"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 285",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=285"
+    }
+   ]
+  },
+  {
+   "id": "fundingbook",
+   "title": "Labelled funding outstanding",
+   "kind": "stack",
+   "unit": "IDR trillion",
+   "x": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "sec",
+     "label": "Securities issued",
+     "slot": 1,
+     "values": [
+      9.62,
+      9.83,
+      20.0
+     ]
+    },
+    {
+     "key": "other",
+     "label": "Other labelled funding",
+     "slot": 2,
+     "values": [
+      7.7,
+      8.05,
+      8.34
+     ]
+    }
+   ],
+   "method": "Nominal value of funding meeting the sustainable activity criteria, as printed in the latest report. Other = total - securities issued. Cover of the green book = total / sum of green categories 1 to 10.",
+   "lenses": {
+    "funding": {
+     "emph": [
+      "sec",
+      "other"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": null,
+       "text": "Labelled funding is 17% of the green book in 2025 (13% in 2023).",
+       "n": 1
+      },
+      {
+       "x": "2025",
+       "series": "sec",
+       "text": "Labelled securities are 47.07% of all securities the bank has issued.",
+       "n": 2
+      }
+     ],
+     "reading": "Labelled funding outstanding rose from IDR17.3 trillion in 2023 to IDR28.3 trillion in 2025."
+    },
+    "lending": {
+     "emph": [
+      "sec",
+      "other"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": null,
+       "text": "IDR28.3 trillion of labelled funding against a green book of IDR166.2 trillion.",
+       "n": 1
+      }
+     ],
+     "reading": "Most green lending is funded from the bank's general funding, not from labelled instruments."
+    },
+    "disclosure": {
+     "emph": [],
+     "pins": [
+      {
+       "x": "2023",
+       "series": null,
+       "text": "An earlier report printed this line as the amount raised in the year; the latest report prints the amount outstanding. The two are not comparable.",
+       "n": 1
+      }
+     ],
+     "reading": "The definition of this line changed between reports."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 406, 407",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=406"
+    }
+   ]
+  },
+  {
+   "id": "oversub",
+   "title": "Demand at issue: orders as a multiple of the amount offered",
+   "kind": "hbars",
+   "unit": "Times oversubscribed",
+   "x": [
+    "Sustainability Bond USD (2021)",
+    "Green Bond IDR Phase 1 (2023)",
+    "Green Bond IDR Phase 2 (2025)",
+    "Sustainability Bond IDR Phase 1 (2025)"
+   ],
+   "series": [
+    {
+     "key": "x",
+     "label": "Oversubscription",
+     "slot": 1,
+     "values": [
+      8.3,
+      3.7,
+      2.55,
+      3.1
+     ]
+    }
+   ],
+   "method": "The oversubscription multiple as printed for each issue, in order of issue year.",
+   "lenses": {
+    "funding": {
+     "emph": [
+      "x"
+     ],
+     "pins": [
+      {
+       "x": "Sustainability Bond USD (2021)",
+       "series": "x",
+       "text": "Sustainability Bond USD (2021): 8.3 times.",
+       "n": 1
+      },
+      {
+       "x": "Green Bond IDR Phase 2 (2025)",
+       "series": "x",
+       "text": "Green Bond IDR Phase 2 (2025): 2.55 times.",
+       "n": 2
+      }
+     ],
+     "reading": "Printed oversubscription ranges from 2.55 times (2025) to 8.3 times (2021)."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Bond Report 2025, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288#page=5"
+    },
+    {
+     "label": "Sustainability Report 2025, p. 25, 210, 212, 469",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=25"
+    },
+    {
+     "label": "Sustainability Bond Report 2024, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501#page=5"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 326",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=326"
+    },
+    {
+     "label": "Green Bond Report 2023, p. 5",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132#page=5"
+    },
+    {
+     "label": "Sustainability Bond Report 2023, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247#page=5"
+    }
+   ]
+  },
+  {
+   "id": "maturity",
+   "title": "When the labelled instruments fall due",
+   "kind": "ladder",
+   "unit": "Year a series matures",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030"
+   ],
+   "series": [
+    {
+     "key": "Sustainability Bond USD (2021)",
+     "label": "Sustainability Bond USD (2021)",
+     "slot": 1,
+     "values": [
+      1,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "key": "Green Bond IDR Phase 1 (2023)",
+     "label": "Green Bond IDR Phase 1 (2023)",
+     "slot": 1,
+     "values": [
+      1,
+      null,
+      1,
+      null,
+      null
+     ]
+    },
+    {
+     "key": "Green Bond IDR Phase 2 (2025)",
+     "label": "Green Bond IDR Phase 2 (2025)",
+     "slot": 1,
+     "values": [
+      1,
+      null,
+      1,
+      null,
+      null
+     ]
+    },
+    {
+     "key": "Sustainability Bond IDR Phase 1 (2025)",
+     "label": "Sustainability Bond IDR Phase 1 (2025)",
+     "slot": 1,
+     "values": [
+      1,
+      null,
+      1,
+      null,
+      1
+     ]
+    }
+   ],
+   "method": "Maturity dates as printed for each instrument or series. A dot marks a year in which at least one series matures.",
+   "lenses": {
+    "funding": {
+     "emph": [
+      "Sustainability Bond USD (2021)",
+      "Green Bond IDR Phase 1 (2023)",
+      "Green Bond IDR Phase 2 (2025)",
+      "Sustainability Bond IDR Phase 1 (2025)"
+     ],
+     "pins": [
+      {
+       "x": "2026",
+       "series": null,
+       "text": "4 of 4 instruments have a series maturing in 2026.",
+       "n": 1
+      }
+     ],
+     "reading": "4 of the 4 labelled instruments with a printed maturity have a series falling due in 2026."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Bond Report 2025, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288#page=5"
+    },
+    {
+     "label": "Sustainability Report 2025, p. 210",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=210"
+    },
+    {
+     "label": "Sustainability Bond Report 2024, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501#page=5"
+    },
+    {
+     "label": "Sustainability Bond Report 2023, p. 5",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247#page=5"
+    }
+   ]
+  },
+  {
+   "id": "alloc-sustainability-bond-usd-2021",
+   "title": "Sustainability Bond USD (2021): where the proceeds are allocated",
+   "kind": "share",
+   "unit": "% of proceeds",
+   "x": [
+    "Dec 2022",
+    "Oct 2023",
+    "Oct 2024",
+    "Oct 2025"
+   ],
+   "series": [
+    {
+     "key": "renewable",
+     "label": "Renewable energy",
+     "slot": 2,
+     "values": [
+      44.0,
+      36.3,
+      36.3,
+      31.0
+     ]
+    },
+    {
+     "key": "cities",
+     "label": "Sustainable cities and communities",
+     "slot": 3,
+     "values": [
+      18.3,
+      23.3,
+      36.3,
+      49.0
+     ]
+    },
+    {
+     "key": "cleantransport",
+     "label": "Clean transportation",
+     "slot": 4,
+     "values": [
+      2.7,
+      7.3,
+      6.7,
+      5.0
+     ]
+    },
+    {
+     "key": "health",
+     "label": "Healthcare",
+     "slot": 5,
+     "values": [
+      12.0,
+      12.0,
+      9.7,
+      6.3
+     ]
+    },
+    {
+     "key": "water",
+     "label": "Water and wastewater",
+     "slot": 6,
+     "values": [
+      2.0,
+      2.0,
+      4.3,
+      3.7
+     ]
+    },
+    {
+     "key": "decentwork",
+     "label": "Decent work and economic growth",
+     "slot": 7,
+     "values": [
+      15.7,
+      13.0,
+      6.7,
+      5.0
+     ]
+    },
+    {
+     "key": "gender",
+     "label": "Gender equality",
+     "slot": 8,
+     "values": [
+      5.3,
+      6.0,
+      0,
+      0
+     ]
+    }
+   ],
+   "method": "Each allocation report's amounts by category, divided by that report's total. Movement between the first and last snapshot = half the sum of the absolute changes in category shares.",
+   "lenses": {
+    "funding": {
+     "emph": [
+      "renewable",
+      "cities",
+      "cleantransport",
+      "health",
+      "water",
+      "decentwork",
+      "gender"
+     ],
+     "pins": [
+      {
+       "x": "Oct 2025",
+       "series": null,
+       "text": "Between 30 December 2022 and 31 October 2025, 35% of the allocation moved to different categories.",
+       "n": 1
+      }
+     ],
+     "reading": "The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by 35% between 30 December 2022 and 31 October 2025."
+    },
+    "sustainability": {
+     "emph": [
+      "cities",
+      "gender"
+     ],
+     "pins": [
+      {
+       "x": "Oct 2025",
+       "series": "cities",
+       "text": "Sustainable cities and communities: 18% of proceeds at 30 December 2022, 49% at 31 October 2025.",
+       "n": 1
+      },
+      {
+       "x": "Dec 2022",
+       "series": "gender",
+       "text": "Gender equality: in the first snapshot, not in the last.",
+       "n": 2
+      }
+     ],
+     "reading": "The largest shift is in sustainable cities and communities, from 18% to 49% of proceeds."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Bond Report 2025, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288#page=6"
+    },
+    {
+     "label": "Sustainability Report 2025, p. 482, 483",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=482"
+    },
+    {
+     "label": "Sustainability Bond Report 2024, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501#page=6"
+    },
+    {
+     "label": "Sustainability Bond Report 2023, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247#page=6"
+    }
+   ],
+   "bond": "Sustainability Bond USD (2021)"
+  },
+  {
+   "id": "alloc-green-bond-idr-1-2023",
+   "title": "Green Bond IDR Phase 1 (2023): where the proceeds are allocated",
+   "kind": "share",
+   "unit": "% of proceeds",
+   "x": [
+    "Oct 2023",
+    "Oct 2024",
+    "Oct 2025"
+   ],
+   "series": [
+    {
+     "key": "naturalresources",
+     "label": "Natural resources and land use",
+     "slot": 1,
+     "values": [
+      30.7,
+      39.3,
+      43.7
+     ]
+    },
+    {
+     "key": "renewable",
+     "label": "Renewable energy",
+     "slot": 2,
+     "values": [
+      69.3,
+      60.7,
+      56.3
+     ]
+    }
+   ],
+   "method": "Each allocation report's amounts by category, divided by that report's total. Movement between the first and last snapshot = half the sum of the absolute changes in category shares.",
+   "lenses": {
+    "funding": {
+     "emph": [
+      "naturalresources",
+      "renewable"
+     ],
+     "pins": [
+      {
+       "x": "Oct 2025",
+       "series": null,
+       "text": "Between October 2023 and October 2025, 13% of the allocation moved to different categories.",
+       "n": 1
+      }
+     ],
+     "reading": "The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by 13% between October 2023 and October 2025."
+    },
+    "sustainability": {
+     "emph": [
+      "naturalresources"
+     ],
+     "pins": [
+      {
+       "x": "Oct 2025",
+       "series": "naturalresources",
+       "text": "Natural resources and land use: 31% of proceeds at October 2023, 44% at October 2025.",
+       "n": 1
+      }
+     ],
+     "reading": "The largest shift is in natural resources and land use, from 31% to 44% of proceeds."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 458",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=458"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 327",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=327"
+    },
+    {
+     "label": "Green Bond Report 2023, p. 6",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132#page=6"
+    }
+   ],
+   "bond": "Green Bond IDR Phase 1 (2023)"
+  },
+  {
+   "id": "emissions",
+   "title": "Financed emissions in three fossil-linked sectors",
+   "kind": "bars",
+   "unit": "Million tCO2e",
+   "x": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "FE04",
+     "label": "Coal",
+     "slot": 1,
+     "values": [
+      0.55,
+      0.63,
+      1.04
+     ]
+    },
+    {
+     "key": "FE05",
+     "label": "Oil and gas",
+     "slot": 2,
+     "values": [
+      1.38,
+      1.22,
+      3.14
+     ]
+    },
+    {
+     "key": "FE06",
+     "label": "Power generation",
+     "slot": 3,
+     "values": [
+      2.38,
+      2.23,
+      2.27
+     ]
+    }
+   ],
+   "method": "Absolute financed emissions attributed to each sector, as printed. Each report year uses financing data from the December before.",
+   "lenses": {
+    "sustainability": {
+     "emph": [
+      "FE04",
+      "FE05",
+      "FE06"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "FE04",
+       "text": "Coal: 1.04 million tCO2e in 2025, 0.55 in 2023.",
+       "n": 1
+      },
+      {
+       "x": "2025",
+       "series": null,
+       "text": "The share of the loan book measured rose from 44.4% to 60.9%, so part of any rise is wider measurement.",
+       "n": 2
+      }
+     ],
+     "reading": "Total financed emissions are 20.3 million tCO2e in 2025 (18.1 in 2023), measured on 60.9% of the loan book (44.4% in 2023)."
+    },
+    "lending": {
+     "emph": [
+      "FE05"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "FE05",
+       "text": "Oil and gas: 3.14 million tCO2e in 2025, 1.38 in 2023.",
+       "n": 1
+      }
+     ],
+     "reading": "The bank prints no rupiah exposure for these sectors in the documents read; financed emissions are the only sector figures available."
+    },
+    "disclosure": {
+     "emph": [],
+     "pins": [
+      {
+       "x": "2023",
+       "series": "FE06",
+       "text": "Power generation for 2023: 2.40 in the earlier report, 2.38 in the latest.",
+       "n": 1
+      },
+      {
+       "x": "2024",
+       "series": "FE04",
+       "text": "Coal for 2024: 0.62 in the earlier report, 0.63 in the latest.",
+       "n": 2
+      }
+     ],
+     "reading": "Marks show figures that a later report printed differently from the report before it."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 411",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=411"
+    }
+   ]
+  },
+  {
+   "id": "intensity",
+   "title": "Financed emissions per rupiah financed",
+   "kind": "line",
+   "unit": "tCO2e per IDR billion",
+   "x": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "int",
+     "label": "Emissions intensity",
+     "slot": 1,
+     "values": [
+      31.83,
+      26.4,
+      23.12
+     ]
+    }
+   ],
+   "method": "Financed emissions intensity as printed.",
+   "lenses": {
+    "sustainability": {
+     "emph": [
+      "int"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "int",
+       "text": "23.12 in 2025, 31.83 in 2023.",
+       "n": 1
+      }
+     ],
+     "reading": "Intensity fell from 31.83 to 23.12 tCO2e per IDR billion while absolute financed emissions rose."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 411",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=411"
+    }
+   ]
+  },
+  {
+   "id": "customers",
+   "title": "Palm oil customers holding ISPO or RSPO certification",
+   "kind": "bars",
+   "unit": "Customers",
+   "x": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "n",
+     "label": "Certified customers",
+     "slot": 1,
+     "values": [
+      307.0,
+      211.0,
+      199.0
+     ]
+    }
+   ],
+   "method": "The number of certified debtors as printed, corporate and commercial segments together.",
+   "lenses": {
+    "sustainability": {
+     "emph": [
+      "n"
+     ],
+     "pins": [
+      {
+       "x": "2025",
+       "series": "n",
+       "text": "199 certified customers in 2025, 307 in 2023.",
+       "n": 1
+      }
+     ],
+     "reading": "The number of certified palm oil customers went from 307 in 2023 to 199 in 2025."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 408",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=408"
+    }
+   ]
+  },
+  {
+   "id": "financials",
+   "title": "The sustainable share beside the bank's ratios",
+   "kind": "multi",
+   "unit": "%",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "key": "SF03",
+     "label": "Sustainable share of loans",
+     "slot": 1,
+     "values": [
+      23.1,
+      24.8,
+      24.5,
+      24.3,
+      22.32,
+      21.11
+     ]
+    },
+    {
+     "key": "FN04",
+     "label": "Gross bad-loan ratio",
+     "slot": 1,
+     "values": [
+      3.29,
+      2.81,
+      1.88,
+      1.02,
+      0.97,
+      0.96
+     ]
+    },
+    {
+     "key": "FN05",
+     "label": "Net interest margin",
+     "slot": 1,
+     "values": [
+      4.48,
+      4.73,
+      5.16,
+      5.25,
+      4.93,
+      null
+     ]
+    },
+    {
+     "key": "FN06",
+     "label": "Return on assets",
+     "slot": 1,
+     "values": [
+      1.64,
+      2.53,
+      3.3,
+      4.03,
+      3.59,
+      null
+     ]
+    }
+   ],
+   "method": "Each panel is one printed ratio on its own scale. Ratios are bank only. No relationship between the panels is estimated: six yearly points for one bank cannot support one.",
+   "lenses": {
+    "lending": {
+     "emph": [
+      "SF03",
+      "FN04",
+      "FN05",
+      "FN06"
+     ],
+     "pins": [],
+     "reading": "From 2020 to 2024: sustainable share 23.1% to 22.3%; bad-loan ratio 3.29% to 0.97%; net interest margin 4.48% to 4.93%; return on assets 1.64% to 3.59%."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Audited financial statements 2025, p. 512",
+     "url": "https://www.bankmandiri.co.id/en/web/ir/audited-financials"
+    },
+    {
+     "label": "Sustainability Report 2025, p. 208, 406",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=208"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 151, 281, 283",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=151"
+    },
+    {
+     "label": "Sustainability Report 2022, p. 98, 99",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763#page=98"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Revenue from sustainable products, 2025",
+     "value": "12.9%",
+     "note": "of total revenue, as the bank reports it"
+    },
+    {
+     "label": "Bad-loan ratio the bank reports for its sustainable products, 2025",
+     "value": "0.01%",
+     "note": "the report does not say which portfolio this covers"
+    },
+    {
+     "label": "Sustainable financing against the bank's target, 2025",
+     "value": "107%",
+     "note": "IDR315.8 trillion against a target of IDR294.2 trillion"
+    }
+   ]
+  },
+  {
+   "id": "policy",
+   "title": "What the bank states about fossil lending and targets",
+   "kind": "table",
+   "unit": "",
+   "x": [],
+   "series": [],
+   "method": "Each answer is taken from a sentence in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the bank has no such policy or figure.",
+   "lenses": {
+    "sustainability": {
+     "emph": [],
+     "pins": [],
+     "reading": "Statements are shown as printed, beside the figures they relate to in the charts above."
+    },
+    "disclosure": {
+     "emph": [],
+     "pins": [],
+     "reading": "Items marked 'Not located' are datapoints the documents read do not print."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Report 2025, p. 111, 120, 187",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=111"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 142",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=142"
+    }
+   ],
+   "rows": [
+    {
+     "id": "PO01",
+     "name": "Policy: no financing of new coal mining",
+     "answer": "Y",
+     "quote": "Not providing financing to new mining operations (exploration phase).",
+     "ref": "SR 2024 p. 142"
+    },
+    {
+     "id": "PO02",
+     "name": "Policy on new coal-fired power plants",
+     "answer": "Conditional",
+     "quote": "For financing the development of new coal-fired power plants (PLTU) with PLN as the off taker, the financing term must consider the alignment with the coal phase-out strategy",
+     "ref": "SR 2025 p. 187"
+    },
+    {
+     "id": "PO03",
+     "name": "Coal sector loan exposure",
+     "answer": "Not located in the documents read",
+     "quote": null,
+     "ref": null
+    },
+    {
+     "id": "PO04",
+     "name": "Net zero target year for financing",
+     "answer": "2060",
+     "quote": "Bank Mandiri has committed to achieving NZE in Operations by 2030, Financing by 2060 (or sooner), and empowering Digipreneurship",
+     "ref": "SR 2025 p. 111"
+    },
+    {
+     "id": "PO05",
+     "name": "Interim targets for financed emissions",
+     "answer": "Not located in the documents read",
+     "quote": null,
+     "ref": null
+    },
+    {
+     "id": "PO06",
+     "name": "Sustainable financing linked to Board pay",
+     "answer": "Y",
+     "quote": "the targets established for each topic are directly linked to the Board of Directors’ KPIs, which serve as the basis for determining remuneration",
+     "ref": "SR 2025 p. 120"
+    }
+   ]
+  },
+  {
+   "id": "checks",
+   "title": "Where the reports agree and disagree with themselves",
+   "kind": "checks",
+   "unit": "",
+   "x": [],
+   "series": [],
+   "method": "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report. 'Restated' means a later report prints a different figure for the same year in a table.",
+   "lenses": {
+    "disclosure": {
+     "emph": [],
+     "pins": [],
+     "reading": "2 of 12 arithmetic checks do not tie; 4 figures are printed two ways; 5 figures were restated between reports; 16 of 16 bond allocation checks tie."
+    }
+   },
+   "caveat": null,
+   "sources": [
+    {
+     "label": "Sustainability Bond Report 2025, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288#page=6"
+    },
+    {
+     "label": "Sustainability Report 2025, p. 214, 406, 407, 408, 410, 411, 458, 470, 482",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=214"
+    },
+    {
+     "label": "Sustainability Bond Report 2024, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501#page=6"
+    },
+    {
+     "label": "Sustainability Report 2024, p. 283, 284, 287, 327",
+     "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485#page=283"
+    },
+    {
+     "label": "Green Bond Report 2023, p. 6",
+     "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132#page=6"
+    },
+    {
+     "label": "Sustainability Bond Report 2023, p. 6",
+     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247#page=6"
+    }
+   ],
+   "arith": [
+    {
+     "name": "The twelve categories add up to the printed total",
+     "year": 2025,
+     "result": "Ties",
+     "detail": "categories 315,841; printed total 315,841; difference 0"
+    },
+    {
+     "name": "Green portfolio equals categories 1 to 10",
+     "year": 2025,
+     "result": "Ties",
+     "detail": "parts 166,212; printed 166,200 (to the nearest 100); difference 12"
+    },
+    {
+     "name": "Social portfolio equals MSME plus other",
+     "year": 2025,
+     "result": "Ties",
+     "detail": "parts 149,629; printed 149,600 (to the nearest 100); difference 29"
+    },
+    {
+     "name": "The twelve categories add up to the printed total",
+     "year": 2024,
+     "result": "Does not tie",
+     "detail": "categories 292,007; printed total 292,507; difference -500"
+    },
+    {
+     "name": "Green portfolio equals categories 1 to 10",
+     "year": 2024,
+     "result": "Ties",
+     "detail": "parts 148,815; printed 149,000 (to the nearest 1,000); difference -185"
+    },
+    {
+     "name": "Social portfolio equals MSME plus other",
+     "year": 2024,
+     "result": "Does not tie",
+     "detail": "parts 143,192; printed 144,000 (to the nearest 1,000); difference -808"
+    },
+    {
+     "name": "The twelve categories add up to the printed total",
+     "year": 2023,
+     "result": "Ties",
+     "detail": "categories 264,080; printed total 264,080; difference 0"
+    },
+    {
+     "name": "Green portfolio equals categories 1 to 10",
+     "year": 2023,
+     "result": "Ties",
+     "detail": "parts 129,203; printed 129,000 (to the nearest 1,000); difference 203"
+    },
+    {
+     "name": "Social portfolio equals MSME plus other",
+     "year": 2023,
+     "result": "Ties",
+     "detail": "parts 134,877; printed 135,000 (to the nearest 1,000); difference -123"
+    },
+    {
+     "name": "The twelve categories add up to the printed total",
+     "year": 2022,
+     "result": "Ties",
+     "detail": "categories 228,764; printed total 228,764; difference 0"
+    },
+    {
+     "name": "Green portfolio equals categories 1 to 10",
+     "year": 2022,
+     "result": "Ties",
+     "detail": "parts 106,402; printed 106,400 (to the nearest 100); difference 2"
+    },
+    {
+     "name": "Social portfolio equals MSME plus other",
+     "year": 2022,
+     "result": "Ties",
+     "detail": "parts 122,362; printed 122,400 (to the nearest 100); difference -38"
+    }
+   ],
+   "conflicts": [
+    {
+     "name": "Sustainable financing as % of total loans",
+     "year": 2022,
+     "detail": "primary 24.50 % (SR 2024 p. 283); also 24.53 % (SR 2024 p. 284)"
+    },
+    {
+     "name": "Sustainable financing as % of total loans",
+     "year": 2023,
+     "detail": "primary 24,30 % (SR 2025 p. 406); also 24,32 % (SR 2025 p. 407, SR 2024 p. 284)"
+    },
+    {
+     "name": "Sustainable financing as % of total loans",
+     "year": 2024,
+     "detail": "primary 22,32 % (SR 2025 p. 406); also 22,31 % (SR 2025 p. 407)"
+    },
+    {
+     "name": "Electric vehicle financing",
+     "year": 2025,
+     "detail": "primary 1,282 IDR billion (SR 2025 p. 408); also 1.8 IDR trillion (SR 2025 p. 214)"
+    }
+   ],
+   "restated": [
+    {
+     "name": "Financed emissions: coal",
+     "year": 2024,
+     "detail": "0.63 Million tCO2e (SR 2025 p. 411); earlier 0.62 million tCO2e (SR 2024 p. 287)"
+    },
+    {
+     "name": "Financed emissions: power generation",
+     "year": 2023,
+     "detail": "2.38 Million tCO2e (SR 2025 p. 411); earlier 2.40 million tCO2e (SR 2024 p. 287)"
+    },
+    {
+     "name": "Sustainable funding outstanding",
+     "year": 2023,
+     "detail": "17,318 IDR billion (SR 2025 p. 406); earlier 5,000 Rp billion (SR 2024 p. 283)"
+    },
+    {
+     "name": "Sustainable funding outstanding",
+     "year": 2024,
+     "detail": "17,876 IDR billion (SR 2025 p. 406); earlier 18,000 Rp billion (SR 2024 p. 283)"
+    },
+    {
+     "name": "Micro, small and medium enterprise (MSME) activities",
+     "year": 2023,
+     "detail": "126,101 IDR billion (SR 2025 p. 407); earlier 125,494 Rp billion (SR 2024 p. 284)"
+    }
+   ],
+   "notes": [
+    {
+     "text": "The independent assurance statement in the 2025 report covers training, diversity, local communities and customer privacy. The sustainable financing figures are outside its scope.",
+     "ref": "Sustainability Report 2025, p. 449, 450",
+     "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475#page=449"
+    }
+   ]
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Sustainability Bond USD (2021)",
+   "year": 2021,
+   "nominal": "USD 300 million",
+   "issued": "April 2021",
+   "oversub": 8.3,
+   "maturity": "19 April 2026",
+   "matYears": [
+    2026
+   ],
+   "refs": [
+    "SBR 2023 p. 3",
+    "SBR 2023 p. 4",
+    "SBR 2023 p. 5",
+    "SBR 2024 p. 3"
+   ]
+  },
+  {
+   "name": "ESG Repo USD (2022)",
+   "year": 2022,
+   "nominal": "USD 500 million",
+   "issued": "Issuance A: 22 February 2022; Issuance B: 25 February 2022",
+   "oversub": null,
+   "maturity": "",
+   "matYears": [],
+   "refs": [
+    "SR 2022 p. 286",
+    "SR 2024 p. 113",
+    "SR 2024 p. 159",
+    "SR 2024 p. 8"
+   ]
+  },
+  {
+   "name": "Green Bond IDR Phase 1 (2023)",
+   "year": 2023,
+   "nominal": "IDR5 trillion",
+   "issued": "4 July 2023",
+   "oversub": 3.7,
+   "maturity": "Series A: 4 July 2026; Series B: 4 July 2028",
+   "matYears": [
+    2026,
+    2028
+   ],
+   "refs": [
+    "GBR 2023 p. 10",
+    "GBR 2023 p. 5",
+    "SR 2024 p. 158",
+    "SR 2024 p. 326"
+   ]
+  },
+  {
+   "name": "Green Bond IDR Phase 2 (2025)",
+   "year": 2025,
+   "nominal": "IDR5 trillion",
+   "issued": "25 March 2025",
+   "oversub": 2.55,
+   "maturity": "Series A: 5 April 2026; Series B: 25 March 2028",
+   "matYears": [
+    2026,
+    2028
+   ],
+   "refs": [
+    "SR 2025 p. 111",
+    "SR 2025 p. 208",
+    "SR 2025 p. 210",
+    "SR 2025 p. 25"
+   ]
+  },
+  {
+   "name": "Sustainability Bond IDR Phase 1 (2025)",
+   "year": 2025,
+   "nominal": "IDR5 trillion",
+   "issued": "December 2025",
+   "oversub": 3.1,
+   "maturity": "Series A: 29 December 2026; Series B: 19 December 2028; Series C: 19 December 2030",
+   "matYears": [
+    2026,
+    2028,
+    2030
+   ],
+   "refs": [
+    "SR 2025 p. 111",
+    "SR 2025 p. 208",
+    "SR 2025 p. 210",
+    "SR 2025 p. 212"
+   ]
+  }
+ ],
+ "heldBack": [
+  {
+   "item": "Certified palm oil loans as a share of the land use category",
+   "why": "The loan balances are printed in a unit that looks wrong by a factor of a thousand. The ratio is shown once a reviewer has confirmed the unit."
+  },
+  {
+   "item": "Mining sector loans beside green lending",
+   "why": "The mining figure is consolidated and the green figures are bank only, so the two cannot be set side by side yet."
+  },
+  {
+   "item": "A second financed emissions figure printed on another page",
+   "why": "The 2025 report prints a much smaller figure under the same label. It is held until a reviewer has read the row."
+  }
+ ],
+ "documents": [
+  {
+   "label": "Sustainability Report 2025",
+   "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475",
+   "pages": 60
+  },
+  {
+   "label": "Sustainability Report 2024",
+   "url": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485",
+   "pages": 61
+  },
+  {
+   "label": "Sustainability Report 2022",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763",
+   "pages": 26
+  },
+  {
+   "label": "Audited financial statements 2025",
+   "url": "https://www.bankmandiri.co.id/en/web/ir/audited-financials",
+   "pages": 3
+  },
+  {
+   "label": "Sustainability Bond Report 2025",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288",
+   "pages": 11
+  },
+  {
+   "label": "Sustainability Bond Report 2025, Annual Review",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529",
+   "pages": 8
+  },
+  {
+   "label": "Sustainability Bond Report 2024",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501",
+   "pages": 11
+  },
+  {
+   "label": "Green Bond Report 2023",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132",
+   "pages": 10
+  },
+  {
+   "label": "Sustainability Bond Report 2023",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247",
+   "pages": 11
+  }
+ ]
+}

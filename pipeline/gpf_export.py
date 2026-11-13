@@ -17,9 +17,9 @@ OUT = ROOT / "lib/gpf"
 # Stage notes are written by hand: they say where the work stands, which the workbook cannot.
 STAGES = [
     ("Definitions", "done", "58 datapoints drafted in eight blocks and agreed for the pilot."),
-    ("Documents", "active", "Five documents read for the pilot company. 2022 to 2025 are covered; the reports holding 2020 and 2021 are still to be read."),
-    ("Extraction", "active", "First run on one report, the pilot company's 2025 sustainability report, through a pipeline built for this dataset. It is scored against figures read by hand before anything is relied on."),
-    ("Review", "todo", "Not started. Every figure is checked against its source page by a reviewer."),
+    ("Documents", "done", "Nine documents read for the pilot company: three sustainability reports, the 2025 financial statements and five bond reports. 2020 to 2025 are covered."),
+    ("Extraction", "done", "Read by a pipeline built for this dataset and scored against figures read by hand. The unreviewed figures are charted in Analysis."),
+    ("Review", "active", "Each figure is checked against its source page by a reviewer. Until then it is marked not reviewed wherever it appears."),
     ("Published", "todo", "Reviewed figures appear here and on the company's page."),
 ]
 # Public wording says where the work stands, not what the company did or did not disclose: that is a finding, and findings wait for review.

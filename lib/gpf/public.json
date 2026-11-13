@@ -14,18 +14,18 @@
   },
   {
    "name": "Documents",
-   "state": "active",
-   "note": "Five documents read for the pilot company. 2022 to 2025 are covered; the reports holding 2020 and 2021 are still to be read."
+   "state": "done",
+   "note": "Nine documents read for the pilot company: three sustainability reports, the 2025 financial statements and five bond reports. 2020 to 2025 are covered."
   },
   {
    "name": "Extraction",
-   "state": "active",
-   "note": "First run on one report, the pilot company's 2025 sustainability report, through a pipeline built for this dataset. It is scored against figures read by hand before anything is relied on."
+   "state": "done",
+   "note": "Read by a pipeline built for this dataset and scored against figures read by hand. The unreviewed figures are charted in Analysis."
   },
   {
    "name": "Review",
-   "state": "todo",
-   "note": "Not started. Every figure is checked against its source page by a reviewer."
+   "state": "active",
+   "note": "Each figure is checked against its source page by a reviewer. Until then it is marked not reviewed wherever it appears."
   },
   {
    "name": "Published",

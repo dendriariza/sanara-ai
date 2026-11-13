@@ -48,7 +48,7 @@ jobs:
       - name: Commit results
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
-          git add lib/gpf/run.json taxonomy/green-financing/runs
+          git add lib/gpf/run.json lib/gpf/analysis.json taxonomy/green-financing/runs
           git diff --cached --quiet && exit 0
           git commit -m "gpf: pilot run on $DOC"
           git pull --rebase && git push
