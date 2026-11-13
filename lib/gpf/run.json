@@ -1,10 +1,10 @@
 {
  "run": {
-  "combined": "2026-11-13T02:28:59Z",
-  "docs": 1,
-  "cost": 2.39,
-  "pagesRead": 60,
-  "pagesChosen": 60,
+  "combined": "2026-11-13T02:35:42Z",
+  "docs": 9,
+  "cost": 7.47,
+  "pagesRead": 201,
+  "pagesChosen": 201,
   "model": "claude-sonnet-5-5",
   "prompt": "g1.0",
   "definitions": "0.2",
@@ -25,43 +25,154 @@
    "cost": 2.39,
    "budget": 5.0,
    "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023133_b150fc",
+   "doc": "reports/BMRI_SR_2024.pdf",
+   "label": "SR 2024",
+   "fy": 2024,
+   "type": "SR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:32:41Z",
+   "pagesChosen": 61,
+   "pagesRead": 61,
+   "pagesFailed": [],
+   "cost": 2.1,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023243_dd86af",
+   "doc": "reports/BMRI_SR_2022.pdf",
+   "label": "SR 2022",
+   "fy": 2022,
+   "type": "SR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:33:32Z",
+   "pagesChosen": 26,
+   "pagesRead": 26,
+   "pagesFailed": [],
+   "cost": 1.02,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023337_a71518",
+   "doc": "reports/BMRI_FIN_2025.pdf",
+   "label": "FS 2025",
+   "fy": 2025,
+   "type": "FIN",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:34:10Z",
+   "pagesChosen": 3,
+   "pagesRead": 3,
+   "pagesFailed": [],
+   "cost": 0.29,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023507_ad8abe",
+   "doc": "reports/BMRI_SBR_2025.pdf",
+   "label": "SBR 2025",
+   "fy": 2025,
+   "type": "SBR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:35:25Z",
+   "pagesChosen": 11,
+   "pagesRead": 11,
+   "pagesFailed": [],
+   "cost": 0.38,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023525_5f193f",
+   "doc": "reports/BMRI_SBR_2025_REVIEW.pdf",
+   "label": "SBR 2025 review",
+   "fy": 2025,
+   "type": "SBR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:35:41Z",
+   "pagesChosen": 8,
+   "pagesRead": 8,
+   "pagesFailed": [],
+   "cost": 0.28,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023447_85198c",
+   "doc": "reports/BMRI_SBR_2024.pdf",
+   "label": "SBR 2024",
+   "fy": 2024,
+   "type": "SBR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:35:07Z",
+   "pagesChosen": 11,
+   "pagesRead": 11,
+   "pagesFailed": [],
+   "cost": 0.38,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023410_f8c3b4",
+   "doc": "reports/BMRI_GBR_2023.pdf",
+   "label": "GBR 2023",
+   "fy": 2023,
+   "type": "GBR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:34:27Z",
+   "pagesChosen": 10,
+   "pagesRead": 10,
+   "pagesFailed": [],
+   "cost": 0.29,
+   "budget": 4.0,
+   "status": "complete"
+  },
+  {
+   "id": "gpf_20261113T023428_1cc714",
+   "doc": "reports/BMRI_SBR_2023.pdf",
+   "label": "SBR 2023",
+   "fy": 2023,
+   "type": "SBR",
+   "model": "claude-sonnet-5-5",
+   "finished": "2026-11-13T02:34:47Z",
+   "pagesChosen": 11,
+   "pagesRead": 11,
+   "pagesFailed": [],
+   "cost": 0.34,
+   "budget": 4.0,
+   "status": "complete"
   }
  ],
  "totals": {
-  "cells": 189,
-  "agree": 187,
-  "differ": 0,
-  "one": 2,
+  "cells": 479,
+  "agree": 468,
+  "differ": 1,
+  "one": 10,
   "notOnPage": 0,
   "yearCheckFailed": 0,
-  "primary": 121,
-  "held": 2,
-  "datapointsWithValue": 49
+  "primary": 191,
+  "held": 3,
+  "datapointsWithValue": 54
  },
  "score": {
-  "hit": 110,
+  "hit": 111,
   "not_chosen": 0,
-  "held": 1,
+  "held": 0,
   "wrong": 0,
   "missing": 0,
   "total": 111,
-  "items": [
-   {
-    "id": "SP07",
-    "year": 2024,
-    "status": "held",
-    "key": "7.4 % (SR 2025 p. 208)",
-    "run": "one reading only"
-   }
-  ]
+  "items": []
  },
  "scoreAllocations": [
   {
    "snapshot": "Sustainability Bond USD (2021) as of 31 October 2025",
    "found": true,
    "refs": [
-    "SR 2025 p. 482",
-    "SR 2025 p. 483"
+    "SR 2025 p. 482"
    ]
   },
   {
@@ -82,7 +193,10 @@
  "years": [
   "2025",
   "2024",
-  "2023"
+  "2023",
+  "2022",
+  "2021",
+  "2020"
  ],
  "blocks": [
   {
@@ -131,7 +245,13 @@
        "others": [],
        "refs": [
         "SR 2025 p. 406",
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 150",
+        "SR 2024 p. 151",
+        "SR 2024 p. 22",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -146,7 +266,65 @@
        "others": [],
        "refs": [
         "SR 2025 p. 406",
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "228,764",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Total Productive Assets for Sustainable Business Activities - a. Total Loans/Financing for Sustainable Business Activities",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "228.7 Rp trillion (SR 2022 p. 17) earlier report",
+        "228.7 Rp Tn (SR 2022 p. 337) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2024 p. 284",
+        "SR 2022 p. 17",
+        "SR 2022 p. 337",
+        "SR 2022 p. 7",
+        "SR 2022 p. 77",
+        "SR 2022 p. 78",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "205.423",
+       "unit": "Rp miliar",
+       "ref": "SR 2022 p. 99",
+       "kind": "table",
+       "label": "c. Total productive assets of sustainable business activities - Total kredit/pembiayaan kegiatan usaha berkelanjutan",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 7",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "176.123",
+       "unit": "Rp miliar",
+       "ref": "SR 2022 p. 99",
+       "kind": "table",
+       "label": "c. Total productive assets of sustainable business activities - Total kredit/pembiayaan kegiatan usaha berkelanjutan",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 7",
+        "SR 2022 p. 99"
        ]
       }
      }
@@ -214,7 +392,10 @@
        ],
        "refs": [
         "SR 2025 p. 406",
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284"
        ]
       },
       "2023": {
@@ -229,11 +410,66 @@
         "printed differently elsewhere"
        ],
        "others": [
-        "24,32 % (SR 2025 p. 407)"
+        "24,32 % (SR 2025 p. 407, SR 2024 p. 284)"
        ],
        "refs": [
         "SR 2025 p. 406",
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "24.50",
+       "unit": "%",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Percentage of Total Loans/Financing for Sustainable Business Activities to Total Bank Loans/Financing",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "24.53 % (SR 2024 p. 284)"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2024 p. 284",
+        "SR 2022 p. 17",
+        "SR 2022 p. 285",
+        "SR 2022 p. 337",
+        "SR 2022 p. 7",
+        "SR 2022 p. 77",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "24,8%",
+       "unit": "%",
+       "ref": "SR 2022 p. 99",
+       "kind": "table",
+       "label": "Percentage of total credit/financing of sustainable business activities to total bank credit/financing (%)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "23,1%",
+       "unit": "%",
+       "ref": "SR 2022 p. 99",
+       "kind": "table",
+       "label": "Percentage of total credit/financing of sustainable business activities to total bank credit/financing (%)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 99"
        ]
       }
      }
@@ -275,7 +511,11 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 151",
+        "SR 2024 p. 152",
+        "SR 2024 p. 22",
+        "SR 2024 p. 284"
        ]
       },
       "2023": {
@@ -289,7 +529,30 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 284"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "106.4",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 284",
+       "kind": "table",
+       "label": "a. Green Portfolio",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "Rp106 Tn (SR 2022 p. 7, SR 2022 p. 77) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 284",
+        "SR 2022 p. 17",
+        "SR 2022 p. 7",
+        "SR 2022 p. 77",
+        "SR 2022 p. 78"
        ]
       }
      }
@@ -312,6 +575,37 @@
        "others": [],
        "refs": [
         "SR 2025 p. 203"
+       ]
+      },
+      "2024": {
+       "state": "ok",
+       "value": "11.4%",
+       "unit": "% of total loan",
+       "ref": "SR 2024 p. 151",
+       "kind": "figure",
+       "label": "Rp149 trillion, or 11.4% of the total loan*.",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 151"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "11,4%",
+       "unit": "%",
+       "ref": "SR 2022 p. 7",
+       "kind": "figure",
+       "label": "Green Portfolio Rp106 Tn 11,4%",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 17",
+        "SR 2022 p. 285",
+        "SR 2022 p. 7",
+        "SR 2022 p. 77"
        ]
       }
      }
@@ -353,7 +647,10 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 151",
+        "SR 2024 p. 22",
+        "SR 2024 p. 284"
        ]
       },
       "2023": {
@@ -367,7 +664,29 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 284"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "122.4",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 284",
+       "kind": "table",
+       "label": "b. Social Portfolio",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "Rp122Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 284",
+        "SR 2022 p. 17",
+        "SR 2022 p. 7",
+        "SR 2022 p. 77"
        ]
       }
      }
@@ -400,10 +719,15 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "20,520 In Million Rupiah (SR 2024 p. 154) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 154"
        ]
       },
       "2023": {
@@ -414,10 +738,33 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "13,281 In Million Rupiah (SR 2024 p. 154) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 154"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "89,747",
+       "unit": "In Million Rupiah",
+       "ref": "SR 2024 p. 154",
+       "kind": "table",
+       "label": "Total",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "7,649 In Million Rupiah (SR 2024 p. 154)"
+       ],
+       "refs": [
+        "SR 2024 p. 154"
        ]
       }
      }
@@ -450,10 +797,15 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "118 in number of debtors (SR 2024 p. 154) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 154"
        ]
       },
       "2023": {
@@ -464,10 +816,34 @@
        "kind": "table",
        "label": "Total - Certified",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "71 in number of debtors (SR 2024 p. 154) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 154"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "257",
+       "unit": "in number of debtors",
+       "ref": "SR 2024 p. 154",
+       "kind": "table",
+       "label": "Total",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere",
+        "unit as printed: in number of debtors"
+       ],
+       "others": [
+        "63 in number of debtors (SR 2024 p. 154)"
+       ],
+       "refs": [
+        "SR 2024 p. 154"
        ]
       }
      }
@@ -563,7 +939,10 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -577,7 +956,66 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "6,149",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Renewable Energy",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0,66% (SR 2022 p. 105) earlier report",
+        "6,1Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 7",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "0,52%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Renewable energy",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "4.281 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "0,33%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Renewable energy",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "2.540 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -615,7 +1053,8 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -629,7 +1068,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Energy Efficiency",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 283"
        ]
       }
      }
@@ -667,7 +1121,8 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -681,7 +1136,55 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Pollution Prevention and Control",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Pollution Prevention & Control",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "0,00%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Pollution Prevention & Control",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "21 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -721,7 +1224,10 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -735,7 +1241,66 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "92,956",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Environmentally Sustainable Management of Living Natural Resources and Land Use",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "9,97% (SR 2022 p. 105) earlier report",
+        "92,9Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 7",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "10.69%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Environmentally sustainable management of living natural resources and land use",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "88.537 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "9.82%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Environmentally sustainable management of living natural resources and land use",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "74.948 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -773,7 +1338,8 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -787,7 +1353,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Terrestrial and Aquatic Biodiversity Conservation",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 283"
        ]
       }
      }
@@ -827,7 +1408,10 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -841,7 +1425,66 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "3,107",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Clean Transportation",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0,33% (SR 2022 p. 105) earlier report",
+        "3,1Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 7",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "0,24%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Clean transportation",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "2.028 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "0,18%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Clean transportation",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "1.408 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -877,11 +1520,17 @@
        "label": "Water and Wastewater Treatment",
        "dash": false,
        "flags": [
+        "restated: an earlier report printed a different figure",
         "in a failed check"
        ],
-       "others": [],
+       "others": [
+        "1.1 IDR trillion (SR 2024 p. 151, SR 2024 p. 9) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -895,7 +1544,64 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "867",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Sustainable Waste and Wastewater Management",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0,09% (SR 2022 p. 105) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "0,15%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Sustainable water & wastewater management",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "1.214 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "0,16%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Sustainable water & wastewater management",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "1.200 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -933,7 +1639,8 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -947,7 +1654,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Climate Change Adaptation",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 283"
        ]
       }
      }
@@ -987,7 +1709,10 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283",
+        "SR 2024 p. 9"
        ]
       },
       "2023": {
@@ -1001,7 +1726,58 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "3,307",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Eco-efficient and/or Circular Economy Adapted Products, Production Technologies and Processes",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0.35% (SR 2022 p. 105) earlier report",
+        "3,3Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 7",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Eco-efficient/circular economy adapted products, production technologies & processes",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Eco-efficient/circular economy adapted products, production technologies & processes",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -1040,7 +1816,9 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 151",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -1054,7 +1832,64 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "16",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Green Buildings",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0,00% (SR 2022 p. 105) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 105",
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "0,02%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Green Buildings",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "205 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "0,04%",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 105",
+       "kind": "table",
+       "label": "Green Buildings",
+       "dash": false,
+       "flags": [
+        "printed differently elsewhere"
+       ],
+       "others": [
+        "307 Rp Billion (SR 2022 p. 105)"
+       ],
+       "refs": [
+        "SR 2022 p. 105"
        ]
       }
      }
@@ -1092,7 +1927,8 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -1106,7 +1942,23 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "5,067",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Other Environmentally Friendly Business Activities",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2022 p. 78"
        ]
       }
      }
@@ -1145,7 +1997,9 @@
        ],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284"
        ]
       },
       "2023": {
@@ -1156,10 +2010,37 @@
        "kind": "table",
        "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "125,494 Rp billion (SR 2024 p. 284) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 283",
+        "SR 2024 p. 284"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "117,295",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+       "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "117Tn (SR 2022 p. 7) earlier report"
+       ],
+       "refs": [
+        "SR 2024 p. 283",
+        "SR 2024 p. 284",
+        "SR 2022 p. 7",
+        "SR 2022 p. 78"
        ]
       }
      }
@@ -1199,10 +2080,17 @@
        "kind": "table",
        "label": "Green Loan",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "3.5 IDR trillion (SR 2024 p. 110) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 110",
+        "SR 2024 p. 285",
+        "SR 2024 p. 8"
        ]
       },
       "2023": {
@@ -1216,7 +2104,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "4.67",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Financing Products - Green Loan",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1303,7 +2206,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
        ]
       },
       "2023": {
@@ -1317,7 +2221,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "1.49",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Financing Products - Sustainability-Linked Loan",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1353,7 +2272,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
        ]
       },
       "2023": {
@@ -1367,7 +2287,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Financing Products - Corporate-in-Transition Financing",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1402,10 +2337,18 @@
        "kind": "table",
        "label": "Green Mortgage (KPR Hijau)",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "587 Rp billion (SR 2024 p. 157, SR 2024 p. 22, SR 2024 p. 8) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 157",
+        "SR 2024 p. 22",
+        "SR 2024 p. 285",
+        "SR 2024 p. 8"
        ]
       },
       "2023": {
@@ -1419,7 +2362,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 407"
+        "SR 2025 p. 407",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Financing Products - Green Mortgage",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1460,7 +2418,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
        ]
       },
       "2023": {
@@ -1474,7 +2433,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Investments - Electric Vehicle Financing",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1500,12 +2474,17 @@
        ]
       },
       "2024": {
-       "state": "held",
-       "why": [
-        "one reading only"
-       ],
-       "tried": [
-        "7.4 % of total revenue (SR 2025 p. 208)"
+       "state": "ok",
+       "value": "7.4%",
+       "unit": "% of total revenue",
+       "ref": "SR 2024 p. 151",
+       "kind": "figure",
+       "label": "Revenue generated by sustainable products (such as Sustainability-Linked Loan) and Green Portfolio was approximately 7.4% of total revenue c",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 151"
        ]
       }
      }
@@ -1567,10 +2546,16 @@
        "kind": "table",
        "label": "a. Funding",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "18,000 Rp billion (SR 2024 p. 283) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2025 p. 406",
+        "SR 2024 p. 150",
+        "SR 2024 p. 283"
        ]
       },
       "2023": {
@@ -1581,10 +2566,29 @@
        "kind": "table",
        "label": "a. Funding",
        "dash": false,
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "5,000 Rp billion (SR 2024 p. 283) earlier report"
+       ],
+       "refs": [
+        "SR 2025 p. 406",
+        "SR 2024 p. 283"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "12,454",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 283",
+       "kind": "table",
+       "label": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities - a. Fundraising",
+       "dash": false,
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 406"
+        "SR 2024 p. 283"
        ]
       }
      }
@@ -1720,7 +2724,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
        ]
       },
       "2023": {
@@ -1734,7 +2739,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Investments - Green Sukuk",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1771,7 +2791,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
        ]
       },
       "2023": {
@@ -1785,7 +2806,22 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 408"
+        "SR 2025 p. 408",
+        "SR 2024 p. 285"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "-",
+       "unit": "Rp billion",
+       "ref": "SR 2024 p. 285",
+       "kind": "table",
+       "label": "Sustainable Investments - Green Bond",
+       "dash": true,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 285"
        ]
       }
      }
@@ -1892,7 +2928,9 @@
        "refs": [
         "SR 2025 p. 164",
         "SR 2025 p. 411",
-        "SR 2025 p. 412"
+        "SR 2025 p. 412",
+        "SR 2024 p. 108",
+        "SR 2024 p. 286"
        ]
       },
       "2023": {
@@ -1907,7 +2945,9 @@
        "others": [],
        "refs": [
         "SR 2025 p. 411",
-        "SR 2025 p. 412"
+        "SR 2025 p. 412",
+        "SR 2024 p. 108",
+        "SR 2024 p. 286"
        ]
       }
      }
@@ -1945,7 +2985,8 @@
        "others": [],
        "refs": [
         "SR 2025 p. 164",
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 108"
        ]
       },
       "2023": {
@@ -1959,7 +3000,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 108"
        ]
       }
      }
@@ -1998,7 +3040,8 @@
        "others": [],
        "refs": [
         "SR 2025 p. 164",
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 108"
        ]
       },
       "2023": {
@@ -2012,7 +3055,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 108"
        ]
       }
      }
@@ -2046,10 +3090,15 @@
        "kind": "table",
        "label": "Coal",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "0.62 million tCO2e (SR 2024 p. 287) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       },
       "2023": {
@@ -2063,7 +3112,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       }
      }
@@ -2100,7 +3150,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       },
       "2023": {
@@ -2114,7 +3165,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       }
      }
@@ -2151,7 +3203,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       },
       "2023": {
@@ -2162,10 +3215,15 @@
        "kind": "table",
        "label": "Power Generation",
        "dash": false,
-       "flags": [],
-       "others": [],
+       "flags": [
+        "restated: an earlier report printed a different figure"
+       ],
+       "others": [
+        "2.40 million tCO2e (SR 2024 p. 287) earlier report"
+       ],
        "refs": [
-        "SR 2025 p. 411"
+        "SR 2025 p. 411",
+        "SR 2024 p. 287"
        ]
       }
      }
@@ -2182,10 +3240,12 @@
      "unit": "—",
      "type": "Y/N",
      "statement": {
-      "state": "held",
-      "why": [
-       "one reading only"
-      ]
+      "state": "ok",
+      "answer": "Y",
+      "quote": "Not providing financing to new mining operations (exploration phase).",
+      "ref": "SR 2024 p. 142",
+      "more": [],
+      "conflict": false
      }
     },
     {
@@ -2257,10 +3317,15 @@
      "type": "Text",
      "statement": {
       "state": "ok",
-      "answer": "Sustainable Business Activity Categories (KKUB) under POJK 51/2017",
-      "quote": "channeling sustainable financing in accordance with the Sustainable Business Activity Categories (KKUB) as stipulated under POJK 51/2017.",
-      "ref": "SR 2025 p. 166",
+      "answer": "Green Bond Principles 2018 (GBP); Social Bond Principles 2020 (SBP); ASEAN Sustainability Bond Standards 2018 (ASEAN SUS)",
+      "quote": "The framework has been aligned with the Green Bond Principles 2018 (GBP), Social Bond Principles 2020 (SBP), and ASEAN Sustainability Bond Standards 2018 (ASEAN SUS).",
+      "ref": "SBR 2025 p. 4",
       "more": [
+       {
+        "answer": "Sustainable Business Activity Categories (KKUB) under POJK 51/2017",
+        "quote": "channeling sustainable financing in accordance with the Sustainable Business Activity Categories (KKUB) as stipulated under POJK 51/2017.",
+        "ref": "SR 2025 p. 166"
+       },
        {
         "answer": "Green Loan and Social Loan principles (LMA); POJK 51/2017",
         "quote": "This financing follows the Green Loan and Social Loan principles issued by the Loan Market Association (LMA) and the regulations stipulated under POJK 51/2017.",
@@ -2290,11 +3355,6 @@
         "answer": "OJK Regulation No. 60/POJK.04/2017 (Green Bond Framework); Sustainability Bond Framework 2025 IDR",
         "quote": "The Green Bond Framework of Bank Mandiri, which supports the issuance of Rupiah-denominated Green Bond, has been developed in alignment with OJK Regulation No. 60/ POJK.04/2017",
         "ref": "SR 2025 p. 212"
-       },
-       {
-        "answer": "POJK No. 60/POJK/04/2017 regarding the Issuance and Requirements of Green Bond (2017)",
-        "quote": "in accorandce with the Financial Services Authority Regulation No. 60/POJK/04/2017 regarding the Issuance and Requirements of Green Bond",
-        "ref": "SR 2025 p. 455"
        }
       ],
       "conflict": false
@@ -2307,10 +3367,20 @@
      "type": "Text",
      "statement": {
       "state": "ok",
-      "answer": "S&P Global Ratings",
-      "quote": "Bank Mandiri has obtained a Second Party Opinion (SPO) from the renowned independent institution S&P Global Ratings to ensure that the Sustainable Finance Framework aligns with international standards and principles.",
-      "ref": "SR 2025 p. 179",
+      "answer": "Sustainalytics",
+      "quote": "Bank Mandiri has developed the Sustainability Bond Framework (the “framework”) and engaged Sustainalytics to provide a Second Party Opinion (SPO).",
+      "ref": "SBR 2025 p. 4",
       "more": [
+       {
+        "answer": "Sustainalytics",
+        "quote": "Sustainalytics provided a Second-Party Opinion on the Framework in March 2021.",
+        "ref": "SBR 2025 review p. 1"
+       },
+       {
+        "answer": "S&P Global Ratings",
+        "quote": "Bank Mandiri has obtained a Second Party Opinion (SPO) from the renowned independent institution S&P Global Ratings to ensure that the Sustainable Finance Framework aligns with international standards and principles.",
+        "ref": "SR 2025 p. 179"
+       },
        {
         "answer": "Sustainalytics",
         "quote": "this framework has received a second party opinion (SPO) from Sustainalytics, and its allocations are reviewed annually.",
@@ -2325,6 +3395,11 @@
         "answer": "Sustainalytics",
         "quote": "Bank Mandiri developed the Sustainability Bond Framework (the “framework”) and engaged Sustainalytics to provide a Second Party Opinion (SPO).",
         "ref": "SR 2025 p. 479"
+       },
+       {
+        "answer": "SDGs Hub UI",
+        "quote": "All allocations from the green bond issuance are verified by a Second Party Opinion (SPO) from SDGs Hub UI.",
+        "ref": "SR 2024 p. 158"
        }
       ],
       "conflict": false
@@ -2337,14 +3412,44 @@
      "type": "Text",
      "statement": {
       "state": "ok",
-      "answer": "SDGs Hub, University of Indonesia (Green Bonds report)",
-      "quote": "this report has undergone an independent external review conducted by the SDGs Hub of the University of Indonesia.",
-      "ref": "SR 2025 p. 460",
+      "answer": "Sustainalytics (Sustainability Bond Report)",
+      "quote": "this Sustainability Bond Report has undergone an independent external review conducted by Sustainalytics.",
+      "ref": "SBR 2025 p. 10",
       "more": [
        {
-        "answer": "Moody's (Sustainability Bond Report)",
-        "quote": "this Sustainability Bond Report has undergone an independent external review conducted by Moody’s.",
-        "ref": "SR 2025 p. 487"
+        "answer": "Sustainalytics (2021 Sustainability Bond)",
+        "quote": "In December 2024, Bank Mandiri engaged Sustainalytics to review the projects financed with proceeds from the 2021 Sustainability Bond",
+        "ref": "SBR 2025 review p. 1"
+       },
+       {
+        "answer": "Sustainalytics - 2021 Sustainable Bond (verification of use of proceeds)",
+        "quote": "Sustainalytics, a leading provider of ESG research and ratings, conducted the verification of the use of proceeds from the 2021 Sustainable Bond.",
+        "ref": "SBR 2025 review p. 2"
+       },
+       {
+        "answer": "Sustainalytics (2021 Sustainability Bond)",
+        "quote": "Based on the limited assurance procedures conducted,6 nothing has come to Sustainalytics’ attention that causes us to believe that, in all material respects, the Nominated Expenditures do not conform",
+        "ref": "SBR 2025 review p. 3"
+       },
+       {
+        "answer": "SDGs Hub, University of Indonesia (Green Bonds report)",
+        "quote": "this report has undergone an independent external review conducted by the SDGs Hub of the University of Indonesia.",
+        "ref": "SR 2025 p. 460"
+       },
+       {
+        "answer": "Sustainalytics (Sustainability Bond Report)",
+        "quote": "Lastly, to assure the credibility of its Sustainability Bond Report, Bank Mandiri appointed Sustainalytics to provide an independent external review.",
+        "ref": "SBR 2024 p. 10"
+       },
+       {
+        "answer": "SDGs Hub Universitas Indonesia (Environmental Expert) - Green Bond Phase I 2023",
+        "quote": "SDGs Hub Universitas Indonesia, the Environmental Expert organization, has been selected to review Bank Mandiri’s Sustainable Environmentally Friendly Bonds Report Phase I 2023",
+        "ref": "SR 2024 p. 331"
+       },
+       {
+        "answer": "SDGs Hub Universitas Indonesia (Green Bond Report)",
+        "quote": "Lastly, to assure the credibility of its Green Bond Report, Bank Mandiri appointed SDGs Hub Universitas Indonesia to provide an independent external review.",
+        "ref": "GBR 2023 p. 8"
        }
       ],
       "conflict": false
@@ -2361,7 +3466,40 @@
      "name": "Total loans (bank only)",
      "unit": "IDR billion",
      "type": "Number",
-     "years": {}
+     "years": {
+      "2022": {
+       "state": "ok",
+       "value": "932.639",
+       "unit": "Rp Billion",
+       "ref": "SR 2022 p. 78",
+       "kind": "table",
+       "label": "Total Loan (bank only)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 78"
+       ]
+      },
+      "2021": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ],
+       "tried": [
+        "1.026.225 Rp Miliar (SR 2022 p. 99)"
+       ]
+      },
+      "2020": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ],
+       "tried": [
+        "942.068 Rp Miliar (SR 2022 p. 99)"
+       ]
+      }
+     }
     },
     {
      "id": "FN02",
@@ -2394,7 +3532,8 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 8"
+        "SR 2025 p. 8",
+        "SR 2024 p. 8"
        ]
       },
       "2023": {
@@ -2408,7 +3547,54 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 8"
+        "SR 2025 p. 8",
+        "SR 2024 p. 8"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "1,992.54",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 8",
+       "kind": "figure",
+       "label": "Total Consolidated Assets (Rp trillion)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 8",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "1.725.611.128",
+       "unit": "Rp Million",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Total assets",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "1.541.964.567",
+       "unit": "Rp Million",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Total assets",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
        ]
       }
      }
@@ -2458,7 +3644,57 @@
        "flags": [],
        "others": [],
        "refs": [
-        "SR 2025 p. 8"
+        "SR 2025 p. 8",
+        "SR 2024 p. 8"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "41.17",
+       "unit": "Rp trillion",
+       "ref": "SR 2024 p. 8",
+       "kind": "figure",
+       "label": "Net Consolidated Profit (Rp trillion)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 8",
+        "SR 2022 p. 7",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "28.028.155",
+       "unit": "Rp Million",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Net profit ***)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 7",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "16.799.515",
+       "unit": "Rp Million",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Net profit ***)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 7",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
        ]
       }
      }
@@ -2468,21 +3704,258 @@
      "name": "Gross bad-loan ratio (bank only)",
      "unit": "%",
      "type": "Number",
-     "years": {}
+     "years": {
+      "2025": {
+       "state": "ok",
+       "value": "0.96%",
+       "unit": "%",
+       "ref": "FS 2025 p. 512",
+       "kind": "figure",
+       "label": "the ratios for Bank Mandiri only were 0.96% and 0.97% as of 31 December 2025 and 2024, respectively",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "FS 2025 p. 512"
+       ]
+      },
+      "2024": {
+       "state": "ok",
+       "value": "0.97%",
+       "unit": "%",
+       "ref": "FS 2025 p. 512",
+       "kind": "figure",
+       "label": "the ratios for Bank Mandiri only were 0.96% and 0.97% as of 31 December 2025 and 2024, respectively",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "FS 2025 p. 512",
+        "SR 2024 p. 281"
+       ]
+      },
+      "2023": {
+       "state": "ok",
+       "value": "1.02",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Gross Non-Performing Loan (NPL)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "1.88",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Gross Non-Performing Loan (NPL)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "2,81%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "NPL gross",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "3,29%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "NPL gross",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      }
+     }
     },
     {
      "id": "FN05",
      "name": "Net interest margin",
      "unit": "%",
      "type": "Number",
-     "years": {}
+     "years": {
+      "2024": {
+       "state": "ok",
+       "value": "4.93",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Net Interest Margin (NIM)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281"
+       ]
+      },
+      "2023": {
+       "state": "ok",
+       "value": "5.25",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Net Interest Margin (NIM)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "5.16",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Net Interest Margin (NIM)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281",
+        "SR 2022 p. 98"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "4,73%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Net Interest Margin (NIM)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "4,48%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Net Interest Margin (NIM)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98"
+       ]
+      }
+     }
     },
     {
      "id": "FN06",
      "name": "Return on assets",
      "unit": "%",
      "type": "Number",
-     "years": {}
+     "years": {
+      "2024": {
+       "state": "ok",
+       "value": "3.59",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Return on Assets (ROA)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281"
+       ]
+      },
+      "2023": {
+       "state": "ok",
+       "value": "4.03",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Return on Assets (ROA)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281"
+       ]
+      },
+      "2022": {
+       "state": "ok",
+       "value": "3.3",
+       "unit": "%",
+       "ref": "SR 2024 p. 281",
+       "kind": "table",
+       "label": "Return on Assets (ROA)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2024 p. 281",
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2021": {
+       "state": "ok",
+       "value": "2,53%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Return on Asset (ROA)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      },
+      "2020": {
+       "state": "ok",
+       "value": "1,64%",
+       "unit": "%",
+       "ref": "SR 2022 p. 98",
+       "kind": "table",
+       "label": "Return on Asset (ROA)",
+       "dash": false,
+       "flags": [],
+       "others": [],
+       "refs": [
+        "SR 2022 p. 98",
+        "SR 2022 p. 99"
+       ]
+      }
+     }
     },
     {
      "id": "FN07",
@@ -2530,7 +4003,9 @@
       "SR 2025 p. 457",
       "SR 2025 p. 8"
      ],
-     "others": [],
+     "others": [
+      "Rp5 Trillion (SR 2024 p. 113, SR 2024 p. 326, SR 2024 p. 8, GBR 2023 p. 5)"
+     ],
      "held": false
     },
     {
@@ -2540,7 +4015,10 @@
       "SR 2025 p. 210",
       "SR 2025 p. 457"
      ],
-     "others": [],
+     "others": [
+      "July 2023 (GBR 2023 p. 3)",
+      "July 4, 2023 (GBR 2023 p. 5)"
+     ],
      "held": false
     },
     {
@@ -2558,32 +4036,60 @@
      "refs": [
       "SR 2025 p. 210"
      ],
-     "others": [],
+     "others": [
+      "Seri A: 3 years – Rp1.95 trillion – 5.80%; Seri B: 5 years – Rp3.05 trillion – 6.10% (SR 2024 p. 326)"
+     ],
      "held": false
     },
     {
      "field": "oversubscription",
-     "value": "3,7x",
+     "value": "3.7 times",
      "refs": [
-      "SR 2025 p. 210"
+      "SR 2025 p. 212",
+      "SR 2024 p. 326",
+      "GBR 2023 p. 5"
      ],
      "others": [
-      "3.7 times (SR 2025 p. 212)"
+      "3,7x (SR 2025 p. 210)"
      ],
      "held": false
     },
     {
      "field": "framework",
-     "value": null,
-     "refs": [],
-     "others": [],
-     "held": true
+     "value": "Green Bond Framework",
+     "refs": [
+      "SR 2024 p. 158"
+     ],
+     "others": [
+      "POJK No.60/2017 (GBR 2023 p. 5)"
+     ],
+     "held": false
     },
     {
      "field": "minimum allocation",
      "value": "70%",
      "refs": [
       "SR 2025 p. 457"
+     ],
+     "others": [
+      "minimum 70% allocation (GBR 2023 p. 5)"
+     ],
+     "held": false
+    },
+    {
+     "field": "second party opinion",
+     "value": "SDGs Hub UI",
+     "refs": [
+      "SR 2024 p. 158"
+     ],
+     "others": [],
+     "held": false
+    },
+    {
+     "field": "external review",
+     "value": "SDGs Hub Universitas Indonesia (Environmental Expert)",
+     "refs": [
+      "GBR 2023 p. 10"
      ],
      "others": [],
      "held": false
@@ -2796,21 +4302,28 @@
      "value": "ESG Repo",
      "refs": [
       "SR 2025 p. 210",
-      "SR 2025 p. 211"
+      "SR 2025 p. 211",
+      "SR 2024 p. 159",
+      "SR 2022 p. 286"
      ],
      "others": [],
      "held": false
     },
     {
      "field": "nominal",
-     "value": "USD500 million",
+     "value": "USD 500 million",
      "refs": [
       "SR 2025 p. 111",
       "SR 2025 p. 210",
       "SR 2025 p. 211",
-      "SR 2025 p. 8"
+      "SR 2025 p. 8",
+      "SR 2024 p. 113",
+      "SR 2024 p. 159",
+      "SR 2024 p. 8"
      ],
-     "others": [],
+     "others": [
+      "US$500 million (SR 2022 p. 286, SR 2022 p. 82)"
+     ],
      "held": false
     },
     {
@@ -2819,7 +4332,9 @@
      "refs": [
       "SR 2025 p. 210"
      ],
-     "others": [],
+     "others": [
+      "February 2022 (SR 2022 p. 82)"
+     ],
      "held": false
     },
     {
@@ -2830,6 +4345,13 @@
      ],
      "others": [],
      "held": false
+    },
+    {
+     "field": "framework",
+     "value": null,
+     "refs": [],
+     "others": [],
+     "held": true
     }
    ],
    "impacts": []
@@ -2844,32 +4366,49 @@
      "value": "Sustainability Bond",
      "refs": [
       "SR 2025 p. 211",
-      "SR 2025 p. 25"
+      "SR 2025 p. 25",
+      "SBR 2024 p. 3",
+      "SBR 2024 p. 4",
+      "SR 2024 p. 113",
+      "SR 2024 p. 158"
      ],
      "others": [],
      "held": false
     },
     {
      "field": "nominal",
-     "value": "USD300 million",
+     "value": "USD 300 million",
      "refs": [
+      "SBR 2025 review p. 1",
       "SR 2025 p. 208",
       "SR 2025 p. 210",
       "SR 2025 p. 211",
       "SR 2025 p. 25",
-      "SR 2025 p. 8"
+      "SR 2025 p. 8",
+      "SR 2024 p. 158",
+      "SR 2024 p. 8"
      ],
-     "others": [],
+     "others": [
+      "US$300 million (SBR 2025 p. 5, SBR 2024 p. 5, SR 2024 p. 113, SBR 2023 p. 5, SR 2022 p. 81)"
+     ],
      "held": false
     },
     {
      "field": "issue date",
-     "value": "19 April 2021",
+     "value": "April 2021",
      "refs": [
-      "SR 2025 p. 210"
+      "SBR 2025 p. 3",
+      "SBR 2025 p. 4",
+      "SBR 2025 review p. 1",
+      "SR 2025 p. 479",
+      "SBR 2024 p. 3",
+      "SBR 2024 p. 4",
+      "SBR 2023 p. 3",
+      "SBR 2023 p. 4"
      ],
      "others": [
-      "April 2021 (SR 2025 p. 479)"
+      "19 April 2021 (SBR 2025 p. 5, SR 2025 p. 210, SBR 2023 p. 5)",
+      "April 19, 2021 (SR 2022 p. 81)"
      ],
      "held": false
     },
@@ -2877,46 +4416,106 @@
      "field": "maturity",
      "value": "19 April 2026",
      "refs": [
-      "SR 2025 p. 210"
+      "SBR 2025 p. 5",
+      "SR 2025 p. 210",
+      "SBR 2024 p. 5",
+      "SBR 2023 p. 5"
      ],
      "others": [],
      "held": false
     },
     {
      "field": "series tenor coupon",
-     "value": "Coupon 2,00% (Semi annual), 5 Years",
+     "value": "5-Year Bullet; 2.00% semi annual",
      "refs": [
-      "SR 2025 p. 210"
+      "SBR 2025 p. 5"
      ],
-     "others": [],
+     "others": [
+      "Coupon 2,00% (Semi annual), 5 Years (SR 2025 p. 210)"
+     ],
      "held": false
     },
     {
      "field": "oversubscription",
-     "value": "8,3x",
+     "value": "8.3x",
      "refs": [
-      "SR 2025 p. 210"
+      "SBR 2025 p. 5",
+      "SR 2025 p. 210",
+      "SBR 2024 p. 5",
+      "SBR 2023 p. 5"
      ],
      "others": [
-      "8.3 times the target fundraising amount; demand exceeding USD2.5 billion (SR 2025 p. 211)"
+      "8.3 times the target fundraising amount; demand exceeding USD2.5 billion (SR 2025 p. 211, SR 2024 p. 158)",
+      "more than 8.3 times, orders exceeding US$2.5 billion (SR 2022 p. 81)"
      ],
      "held": false
     },
     {
      "field": "framework",
-     "value": "Sustainability Bond Framework aligned with GBP 2018, SBP 2020, ASEAN SUS 2018",
+     "value": "Bank's sustainability framework",
      "refs": [
-      "SR 2025 p. 479"
+      "SBR 2025 p. 5",
+      "SBR 2024 p. 5"
      ],
-     "others": [],
+     "others": [
+      "Bank Mandiri Sustainability Framework (SBR 2025 review p. 1)",
+      "Sustainability Bond Framework aligned with GBP 2018, SBP 2020, ASEAN SUS 2018 (SR 2025 p. 479)",
+      "Sustainability Bond Framework (SR 2024 p. 158)"
+     ],
      "held": false
     },
     {
      "field": "second party opinion",
      "value": "Sustainalytics",
      "refs": [
+      "SBR 2025 p. 4",
       "SR 2025 p. 211",
-      "SR 2025 p. 479"
+      "SR 2025 p. 479",
+      "SBR 2024 p. 4",
+      "SR 2024 p. 158",
+      "SBR 2023 p. 4"
+     ],
+     "others": [],
+     "held": false
+    },
+    {
+     "field": "external review",
+     "value": "Sustainalytics",
+     "refs": [
+      "SBR 2025 review p. 3"
+     ],
+     "others": [],
+     "held": false
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "key": "sustainability_bond|USD||2022",
+   "name": "Sustainability Bond USD (2022)",
+   "identified": true,
+   "fields": [
+    {
+     "field": "name",
+     "value": null,
+     "refs": [],
+     "others": [],
+     "held": true
+    },
+    {
+     "field": "nominal",
+     "value": "US$300 million",
+     "refs": [
+      "SR 2022 p. 286"
+     ],
+     "others": [],
+     "held": false
+    },
+    {
+     "field": "oversubscription",
+     "value": "8.3x",
+     "refs": [
+      "SR 2022 p. 286"
      ],
      "others": [],
      "held": false
@@ -2957,10 +4556,13 @@
    "fields": [
     {
      "field": "name",
-     "value": null,
-     "refs": [],
+     "value": "Bank Mandiri Domestic Green Bond",
+     "refs": [
+      "SR 2024 p. 323",
+      "GBR 2023 p. 4"
+     ],
      "others": [],
-     "held": true
+     "held": false
     },
     {
      "field": "nominal",
@@ -2984,17 +4586,28 @@
      "refs": [
       "SR 2025 p. 467"
      ],
-     "others": [],
+     "others": [
+      "minimum 70% of the proceeds for financing or refinancing Environmentally Friendly Public Activities (KUBL) (SR 2024 p. 323)"
+     ],
      "held": false
     },
     {
      "field": "second party opinion",
      "value": "SDGs Hub Universitas Indonesia",
      "refs": [
-      "SR 2025 p. 467"
+      "SR 2025 p. 467",
+      "SR 2024 p. 323",
+      "GBR 2023 p. 4"
      ],
      "others": [],
      "held": false
+    },
+    {
+     "field": "external review",
+     "value": null,
+     "refs": [],
+     "others": [],
+     "held": true
     }
    ],
    "impacts": []
@@ -3036,16 +4649,65 @@
      "field": "name",
      "value": "ESG Repo",
      "refs": [
-      "SR 2025 p. 208"
+      "SR 2025 p. 208",
+      "SR 2022 p. 17"
      ],
      "others": [],
      "held": false
     },
     {
      "field": "nominal",
-     "value": "USD500 million",
+     "value": "US$500 million",
      "refs": [
-      "SR 2025 p. 208"
+      "SR 2022 p. 17",
+      "SR 2022 p. 284"
+     ],
+     "others": [
+      "USD500 million (SR 2025 p. 208)"
+     ],
+     "held": false
+    },
+    {
+     "field": "framework",
+     "value": "sustainability bond framework; aligned with the ICMA Framework",
+     "refs": [
+      "SR 2022 p. 284"
+     ],
+     "others": [],
+     "held": false
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "key": "sustainability_bond|USD||",
+   "name": "Sustainability Bond USD",
+   "identified": false,
+   "fields": [
+    {
+     "field": "name",
+     "value": "Sustainable Bond",
+     "refs": [
+      "SR 2022 p. 17"
+     ],
+     "others": [],
+     "held": false
+    },
+    {
+     "field": "nominal",
+     "value": "US$300 million",
+     "refs": [
+      "SR 2022 p. 17",
+      "SR 2022 p. 284"
+     ],
+     "others": [],
+     "held": false
+    },
+    {
+     "field": "framework",
+     "value": "sustainability bond framework; aligned with the ICMA Framework",
+     "refs": [
+      "SR 2022 p. 284"
      ],
      "others": [],
      "held": false
@@ -3191,9 +4853,243 @@
      ],
      "others": [],
      "held": false
+    },
+    {
+     "field": "external review",
+     "value": "Sustainalytics",
+     "refs": [
+      "SBR 2024 p. 10"
+     ],
+     "others": [],
+     "held": false
     }
    ],
-   "impacts": []
+   "impacts": [
+    {
+     "project": "Geothermal Power Plant",
+     "indicator": "Installed capacity - own operated",
+     "value": "672",
+     "unit": "MW",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Geothermal Power Plant",
+     "indicator": "Annual renewable energy generation from own operated plant - Electricity",
+     "value": "4,660,477",
+     "unit": "MWh",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Geothermal Power Plant",
+     "indicator": "Annual renewable energy generation from own operated plant - Steam",
+     "value": "35,730,613",
+     "unit": "tonnes",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Geothermal Power Plant",
+     "indicator": "Potential homes to be served from own operated plant",
+     "value": "approx. 744,600",
+     "unit": "homes",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Installed capacity",
+     "value": "6",
+     "unit": "MW",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Annual renewable energy generation from power plant",
+     "value": "40,834",
+     "unit": "MWh",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 19,478",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Potential homes to be served from power plant",
+     "value": "approx. 9,606",
+     "unit": "homes",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Installed capacity",
+     "value": "3 x 6 MW (18 MW )",
+     "unit": "MW",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Annual renewable energy generation from power plant",
+     "value": "125,000",
+     "unit": "MWh",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 100,625",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Potential homes to be served from power plant",
+     "value": "approx. 29,405",
+     "unit": "homes",
+     "ref": "SBR 2023 p. 7"
+    },
+    {
+     "project": "Sewerage Piping System",
+     "indicator": "The number of sewer house connections",
+     "value": "10,000",
+     "unit": "house connections",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Sewerage Piping System",
+     "indicator": "The potential number of people served",
+     "value": "approx. 51,000",
+     "unit": "people",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Electric Buses Financing",
+     "indicator": "The number of clean vehicles deployed",
+     "value": "27",
+     "unit": "vehicles",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Electric Buses Financing",
+     "indicator": "The number of passengers served",
+     "value": "1,620",
+     "unit": "passengers/days",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Electric Buses Financing",
+     "indicator": "Potential annual GHG emissions reduced from electric buses operation",
+     "value": "approx. 149,077",
+     "unit": "tonnes CO₂-eq per year",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Build and Upgrade Hospitals",
+     "indicator": "The number of hospitals built",
+     "value": "16",
+     "unit": "hospitals",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Build and Upgrade Hospitals",
+     "indicator": "The number of beds available",
+     "value": "2,268",
+     "unit": "beds",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Build and Upgrade Hospitals",
+     "indicator": "The potential number of residents benefiting from healthcare",
+     "value": "approx. 1,620,000",
+     "unit": "residents",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Women-owned microfinancing",
+     "indicator": "The number of loans to women-owned micro-businesses",
+     "value": "78,540",
+     "unit": "loans",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Women-owned microfinancing",
+     "indicator": "Estimated number of people employed from the financed micro-businesses",
+     "value": "approx. 157,080",
+     "unit": "people",
+     "ref": "SBR 2023 p. 8"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Installed capacity",
+     "value": "10",
+     "unit": "MW",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Annual renewable energy generation from power plant",
+     "value": "115,130",
+     "unit": "MWh",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #1",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 109,374",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Installed capacity",
+     "value": "21",
+     "unit": "MW",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Annual renewable energy generation from power plant",
+     "value": "65,215",
+     "unit": "MWh",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #2",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 61,302",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #3",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 100,625",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #4",
+     "indicator": "Installed capacity",
+     "value": "6",
+     "unit": "MW",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #4",
+     "indicator": "Annual renewable energy generation from power plant",
+     "value": "40,834",
+     "unit": "MWh",
+     "ref": "SBR 2024 p. 7"
+    },
+    {
+     "project": "Hydro Power Plant Project #4",
+     "indicator": "Potential annual GHG emissions reduced from power plant",
+     "value": "approx. 19,478",
+     "unit": "tonnes CO2-eq per year",
+     "ref": "SBR 2024 p. 7"
+    }
+   ]
   }
  ],
  "allocations": [
@@ -3221,6 +5117,52 @@
    ]
   },
   {
+   "name": "Green Bond IDR Phase 1 (2023)",
+   "asOf": "October 2024",
+   "unit": "IDR billion",
+   "total": 4988.0,
+   "refs": [
+    "SR 2024 p. 327"
+   ],
+   "lines": [
+    {
+     "category": "Renewable Energy",
+     "basis": "Refinanced (2023)",
+     "amount": 3030.0,
+     "share": 61.0
+    },
+    {
+     "category": "Environmentally Sustainable Management of Living Natural Resources and Land Use",
+     "basis": "Refinanced (2019, 2023)",
+     "amount": 1958.0,
+     "share": 39.0
+    }
+   ]
+  },
+  {
+   "name": "Green Bond IDR Phase 1 (2023)",
+   "asOf": "October 2023",
+   "unit": "IDR billion",
+   "total": 4988.0,
+   "refs": [
+    "GBR 2023 p. 6"
+   ],
+   "lines": [
+    {
+     "category": "Renewable Energy",
+     "basis": "Refinanced",
+     "amount": 3457.0,
+     "share": 69.0
+    },
+    {
+     "category": "Environmentally Sustainable Management of Living Natural Resources and Land Use",
+     "basis": "Refinanced",
+     "amount": 1531.0,
+     "share": 31.0
+    }
+   ]
+  },
+  {
    "name": "Green Bond IDR Phase 2 (2025)",
    "asOf": "October 2025",
    "unit": "IDR Billion",
@@ -3244,13 +5186,106 @@
    ]
   },
   {
+   "name": "Sustainability Bond USD",
+   "asOf": "",
+   "unit": "USD million",
+   "total": null,
+   "refs": [
+    "SR 2025 p. 483"
+   ],
+   "lines": [
+    {
+     "category": "Green - Renewable Energy",
+     "basis": "",
+     "amount": 93.0,
+     "share": null
+    },
+    {
+     "category": "Green - Clean Transportation",
+     "basis": "",
+     "amount": 15.0,
+     "share": null
+    },
+    {
+     "category": "Green - Sustainable Water & Wastewater Management",
+     "basis": "",
+     "amount": 11.0,
+     "share": null
+    },
+    {
+     "category": "Social - Healthcare",
+     "basis": "",
+     "amount": 19.0,
+     "share": null
+    },
+    {
+     "category": "Social - Sustainable Cities & Comunities",
+     "basis": "",
+     "amount": 147.0,
+     "share": null
+    },
+    {
+     "category": "Social - Decent Work & Economic Growth",
+     "basis": "",
+     "amount": 15.0,
+     "share": null
+    }
+   ]
+  },
+  {
+   "name": "Sustainability Bond USD (2021)",
+   "asOf": "31 October 2024",
+   "unit": "USD million (eq. in IDR billion)",
+   "total": 300.0,
+   "refs": [
+    "SBR 2025 p. 6"
+   ],
+   "lines": [
+    {
+     "category": "Renewable Energy",
+     "basis": "Refinanced and Financed (2020, 2021, 2022, 2023 and 2024)",
+     "amount": 109.0,
+     "share": 36.0
+    },
+    {
+     "category": "Sustainable Water & Wastewater Management",
+     "basis": "Financed (2023)",
+     "amount": 13.0,
+     "share": 4.0
+    },
+    {
+     "category": "Clean Transportation",
+     "basis": "Refinanced and Financed (2020, 2022 and 2023)",
+     "amount": 20.0,
+     "share": 7.0
+    },
+    {
+     "category": "Healthcare",
+     "basis": "Refinanced and Financed (2019, 2020, 2021, and 2023)",
+     "amount": 29.0,
+     "share": 10.0
+    },
+    {
+     "category": "Decent Work & Economic Growth",
+     "basis": "Financed (2022, 2023 and 2024)",
+     "amount": 20.0,
+     "share": 7.0
+    },
+    {
+     "category": "Sustainable Cities & Communities",
+     "basis": "Financed (2022, 2023 and 2024)",
+     "amount": 109.0,
+     "share": 36.0
+    }
+   ]
+  },
+  {
    "name": "Sustainability Bond USD (2021)",
    "asOf": "31 October 2025",
    "unit": "USD million (eq. in IDR billion)",
    "total": 300.0,
    "refs": [
-    "SR 2025 p. 482",
-    "SR 2025 p. 483"
+    "SR 2025 p. 482"
    ],
    "lines": [
     {
@@ -3288,6 +5323,112 @@
      "basis": "Financed (2022, 2023, 2024 and 2025)",
      "amount": 15.0,
      "share": 5.0
+    }
+   ]
+  },
+  {
+   "name": "Sustainability Bond USD (2021)",
+   "asOf": "31 October 2023",
+   "unit": "USD million (eq. in IDR billion)",
+   "total": 300.0,
+   "refs": [
+    "SBR 2024 p. 6"
+   ],
+   "lines": [
+    {
+     "category": "Renewable Energy",
+     "basis": "Refinanced and Financed (2020, 2021, 2022, and 2023)",
+     "amount": 109.0,
+     "share": 36.0
+    },
+    {
+     "category": "Sustainable Water & Wastewater Management",
+     "basis": "Financed (2021)",
+     "amount": 6.0,
+     "share": 2.0
+    },
+    {
+     "category": "Clean Transportation",
+     "basis": "Financed (2022 and 2023)",
+     "amount": 22.0,
+     "share": 8.0
+    },
+    {
+     "category": "Healthcare",
+     "basis": "Refinanced and Financed (2019, 2020, 2021, and 2023)",
+     "amount": 36.0,
+     "share": 12.0
+    },
+    {
+     "category": "Gender Equality",
+     "basis": "Financed (2022 and 2023)",
+     "amount": 18.0,
+     "share": 6.0
+    },
+    {
+     "category": "Decent Work & Economic Growth",
+     "basis": "Financed (2022 and 2023)",
+     "amount": 39.0,
+     "share": 13.0
+    },
+    {
+     "category": "Sustainable Cities & Communities",
+     "basis": "Financed (2022 and 2023)",
+     "amount": 70.0,
+     "share": 23.0
+    }
+   ]
+  },
+  {
+   "name": "Sustainability Bond USD (2021)",
+   "asOf": "30 December 2022",
+   "unit": "USD million (eq. in IDR billion)",
+   "total": 300.0,
+   "refs": [
+    "SBR 2023 p. 6"
+   ],
+   "lines": [
+    {
+     "category": "Renewable Energy",
+     "basis": "Refinanced & Financed (2020, 2021, and 2022)",
+     "amount": 132.0,
+     "share": 44.0
+    },
+    {
+     "category": "Sustainable Water & Wastewater Management",
+     "basis": "Financed (2021)",
+     "amount": 6.0,
+     "share": 2.0
+    },
+    {
+     "category": "Clean Transportation",
+     "basis": "Financed (2022)",
+     "amount": 8.0,
+     "share": 3.0
+    },
+    {
+     "category": "Healthcare",
+     "basis": "Refinanced & Financed (2019, 2020, and 2021)",
+     "amount": 36.0,
+     "share": 12.0
+    },
+    {
+     "category": "Gender Equality",
+     "basis": "Refinanced (2019)",
+     "amount": 16.0,
+     "share": 5.0
+    },
+    {
+     "category": "Decent Work & Economic Growth",
+     "basis": "Financed & Refinanced (2021 and 2019)",
+     "amount": 47.0,
+     "share": 16.0
+    },
+    {
+     "category": "Sustainable Cities & Communities",
+     "basis": "Refinanced (2019)",
+     "amount": 55.0,
+     "share": 18.0
     }
    ]
   }
@@ -3456,6 +5597,76 @@
    ]
   },
   {
+   "id": "C1",
+   "name": "The twelve categories add up to the printed total",
+   "year": 2022,
+   "ok": true,
+   "detail": "categories 228,764; printed total 228,764; difference 0",
+   "cells": [
+    "KC01",
+    "KC02",
+    "KC03",
+    "KC04",
+    "KC05",
+    "KC06",
+    "KC07",
+    "KC08",
+    "KC09",
+    "KC10",
+    "KC11",
+    "KC12",
+    "SF01"
+   ]
+  },
+  {
+   "id": "C2",
+   "name": "Green portfolio equals categories 1 to 10",
+   "year": 2022,
+   "ok": true,
+   "detail": "parts 106,402; printed 106,400 (to the nearest 100); difference 2",
+   "cells": [
+    "KC01",
+    "KC02",
+    "KC03",
+    "KC04",
+    "KC05",
+    "KC06",
+    "KC07",
+    "KC08",
+    "KC09",
+    "KC10",
+    "SF04"
+   ]
+  },
+  {
+   "id": "C2",
+   "name": "Social portfolio equals MSME plus other",
+   "year": 2022,
+   "ok": true,
+   "detail": "parts 122,362; printed 122,400 (to the nearest 100); difference -38",
+   "cells": [
+    "KC11",
+    "KC12",
+    "SF06"
+   ]
+  },
+  {
+   "id": "C1",
+   "name": "The twelve categories add up to the printed total",
+   "year": 2021,
+   "ok": null,
+   "detail": "not run: KC02, KC05, KC08, KC11, KC12 missing",
+   "cells": []
+  },
+  {
+   "id": "C1",
+   "name": "The twelve categories add up to the printed total",
+   "year": 2020,
+   "ok": null,
+   "detail": "not run: KC02, KC05, KC08, KC11, KC12 missing",
+   "cells": []
+  },
+  {
    "id": "C3",
    "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2025,
@@ -3466,11 +5677,285 @@
    ]
   },
   {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "FE04: 0.63 Million tCO2e (SR 2025 p. 411); earlier 0.62 million tCO2e (SR 2024 p. 287)",
+   "cells": [
+    "FE04"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2023,
+   "ok": null,
+   "result": "Restated",
+   "detail": "FE06: 2.38 Million tCO2e (SR 2025 p. 411); earlier 2.40 million tCO2e (SR 2024 p. 287)",
+   "cells": [
+    "FE06"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2023,
+   "ok": null,
+   "result": "Restated",
+   "detail": "FU01: 17,318 IDR billion (SR 2025 p. 406); earlier 5,000 Rp billion (SR 2024 p. 283)",
+   "cells": [
+    "FU01"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "FU01: 17,876 IDR billion (SR 2025 p. 406); earlier 18,000 Rp billion (SR 2024 p. 283)",
+   "cells": [
+    "FU01"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC01: primary 0,33% (SR 2022 p. 105); also 2.540 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC01"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2021,
+   "ok": false,
+   "detail": "KC01: primary 0,52% (SR 2022 p. 105); also 4.281 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC01"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC01: 6,149 Rp billion (SR 2024 p. 283); earlier 0,66% (SR 2022 p. 105); 6,1Tn (SR 2022 p. 7)",
+   "cells": [
+    "KC01"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC03: primary 0,00% (SR 2022 p. 105); also 21 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC03"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC04: primary 9.82% (SR 2022 p. 105); also 74.948 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC04"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2021,
+   "ok": false,
+   "detail": "KC04: primary 10.69% (SR 2022 p. 105); also 88.537 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC04"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC04: 92,956 Rp billion (SR 2024 p. 283); earlier 9,97% (SR 2022 p. 105); 92,9Tn (SR 2022 p. 7)",
+   "cells": [
+    "KC04"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC06: primary 0,18% (SR 2022 p. 105); also 1.408 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC06"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2021,
+   "ok": false,
+   "detail": "KC06: primary 0,24% (SR 2022 p. 105); also 2.028 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC06"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC06: 3,107 Rp billion (SR 2024 p. 283); earlier 0,33% (SR 2022 p. 105); 3,1Tn (SR 2022 p. 7)",
+   "cells": [
+    "KC06"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC07: primary 0,16% (SR 2022 p. 105); also 1.200 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC07"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2021,
+   "ok": false,
+   "detail": "KC07: primary 0,15% (SR 2022 p. 105); also 1.214 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC07"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC07: 867 Rp billion (SR 2024 p. 283); earlier 0,09% (SR 2022 p. 105)",
+   "cells": [
+    "KC07"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC07: 1,176 IDR billion (SR 2025 p. 406); earlier 1.1 IDR trillion (SR 2024 p. 151, SR 2024 p. 9)",
+   "cells": [
+    "KC07"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC09: 3,307 Rp billion (SR 2024 p. 283); earlier 0.35% (SR 2022 p. 105); 3,3Tn (SR 2022 p. 7)",
+   "cells": [
+    "KC09"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2020,
+   "ok": false,
+   "detail": "KC10: primary 0,04% (SR 2022 p. 105); also 307 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC10"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2021,
+   "ok": false,
+   "detail": "KC10: primary 0,02% (SR 2022 p. 105); also 205 Rp Billion (SR 2022 p. 105)",
+   "cells": [
+    "KC10"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC10: 16 Rp billion (SR 2024 p. 283); earlier 0,00% (SR 2022 p. 105)",
+   "cells": [
+    "KC10"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC12: 117,295 Rp billion (SR 2024 p. 283); earlier 117Tn (SR 2022 p. 7)",
+   "cells": [
+    "KC12"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2023,
+   "ok": null,
+   "result": "Restated",
+   "detail": "KC12: 126,101 IDR billion (SR 2025 p. 407); earlier 125,494 Rp billion (SR 2024 p. 284)",
+   "cells": [
+    "KC12"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF01: 228,764 Rp billion (SR 2024 p. 283); earlier 228.7 Rp trillion (SR 2022 p. 17); 228.7 Rp Tn (SR 2022 p. 337)",
+   "cells": [
+    "SF01"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2022,
+   "ok": false,
+   "detail": "SF03: primary 24.50 % (SR 2024 p. 283); also 24.53 % (SR 2024 p. 284)",
+   "cells": [
+    "SF03"
+   ]
+  },
+  {
    "id": "C3",
    "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2023,
    "ok": false,
-   "detail": "SF03: primary 24,30 % (SR 2025 p. 406); also 24,32 % (SR 2025 p. 407)",
+   "detail": "SF03: primary 24,30 % (SR 2025 p. 406); also 24,32 % (SR 2025 p. 407, SR 2024 p. 284)",
    "cells": [
     "SF03"
    ]
@@ -3486,6 +5971,114 @@
    ]
   },
   {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF04: 106.4 Rp trillion (SR 2024 p. 284); earlier Rp106 Tn (SR 2022 p. 7, SR 2022 p. 77)",
+   "cells": [
+    "SF04"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2022,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF06: 122.4 Rp trillion (SR 2024 p. 284); earlier Rp122Tn (SR 2022 p. 7)",
+   "cells": [
+    "SF06"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2022,
+   "ok": false,
+   "detail": "SF07: primary 89,747 In Million Rupiah (SR 2024 p. 154); also 7,649 In Million Rupiah (SR 2024 p. 154)",
+   "cells": [
+    "SF07"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2023,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF07: 97,309 IDR million (SR 2025 p. 408); earlier 13,281 In Million Rupiah (SR 2024 p. 154)",
+   "cells": [
+    "SF07"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF07: 89,666 IDR million (SR 2025 p. 408); earlier 20,520 In Million Rupiah (SR 2024 p. 154)",
+   "cells": [
+    "SF07"
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "One figure, printed differently in the same report or a report of the same year",
+   "year": 2022,
+   "ok": false,
+   "detail": "SF08: primary 257 in number of debtors (SR 2024 p. 154); also 63 in number of debtors (SR 2024 p. 154)",
+   "cells": [
+    "SF08"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2023,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF08: 307 Debtors (SR 2025 p. 408); earlier 71 in number of debtors (SR 2024 p. 154)",
+   "cells": [
+    "SF08"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SF08: 211 Debtors (SR 2025 p. 408); earlier 118 in number of debtors (SR 2024 p. 154)",
+   "cells": [
+    "SF08"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SP01: 3.78 IDR trillion (SR 2025 p. 407); earlier 3.5 IDR trillion (SR 2024 p. 110)",
+   "cells": [
+    "SP01"
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Figure restated in a later report",
+   "year": 2024,
+   "ok": null,
+   "result": "Restated",
+   "detail": "SP05: 0.58 IDR trillion (SR 2025 p. 407); earlier 587 Rp billion (SR 2024 p. 157, SR 2024 p. 22, SR 2024 p. 8)",
+   "cells": [
+    "SP05"
+   ]
+  },
+  {
    "id": "C3",
    "name": "One figure, printed differently in the same report or a report of the same year",
    "year": 2025,
@@ -3494,6 +6087,22 @@
    "cells": [
     "SP06"
    ]
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation lines add up to the printed total",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2024 (SBR 2025 p. 6): lines 300; printed 300; difference 0",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation shares add up to 100%",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2024 (SBR 2025 p. 6): shares add to 100%",
+   "cells": []
   },
   {
    "id": "C5",
@@ -3541,6 +6150,70 @@
    "year": null,
    "ok": true,
    "detail": "Sustainability Bond USD (2021) as of 31 October 2025 (SR 2025 p. 482): shares add to 100%",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation lines add up to the printed total",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2023 (SBR 2024 p. 6): lines 300; printed 300; difference 0",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation shares add up to 100%",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 31 October 2023 (SBR 2024 p. 6): shares add to 100%",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation lines add up to the printed total",
+   "year": null,
+   "ok": true,
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2024 (SR 2024 p. 327): lines 4,988; printed 4,988; difference 0",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation shares add up to 100%",
+   "year": null,
+   "ok": true,
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2024 (SR 2024 p. 327): shares add to 100%",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation lines add up to the printed total",
+   "year": null,
+   "ok": true,
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2023 (GBR 2023 p. 6): lines 4,988; printed 4,988; difference 0",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation shares add up to 100%",
+   "year": null,
+   "ok": true,
+   "detail": "Green Bond IDR Phase 1 (2023) as of October 2023 (GBR 2023 p. 6): shares add to 100%",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation lines add up to the printed total",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 30 December 2022 (SBR 2023 p. 6): lines 300; printed 300; difference 0",
+   "cells": []
+  },
+  {
+   "id": "C5",
+   "name": "Bond allocation shares add up to 100%",
+   "year": null,
+   "ok": true,
+   "detail": "Sustainability Bond USD (2021) as of 30 December 2022 (SBR 2023 p. 6): shares add to 100%",
    "cells": []
   }
  ],
@@ -4174,6 +6847,1329 @@
    "fy": 2025,
    "run_id": "gpf_20261113T014722_26a659",
    "ref": "SR 2025 p. 412"
+  },
+  {
+   "page": 154,
+   "table": "Number of ISPO and/or RSPO certified debtors (in number of debtors)",
+   "label": "Corporate",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 154"
+  },
+  {
+   "page": 154,
+   "table": "Number of ISPO and/or RSPO certified debtors (in number of debtors)",
+   "label": "Commercial",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 154"
+  },
+  {
+   "page": 154,
+   "table": "Loan outstanding of ISPO and/or RSPO certified (In Million Rupiah)",
+   "label": "Corporate",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 154"
+  },
+  {
+   "page": 154,
+   "table": "Loan outstanding of ISPO and/or RSPO certified (In Million Rupiah)",
+   "label": "Commercial",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 154"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Minimum Capital Adequacy Ratio (CAR)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Non-performing productive assets and non-productive assets to total productive and non-productive assets",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Non-performing productive assets to total productive assets",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Allowance for Impairment Losses (AIL) on financial assets to productive assets",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Net Non-Performing Loan (NPL)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Return on Equity (ROE)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Efficiency Ratio (BOPO)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Loan to Deposit Ratio (LDR)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Liquidity Coverage Ratio (LCR) - a. Individual LCR",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 281,
+   "table": "Performance Ratios (Bank only)",
+   "label": "Liquidity Coverage Ratio (LCR) - b. Consolidated LCR",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 281"
+  },
+  {
+   "page": 283,
+   "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
+   "label": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities - b. Fund Distribution",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 283"
+  },
+  {
+   "page": 283,
+   "table": "Nominal Value of Products and/or Services Meeting the Criteria for Sustainable Business Activities",
+   "label": "Total Productive Assets for Sustainable Business Activities - b. Total Non-Loans/Financing for Sustainable Business Activities",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 283"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Palm Oil Plantations and CPO",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Retail Trade in Food, Beverages, and Tobacco",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Hotels, Restaurants, and Accommodations",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Retail Trade in Household Equipment",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Agriculture",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Non-Financial Business Services",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Social Services and Institutions",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Land Transportation Services",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Livestock and Animal Feed",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Retail Trade in Textiles and Textile Products",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 284,
+   "table": "Micro, Small, and Medium Enterprises (MSMEs) Activities",
+   "label": "Micro, Small, and Medium Enterprises (MSMEs) Activities - Others",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 284"
+  },
+  {
+   "page": 285,
+   "table": "Sustainable Financing Products / Sustainable Funding / Sustainable Investments",
+   "label": "Sustainable Funding - Green Bond",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 285"
+  },
+  {
+   "page": 285,
+   "table": "Sustainable Financing Products / Sustainable Funding / Sustainable Investments",
+   "label": "Sustainable Funding - ESG Repo",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 285"
+  },
+  {
+   "page": 285,
+   "table": "Sustainable Financing Products / Sustainable Funding / Sustainable Investments",
+   "label": "Sustainable Investments - ESG-Based Mutual Funds",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 285"
+  },
+  {
+   "page": 285,
+   "table": "Sustainable Financing Products / Sustainable Funding / Sustainable Investments",
+   "label": "Sustainable Investments - Solar Panel Financing",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 285"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Direct Energy Consumption - Energy Consumption (Electricity)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Direct Energy Consumption - Energy Consumption (Fuels)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Direct Energy Consumption - Total Energy Consumption",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Energy Intensity - Energy Consumption Intensity",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Reduction in Energy Consumption (Bank Only) - Total Energy Consumption Reduction",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "GHG Emissions from the Company (Bank Only) - Direct GHG Emissions (Scope 1)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "GHG Emissions from the Company (Bank Only) - Indirect GHG Emissions (Scope 2)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "GHG Emissions from the Company (Bank Only) - Total GHG Emissions",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Percentage of GHG Emissions (Bank Only) - Direct GHG Emissions (Scope 1)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Percentage of GHG Emissions (Bank Only) - Indirect GHG Emissions (Scope 2)",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Percentage of GHG Emissions (Bank Only) - Total GHG Emissions",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Emission Intensity per Employee (Bank Only) - Scope 1 & 2 GHG Emissions Intensity",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Commercial Real Estate",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Project Finance*",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Business Loans",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Corporate Bonds",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Sovereign Loans",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Mortgages",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Motor Vehicle Loans",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 286,
+   "table": "Environment",
+   "label": "Financed Emissions - Sovereign Bonds",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 286"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Iron and Steel",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Livestock",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Agriculture",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Chemicals and Petrochemicals",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - FMCG",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Non-Ferrous Mining",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Cement",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Absolute Emissions by Sector - Construction",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Livestock",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Cement",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Oil and Gas",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Power Generation",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Iron and Steel",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Coal",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Chemicals and Petrochemicals",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Pulp and Paper",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Shipping",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Non-Ferrous Mining",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - FMCG",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 287,
+   "table": "Financing Emissions by Sector",
+   "label": "Emission Intensity by Sector - Mining",
+   "src": "SR 2024",
+   "fy": 2024,
+   "run_id": "gpf_20261113T023133_b150fc",
+   "ref": "SR 2024 p. 287"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Total Debtors (ISPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Total Debtors (RSPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Total Debtors (ISPO and RSPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Outstanding (ISPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Outstanding (RSPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 94,
+   "table": "Historical Table of Palm Oil & CPO Sector Debtors who have obtained/processed ISPO & RSPO certification",
+   "label": "Outstanding (ISPO and RSPO Certified)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 94"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Productive assets",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Credit/bank financing",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Third-party funds",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Operating income *)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Operating expenses **)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Minimum Capital Adequacy Ratio (CAR)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Non-performing earning assets and non-productive non-earning assets to total productive assets and nonearning assets",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Non-performing productive assets to total productive assets",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Allowance for Impairment Losses for financial assets against earning assets",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "NPL net",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Return on Equity (ROE)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Efficiency Ratio (BOPO)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Loan to Deposit Ratio (LDR)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Liquidity Coverage Ratio (LCR) Value - a. LCR individually",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 98,
+   "table": "Comparison of Production Target and Performance, Portfolio, Financing Target, or Investment, Income and Profit and Loss",
+   "label": "Liquidity Coverage Ratio (LCR) Value - b. LCR on a consolidated basis",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 98"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "Total Kredit / Total Credit",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "Rasio Kecukupan Modal Minimum (KPMM) / CAR",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "NPL net",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "Return on Equity (ROE) – Avg Tier I",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "Rasio Efisiensi (BOPO) / Efficiency Ratio (BOPO)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Ringkasan Neraca / Balance Summary and Performance Ratio",
+   "label": "Loan to Deposit Ratio (LDR)",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Kinerja Aspek Ekonomi Terkait Berkelanjutan / Economic Aspects Performance Related to Sustainability",
+   "label": "a. Penghimpunan dana / Fundraising",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Kinerja Aspek Ekonomi Terkait Berkelanjutan / Economic Aspects Performance Related to Sustainability",
+   "label": "b. Penyaluran dana / Fund distribution",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 99,
+   "table": "Kinerja Aspek Ekonomi Terkait Berkelanjutan / Economic Aspects Performance Related to Sustainability",
+   "label": "c. Total productive assets of sustainable business activities - Total non-kredit/pembiayaan non-sustainable business activities",
+   "src": "SR 2022",
+   "fy": 2022,
+   "run_id": "gpf_20261113T023243_dd86af",
+   "ref": "SR 2022 p. 99"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Trading, restaurant, and hotel",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Agriculture",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Business service*)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Manufacturing",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Construction",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Transportation, warehousing, and communications**)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Social service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Electricity, gas and water",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Others",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Rupiah - Total",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Manufacturing***)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Social service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Electricity, gas, and water",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Transportation, warehousing, and communications",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Trading, restaurant, and hotel",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Business service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Agriculture",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Construction",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Others",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Foreign currencies - Total (Note 62.B.(iv))",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Total (Rupiah and foreign currencies, label not printed)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Less: allowance for impairment losses",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 508,
+   "table": "Loans and sharia receivables/financing by economic sector and Bank collectability based on POJK, 31 December 2025",
+   "label": "Net",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 508"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Trading, restaurant, and hotel",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Agriculture",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Business service*)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Manufacturing",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Construction",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Transportation, warehousing, and communications**)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Social service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Electricity, gas, and water",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Others",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Rupiah - Total",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Manufacturing***)",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Social service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Electricity, gas, and water",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Transportation, warehousing, and communications",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Trading, restaurant, and hotel",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Business service",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Agriculture",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Construction",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Others",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Foreign currencies - Total (Note 62.B.(iv))",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Total",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Less: allowance for impairment losses",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
+  },
+  {
+   "page": 509,
+   "table": "By economic sector and collectability based on POJK - 31 December 2024 (Rupiah and foreign currencies)",
+   "label": "Net",
+   "src": "FS 2025",
+   "fy": 2025,
+   "run_id": "gpf_20261113T023337_a71518",
+   "ref": "FS 2025 p. 509"
   }
  ]
 }
