@@ -800,3 +800,4 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
 .gp-flag { display: block; font-style: normal; font-family: var(--sans); font-size: var(--fs-11); color: var(--tier-d); }
 .gp-st b { font-weight: 600; margin-right: 8px; } .gp-st q { color: var(--ink-2); } .gp-st small { margin-left: 8px; color: var(--ink-3); font-family: var(--sans); font-size: var(--fs-11); }
 @media (max-width: 900px) { .gp-score { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; } .gp-score dt { min-height: 0; } }
+.gp-more { margin-top: 4px; font-size: var(--fs-13); color: var(--ink-2); } .gp-more b { font-weight: 500; }

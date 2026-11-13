@@ -1,7 +1,7 @@
 import runFile from "@/lib/gpf/run.json";
 
 type Cell = { state: "ok" | "held"; dash?: boolean; value?: string; unit?: string; page?: number; kind?: string; label?: string; flags?: string[]; others?: string[]; pages?: number[]; why?: string[]; tried?: string[] };
-type Stmt = { state: "ok" | "held"; answer?: string; quote?: string; page?: number; why?: string[] } | null;
+type Stmt = { state: "ok" | "held"; answer?: string; quote?: string; page?: number; why?: string[]; conflict?: boolean; more?: { answer: string; quote: string; page: number }[] } | null;
 type Row = { id: string; name: string; unit: string; type: string; years?: Record<string, Cell>; statement?: Stmt };
 type RunFile = {
   run: null | { id: string; doc: string; ticker: string; fy: number; model: string; prompt: string; started: string; finished: string; pagesChosen: number; pagesRead: number; pagesFailed: number[]; cost: number; budget: number; status: string; definitions: string; pages: number[] };
@@ -10,7 +10,7 @@ type RunFile = {
   scoreAllocations: { snapshot: string; found: boolean }[];
   years: string[];
   blocks: { letter: string; name: string; rows: Row[] }[];
-  instruments: { key: string; name: string; fields: { field: string; value: string | null; pages: number[]; others: string[]; held: boolean }[]; impacts: { project: string; indicator: string; value: string; unit: string; page: number }[] }[];
+  instruments: { key: string; name: string; identified?: boolean; fields: { field: string; value: string | null; pages: number[]; others: string[]; held: boolean }[]; impacts: { project: string; indicator: string; value: string; unit: string; page: number }[] }[];
   allocations: { name: string; asOf: string; unit: string; total: number | null; page: number; lines: { category: string; basis: string; amount: number; share: number | null }[] }[];
   checks: { id: string; name: string; year: number | null; ok: boolean | null; detail: string }[];
   unmapped: { page: number; table: string; label: string }[];
@@ -89,7 +89,9 @@ export function GpfRun() {
                   <td colSpan={data.years.length} className="gp-st">
                     {!row.statement ? <span className="dim">not read</span>
                       : row.statement.state === "held" ? <span className="dim">held: {(row.statement.why ?? []).join("; ")}</span>
-                      : <><b>{row.statement.answer}</b>{row.statement.quote && <q>{row.statement.quote}</q>}<small>p. {row.statement.page}</small></>}
+                      : <><b>{row.statement.answer}</b>{row.statement.quote && <q>{row.statement.quote}</q>}<small>p. {row.statement.page}</small>
+                          {row.statement.conflict && <em className="gp-flag">other pages give a different answer</em>}
+                          {(row.statement.more ?? []).map((m, k) => <div className="gp-more" key={k}><b>{m.answer}</b><small>p. {m.page}</small></div>)}</>}
                   </td>
                 </tr>
               ))}
@@ -108,7 +110,7 @@ export function GpfRun() {
 
       <h3 className="gp-h3">Bonds and other labelled funding</h3>
       {data.instruments.length === 0 && <p className="note">None read.</p>}
-      {data.instruments.map((i) => (
+      {data.instruments.filter((i) => i.identified).map((i) => (
         <details className="gp-fold" key={i.key}>
           <summary>{i.name} · {i.fields.filter((f) => !f.held).length} fields{i.impacts.length ? ` · ${i.impacts.length} impact figures` : ""}</summary>
           <div className="gp-scroll"><table className="data gp-t">
@@ -120,6 +122,15 @@ export function GpfRun() {
           </table></div>
         </details>
       ))}
+      {data.instruments.some((i) => !i.identified) && (
+        <details className="gp-fold">
+          <summary>Bond facts the run could not tie to one instrument ({data.instruments.filter((i) => !i.identified).reduce((x, i) => x + i.fields.length + i.impacts.length, 0)})</summary>
+          <p className="note">Pages that name a bond only as “the Green Bond” or “the ESG Repo”, without year or currency. Kept for review, not attached to a record.</p>
+          <ul className="gp-press">{data.instruments.filter((i) => !i.identified).flatMap((i) => [
+            ...i.fields.filter((f) => !f.held).map((f, k) => <li key={`${i.key}f${k}`}>{i.name} · {f.field}: {f.value} <span>p. {f.pages.join(", ")}</span></li>),
+            ...i.impacts.map((m, k) => <li key={`${i.key}m${k}`}>{i.name} · {[m.project, m.indicator].filter(Boolean).join(": ")}: {m.value} {m.unit} <span>p. {m.page}</span></li>)])}</ul>
+        </details>
+      )}
       {data.allocations.map((a, k) => (
         <details className="gp-fold" key={k}>
           <summary>Allocation: {a.name} · as of {a.asOf || "date not printed"} · p. {a.page}</summary>

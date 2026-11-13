@@ -219,6 +219,11 @@ def decimals(raw):
     return len(m.group(1)) if m and len(m.group(1)) != 3 else 0
 
 
+def first_number(raw):
+    """'93 (eq. 1,540)' -> 93.0; '56%' -> 56.0."""
+    return parse_number(num_token(raw or ""))
+
+
 def shown(raw, unit):
     """A figure with its unit for display, without repeating a unit that is already inside the printed string."""
     return raw if re.search(r"[A-Za-z%]", raw or "") or not unit else f"{raw} {unit}"
@@ -264,11 +269,11 @@ def flatten(page, res, dmap, fy):
             if v: inst.append({"key": key(i), "field": f, "value": v, "page": page})
     for a in res.get("allocations") or []:
         for l in a.get("lines") or []:
-            amt = parse_number(l.get("amount") or "")
+            amt = first_number(l.get("amount"))
             if amt is None: continue
-            alloc.append({"key": key(a), "as_of": (a.get("as_of") or "").strip(), "unit": (a.get("unit") or "").strip(), "total": parse_number(a.get("total") or ""),
+            alloc.append({"key": key(a), "as_of": (a.get("as_of") or "").strip(), "unit": (a.get("unit") or "").strip(), "total": first_number(a.get("total")),
                           "category": (l.get("category") or "").strip(), "basis": (l.get("basis") or "").strip(), "amount": amt,
-                          "share": parse_number(l.get("share") or ""), "page": page})
+                          "share": first_number(l.get("share")), "page": page})
     for m in res.get("impacts") or []:
         v = (m.get("value") or "").strip()
         if v: imp.append({"key": key(m), "project": (m.get("project") or "").strip(), "indicator": (m.get("indicator") or "").strip(), "value": v,
@@ -355,15 +360,15 @@ def choose(cells, dmap):
         prim, others, flags = None, [], []
         if good:
             # distinct values in the datapoint's unit; a rounded and an unrounded print of the same figure are one value
-            good.sort(key=lambda c: (-decimals(c["raw"]), c["kind"] != "table", c["page"]))
+            good.sort(key=lambda c: (step(c), c["kind"] != "table", c["page"]))     # the most precise print first; the table before a sentence
             distinct = []
             for c in good:
-                hit = next((d for d in distinct if same_num(d[0]["norm"], c["norm"]) or rounds_to(d[0], c) or rounds_to(c, d[0])), None)
+                hit = next((d for d in distinct if same_figure(d[0], c)), None)
                 (hit.append(c) if hit else distinct.append([c]))
             # the table figure is primary; among table figures, the one printed on most pages, then the first page
             distinct.sort(key=lambda g: (not any(x["kind"] == "table" for x in g), -len({x["page"] for x in g}), min(x["page"] for x in g)))
             group = distinct[0]
-            prim = sorted(group, key=lambda c: (-decimals(c["raw"]), c["kind"] != "table", c["page"]))[0]
+            prim = sorted(group, key=lambda c: (step(c), c["kind"] != "table", c["page"]))[0]
             if len(distinct) > 1:
                 flags.append("printed differently elsewhere")
                 others = [{"value": g[0]["value"], "raw": g[0]["raw"], "unit": g[0]["unit"], "pages": sorted({x["page"] for x in g}), "label": g[0]["label"] or g[0]["quote"][:80]} for g in distinct[1:]]
@@ -379,11 +384,27 @@ def choose(cells, dmap):
     return rows
 
 
-def rounds_to(a, b):
-    """True when b's printed figure is a's figure rounded to b's precision (166.2 trillion and 166 trillion)."""
-    if a["norm"] is None or b["norm"] is None or a["unit"] == "" or squash(a["unit"]) != squash(b["unit"]): return False
-    da, db = decimals(a["raw"]), decimals(b["raw"])
-    return da > db and abs(round(a["value"], db) - b["value"]) < 1e-9
+def step(c):
+    """Printed precision of a figure, in the datapoint's unit: 166.2 trillion under an IDR billion datapoint has a step of 100."""
+    f = abs(c["norm"] / c["value"]) if c.get("norm") is not None and c["value"] else 1.0
+    return f * 10 ** (-decimals(c["raw"]))
+
+
+def same_figure(a, b):
+    """True when two prints are one figure: equal, or one is the other rounded to its own precision (12,876 billion and 12.9 trillion;
+    21.11% and 21.1%). When neither unit could be converted (tonnes against million tonnes), powers of a thousand are tried."""
+    if a["norm"] is None or b["norm"] is None: return False
+    if same_num(a["norm"], b["norm"]): return True
+    if a["dash"] or b["dash"]: return False
+    fine, coarse = (a, b) if step(a) <= step(b) else (b, a)
+    ks = [1.0]
+    if squash(a["unit"]) != squash(b["unit"]) and not any(w in _low(a["unit"]) + _low(b["unit"]) for w in ("idr", "rp", "usd", "%")): ks += [1e-3, 1e-6, 1e-9, 1e3, 1e6, 1e9]
+    pairs = [(fine, coarse)] if len(ks) == 1 else [(a, b), (b, a)]      # unconverted units: precision cannot be compared, try both ways
+    for f_, c_ in pairs:
+        for k in ks:
+            d = decimals(c_["raw"]); cf = abs(c_["norm"] / c_["value"]) if c_["value"] else 1.0
+            if abs(round(f_["norm"] * k / cf, d) - c_["value"]) < 1e-9: return True
+    return False
 
 
 # ------------------------------------------------------------------------------------------------ 5 check
@@ -403,10 +424,10 @@ def run_checks(rows, alloc_snaps, years):
         for dp, parts, name in (("SF04", cats[:10], "Green portfolio equals categories 1 to 10"), ("SF06", ["KC11", "KC12"], "Social portfolio equals MSME plus other")):
             p = (rows.get((dp, y)) or {}).get("primary"); pv = [v(c, y) for c in parts]
             if p and all(x is not None for x in pv):
-                step = 1000 * 10 ** (-decimals(p["raw"])) if "trillion" in _low(p["unit"]) else 1.0      # printed precision, in IDR billion
+                st = step(p)                                         # printed precision, in IDR billion
                 diff = sum(pv) - p["norm"]
-                out.append({"id": "C2", "name": name, "year": y, "ok": abs(diff) <= step / 2 + 1e-6,
-                            "detail": f"parts {sum(pv):,.0f}; printed {p['norm']:,.0f} (to the nearest {step:,.0f}); difference {diff:,.0f}", "cells": parts + [dp]})
+                out.append({"id": "C2", "name": name, "year": y, "ok": abs(diff) <= st / 2 + 1e-6,
+                            "detail": f"parts {sum(pv):,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}", "cells": parts + [dp]})
     for (dp, y), r in sorted(rows.items()):
         if r["others"]:
             alt = "; ".join(f"{shown(o['raw'], o['unit'])} (p. {', '.join(map(str, o['pages']))})" for o in r["others"])
@@ -488,12 +509,16 @@ def main():
     ap.add_argument("--doc", default="reports/BMRI_SR_2025.pdf"); ap.add_argument("--ticker", default="BMRI"); ap.add_argument("--fy", type=int, default=2025)
     ap.add_argument("--budget", type=float, default=5.0); ap.add_argument("--max-pages", type=int, default=60); ap.add_argument("--pages", default="")
     ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default=""); ap.add_argument("--no-db", action="store_true")
+    ap.add_argument("--reprocess", default="", help="a stored run under taxonomy/green-financing/runs/: recompute everything after the readings, no model calls")
     a = ap.parse_args()
     import pymupdf as fitz
     spec = json.loads(DEFS.read_text()); defs = spec["datapoints"]; dmap = {d["id"]: d for d in defs}
+    prior = json.loads((ROOT / a.reprocess).read_text()) if a.reprocess else None
+    if prior: a.doc, a.ticker, a.fy, a.budget = prior["run"]["doc"], prior["run"]["ticker"], prior["run"]["fy"], prior["run"]["budget"]
     pdf = fitz.open(ROOT / a.doc)
     pages = clean_document(pdf); pmap = {p["page"]: p for p in pages}
     chosen = locate(pages, defs, a.max_pages)
+    if prior: a.pages = ",".join(str(p) for p in prior["run"]["pages"])
     if a.pages:
         only = [int(x) for x in a.pages.split(",")]
         chosen = [c for c in chosen if c["page"] in only] + [{"page": p, "score": 0, "datapoints": [], "bond": 0, "policy": 0, "table": bool(pmap[p]["layout"])} for p in only if p not in {c["page"] for c in chosen}]
@@ -504,7 +529,7 @@ def main():
 
     run_id = "gpf_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S") + "_" + uuid.uuid4().hex[:6]
     started = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    replay = json.loads(Path(a.replay).read_text()) if a.replay else None
+    replay = json.loads(Path(a.replay).read_text()) if a.replay else (prior["readings"] if prior else None)
     lock = threading.Lock()
     def render(page_no, long_side=1568):
         with lock:
@@ -517,6 +542,7 @@ def main():
         model = MODEL_EXTRACT
     cost = 0.0; raw_out = {}; budget_hit = False; failed = []
     cells, stmts, inst, alloc, imp, unmapped = [], [], [], [], [], []
+    bonds = {}
     jobs = [(c["page"], pmap[c["page"]]["clean"] or pmap[c["page"]]["raw"], pmap[c["page"]]["layout"], a.ticker, a.fy, system, render, replay) for c in chosen]
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         it = iter(jobs); live = {}
@@ -546,24 +572,30 @@ def main():
                 st = compare_simple(f1[1], f2[1], lambda x: x["dp"], lambda x: "" if dmap[x["dp"]]["type"] == "Text" else squash(x["answer"])[:40])
                 for s in st: s["quote_ok"] = quote_lines_on_page(s["quote"], p["raw"] or "", p["layout"] or "", p["clean"] or "")
                 stmts += st
-                inst += compare_simple(f1[2], f2[2], lambda x: (x["key"], x["field"]), lambda x: squash(x["value"]))
-                al = compare_simple(f1[3], f2[3], lambda x: (x["key"], squash(x["as_of"]), squash(x["category"])[:24]), lambda x: x["amount"])
-                alloc += al
-                imp += compare_simple(f1[4], f2[4], lambda x: (x["key"], squash(x["project"])[:20], squash(x["indicator"])[:24]), lambda x: squash(x["value"]))
-                unmapped += f1[5]
-                print(f"  p.{page}: {sum(c['reading'] == 'agree' for c in cc)}/{len(cc)} cells agree; {len(st)} statements; {len(al)} allocation lines; cost so far ${cost:.2f}", flush=True)
+                bonds[page] = (f1[2:5], f2[2:5])
+                unmapped += [u for u in f1[5] if (u["page"], u["label"]) not in {(x["page"], x["label"]) for x in unmapped}]
+                print(f"  p.{page}: {sum(c['reading'] == 'agree' for c in cc)}/{len(cc)} cells agree; {len(st)} statements; {len(f1[3])} allocation lines; cost so far ${cost:.2f}", flush=True)
                 submit()
                 break
 
     # ---- choose, check, score
     rows = choose(cells, dmap)
-    merge_keys(inst + alloc + imp)
+    # one page may name a bond in full and the next only as "the Green Bond": reconcile the names first, then compare the two readings
+    merge_keys([r for b1, b2 in bonds.values() for part in (b1, b2) for lst in part for r in lst])
+    for page in sorted(bonds):
+        b1, b2 = bonds[page]
+        inst += compare_simple(b1[0], b2[0], lambda x: (x["key"], x["field"]), lambda x: squash(x["value"]))
+        alloc += compare_simple(b1[1], b2[1], lambda x: (x["key"], squash(x["as_of"]), squash(x["category"])[:24]), lambda x: x["amount"])
+        imp += compare_simple(b1[2], b2[2], lambda x: (x["key"], squash(x["project"])[:20], squash(x["indicator"])[:24]), lambda x: squash(x["value"]))
     snaps = {}
     for l in alloc:
         if l["reading"] != "agree": continue
         s = snaps.setdefault((l["key"], squash(l["as_of"]), l["page"]), {"key": l["key"], "name": inst_name(l["key"]), "as_of": l["as_of"], "unit": l["unit"], "total": l["total"], "pages": [l["page"]], "lines": []})
         s["lines"].append({"category": l["category"], "basis": l["basis"], "amount": l["amount"], "share": l["share"]})
     snaps = list(snaps.values())
+    # a chart that restates a dated allocation table without its date is the same snapshot, not a second one
+    dated = [x for x in snaps if x["as_of"]]
+    snaps = [x for x in snaps if x["as_of"] or not any(d["key"] == x["key"] and sorted(l["amount"] for l in d["lines"]) == sorted(l["amount"] for l in x["lines"]) for d in dated)]
     years = sorted({y for (_, y) in rows}, reverse=True)
     checks = run_checks(rows, snaps, years)
     failing = {(c, ch["year"]) for ch in checks if ch["ok"] is False and ch["id"] != "C3" for c in ch["cells"]}
@@ -579,23 +611,29 @@ def main():
     blocks = []
     num_years = [y for y in years if a.fy - 4 <= y <= a.fy]
     best_stmt = {}
-    for s in stmts:
-        if s["reading"] == "agree" and s["quote_ok"] and s["dp"] not in best_stmt: best_stmt[s["dp"]] = s
+    for s in sorted(stmts, key=lambda s: s["page"]):
+        if s["reading"] == "agree" and s["quote_ok"]: best_stmt.setdefault(s["dp"], []).append(s)
     for d in defs:
         if not blocks or blocks[-1]["letter"] != d["block"]: blocks.append({"letter": d["block"], "name": d["blockName"], "rows": []})
         row = {"id": d["id"], "name": d["name"], "unit": d["unit"], "type": d["type"]}
         if d["type"] == "Number" and d["unit"] != "Year":
             row["years"] = {str(y): cell(rows[(d["id"], y)]) for y in num_years if (d["id"], y) in rows}
         else:
-            s = best_stmt.get(d["id"]); alt = [x for x in stmts if x["dp"] == d["id"]]
-            if s is None and d["type"] == "Number":                      # a year printed in a sentence (net zero target year)
+            ss = best_stmt.get(d["id"]) or []; alt = [x for x in stmts if x["dp"] == d["id"]]
+            if not ss and d["type"] == "Number":                         # a year printed in a sentence (net zero target year)
                 c = next((r for (dp, _), r in rows.items() if dp == d["id"] and r["primary"]), None)
-                if c: s = {"answer": c["primary"]["raw"], "quote": c["primary"]["quote"], "page": c["primary"]["page"]}
-            row["statement"] = ({"state": "ok", "answer": s["answer"], "quote": s["quote"][:400], "page": s["page"]} if s else
+                if c: ss = [{"answer": c["primary"]["raw"], "quote": c["primary"]["quote"], "page": c["primary"]["page"]}]
+            seen = {}
+            for x in ss: seen.setdefault(squash(x["answer"])[:40] if d["type"] != "Text" else squash(x["quote"])[:60], x)
+            ans = list(seen.values())
+            s = ans[0] if ans else None
+            row["statement"] = ({"state": "ok", "answer": s["answer"], "quote": s["quote"][:400], "page": s["page"],
+                                 "more": [{"answer": x["answer"], "quote": x["quote"][:300], "page": x["page"]} for x in ans[1:8]],
+                                 "conflict": d["type"] != "Text" and len(ans) > 1} if s else
                                 {"state": "held", "why": sorted({"readings differ" if x["reading"] == "differ" else "one reading only" if x["reading"] == "one" else "quote not found on the page" for x in alt})} if alt else None)
         blocks[-1]["rows"].append(row)
     instruments = []
-    for k in sorted({r["key"] for r in inst}):
+    for k in sorted({r["key"] for r in inst}, key=lambda k: (-sum(bool(x) for x in k.split("|")), k)):
         fields = []
         for f in INST_FIELDS:
             vs = [r for r in inst if r["key"] == k and r["field"] == f]
@@ -607,7 +645,7 @@ def main():
             fields.append({"field": f.replace("_", " "), "value": groups[0][0]["value"] if groups else None, "pages": sorted({r["page"] for r in groups[0]}) if groups else [],
                            "others": [] if f == "name" else [f"{g[0]['value']} (p. {', '.join(str(x['page']) for x in sorted(g, key=lambda x: x['page']))})" for g in groups[1:]],
                            "held": not groups})
-        instruments.append({"key": k, "name": inst_name(k), "fields": fields,
+        instruments.append({"key": k, "name": inst_name(k), "identified": all(k.split("|")[i] for i in (0, 1, 3)), "fields": fields,
                             "impacts": [{"project": m["project"], "indicator": m["indicator"], "value": m["value"], "unit": m["unit"], "page": m["page"]} for m in imp if m["key"] == k and m["reading"] == "agree"]})
     agree = sum(c["reading"] == "agree" for c in cells)
     finished = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -626,6 +664,10 @@ def main():
         "checks": checks,
         "unmapped": unmapped[:300],
     }
+    if prior:                                                    # same readings, later code: keep the run's identity and cost
+        keep = prior["run"]; run_id = keep["id"]
+        result["run"].update({k: keep[k] for k in ("id", "model", "prompt", "started", "finished", "cost", "status", "pagesChosen", "pagesRead", "pagesFailed")})
+        result["run"]["reprocessed"] = finished
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
     if replay is None:
         RUNS.mkdir(parents=True, exist_ok=True)
@@ -635,7 +677,7 @@ def main():
     for i in sc["items"][:60]: print(f"   {i['status']:<11} {i['id']} {i['year']}  key {i['key']}  run {i['run']}")
     for c in checks:
         if c["ok"] is False: print(f"   check {c['id']} {c['year'] or ''}: {c['detail']}")
-    if not a.no_db and replay is None and os.environ.get("DATABASE_URL"):
+    if not a.no_db and (replay is None or prior) and os.environ.get("DATABASE_URL"):
         try: store(run_id, result, cells, stmts, inst, alloc, imp, dmap)
         except Exception as e: print(f"database write failed ({type(e).__name__}: {e}); the results file was written", file=sys.stderr)
 
@@ -644,6 +686,7 @@ def store(run_id, result, cells, stmts, inst, alloc, imp, dmap):
     from common import db
     r = result["run"]
     with db() as con, con.cursor() as cur:
+        cur.execute("delete from gpf_runs where run_id=%s", (run_id,))          # a reprocessed run replaces its own rows
         cur.execute("""insert into gpf_runs (run_id, doc, ticker, fy, model, prompt_version, definitions_version, pages_read, cost_usd, status, started_at, finished_at, summary)
                        values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
                     (run_id, r["doc"], r["ticker"], r["fy"], r["model"], r["prompt"], r["definitions"], r["pagesRead"], r["cost"], r["status"], r["started"], r["finished"],
