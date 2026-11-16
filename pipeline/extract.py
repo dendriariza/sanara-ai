@@ -22,11 +22,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (db, load_taxonomy, normalise, number_in_quote, quote_on_page, period_matches, PROMPT_VERSION, DOC_LEVEL,  # noqa: E402
                     calc_mode, calc_value, canon_of, CALC_NOTES, quote_lines_on_page, stated_all, stated_zero)
-from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost  # noqa: E402
+from llm import structured_call, MODEL_EXTRACT, usage_cost, add_cost, collecting, prefetch, BATCH  # noqa: E402
 from triage import run_triage, new_run  # noqa: E402
 from layout import year_of_value  # noqa: E402
 
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 8)
+BATCH_PAGES = int(os.environ.get("BATCH_PAGES") or 60)   # pages per batch; the budget is checked between batches
 
 SYSTEM_STATIC = """You extract disclosure data from Indonesian listed-company sustainability and annual reports (Bahasa Indonesia or English).
 You are given the text of ONE target page (plus neighbouring pages for context only) and a list of DATAPOINTS that may be
@@ -384,39 +385,48 @@ def main():
             n_pairs = sum(len(j[6]) for j in jobs)
             print(f"{doc_id}: {len(jobs)} pages / {n_pairs} (page, datapoint) pairs to extract with {MODEL_EXTRACT}, {WORKERS} workers, budget ${a.budget}", flush=True)
             cur.execute("update extraction_runs set n_candidates = n_candidates + %s where run_id=%s", (n_pairs, run_id)); conn.commit()
-            with ThreadPoolExecutor(max_workers=WORKERS) as ex:
-                pending = {}
-                it = iter(jobs)
-                def submit_next():
-                    j = next(it, None)
-                    if j is not None: pending[ex.submit(call_page, j)] = j
-                for _ in range(WORKERS): submit_next()
-                while pending:
-                    fut = next(as_completed(list(pending)))
-                    job = pending.pop(fut)
-                    try:
-                        page, passes = fut.result()
-                    except Exception as e:
-                        print(f"  page {job[2]}: FAILED {type(e).__name__}: {e}", file=sys.stderr, flush=True)
-                        if "credit balance" in str(e).lower(): budget_hit = True
-                        else: submit_next()
-                        continue
-                    agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, raw_text.get(page) or job[3], job[6], passes, layouts.get(page))
-                    for pass_no, _, usage, *_ in passes:
-                        cur.execute("update extraction_runs set input_tokens = input_tokens + %s, output_tokens = output_tokens + %s, n_calls = n_calls + 1 where run_id=%s",
-                                    (usage["input"] + usage["cache_read"] + usage["cache_write"], usage["output"], run_id))
-                        add_cost(cur, run_id, MODEL_EXTRACT, usage)
-                    cur.execute("update extraction_runs set n_pages_extracted = n_pages_extracted + 1 where run_id=%s", (run_id,))
-                    conn.commit()
-                    totals["pages"] += 1
-                    for agr, disc in agrs.values():
-                        totals[agr] += 1; totals["disclosed"] += int(bool(disc))
-                    s = spent()
-                    print(f"  page {page}: {len(job[6])} datapoints, {sum(1 for _, d in agrs.values() if d)} disclosed · run est. ${s:.2f}", flush=True)
-                    if s >= a.budget and not budget_hit:
-                        budget_hit = True
-                        print(f"BUDGET ${a.budget} reached — finishing in-flight pages, not starting new ones", flush=True)
-                    if not budget_hit: submit_next()
+            chunks = [jobs[i:i + BATCH_PAGES] for i in range(0, len(jobs), BATCH_PAGES)] if BATCH else [jobs]
+            for ci, chunk in enumerate(chunks):
+              if budget_hit: break
+              if BATCH:
+                  with collecting() as reqs:
+                      for j in chunk:
+                          try: call_page(j)
+                          except Exception as e: print(f"  page {j[2]}: not prepared ({type(e).__name__}: {e})", file=sys.stderr, flush=True)
+                  prefetch(reqs, f"extract {doc_id} part {ci + 1}/{len(chunks)}")
+              with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                  pending = {}
+                  it = iter(chunk)
+                  def submit_next():
+                      j = next(it, None)
+                      if j is not None: pending[ex.submit(call_page, j)] = j
+                  for _ in range(WORKERS): submit_next()
+                  while pending:
+                      fut = next(as_completed(list(pending)))
+                      job = pending.pop(fut)
+                      try:
+                          page, passes = fut.result()
+                      except Exception as e:
+                          print(f"  page {job[2]}: FAILED {type(e).__name__}: {e}", file=sys.stderr, flush=True)
+                          if "credit balance" in str(e).lower(): budget_hit = True
+                          else: submit_next()
+                          continue
+                      agrs = gate_and_insert(cur, run_id, doc_id, ticker, fy, page, raw_text.get(page) or job[3], job[6], passes, layouts.get(page))
+                      for pass_no, _, usage, *_ in passes:
+                          cur.execute("update extraction_runs set input_tokens = input_tokens + %s, output_tokens = output_tokens + %s, n_calls = n_calls + 1 where run_id=%s",
+                                      (usage["input"] + usage["cache_read"] + usage["cache_write"], usage["output"], run_id))
+                          add_cost(cur, run_id, MODEL_EXTRACT, usage)
+                      cur.execute("update extraction_runs set n_pages_extracted = n_pages_extracted + 1 where run_id=%s", (run_id,))
+                      conn.commit()
+                      totals["pages"] += 1
+                      for agr, disc in agrs.values():
+                          totals[agr] += 1; totals["disclosed"] += int(bool(disc))
+                      s = spent()
+                      print(f"  page {page}: {len(job[6])} datapoints, {sum(1 for _, d in agrs.values() if d)} disclosed · run est. ${s:.2f}", flush=True)
+                      if s >= a.budget and not budget_hit:
+                          budget_hit = True
+                          print(f"BUDGET ${a.budget} reached — finishing in-flight pages, not starting new ones", flush=True)
+                      if not budget_hit: submit_next()
             cur.execute("update extraction_runs set budget_hit=%s where run_id=%s", (budget_hit, run_id)); conn.commit()
             if budget_hit: break
         cur.execute("update extraction_runs set status='done', finished_at=now() where run_id=%s", (run_id,))

@@ -15,7 +15,7 @@ created by extract.py (or this script when run standalone).
 import argparse, json, os, re, sys, uuid, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from common import db, load_taxonomy, keyword_hits, page_kind, DOC_LEVEL, PROMPT_VERSION  # noqa: E402
-from llm import structured_call, MODEL_TRIAGE, add_cost  # noqa: E402
+from llm import structured_call, prefetch, MODEL_TRIAGE, add_cost  # noqa: E402
 
 TRIAGE_SYSTEM = """You are a page classifier for Indonesian corporate sustainability and annual reports (Bahasa Indonesia and English).
 You are given the text of ONE page and a list of candidate indicators. Your only job: for each candidate, say whether this page
@@ -71,12 +71,24 @@ def candidates_for_page(text, taxonomy, threshold=1.0):
     return out
 
 
+def triage_prompt(page, text, cands):
+    listing = "\n".join(f"- {i['indicator_id']}: {i['label']} — {i['definition']}" for i, _ in cands)
+    return f"CANDIDATE INDICATORS:\n{listing}\n\nPAGE {page} TEXT:\n<<<\n{text[:12000]}\n>>>"
+
+
 def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
     cur.execute("select page, coalesce(text_clean, text), char_count, page_kind from document_pages where doc_id=%s order by page", (doc_id,))
     pages = cur.fetchall()
     if not pages: sys.exit(f"{doc_id}: no document_pages — run ingest.py first")
     taxonomy = [i for i in taxonomy if i["indicator_id"] not in DOC_LEVEL]    # document-level datapoints are not on a page
     sent, skipped, usage_tot = 0, 0, {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
+    if not dry:   # one batch for the whole document; the loop below then reads the answers
+        reqs = []
+        for page, text, cc, kind in pages:
+            if (kind or page_kind(text)) != "body": continue
+            cands = candidates_for_page(text, taxonomy)
+            if cands: reqs.append((MODEL_TRIAGE, TRIAGE_SYSTEM, "", triage_prompt(page, text, cands), "classify_page", TRIAGE_SCHEMA, 2500))
+        prefetch(reqs, f"triage {doc_id}")
     for page, text, cc, kind in pages:
         if kind is None:
             kind = page_kind(text)
@@ -90,9 +102,7 @@ def run_triage(cur, run_id, doc_id, taxonomy, min_conf=0.5, dry=False):
                            values (%s,%s,%s,%s,'keyword',%s) on conflict do nothing""",
                         (run_id, doc_id, page, ind["indicator_id"], min(1.0, 0.3 + 0.1 * len(pos))))
         if dry: continue
-        listing = "\n".join(f"- {i['indicator_id']}: {i['label']} — {i['definition']}" for i, _ in cands)
-        user = f"CANDIDATE INDICATORS:\n{listing}\n\nPAGE {page} TEXT:\n<<<\n{text[:12000]}\n>>>"
-        result, usage = structured_call(MODEL_TRIAGE, TRIAGE_SYSTEM, "", user, "classify_page", TRIAGE_SCHEMA, max_tokens=2500)
+        result, usage = structured_call(MODEL_TRIAGE, TRIAGE_SYSTEM, "", triage_prompt(page, text, cands), "classify_page", TRIAGE_SCHEMA, max_tokens=2500)
         sent += 1
         for k in usage_tot: usage_tot[k] += usage.get(k, 0)
         valid = {i["indicator_id"] for i, _ in cands}

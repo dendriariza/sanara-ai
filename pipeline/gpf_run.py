@@ -632,6 +632,11 @@ def read_doc(path, spec, budget, max_pages, only_pages=None, replay=None):
         model = MODEL_EXTRACT
     cost = 0.0; raw_out = {}; budget_hit = False; failed = []
     jobs = [(c["page"], pmap[c["page"]]["clean"] or pmap[c["page"]]["raw"], pmap[c["page"]]["layout"], m["ticker"], m["fy"], system, render, replay) for c in chosen]
+    if replay is None:
+        from llm import collecting, prefetch
+        with collecting() as reqs:
+            for j in jobs: read_page(j)
+        prefetch(reqs, f"gpf {path}")
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         it = iter(jobs); live = {}
         def submit():

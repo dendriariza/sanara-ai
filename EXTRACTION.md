@@ -14,7 +14,7 @@ PDF reports                                ──ingest.py──▶  documents +
 
 ## One-time setup
 
-1. Supabase SQL editor: run `db/004_document_pages.sql` then `db/005_extraction.sql` (both idempotent).
+1. Supabase SQL editor: run `db/004_document_pages.sql` then `db/005_extraction.sql` (both idempotent); for batch mode also `db/026_llm_batch.sql`.
 2. GitHub repo → Settings → Secrets and variables → Actions → **Secrets**: `DATABASE_URL` (session pooler URI), `SUPABASE_URL`,
    `SUPABASE_SECRET_KEY`, `ANTHROPIC_API_KEY` (console.anthropic.com → API keys; set a monthly spend limit there, e.g. $300).
    **Variables** (optional): `MODEL_TRIAGE`, `MODEL_EXTRACT` — defaults in `pipeline/llm.py`; confirm current model ids at docs.claude.com.
@@ -50,6 +50,20 @@ Every extraction run then reports recall and precision per indicator against it.
 Triage uses the cheap model on keyword-candidate pages only; extraction uses the strong model twice per (page, indicator).
 Expect low single-digit USD per report. `extraction_runs.input_tokens/output_tokens` record usage per run; the Anthropic console
 spend limit is the hard stop.
+
+**Batch mode (16 Nov 2026, default on).** Triage, extraction and the Green Project Financing reader send their calls through the
+Message Batches API, which bills input and output at half price. A run now waits for each batch (usually minutes, at most an hour
+is typical; the API allows 24 h) instead of getting answers one by one, so runs take longer. How it works (`pipeline/llm.py`):
+- Triage: every page's request for a document goes in one batch. Extraction: pages go in batches of `BATCH_PAGES` (60); the
+  `--budget` cap is checked between batches, so a run can overshoot it by up to one batch. GPF: all chosen pages in one batch,
+  so its per-document budget is a record of spend, not a stop.
+- Answers are matched to requests by a hash of the exact request. Anything a batch did not answer (errored, expired, or the
+  JSON-only retry after an empty answer) is called live at full price, as before.
+- With `db/026_llm_batch.sql` applied, answers and in-flight batch ids are stored, so a run that is stopped (job timeout,
+  cancelled) and started again waits for its batch or reuses its answers instead of paying twice. Without it, memory only.
+- The website chat (`app/api/ask`) is unchanged: it answers live.
+- Turn off with the repo variable `LLM_BATCH=0`. Cost estimates in `extraction_runs.cost_usd_est` apply the 50% batch rate and the
+  5.5 Sonnet/Opus cache-read rate (5% of input); check list prices in `PRICES` against the console before relying on them.
 
 ## Model risk notes (for the governance page / an examiner)
 
