@@ -30,7 +30,7 @@ export function GpfStaff() {
           <h1>Green Project Financing</h1>
           <p className="lede">Pilot company {pub.pilot.name} · definitions v{staff.version} · updated {staff.updated}</p>
         </div>
-        <div className="meta"><a href="/datasets/green-project-financing/">Public page</a></div>
+        <div className="meta"><a href="/admin/datasets/green-project-financing/progress/">Progress and definitions</a></div>
       </div>
       <p className="gp-warn"><b>Not reviewed.</b> Working material: the extraction run and the hand-read scoping figures it is scored against. Figures marked “web reading” have not been checked against the page of the file. Nothing here is on the public site, and none of it should be quoted.</p>
       <nav className="gp-toc">{["Run", "Decisions", "Figures", "Checks", "Allocation", "Findings", "External", "Instruments", "Datapoints"].map((s) => <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav>

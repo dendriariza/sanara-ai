@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 
 const AREAS = [
   ["Green Project Financing pilot", "/admin/datasets/green-project-financing/", "Pilot figures, checks, bond allocation history and findings for the dataset in development", "open"],
+  ["Green Project Financing: progress and definitions", "/admin/datasets/green-project-financing/progress/", "Pilot stages, the 58 datapoint definitions and the status of each source document", "open"],
   ["Review queue", "/admin/review", "Approve, correct or reject extracted rows beside the source page", "step 3"],
   ["Extraction runs", "/admin/runs", "Run status, agreement rates, token cost; start a run for a document", "step 6"],
   ["Taxonomy", "/admin/taxonomy", "Upload the indicator workbook, see the gold-set delta, activate a version", "step 6"],

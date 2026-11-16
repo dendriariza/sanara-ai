@@ -30,7 +30,7 @@ export default async function LensPage({ params }: { params: Promise<{ lens: str
       </div>
       <div className="gp-foot">
         <p>Figures are unreviewed and shown as printed in the bank’s reports, except where a chart is marked as a third-party estimate.</p>
-        <div><Link href="/analysis/" className="b-pill">All lenses</Link> <Link href="/datasets/green-project-financing/" className="gp-back">Definitions</Link></div>
+        <div><Link href="/analysis/" className="b-pill">All lenses</Link></div>
       </div>
     </BrandPage>
   );

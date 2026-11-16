@@ -2,7 +2,6 @@ import { Link } from "next-view-transitions";
 import { notFound, redirect } from "next/navigation";
 import { BrandPage } from "@/components/Chrome";
 import { DATASETS, MOVED } from "@/lib/datasets";
-import { GpfProgress } from "@/components/GpfProgress";
 
 export function generateStaticParams() {
   return [...DATASETS.map((d) => d.slug), ...Object.keys(MOVED)].map((slug) => ({ slug }));
@@ -15,7 +14,7 @@ export default async function DatasetPage({ params }: { params: Promise<{ slug: 
   const d = DATASETS.find((x) => x.slug === slug);
   if (!d) notFound();
   if (d.status === "live") redirect(d.href);
-  if (d.slug === "green-project-financing") return <GpfProgress d={d} />;
+  if (d.pilot) redirect(d.href);            // a dataset under pilot goes straight to its analysis; progress and definitions are staff pages
   return (
     <BrandPage active="Datasets" kicker={<><Link href="/datasets/">Datasets</Link> / In development</>}
       title={d.name} lede={d.summary}

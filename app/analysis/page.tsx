@@ -43,7 +43,6 @@ export default function Analysis() {
       <h3 className="ds-h" data-reveal>Documents behind the charts</h3>
       <div className="b-card an-held" data-reveal>
         <ul className="an-docs">{an.documents.map((d) => <li key={d.label}>{d.url ? <a href={d.url} target="_blank" rel="noopener noreferrer">{d.label}</a> : d.label}<span>{d.pages} pages read</span></li>)}</ul>
-        <p className="an-note">Definitions of every datapoint are on the <Link href="/datasets/green-project-financing/">dataset page</Link>.</p>
       </div>
     </BrandPage>
   );

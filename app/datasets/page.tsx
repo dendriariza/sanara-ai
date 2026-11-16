@@ -42,11 +42,11 @@ export default async function Datasets() {
             {d.pilot
               ? <dl><div><dt>Datapoints drafted</dt><dd>{d.pilot.datapoints}</dd></div><div><dt>Pilot company</dt><dd>{d.pilot.company}</dd></div><div><dt>Applies to</dt><dd>{d.industries.join(", ")}</dd></div></dl>
               : <dl><div><dt>Applies to</dt><dd>{d.industries.join(", ")}</dd></div></dl>}
-            <div className="more">{d.pilot ? "View progress" : "Planned scope"} <span aria-hidden>→</span></div>
+            <div className="more">{d.pilot ? "View analysis" : "Planned scope"} <span aria-hidden>→</span></div>
           </Link>
         ))}
       </div>
-      <p className="ds-note">Datasets in development have no published company data yet. Each is published with its definitions first; a dataset under pilot shows its definitions and progress while one company is worked through.</p>
+      <p className="ds-note">Datasets in development have no published company data yet. A dataset under pilot links to an analysis of one company, with every figure marked not reviewed.</p>
     </BrandPage>
   );
 }

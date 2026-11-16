@@ -6,12 +6,12 @@ import gpf from "@/lib/gpf/public.json";
 const STATE_LABEL: Record<string, string> = { done: "Done", active: "In progress", todo: "Not started" };
 const cls = (s: string) => (s.startsWith("Located, page") ? "ok" : s.startsWith("Located") ? "pend" : "none");
 
-/** Public page for a dataset under pilot: where the work stands, the definitions, and the documents.
- *  Company figures and findings are not shown here; they stay on the staff page until reviewed. */
+/** Staff page for a dataset under pilot: where the work stands, the definitions, and the documents.
+ *  Shown under /admin only; the public dataset link goes straight to Analysis. */
 export function GpfProgress({ d }: { d: Dataset }) {
   const by = gpf.counts.byStatus as Record<string, number>;
   return (
-    <BrandPage active="Datasets" wide kicker={<><Link href="/datasets/">Datasets</Link> / Pilot under way</>}
+    <BrandPage active="Admin" wide kicker={<><Link href="/admin/">Admin</Link> / Dataset pilot / Progress and definitions</>}
       title={d.name} lede={d.summary}
       meta={<>Pilot company<br /><b>{gpf.pilot.name}</b><br />Years {gpf.window}<br />Updated {gpf.updated}</>}>
 
@@ -116,8 +116,8 @@ export function GpfProgress({ d }: { d: Dataset }) {
       </div>
 
       <div className="gp-foot" data-reveal>
-        <p>Unreviewed figures for the pilot company are charted in Analysis, each marked not reviewed. Working notes stay with staff.</p>
-        <div><Link href="/analysis/" className="b-pill">Analysis</Link> <Link href="/admin/datasets/green-project-financing/" className="gp-back">Staff view</Link> <Link href="/datasets/" className="gp-back">All datasets</Link></div>
+        <p>Staff page. The public dataset link goes straight to Analysis.</p>
+        <div><Link href="/analysis/" className="b-pill">Analysis</Link> <Link href="/admin/datasets/green-project-financing/" className="gp-back">Staff view</Link></div>
       </div>
     </BrandPage>
   );
