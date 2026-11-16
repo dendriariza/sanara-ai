@@ -108,11 +108,11 @@ export function GpfProgress({ d }: { d: Dataset }) {
             <div className="gp-doc" key={x.title}>
               <div><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title}</a><small>{x.publisher}</small></div>
               <div className="use">{x.use}</div>
-              <div><span className={`gp-chip ${x.state === "checked" ? "ok" : x.state === "part" ? "pend" : "none"}`}>{x.label}</span></div>
+              <div><span className={`gp-chip ${x.state === "checked" || x.state === "part" ? "ok" : x.state === "web" ? "pend" : "none"}`}>{x.label}</span></div>
             </div>
           ))}
         </div>
-        <p className="gp-note">“Page check pending” means the text was read but has not yet been matched to the page of the file. Definitions version {gpf.version}.</p>
+        <p className="gp-note">“Read by the pipeline” means the pages the pipeline located were each read twice and the figures are shown as not reviewed. “Read on the web for scoping only” means the document was consulted when the definitions were written and has not been through the pipeline. Definitions version {gpf.version}.</p>
       </div>
 
       <div className="gp-foot" data-reveal>

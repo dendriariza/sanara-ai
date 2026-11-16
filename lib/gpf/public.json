@@ -41,8 +41,8 @@
    "Located, check pending": 5
   },
   "core": 25,
-  "docsRead": 5,
-  "docsTotal": 11
+  "docsRead": 9,
+  "docsTotal": 13
  },
  "blocks": [
   {
@@ -958,8 +958,8 @@
    "title": "Sustainability Report 2025",
    "publisher": "Bank Mandiri",
    "url": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475",
-   "state": "checked",
-   "label": "Read, page-checked",
+   "state": "part",
+   "label": "Read by the pipeline, 60 pages",
    "use": "Most datapoints; 2023 to 2025 columns; instruments; allocation at October 2025; assurance scope"
   },
   {
@@ -967,40 +967,88 @@
    "publisher": "Bank Mandiri; copy hosted by BankTrack",
    "url": "https://www.banktrack.org/download/sustainability_report_2024_3",
    "state": "part",
-   "label": "Read, page check pending",
+   "label": "Read by the pipeline, 61 pages",
    "use": "2022 column; green bond allocation at October 2024; prior-year figures; 2024 assurance scope"
+  },
+  {
+   "title": "Sustainability Report 2022",
+   "publisher": "Bank Mandiri",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763",
+   "state": "part",
+   "label": "Read by the pipeline, 26 pages",
+   "use": "Needed for the 2020 and 2021 columns"
+  },
+  {
+   "title": "Green Bond Report 2023",
+   "publisher": "Bank Mandiri",
+   "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132",
+   "state": "part",
+   "label": "Read by the pipeline, 10 pages",
+   "use": "First allocation snapshot of Green Bond Phase I"
+  },
+  {
+   "title": "Sustainability Bond Report 2023",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247",
+   "state": "part",
+   "label": "Read by the pipeline, 11 pages",
+   "use": "Allocation snapshot between 2021 and 2025"
+  },
+  {
+   "title": "Sustainability Bond Report 2024",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501",
+   "state": "part",
+   "label": "Read by the pipeline, 11 pages",
+   "use": "Allocation snapshot between 2021 and 2025"
+  },
+  {
+   "title": "Sustainability Bond Report 2025, Annual Review",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529",
+   "state": "part",
+   "label": "Read by the pipeline, 8 pages",
+   "use": "Latest reviewer conclusion"
+  },
+  {
+   "title": "Sustainability Bond Report 2025",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288",
+   "state": "part",
+   "label": "Read by the pipeline, 11 pages",
+   "use": "Allocation at October 2024"
+  },
+  {
+   "title": "Audited financial statements 2025",
+   "publisher": "Bank Mandiri",
+   "url": "https://www.bankmandiri.co.id/en/web/ir/audited-financials",
+   "state": "part",
+   "label": "Read by the pipeline, 3 pages",
+   "use": "Loans by sector; related-party balances"
   },
   {
    "title": "Annual Report 2025",
    "publisher": "Bank Mandiri",
    "url": "https://www.bankmandiri.co.id/documents/38265486/0/%5BFINAL+-+2904%5D+ANNUAL+REPORT+BMRI+2025+%281%29.pdf/da87ca86-a02b-f394-b2e4-1ff3f268c0ee?t=1777514285182",
-   "state": "part",
-   "label": "Read, page check pending",
+   "state": "web",
+   "label": "Read on the web for scoping only",
    "use": "Key figures and ratios 2021 to 2025; bank-only MSME line"
   },
   {
    "title": "Sustainability Bond Report 2022",
    "publisher": "Bank Mandiri",
    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2022.pdf/f8add340-cbb9-3a49-e125-3b255d09a312?t=1650521571569",
-   "state": "part",
-   "label": "Read, page check pending",
+   "state": "web",
+   "label": "Read on the web for scoping only",
    "use": "Allocation and impact at 31 December 2021"
   },
   {
    "title": "Annual Review of the Sustainability Bond, 13 April 2022",
    "publisher": "Sustainalytics",
    "url": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/bank-mandiri_annual_review.pdf",
-   "state": "part",
-   "label": "Read, page check pending",
+   "state": "web",
+   "label": "Read on the web for scoping only",
    "use": "Reviewer's conclusion and caveats"
-  },
-  {
-   "title": "Sustainability Report 2022",
-   "publisher": "Bank Mandiri",
-   "url": "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763",
-   "state": "none",
-   "label": "Not read yet",
-   "use": "Needed for the 2020 and 2021 columns"
   },
   {
    "title": "Sustainability Report 2021",
@@ -1009,38 +1057,6 @@
    "state": "none",
    "label": "Not read yet",
    "use": "Alternative source for 2019 to 2021"
-  },
-  {
-   "title": "Green Bond Report 2023",
-   "publisher": "Bank Mandiri",
-   "url": "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132",
-   "state": "none",
-   "label": "Not read yet",
-   "use": "First allocation snapshot of Green Bond Phase I"
-  },
-  {
-   "title": "Sustainability Bond Report 2023",
-   "publisher": "Bank Mandiri",
-   "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247",
-   "state": "none",
-   "label": "Not read yet",
-   "use": "Allocation snapshot between 2021 and 2025"
-  },
-  {
-   "title": "Sustainability Bond Report 2024",
-   "publisher": "Bank Mandiri",
-   "url": "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501",
-   "state": "none",
-   "label": "Not read yet",
-   "use": "Allocation snapshot between 2021 and 2025"
-  },
-  {
-   "title": "Sustainability Bond Report 2025, Annual Review",
-   "publisher": "Bank Mandiri",
-   "url": "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529",
-   "state": "none",
-   "label": "Not read yet",
-   "use": "Latest reviewer conclusion"
   }
  ]
 }

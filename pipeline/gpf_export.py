@@ -153,11 +153,28 @@ def main():
               "lines": [{"category": l["category"], "amount": l["amount"]} for l in s["lines"]]} for s in snaps if s["how"].startswith("Local file")]
     (ROOT / "taxonomy/green-financing/definitions.json").write_text(json.dumps({"version": version, "datapoints": defs, "answerKey": key, "allocationKey": alloc}, ensure_ascii=False, indent=1) + "\n")
 
+    # ---- document status: what the pilot pipeline has read overrides the scoping notes in the workbook
+    RUN_TITLE = {"SR 2025": "Sustainability Report 2025", "SR 2024": "Sustainability Report 2024", "SR 2022": "Sustainability Report 2022", "GBR 2023": "Green Bond Report 2023",
+                 "SBR 2023": "Sustainability Bond Report 2023", "SBR 2024": "Sustainability Bond Report 2024", "SBR 2025": "Sustainability Bond Report 2025",
+                 "SBR 2025 REVIEW": "Sustainability Bond Report 2025, Annual Review", "FS 2025": "Audited financial statements 2025"}
+    EXTRA = {"Sustainability Bond Report 2025": ("Bank Mandiri", "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288", "Allocation at October 2024"),
+             "Audited financial statements 2025": ("Bank Mandiri", "https://www.bankmandiri.co.id/en/web/ir/audited-financials", "Loans by sector; related-party balances")}
+    run_path = ROOT / "lib/gpf/run.json"
+    if run_path.exists():
+        read = {RUN_TITLE.get(x["label"].upper() if "review" in x["label"].lower() else x["label"], x["label"]): x["pagesRead"] for x in json.loads(run_path.read_text())["runs"]}
+        have = {d["title"] for d in docs}
+        for t, (pub, url, use) in EXTRA.items():
+            if t in read and t not in have: docs.append({"title": t, "publisher": pub, "url": url, "state": "none", "label": "", "use": use})
+        for d in docs:
+            if d["title"] in read: d["state"], d["label"] = "part", f"Read by the pipeline, {read[d['title']]} pages"
+            elif d["state"] != "none": d["state"], d["label"] = "web", "Read on the web for scoping only"
+        docs.sort(key=lambda d: {"part": 0, "checked": 0, "web": 1, "none": 2}[d["state"]])
+
     public = {
         "version": version, "updated": updated, "pilot": {"ticker": "BMRI", "name": "Bank Mandiri"}, "window": "2020 to 2025",
         "stages": [{"name": n, "state": s, "note": t} for n, s, t in STAGES],
         "counts": {"total": total, "byStatus": counts, "core": sum(d["core"] for b in blocks for d in b["datapoints"]),
-                   "docsRead": sum(d["state"] != "none" for d in docs), "docsTotal": len(docs)},
+                   "docsRead": sum(d["state"] in ("part", "checked") for d in docs), "docsTotal": len(docs)},
         "blocks": blocks, "instrumentFields": fields, "externalChecks": dd_pub, "externalRules": rules, "documents": docs,
     }
     staff = {"version": version, "updated": updated, "datapoints": staff_dp, "tables": tables, "checks": checks, "checksExtra": extra,
