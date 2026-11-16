@@ -1995,5 +1995,478 @@
     "pages": 11
    }
   ]
+ },
+ "BBNI": {
+  "company": {
+   "ticker": "BBNI",
+   "name": "Bank Negara Indonesia",
+   "industry": "Banking"
+  },
+  "years": [
+   2023,
+   2025
+  ],
+  "updated": "16 November 2026",
+  "definitions": "0.2",
+  "lenses": [
+   {
+    "key": "lending",
+    "name": "Lending",
+    "question": "Is this a real business line, and what does it do to the loan book?",
+    "charts": [
+     "composition"
+    ]
+   },
+   {
+    "key": "funding",
+    "name": "Funding",
+    "question": "What did the bank raise, on what terms, and where did the money go?",
+    "charts": [
+     "maturity",
+     "composition"
+    ]
+   },
+   {
+    "key": "sustainability",
+    "name": "Sustainability",
+    "question": "What is inside the green figure, and what sits on the other side?",
+    "charts": [
+     "composition",
+     "customers",
+     "policy"
+    ]
+   },
+   {
+    "key": "disclosure",
+    "name": "Disclosure quality",
+    "question": "How far do the reports agree with themselves and with each other?",
+    "charts": [
+     "checks",
+     "composition",
+     "policy"
+    ]
+   }
+  ],
+  "headline": [
+   {
+    "label": "Sustainable share of loans",
+    "value": "22.3%",
+    "note": "2025",
+    "lens": "lending"
+   },
+   {
+    "label": "Green outside land use",
+    "value": "4.0%",
+    "note": "of loans, 2025",
+    "lens": "sustainability"
+   },
+   {
+    "label": "Largest green category",
+    "value": "54%",
+    "note": "land use, 2025 · 41% in 2023",
+    "lens": "lending"
+   },
+   {
+    "label": "Arithmetic checks that do not tie",
+    "value": "2 of 4",
+    "note": "0 figures printed two ways",
+    "lens": "disclosure"
+   }
+  ],
+  "charts": [
+   {
+    "id": "composition",
+    "title": "The green book by category",
+    "kind": "stack",
+    "unit": "IDR trillion",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "KC04",
+      "label": "Natural resources and land use",
+      "slot": 1,
+      "values": [
+       26.6,
+       32.4,
+       41.36
+      ]
+     },
+     {
+      "key": "KC01",
+      "label": "Renewable energy",
+      "slot": 2,
+      "values": [
+       10.22,
+       13.0,
+       11.66
+      ]
+     },
+     {
+      "key": "KC09",
+      "label": "Eco-efficient products",
+      "slot": 3,
+      "values": [
+       1.19,
+       1.65,
+       0.14
+      ]
+     },
+     {
+      "key": "KC06",
+      "label": "Clean transportation",
+      "slot": 4,
+      "values": [
+       2.32,
+       2.33,
+       4.47
+      ]
+     },
+     {
+      "key": "KC10",
+      "label": "Green buildings",
+      "slot": 5,
+      "values": [
+       5.62,
+       4.52,
+       4.27
+      ]
+     },
+     {
+      "key": "KC07",
+      "label": "Water and wastewater",
+      "slot": 6,
+      "values": [
+       0.57,
+       0.9,
+       0.97
+      ]
+     },
+     {
+      "key": "KC02",
+      "label": "Energy efficiency",
+      "slot": 7,
+      "values": [
+       14.46,
+       13.63,
+       12.5
+      ]
+     },
+     {
+      "key": "KC03",
+      "label": "Pollution prevention",
+      "slot": 8,
+      "values": [
+       3.85,
+       2.91,
+       1.07
+      ]
+     }
+    ],
+    "method": "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. Two categories are printed as a dash in every year and are not drawn.",
+    "lenses": {
+     "lending": {
+      "emph": [
+       "KC04"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "KC04",
+        "text": "Natural resources and land use is 54% of the green book in 2025 (41% in 2023).",
+        "n": 1
+       }
+      ],
+      "reading": "One category makes up 54% of the green book in 2025, up from 41% in 2023."
+     },
+     "sustainability": {
+      "emph": [
+       "KC01",
+       "KC09",
+       "KC06",
+       "KC10",
+       "KC07",
+       "KC02",
+       "KC03"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "KC01",
+        "text": "Outside land use, the green book is IDR35.1 trillion in 2025, down from IDR38.2 trillion in 2023.",
+        "n": 1
+       }
+      ],
+      "reading": "Green lending outside the land use category fell from IDR38.2 trillion in 2023 to IDR35.1 trillion in 2025."
+     },
+     "funding": {
+      "emph": [],
+      "pins": []
+     },
+     "disclosure": {
+      "emph": [],
+      "pins": [
+       {
+        "x": "2025",
+        "series": null,
+        "text": "2025: the twelve printed categories add to 196,749; the printed total is 196,748.",
+        "n": 1
+       }
+      ],
+      "reading": "Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 62",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "maturity",
+    "title": "When the labelled instruments fall due",
+    "kind": "ladder",
+    "unit": "Year a series matures",
+    "x": [
+     "2025",
+     "2026",
+     "2027"
+    ],
+    "series": [
+     {
+      "key": "Green Bond IDR (2022)",
+      "label": "Green Bond IDR (2022)",
+      "slot": 1,
+      "values": [
+       1,
+       null,
+       1
+      ]
+     }
+    ],
+    "method": "Maturity dates as printed for each instrument or series. A dot marks a year in which at least one series matures.",
+    "lenses": {
+     "funding": {
+      "emph": [
+       "Green Bond IDR (2022)"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": null,
+        "text": "1 of 1 instruments have a series maturing in 2025.",
+        "n": 1
+       }
+      ],
+      "reading": "1 of the 1 labelled instruments with a printed maturity have a series falling due in 2025."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 216",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "customers",
+    "title": "Palm oil customers holding ISPO or RSPO certification",
+    "kind": "bars",
+    "unit": "Customers",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "n",
+      "label": "Certified customers",
+      "slot": 1,
+      "values": [
+       49.0,
+       49.0,
+       64.0
+      ]
+     }
+    ],
+    "method": "The number of certified debtors as printed, corporate and commercial segments together.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "n"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "n",
+        "text": "64 certified customers in 2025, 49 in 2023.",
+        "n": 1
+       }
+      ],
+      "reading": "The number of certified palm oil customers went from 49 in 2023 to 64 in 2025."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 83",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "policy",
+    "title": "What the bank states about fossil lending and targets",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each answer is taken from a sentence in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the bank has no such policy or figure.",
+    "lenses": {
+     "sustainability": {
+      "emph": [],
+      "pins": [],
+      "reading": "Statements are shown as printed, beside the figures they relate to in the charts above."
+     },
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "Items marked 'Not located' are datapoints the documents read do not print."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 19",
+      "url": null
+     }
+    ],
+    "rows": [
+     {
+      "id": "PO01",
+      "name": "Policy: no financing of new coal mining",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "PO02",
+      "name": "Policy on new coal-fired power plants",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "PO03",
+      "name": "Coal sector loan exposure",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "PO04",
+      "name": "Net zero target year for financing",
+      "answer": "2060",
+      "quote": "mendukung target NZE pembiayaan pada 2060.",
+      "ref": "SR 2025 p. 19"
+     },
+     {
+      "id": "PO05",
+      "name": "Interim targets for financed emissions",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "PO06",
+      "name": "Sustainable financing linked to Board pay",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     }
+    ]
+   },
+   {
+    "id": "checks",
+    "title": "Where the reports agree and disagree with themselves",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report. 'Restated' means a later report prints a different figure for the same year in a table.",
+    "lenses": {
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "2 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports."
+     }
+    },
+    "caveat": null,
+    "sources": [],
+    "arith": [
+     {
+      "name": "The twelve categories add up to the printed total",
+      "year": 2025,
+      "result": "Does not tie",
+      "detail": "categories 196,749; printed total 196,748; difference 1"
+     },
+     {
+      "name": "Social portfolio equals MSME plus other",
+      "year": 2025,
+      "result": "Does not tie",
+      "detail": "parts 120,294; printed 118,800 (to the nearest 100); difference 1,494"
+     },
+     {
+      "name": "The twelve categories add up to the printed total",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "categories 190,514; printed total 190,514; difference 0"
+     },
+     {
+      "name": "The twelve categories add up to the printed total",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "categories 181,106; printed total 181,106; difference 0"
+     }
+    ],
+    "conflicts": [],
+    "restated": [],
+    "notes": []
+   }
+  ],
+  "bonds": [
+   {
+    "name": "Green Bond IDR (2022)",
+    "year": 2022,
+    "nominal": "Rp5 triliun",
+    "issued": "Juni 2022",
+    "oversub": 3.1,
+    "maturity": "Seri A : 21 Juni 2025; Seri B : 21 Juni 2027",
+    "matYears": [
+     2025,
+     2027
+    ],
+    "refs": [
+     "SR 2025 p. 213",
+     "SR 2025 p. 214",
+     "SR 2025 p. 216"
+    ]
+   }
+  ],
+  "heldBack": [],
+  "documents": [
+   {
+    "label": "Sustainability Report 2025",
+    "url": null,
+    "pages": 31
+   }
+  ]
  }
 }
