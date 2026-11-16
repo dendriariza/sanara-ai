@@ -1,7 +1,7 @@
 {
  "BMRI": {
   "run": {
-   "combined": "2026-11-16T20:04:47Z",
+   "combined": "2026-11-16T21:30:16Z",
    "docs": 9,
    "cost": 7.47,
    "pagesRead": 201,
@@ -7694,7 +7694,7 @@
  },
  "BBNI": {
   "run": {
-   "combined": "2026-11-16T20:04:47Z",
+   "combined": "2026-11-16T21:30:16Z",
    "docs": 1,
    "cost": 0.57,
    "pagesRead": 31,
@@ -9482,7 +9482,55 @@
     ]
    }
   ],
-  "allocations": [],
+  "allocations": [
+   {
+    "name": "Green Bond IDR (2022)",
+    "asOf": "December 2024",
+    "unit": "Miliar",
+    "total": 5000.0,
+    "refs": [
+     "SR 2025 p. 217"
+    ],
+    "lines": [
+     {
+      "category": "Energi Terbarukan",
+      "basis": "Dibiayai",
+      "amount": 1915.0,
+      "share": 38.3
+     },
+     {
+      "category": "Energi Terbarukan",
+      "basis": "Dibiayai Kembali",
+      "amount": 93.0,
+      "share": 1.86
+     },
+     {
+      "category": "Transportasi Ramah Lingkungan",
+      "basis": "Dibiayai Kembali",
+      "amount": 2324.0,
+      "share": 46.48
+     },
+     {
+      "category": "Gedung Berwawasan Lingkungan",
+      "basis": "Dibiayai Kembali",
+      "amount": 305.0,
+      "share": 6.1
+     },
+     {
+      "category": "Pengolahan Sampah menjadi Energi dan Manajemen Limbah",
+      "basis": "Dibiayai Kembali",
+      "amount": 83.0,
+      "share": 1.66
+     },
+     {
+      "category": "Penggunaan Sumber Daya Alam dan Penggunaan Tanah yang Berkelanjutan",
+      "basis": "Dibiayai Kembali",
+      "amount": 280.0,
+      "share": 5.6
+     }
+    ]
+   }
+  ],
   "checks": [
    {
     "id": "C1",
@@ -9560,6 +9608,22 @@
      "KC12",
      "SF01"
     ]
+   },
+   {
+    "id": "C5",
+    "name": "Bond allocation lines add up to the printed total",
+    "year": null,
+    "ok": true,
+    "detail": "Green Bond IDR (2022) as of December 2024 (SR 2025 p. 217): lines 5,000; printed 5,000; difference 0",
+    "cells": []
+   },
+   {
+    "id": "C5",
+    "name": "Bond allocation shares add up to 100%",
+    "year": null,
+    "ok": true,
+    "detail": "Green Bond IDR (2022) as of December 2024 (SR 2025 p. 217): shares add to 100%",
+    "cells": []
    }
   ],
   "unmapped": [

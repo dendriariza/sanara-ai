@@ -251,6 +251,16 @@ def head_words(head):
     return [w for w in (squash(x) for x in re.sub(r"20\d\d\*?\)?", " ", head or "").split()) if w]
 
 
+ID_MONTH = {"januari": "January", "februari": "February", "maret": "March", "mei": "May", "juni": "June", "juli": "July", "agustus": "August",
+            "oktober": "October", "desember": "December", "nopember": "November"}
+
+
+def clean_asof(s):
+    """'Per Desember 2024' and 'Desember 2024' are one date: the lead-in word is dropped and Indonesian month names are written in English."""
+    s = re.sub(r"^\s*(?:per|as of|as at|as per|posisi|per tanggal|tanggal)\s+", "", (s or "").strip(), flags=re.I)
+    return re.sub(r"[A-Za-z]+", lambda m: ID_MONTH.get(m.group().lower(), m.group()), s).strip()
+
+
 def flatten(page, res, dmap, fy):
     """One reading of a page -> lists of plain records."""
     cells, stmts, inst, alloc, imp, unmapped = [], [], [], [], [], []
@@ -310,7 +320,7 @@ def flatten(page, res, dmap, fy):
         for l in a.get("lines") or []:
             amt = first_number(l.get("amount"))
             if amt is None: continue
-            alloc.append({"key": key(a), "as_of": (a.get("as_of") or "").strip(), "unit": (a.get("unit") or "").strip(), "total": first_number(a.get("total")),
+            alloc.append({"key": key(a), "as_of": clean_asof(a.get("as_of")), "unit": (a.get("unit") or "").strip(), "total": first_number(a.get("total")),
                           "category": (l.get("category") or "").strip(), "basis": (l.get("basis") or "").strip(), "amount": amt,
                           "share": first_number(l.get("share")), "page": page})
     for m in res.get("impacts") or []:

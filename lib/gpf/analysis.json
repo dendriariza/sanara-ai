@@ -2333,11 +2333,16 @@
      "disclosure": {
       "emph": [],
       "pins": [],
-      "reading": "0 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports."
+      "reading": "0 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports; 2 of 2 bond allocation checks tie."
      }
     },
     "caveat": null,
-    "sources": [],
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 217",
+      "url": null
+     }
+    ],
     "arith": [
      {
       "name": "The twelve categories add up to the printed total",

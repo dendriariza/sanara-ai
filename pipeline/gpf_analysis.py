@@ -233,10 +233,17 @@ def build(ctx, dmap, result, company):
                                reading=f"{nfirst} of the {len(mb)} labelled instruments with a printed maturity have a series falling due in {first}.")})
 
     # ------------------------------------------------------------------ 7 allocation snapshots per bond
-    CATN = [("renewable", "Renewable energy", 2), ("naturalresources", "Natural resources and land use", 1), ("cleantransport", "Clean transportation", 4), ("water", "Water and wastewater", 6),
-            ("cities", "Sustainable cities and communities", 3), ("health", "Healthcare", 5), ("decentwork", "Decent work and economic growth", 7), ("gender", "Gender equality", 8)]
+    # allocation categories as the bond reports name them, in English or Indonesian: key, label, colour slot, spellings
+    CATN = [("renewable", "Renewable energy", 2, ["renewable", "energiterbarukan", "energibaru"]),
+            ("naturalresources", "Natural resources and land use", 1, ["naturalresources", "sumberdayaalam", "penggunaantanah", "penggunaanlahan"]),
+            ("cleantransport", "Clean transportation", 4, ["cleantransport", "transportasiramahlingkungan", "transportasibersih"]),
+            ("water", "Water and wastewater", 6, ["water", "airlimbah", "pengelolaanair"]),
+            ("greenbuilding", "Green buildings", 5, ["greenbuilding", "gedungberwawasan", "bangunanberwawasan", "bangunanhijau"]),
+            ("waste", "Waste to energy and waste management", 8, ["wastetoenergy", "wastemanagement", "pengolahansampah", "manajemenlimbah"]),
+            ("cities", "Sustainable cities and communities", 3, ["cities", "kotadanpermukiman", "kotaberkelanjutan"]), ("health", "Healthcare", 5, ["health", "kesehatan"]),
+            ("decentwork", "Decent work and economic growth", 7, ["decentwork", "pekerjaanlayak"]), ("gender", "Gender equality", 8, ["gender"])]
     sq = lambda s: re.sub(r"[^a-z]", "", (s or "").lower())
-    def catkey(c): return next(((k, lab, slot) for k, lab, slot in CATN if k in sq(c)), (sq(c)[:16], c, 7))
+    def catkey(c): return next(((k, lab, slot) for k, lab, slot, names in CATN if any(n in sq(c) for n in names)), (sq(c)[:16], c, 7))
     by = {}
     for s in snaps:
         if date_key(s["as_of"]): by.setdefault(s["key"], []).append(s)
