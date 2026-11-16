@@ -873,3 +873,6 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
   .an-checks tr { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 10px 0; border-top: 1px solid #eef1ec; }
   .an-checks td { display: block; padding: 0; border: 0; } .an-checks td:first-child, .an-checks td:last-child { flex: 0 0 100%; min-width: 0; }
 }
+.ax-list .cd-row { grid-template-columns: 62px minmax(0, 1.3fr) minmax(0, 1.1fr) minmax(190px, 1.2fr) 116px 20px; } .ax-list .nm small { display: block; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+.ax-list .cd-row .ds { white-space: normal; }
+@media (max-width: 760px) { .ax-list .cd-row { grid-template-columns: minmax(0, 1fr) auto; } }
