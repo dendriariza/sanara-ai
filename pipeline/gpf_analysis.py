@@ -39,7 +39,8 @@ def grew(x, d=1): return f"grew {pct(x, d)}" if x >= 0 else f"fell {pct(-x, d)}"
 CATS = {"KC04": ("Natural resources and land use", 1, "land use"), "KC01": ("Renewable energy", 2, "renewable energy"), "KC09": ("Eco-efficient products", 3, "eco-efficient products"),
         "KC06": ("Clean transportation", 4, "clean transportation"), "KC10": ("Green buildings", 5, "green buildings"), "KC07": ("Water and wastewater", 6, "water and wastewater"),
         "KC02": ("Energy efficiency", 7, "energy efficiency"), "KC03": ("Pollution prevention", 8, "pollution prevention"),
-        "KC05": ("Biodiversity conservation", 8, "biodiversity conservation"), "KC08": ("Climate change adaptation", 8, "climate change adaptation")}
+        "KC05": ("Biodiversity conservation", 8, "biodiversity conservation"), "KC08": ("Climate change adaptation", 8, "climate change adaptation"),
+        "KC11": ("Other green categories", 8, "other green activities")}
 
 
 def build(ctx, dmap, result, company):
@@ -71,11 +72,12 @@ def build(ctx, dmap, result, company):
 
     Y = list(range(2020, top + 1))
     cats = [f"KC{n:02d}" for n in range(1, 13)]
+    gn = ctx.get("greenCats", 10); gcats = cats[:gn]              # the green categories as this bank's own printed portfolios group them
     L = {}; green = {}; ex_land = {}
     for y in Y:
         sf, sh = V("SF01", y), V("SF03", y)
         if sf and sh: L[y] = sf / (sh / 100)
-        g = [V(c, y) for c in cats[:10]]
+        g = [V(c, y) for c in gcats]
         if all(v is not None for v in g):
             green[y] = sum(g); ex_land[y] = green[y] - V("KC04", y)
     charts = []; held = []
@@ -113,13 +115,13 @@ def build(ctx, dmap, result, company):
         sh = {y: V("SF03", y, "share") for y in ys}
         gs = {y: (V("SF04", y, "share") / L[y] * 100) if V("SF04", y) and y in L else None for y in ys}
         xs = {y: (ex_land[y] / L[y] * 100) if y in ex_land and y in L else None for y in ys}
-        [V(c, y, "share") for c in cats[:10] for y in ex_land]
+        [V(c, y, "share") for c in gcats for y in ex_land]
         peak = max(ys, key=lambda y: sh[y]); t = ys[-1]; fx = next((y for y in ys if xs[y] is not None), None)
         chart("share", "Share of total loans", "line", "% of total loans", ys,
               [{"key": "sust", "label": "Sustainable financing", "slot": 1, "values": [round(sh[y], 2) for y in ys]},
                {"key": "green", "label": "Green portfolio", "slot": 3, "values": [None if gs[y] is None else round(gs[y], 2) for y in ys]},
                {"key": "exland", "label": "Green outside land use", "slot": 2, "values": [None if xs[y] is None else round(xs[y], 2) for y in ys]}],
-              "Sustainable financing: the share as printed. Green portfolio = printed green portfolio / implied total loans. Green outside land use = (sum of green categories 1 to 10 - natural resources and land use) / implied total loans.",
+              "Sustainable financing: the share as printed. Green portfolio = printed green portfolio / implied total loans. Green outside land use = (sum of green categories 1 to " + str(gn) + " - natural resources and land use) / implied total loans.",
               {"lending": lens(emph=["sust"], pins=[pin(peak, "sust", f"The share peaked at {pct(sh[peak])} in {peak}."), peak != t and pin(t, "sust", f"{pct(sh[t])} in {t}.")],
                                reading=(f"Sustainable financing was {pct(sh[t])} of total loans in {t}, down from {pct(sh[peak])} in {peak}, because total loans grew faster." if peak != t else
                                         f"Sustainable financing was {pct(sh[t])} of total loans in {t}, the highest of the years read.")),
@@ -129,23 +131,26 @@ def build(ctx, dmap, result, company):
 
     # ------------------------------------------------------------------ 3 composition of the green book
     yc = sorted(green)
-    drawn = sorted((k for k in cats[:10] if any(V(k, y) for y in yc)), key=lambda k: (CATS[k][1], k))
-    if len(drawn) > 8:                                                   # eight colours: the smallest categories beyond seven are drawn as one
-        keep = sorted(drawn, key=lambda k: -(V(k, yc[-1]) or 0))[:7]; rest_c = [k for k in drawn if k not in keep]; drawn = [k for k in drawn if k in keep]
-    else: rest_c = []
+    drawn = sorted((k for k in gcats if any(V(k, y) for y in yc)), key=lambda k: (CATS[k][1], k))
+    rest_c = [k for k in drawn if k == "KC11"]; drawn = [k for k in drawn if k != "KC11"]      # category 11 is itself "other": it is drawn in the combined series
+    if len(drawn) + bool(rest_c) > 8:                                    # eight colours: the smallest categories beyond seven are drawn as one
+        keep = sorted(drawn, key=lambda k: -(V(k, yc[-1]) or 0))[:7]; rest_c += [k for k in drawn if k not in keep]; drawn = [k for k in drawn if k in keep]
+    if rest_c: rest_c += [k for k in drawn if CATS[k][1] == 8]; drawn = [k for k in drawn if CATS[k][1] != 8]      # the combined series takes the eighth colour
     CAT = [(k, CATS[k][0], CATS[k][1]) for k in drawn]
     big_c = max(drawn, key=lambda k: V(k, yc[-1]) or 0) if drawn and yc else None
     if len(yc) >= 2 and big_c:
-        t, f = yc[-1], yc[0]; absent = 10 - len(drawn) - len(rest_c)
+        t, f = yc[-1], yc[0]; absent = gn - len(drawn) - len(rest_c)
         conc = {y: (V(big_c, y, "composition") or 0) / green[y] * 100 for y in yc}
-        [V(c, y, "composition") for c in cats[:10] for y in yc]
+        [V(c, y, "composition") for c in gcats for y in yc]
         c1 = next((c for c in checks if c["id"] == "C1" and c["ok"] is False), None)
         fu = V("FU01", t, "composition")
         gb = [(y, V("KC10", y)) for y in yc]; jump = next(((a, b) for a, b in zip(gb, gb[1:]) if a[1] is not None and b[1] and b[1] > 20 * max(a[1], 1)), None)
         chart("composition", "The green book by category", "stack", "IDR trillion", yc,
               [{"key": k, "label": lab, "slot": slot, "values": [round((V(k, y) or 0) / 1000, 2) for y in yc]} for k, lab, slot in CAT]
               + ([{"key": "rest", "label": "Other green categories", "slot": 8, "values": [round(sum(V(k, y) or 0 for k in rest_c) / 1000, 2) for y in yc]}] if rest_c else []),
-              "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion."
+              f"Outstanding loans in green categories 1 to {gn} of the official Sustainable Business Activity Categories, as printed, in IDR trillion."
+              + (" The bank's printed green and social portfolios tie to this grouping: category 11, other environmentally friendly activities, is counted in its "
+                 + ("green" if gn == 11 else "social") + " portfolio." if ctx.get("greenTied") else "")
               + (f" {NUM[absent]} {'category is' if absent == 1 else 'categories are'} printed as a dash in every year and {'is' if absent == 1 else 'are'} not drawn." if absent else ""),
               {"lending": lens(emph=[big_c], pins=[pin(t, big_c, f"{CATS[big_c][0]} is {pct(conc[t], 0)} of the green book in {t} ({pct(conc[f], 0)} in {f}).")],
                                reading=f"One category makes up {pct(conc[t], 0)} of the green book in {t}, {vs(conc[t], conc[f])} {pct(conc[f], 0)} in {f}."),
@@ -155,7 +160,7 @@ def build(ctx, dmap, result, company):
                                reading=(f"Labelled funding covers {pct(fu / green[t] * 100, 0)} of the green book in {t}." if fu else "")),
                "disclosure": lens(emph=[], pins=[c1 and pin(c1["year"], None, f"{c1['year']}: the twelve printed categories add to {c1['detail'].split('categories ')[1].split(';')[0]}; the printed total is {c1['detail'].split('printed total ')[1].split(';')[0]}."),
                                                   jump and pin(jump[1][0], "KC10", f"Green buildings: IDR{n0(jump[0][1])} billion in {jump[0][0]}, IDR{n0(jump[1][1])} billion in {jump[1][0]}.")],
-                                  reading="Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next.")})
+                                  reading="Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next.") if (c1 or jump) else {}})
 
     # ------------------------------------------------------------------ 4 labelled products
     PR = [("SP03", "Sustainability-linked loans", 1), ("SP01", "Green loans", 2), ("SP06", "Electric vehicle financing", 3), ("SP05", "Green mortgages", 4), ("SP04", "Transition financing", 5), ("SP02", "Social loans", 6)]
@@ -164,7 +169,7 @@ def build(ctx, dmap, result, company):
         tot = {y: sum(V(k, y, "products") or 0 for k, _, _ in PR) for y in yp}; t = yp[-1]
         chart("products", "Loans sold under a sustainability label", "stack", "IDR trillion", yp,
               [{"key": k, "label": lab, "slot": slot, "values": [None if V(k, y) is None else round(V(k, y) / 1000, 2) for y in yp]} for k, lab, slot in PR],
-              "Amounts as printed for each labelled product, in IDR trillion. Share of the green book = sum of the products / sum of green categories 1 to 10.",
+              "Amounts as printed for each labelled product, in IDR trillion. Share of the green book = sum of the products / sum of green categories 1 to " + str(gn) + ".",
               {"lending": lens(emph=[k for k, _, _ in PR], pins=[pin(t, None, f"Labelled products total IDR{n1(tot[t] / 1000)} trillion in {t}, equal to {pct(tot[t] / green[t] * 100, 0)} of the green book.")],
                                reading=f"Products sold under a green, social or sustainability-linked label total IDR{n1(tot[t] / 1000)} trillion in {t}; the green book by category is IDR{n1(green[t] / 1000)} trillion."),
                "sustainability": lens(emph=[k for k, _, _ in PR], pins=[pin(t, None, f"Labelled products equal {pct(tot[t] / green[t] * 100, 0)} of the green book; the rest is lending counted under a category.")],
@@ -181,7 +186,7 @@ def build(ctx, dmap, result, company):
         chart("fundingbook", "Labelled funding outstanding", "stack", "IDR trillion", yf,
               [{"key": "sec", "label": "Securities issued", "slot": 1, "values": [round(sec[y] / 1000, 2) for y in yf]},
                {"key": "other", "label": "Other labelled funding", "slot": 2, "values": [round((fu[y] - sec[y]) / 1000, 2) for y in yf]}],
-              "Nominal value of funding meeting the sustainable activity criteria, as printed in the latest report. Other = total - securities issued. Cover of the green book = total / sum of green categories 1 to 10.",
+              "Nominal value of funding meeting the sustainable activity criteria, as printed in the latest report. Other = total - securities issued. Cover of the green book = total / sum of green categories 1 to " + str(gn) + ".",
               {"funding": lens(emph=["sec", "other"], pins=[t in green and pin(t, None, f"Labelled funding is {pct(fu[t] / green[t] * 100, 0)} of the green book in {t}" + (f" ({pct(fu[f] / green[f] * 100, 0)} in {f})." if f in green and f != t else ".")),
                                                                  s3 and pin(t, "sec", f"Labelled securities are {pct(s3, 2)} of all securities the bank has issued.")],
                                reading=(f"Labelled funding outstanding {rose(fu[f], fu[t])} from IDR{n1(fu[f] / 1000)} trillion in {f} to IDR{n1(fu[t] / 1000)} trillion in {t}." if f != t else
@@ -218,7 +223,7 @@ def build(ctx, dmap, result, company):
               {"funding": lens(emph=["x"], pins=[pin(hi["name"], "x", f"{hi['name']}: {hi['oversub']:g} times."), pin(lo["name"], "x", f"{lo['name']}: {lo['oversub']:g} times.")],
                                reading=f"Printed oversubscription ranges from {lo['oversub']:g} times ({lo['year']}) to {hi['oversub']:g} times ({hi['year']}).")})
     mb = [b for b in bonds if b["matYears"]]
-    if mb:
+    if len(mb) >= 2:
         yrs = list(range(min(y for b in mb for y in b["matYears"]), max(y for b in mb for y in b["matYears"]) + 1)); first = yrs[0]
         nfirst = sum(first in b["matYears"] for b in mb)
         chart("maturity", "When the labelled instruments fall due", "ladder", "Year a series matures", yrs,
@@ -402,7 +407,9 @@ def build(ctx, dmap, result, company):
              "sustainability": ["share", "composition", "products", "customers", "emissions", "intensity"] + [c["id"] for c in charts if c["id"].startswith("alloc-")] + ["policy"],
              "disclosure": ["checks", "composition", "growth", "fundingbook", "emissions", "policy"]}
     have = {c["id"]: c for c in charts}
-    order = {l: [i for i in ids if i in have and l in have[i]["lenses"] and have[i]["lenses"][l]] for l, ids in order.items()}
+    have_rows = lambda x: False
+    said = lambda x: bool(x and (x.get("reading") or x.get("pins") or have_rows(x)))
+    order = {l: [i for i in ids if i in have and (said(have[i]["lenses"].get(l)) or (have[i]["kind"] in ("table", "checks") and l in have[i]["lenses"]))] for l, ids in order.items()}
     return {"company": {"ticker": company["ticker"], "name": company["name"], "industry": company.get("industry", "")}, "years": [min((y for (dp, y), r in rows.items() if r["primary"] and y >= Y[0]), default=top), top], "updated": (lambda d: f"{int(d[8:10])} {list(MONTHS)[int(d[5:7]) - 1].capitalize()} {d[:4]}")(result["run"]["combined"]), "definitions": result["run"]["definitions"],
             "lenses": [{"key": k, "name": n, "question": q, "charts": order[k]} for k, n, q in LENSES], "headline": H, "charts": charts, "bonds": bonds, "heldBack": held,
             "documents": [{"label": DOC_URL.get(r["label"], (r["label"],))[0], "url": DOC_URL.get(r["label"], (None, None))[1], "pages": r["pagesRead"]} for r in result["runs"]]}

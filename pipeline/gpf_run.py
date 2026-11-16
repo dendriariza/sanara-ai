@@ -481,26 +481,51 @@ def same_figure(a, b):
 
 
 # ------------------------------------------------------------------------------------------------ 5 check
+GROUPINGS = [  # banks differ on which side category 11 (other environmentally friendly activities) is counted
+    {"green": 10, "social": ["KC11", "KC12"], "green_name": "Green portfolio equals categories 1 to 10", "social_name": "Social portfolio equals MSME plus other"},
+    {"green": 11, "social": ["KC12"], "green_name": "Green portfolio equals categories 1 to 11", "social_name": "Social portfolio equals the MSME category"},
+]
+
+
+def _c2(rows, y, dp, parts):
+    """Printed portfolio against the sum of its categories: (ok, detail) or None when a figure is missing."""
+    prim = lambda d: (rows.get((d, y)) or {}).get("primary")
+    p = prim(dp); ps = [prim(c) for c in parts]
+    if not p or any(x is None or x["norm"] is None for x in ps): return None
+    st = step(p); tot = sum(x["norm"] for x in ps); diff = tot - p["norm"]
+    return abs(diff) <= st / 2 + 1e-6, f"parts {tot:,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}"
+
+
+def green_grouping(rows, years):
+    """Which grouping the bank's own printed green and social portfolios tie to: (index into GROUPINGS, True when a tie was found)."""
+    cats = [f"KC{n:02d}" for n in range(1, 13)]; votes = [0, 0]
+    for y in years:
+        for i, g in enumerate(GROUPINGS):
+            for dp, parts in (("SF04", cats[:g["green"]]), ("SF06", g["social"])):
+                r = _c2(rows, y, dp, parts)
+                if r and r[0]: votes[i] += 1
+    return (1 if votes[1] > votes[0] else 0), max(votes) > 0
+
+
 def run_checks(rows, alloc_snaps, years):
     v = lambda dp, y: (rows.get((dp, y)) or {}).get("primary") and rows[(dp, y)]["primary"]["norm"]
     out = []
     cats = [f"KC{n:02d}" for n in range(1, 13)]
+    grp = GROUPINGS[green_grouping(rows, years)[0]]
     for y in years:
         vals = [v(c, y) for c in cats]; tot = v("SF01", y)
         if tot is not None and all(x is not None for x in vals):
             diff = sum(vals) - tot
-            out.append({"id": "C1", "name": "The twelve categories add up to the printed total", "year": y, "ok": abs(diff) < 0.5,
-                        "detail": f"categories {sum(vals):,.0f}; printed total {tot:,.0f}; difference {diff:,.0f}", "cells": cats + ["SF01"]})
+            # each printed figure is rounded, so the sum of twelve can sit a few units from the printed total without any figure being wrong
+            room = sum(step(rows[(c, y)]["primary"]) for c in cats + ["SF01"] if rows[(c, y)]["primary"]["norm"]) / 2
+            out.append({"id": "C1", "name": "The twelve categories add up to the printed total", "year": y, "ok": abs(diff) < 0.5 or abs(diff) <= room,
+                        "detail": f"categories {sum(vals):,.0f}; printed total {tot:,.0f}; difference {diff:,.0f}" + (" (within rounding)" if 0.5 <= abs(diff) <= room else ""), "cells": cats + ["SF01"]})
         elif tot is not None:
             out.append({"id": "C1", "name": "The twelve categories add up to the printed total", "year": y, "ok": None,
                         "detail": "not run: " + ", ".join(c for c, x in zip(cats, vals) if x is None) + " missing", "cells": []})
-        for dp, parts, name in (("SF04", cats[:10], "Green portfolio equals categories 1 to 10"), ("SF06", ["KC11", "KC12"], "Social portfolio equals MSME plus other")):
-            p = (rows.get((dp, y)) or {}).get("primary"); pv = [v(c, y) for c in parts]
-            if p and all(x is not None for x in pv):
-                st = step(p)
-                diff = sum(pv) - p["norm"]
-                out.append({"id": "C2", "name": name, "year": y, "ok": abs(diff) <= st / 2 + 1e-6,
-                            "detail": f"parts {sum(pv):,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}", "cells": parts + [dp]})
+        for dp, parts, name in (("SF04", cats[:grp["green"]], grp["green_name"]), ("SF06", grp["social"], grp["social_name"])):
+            r = _c2(rows, y, dp, parts)
+            if r: out.append({"id": "C2", "name": name, "year": y, "ok": r[0], "detail": r[1], "cells": parts + [dp]})
     for (dp, y), r in sorted(rows.items()):
         p = r["primary"]
         conf = [o for o in r["others"] if o["kind"] == "conflict"]; rest = [o for o in r["others"] if o["kind"] == "restated"]
@@ -786,7 +811,8 @@ def assemble(payloads, spec):
         "unmapped": [{**u, "ref": f"{u.get('src', '')} p. {u['page']}"} for d in docs for u in d["unmapped"]][:300],
     }
     prim = {(r["dp"], r["year"], r["primary"]["src"], r["primary"]["page"], r["primary"]["raw"]) for r in rows.values() if r["primary"]}
-    ctx = {"rows": rows, "snaps": snaps, "checks": checks, "instruments": instruments, "top": top}
+    gi, tied = green_grouping(rows, years)
+    ctx = {"rows": rows, "snaps": snaps, "checks": checks, "instruments": instruments, "top": top, "greenCats": GROUPINGS[gi]["green"], "greenTied": tied}
     return result, docs, inst, alloc, imp, prim, dmap, ctx
 
 

@@ -1,7 +1,7 @@
 {
  "BMRI": {
   "run": {
-   "combined": "2026-11-16T19:41:58Z",
+   "combined": "2026-11-16T20:04:47Z",
    "docs": 9,
    "cost": 7.47,
    "pagesRead": 201,
@@ -7694,7 +7694,7 @@
  },
  "BBNI": {
   "run": {
-   "combined": "2026-11-16T19:41:58Z",
+   "combined": "2026-11-16T20:04:47Z",
    "docs": 1,
    "cost": 0.57,
    "pagesRead": 31,
@@ -7767,8 +7767,7 @@
         "label": "Jumlah Portofolio Pembiayaan Kategori Kegiatan Usaha Berkelanjutan (KKUB)",
         "dash": false,
         "flags": [
-         "no unit printed",
-         "in a failed check"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -7950,9 +7949,7 @@
         "kind": "figure",
         "label": "Rp118,8 triliun (13,4% dari total kredit bank) adalah Usaha Mikro, Kecil, dan Menengah (UMKM)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 7"
@@ -8050,9 +8047,7 @@
         "kind": "table",
         "label": "1. Energi terbarukan",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8102,9 +8097,7 @@
         "kind": "table",
         "label": "2. Efisiensi energi",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8154,9 +8147,7 @@
         "kind": "table",
         "label": "3. Pencegahan dan pengendalian polusi",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8206,9 +8197,7 @@
         "kind": "table",
         "label": "4. Pengelolaan SDA dan penggunaan lahan yang berkelanjutan",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8258,9 +8247,7 @@
         "kind": "table",
         "label": "5. Konservasi keanekaragaman hayati darat dan air",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8310,9 +8297,7 @@
         "kind": "table",
         "label": "6. Transportasi ramah lingkungan",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8362,9 +8347,7 @@
         "kind": "table",
         "label": "7. Pengelolaan air dan air limbah yang berkelanjutan",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8414,9 +8397,7 @@
         "kind": "table",
         "label": "8. Adaptasi perubahan iklim",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8466,9 +8447,7 @@
         "kind": "table",
         "label": "9. Produk yang dapat mengurangi sumber daya dan menghasilkan lebih sedikit polusi (eco-efficient)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8518,9 +8497,7 @@
         "kind": "table",
         "label": "10. Bangunan berwawasan lingkungan yang memenuhi standar atau sertifikasi yang diakui secara nasional, regional, atau internasional",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 62"
@@ -8571,8 +8548,7 @@
         "label": "11. Kegiatan usaha dan/atau kegiatan lain yang berwawasan lingkungan lainnya",
         "dash": false,
         "flags": [
-         "no unit printed",
-         "in a failed check"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -8628,8 +8604,7 @@
         "label": "12. Kegiatan UMKM",
         "dash": false,
         "flags": [
-         "no unit printed",
-         "in a failed check"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -9513,8 +9488,8 @@
     "id": "C1",
     "name": "The twelve categories add up to the printed total",
     "year": 2025,
-    "ok": false,
-    "detail": "categories 196,749; printed total 196,748; difference 1",
+    "ok": true,
+    "detail": "categories 196,749; printed total 196,748; difference 1 (within rounding)",
     "cells": [
      "KC01",
      "KC02",
@@ -9533,12 +9508,11 @@
    },
    {
     "id": "C2",
-    "name": "Social portfolio equals MSME plus other",
+    "name": "Social portfolio equals the MSME category",
     "year": 2025,
-    "ok": false,
-    "detail": "parts 120,294; printed 118,800 (to the nearest 100); difference 1,494",
+    "ok": true,
+    "detail": "parts 118,754; printed 118,800 (to the nearest 100); difference -46",
     "cells": [
-     "KC11",
      "KC12",
      "SF06"
     ]

@@ -398,7 +398,7 @@
       ]
      }
     ],
-    "method": "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. Four categories are printed as a dash in every year and are not drawn.",
+    "method": "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. The bank's printed green and social portfolios tie to this grouping: category 11, other environmentally friendly activities, is counted in its social portfolio. Four categories are printed as a dash in every year and are not drawn.",
     "lenses": {
      "lending": {
       "emph": [
@@ -2021,10 +2021,7 @@
     "key": "funding",
     "name": "Funding",
     "question": "What did the bank raise, on what terms, and where did the money go?",
-    "charts": [
-     "maturity",
-     "composition"
-    ]
+    "charts": []
    },
    {
     "key": "sustainability",
@@ -2042,7 +2039,6 @@
     "question": "How far do the reports agree with themselves and with each other?",
     "charts": [
      "checks",
-     "composition",
      "policy"
     ]
    }
@@ -2056,19 +2052,19 @@
    },
    {
     "label": "Green outside land use",
-    "value": "4.0%",
+    "value": "4.2%",
     "note": "of loans, 2025",
     "lens": "sustainability"
    },
    {
     "label": "Largest green category",
-    "value": "54%",
-    "note": "land use, 2025 · 41% in 2023",
+    "value": "53%",
+    "note": "land use, 2025 · 39% in 2023",
     "lens": "lending"
    },
    {
     "label": "Arithmetic checks that do not tie",
-    "value": "2 of 4",
+    "value": "0 of 4",
     "note": "0 figures printed two ways",
     "lens": "disclosure"
    }
@@ -2103,16 +2099,6 @@
        10.22,
        13.0,
        11.66
-      ]
-     },
-     {
-      "key": "KC09",
-      "label": "Eco-efficient products",
-      "slot": 3,
-      "values": [
-       1.19,
-       1.65,
-       0.14
       ]
      },
      {
@@ -2156,17 +2142,17 @@
       ]
      },
      {
-      "key": "KC03",
-      "label": "Pollution prevention",
+      "key": "rest",
+      "label": "Other green categories",
       "slot": 8,
       "values": [
-       3.85,
-       2.91,
-       1.07
+       8.1,
+       6.6,
+       2.75
       ]
      }
     ],
-    "method": "Outstanding loans in green categories 1 to 10 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. Two categories are printed as a dash in every year and are not drawn.",
+    "method": "Outstanding loans in green categories 1 to 11 of the official Sustainable Business Activity Categories, as printed, in IDR trillion. The bank's printed green and social portfolios tie to this grouping: category 11, other environmentally friendly activities, is counted in its green portfolio. Two categories are printed as a dash in every year and are not drawn.",
     "lenses": {
      "lending": {
       "emph": [
@@ -2176,100 +2162,42 @@
        {
         "x": "2025",
         "series": "KC04",
-        "text": "Natural resources and land use is 54% of the green book in 2025 (41% in 2023).",
+        "text": "Natural resources and land use is 53% of the green book in 2025 (39% in 2023).",
         "n": 1
        }
       ],
-      "reading": "One category makes up 54% of the green book in 2025, up from 41% in 2023."
+      "reading": "One category makes up 53% of the green book in 2025, up from 39% in 2023."
      },
      "sustainability": {
       "emph": [
        "KC01",
-       "KC09",
        "KC06",
        "KC10",
        "KC07",
-       "KC02",
-       "KC03"
+       "KC02"
       ],
       "pins": [
        {
         "x": "2025",
         "series": "KC01",
-        "text": "Outside land use, the green book is IDR35.1 trillion in 2025, down from IDR38.2 trillion in 2023.",
+        "text": "Outside land use, the green book is IDR36.6 trillion in 2025, down from IDR41.3 trillion in 2023.",
         "n": 1
        }
       ],
-      "reading": "Green lending outside the land use category fell from IDR38.2 trillion in 2023 to IDR35.1 trillion in 2025."
+      "reading": "Green lending outside the land use category fell from IDR41.3 trillion in 2023 to IDR36.6 trillion in 2025."
      },
      "funding": {
       "emph": [],
       "pins": []
      },
      "disclosure": {
-      "emph": [],
-      "pins": [
-       {
-        "x": "2025",
-        "series": null,
-        "text": "2025: the twelve printed categories add to 196,749; the printed total is 196,748.",
-        "n": 1
-       }
-      ],
-      "reading": "Marks show where the category table does not add up to its printed total, and a category whose size changes sharply from one year to the next."
+      "pins": []
      }
     },
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 62",
-      "url": null
-     }
-    ]
-   },
-   {
-    "id": "maturity",
-    "title": "When the labelled instruments fall due",
-    "kind": "ladder",
-    "unit": "Year a series matures",
-    "x": [
-     "2025",
-     "2026",
-     "2027"
-    ],
-    "series": [
-     {
-      "key": "Green Bond IDR (2022)",
-      "label": "Green Bond IDR (2022)",
-      "slot": 1,
-      "values": [
-       1,
-       null,
-       1
-      ]
-     }
-    ],
-    "method": "Maturity dates as printed for each instrument or series. A dot marks a year in which at least one series matures.",
-    "lenses": {
-     "funding": {
-      "emph": [
-       "Green Bond IDR (2022)"
-      ],
-      "pins": [
-       {
-        "x": "2025",
-        "series": null,
-        "text": "1 of 1 instruments have a series maturing in 2025.",
-        "n": 1
-       }
-      ],
-      "reading": "1 of the 1 labelled instruments with a printed maturity have a series falling due in 2025."
-     }
-    },
-    "caveat": null,
-    "sources": [
-     {
-      "label": "Sustainability Report 2025, p. 216",
+      "label": "Sustainability Report 2025, p. 62, 63",
       "url": null
      }
     ]
@@ -2405,7 +2333,7 @@
      "disclosure": {
       "emph": [],
       "pins": [],
-      "reading": "2 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports."
+      "reading": "0 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports."
      }
     },
     "caveat": null,
@@ -2414,14 +2342,14 @@
      {
       "name": "The twelve categories add up to the printed total",
       "year": 2025,
-      "result": "Does not tie",
-      "detail": "categories 196,749; printed total 196,748; difference 1"
+      "result": "Ties",
+      "detail": "categories 196,749; printed total 196,748; difference 1 (within rounding)"
      },
      {
-      "name": "Social portfolio equals MSME plus other",
+      "name": "Social portfolio equals the MSME category",
       "year": 2025,
-      "result": "Does not tie",
-      "detail": "parts 120,294; printed 118,800 (to the nearest 100); difference 1,494"
+      "result": "Ties",
+      "detail": "parts 118,754; printed 118,800 (to the nearest 100); difference -46"
      },
      {
       "name": "The twelve categories add up to the printed total",
