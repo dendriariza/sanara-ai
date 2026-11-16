@@ -1,6 +1,6 @@
 import staff from "@/lib/gpf/staff.json";
 import pub from "@/lib/gpf/public.json";
-import { GpfRun } from "@/components/GpfRun";
+import { GpfRun, RUN_TICKERS } from "@/components/GpfRun";
 
 const T = ({ head, rows, num = [] as number[], wide = [] as number[] }: { head: string[]; rows: (string | null)[][]; num?: number[]; wide?: number[] }) => (
   <div className="gp-scroll">
@@ -16,7 +16,10 @@ const T = ({ head, rows, num = [] as number[], wide = [] as number[] }: { head: 
 );
 
 /** Staff view of the Green Project Financing pilot. Everything here is unreviewed working material. */
-export function GpfStaff() {
+export function GpfStaff({ company }: { company?: string }) {
+  const tickers = RUN_TICKERS;
+  const ticker = company && tickers.includes(company.toUpperCase()) ? company.toUpperCase() : pub.pilot.ticker;
+  const pilot = ticker === pub.pilot.ticker;          // the scoping sections below the run belong to the pilot company only
   const [main, impact, press] = staff.tables;
   // the workbook spells out the source of every row; the table needs only how it was read
   const how = (t: string) => (t.startsWith("2023 to 2025") ? "Checked; 2022 web" : /local file/.test(t) ? "Checked" : t.startsWith("Press") ? "Press" : /web reading/.test(t) ? "Web reading" : t);
@@ -28,14 +31,22 @@ export function GpfStaff() {
         <div>
           <div className="kicker">Admin / Dataset pilot</div>
           <h1>Green Project Financing</h1>
-          <p className="lede">Pilot company {pub.pilot.name} · definitions v{staff.version} · updated {staff.updated}</p>
+          <p className="lede">{pilot ? `Pilot company ${pub.pilot.name}` : `Company ${ticker}`} · definitions v{staff.version} · updated {staff.updated}</p>
         </div>
         <div className="meta"><a href="/admin/datasets/green-project-financing/progress/">Progress and definitions</a></div>
       </div>
       <p className="gp-warn"><b>Not reviewed.</b> Working material: the extraction run and the hand-read scoping figures it is scored against. Figures marked “web reading” have not been checked against the page of the file. Nothing here is on the public site, and none of it should be quoted.</p>
-      <nav className="gp-toc">{["Run", "Decisions", "Figures", "Checks", "Allocation", "Findings", "External", "Instruments", "Datapoints"].map((s) => <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav>
+      <nav className="gp-toc">{(pilot ? ["Run", "Decisions", "Figures", "Checks", "Allocation", "Findings", "External", "Instruments", "Datapoints"] : ["Run"]).map((s) => <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav>
 
-      <GpfRun />
+      {tickers.length > 1 && (
+        <nav className="an-switch" aria-label="Company">
+          {tickers.map((t) => <a key={t} href={`?c=${t}`} className={t === ticker ? "active" : undefined}>{t}</a>)}
+        </nav>
+      )}
+
+      <GpfRun ticker={ticker} />
+
+      {pilot && <>
 
       <div className="section" id="decisions">
         <h2>Decisions</h2>
@@ -94,6 +105,7 @@ export function GpfStaff() {
         <h2>Datapoints: where each was seen</h2>
         <T head={["ID", "Datapoint", "Status", "Seen at", "Value seen for 2025 (as printed)", "Decision"]} rows={dps.map((d) => [d.id, d.name, d.status, d.seenAt, d.value, d.decision ?? d.comment])} wide={[1, 3, 4]} />
       </div>
+      </>}
     </>
   );
 }

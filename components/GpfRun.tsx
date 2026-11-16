@@ -16,7 +16,8 @@ type RunFile = {
   checks: { id: string; name: string; year: number | null; ok: boolean | null; result?: string; detail: string }[];
   unmapped: { ref: string; table: string; label: string }[];
 };
-const data = runFile as unknown as RunFile;
+const ALL = runFile as unknown as Record<string, RunFile>;
+export const RUN_TICKERS = Object.keys(ALL);
 const STATUS: Record<string, string> = { not_chosen: "Printed, another value chosen", held: "Read but held back", wrong: "Different value", missing: "Not read" };
 const n = (x: number) => x.toLocaleString("en-US");
 const same = (a: string, b: string) => a.replace(/[^a-z0-9%]/gi, "").toLowerCase() === b.replace(/[^a-z0-9%]/gi, "").toLowerCase();
@@ -36,8 +37,9 @@ function Fig({ c, unit }: { c?: Cell; unit: string }) {
 }
 
 /** Results of the latest pilot run, as committed by the run itself. Unreviewed. */
-export function GpfRun() {
-  const r = data.run;
+export function GpfRun({ ticker }: { ticker: string }) {
+  const data = ALL[ticker];
+  const r = data?.run;
   if (!r) return (
     <div className="section" id="run">
       <h2>Extraction run</h2>
@@ -55,7 +57,9 @@ export function GpfRun() {
         <tbody>{data.runs.map((x) => <tr key={x.id}><td>{x.label}</td><td className="num">{x.pagesRead} of {x.pagesChosen}{x.pagesFailed.length ? ` (${x.pagesFailed.length} failed)` : ""}</td><td className="num">${x.cost.toFixed(2)}</td><td>{x.status}</td><td className="dim">{x.id}</td></tr>)}</tbody>
       </table></div>
       <dl className="gp-score">
-        <div className="big"><dt>Hand-read figures matched</dt><dd>{s.hit}<small> of {s.total}</small></dd></div>
+        {s.total > 0
+          ? <div className="big"><dt>Hand-read figures matched</dt><dd>{s.hit}<small> of {s.total}</small></dd></div>
+          : <div className="big"><dt>Hand-read figures matched</dt><dd>—<small> none hand-read for this company</small></dd></div>}
         <div><dt>Printed, another value chosen</dt><dd>{s.not_chosen}</dd></div>
         <div><dt>Read but held back</dt><dd>{s.held}</dd></div>
         <div><dt>Different value</dt><dd className={s.wrong ? "bad" : undefined}>{s.wrong}</dd></div>

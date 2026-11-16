@@ -1,0 +1,82 @@
+{
+ "BMRI": {
+  "name": "Bank Mandiri",
+  "industry": "Banking",
+  "pilot": true,
+  "documents": {
+   "SR 2025": [
+    "Sustainability Report 2025",
+    "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475"
+   ],
+   "SR 2024": [
+    "Sustainability Report 2024",
+    "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485"
+   ],
+   "SR 2022": [
+    "Sustainability Report 2022",
+    "https://bankmandiri.co.id/documents/20143/120927752/SR+Mandiri+Mar20b.pdf/afaf33df-ca83-e350-78a5-e99969af5d11?t=1679320769763"
+   ],
+   "GBR 2023": [
+    "Green Bond Report 2023",
+    "https://bankmandiri.co.id/documents/20143/120927752/Bank+Mandiri+Green+Bond+Report+2023+-+English.pdf/9ea1b429-7858-2536-b845-02dc7a19b6e7?t=1708523801132"
+   ],
+   "SBR 2023": [
+    "Sustainability Bond Report 2023",
+    "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+Sustainability+Bond+Report+2023.pdf/0979a1e0-9929-c665-371a-d5d9c10d906c?t=1690184285247"
+   ],
+   "SBR 2024": [
+    "Sustainability Bond Report 2024",
+    "https://www.bankmandiri.co.id/documents/38265486/271063758/Bank+Mandiri+Sustainability+Bond+Report+2024.pdf/ff8289e9-119e-851b-9c2c-600829bd1da7?t=1711028465501"
+   ],
+   "SBR 2025": [
+    "Sustainability Bond Report 2025",
+    "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025.pdf/1fc61a04-c577-6fac-85a4-80525b5ab451?t=1742293359288"
+   ],
+   "SBR 2025 review": [
+    "Sustainability Bond Report 2025, Annual Review",
+    "https://www.bankmandiri.co.id/documents/38265486/429715132/Bank+Mandiri+Sustainability+Bond+Report+2025+-+Annual+Review.pdf/6ae1f1dc-81fc-4dda-ff91-11e71affef53?t=1742293362529"
+   ],
+   "FS 2025": [
+    "Audited financial statements 2025",
+    "https://www.bankmandiri.co.id/en/web/ir/audited-financials"
+   ]
+  },
+  "notes": [
+   {
+    "text": "The independent assurance statement in the 2025 report covers training, diversity, local communities and customer privacy. The sustainable financing figures are outside its scope.",
+    "ref": "Sustainability Report 2025, p. 449, 450",
+    "doc": "SR 2025",
+    "page": 449
+   }
+  ],
+  "heldBack": [
+   {
+    "item": "Certified palm oil loans as a share of the land use category",
+    "why": "The loan balances are printed in a unit that looks wrong by a factor of a thousand. The ratio is shown once a reviewer has confirmed the unit."
+   },
+   {
+    "item": "Mining sector loans beside green lending",
+    "why": "The mining figure is consolidated and the green figures are bank only, so the two cannot be set side by side yet."
+   },
+   {
+    "item": "A second financed emissions figure printed on another page",
+    "why": "The 2025 report prints a much smaller figure under the same label. It is held until a reviewer has read the row."
+   }
+  ],
+  "caveats": {
+   "products": "Green loans and sustainability-linked loans are described in the report as limits, not outstanding balances, so the total is an upper bound."
+  }
+ },
+ "BBNI": {
+  "name": "Bank Negara Indonesia",
+  "industry": "Banking",
+  "documents": {
+   "SR 2025": [
+    "Sustainability Report 2025",
+    null
+   ]
+  },
+  "notes": [],
+  "heldBack": []
+ }
+}

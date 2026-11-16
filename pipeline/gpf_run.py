@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFS = ROOT / "taxonomy/green-financing/definitions.json"
 OUT = ROOT / "lib/gpf/run.json"
 RUNS = ROOT / "taxonomy/green-financing/runs"
+COMPANIES = ROOT / "taxonomy/green-financing/companies.json"
 PROMPT_VERSION = "g1.0"
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 6)
 
@@ -790,14 +791,16 @@ def assemble(payloads, spec):
 
 
 def latest_payloads():
-    """The latest stored run for each document."""
+    """The latest stored run for each document, grouped by company: {ticker: [payload, ...]}."""
     by = {}
     for f in sorted(RUNS.glob("gpf_*.json")):
         p = json.loads(f.read_text())
         if "pagetext" not in p: print(f"{f.name}: no page texts stored; skipped (re-run that document)", file=sys.stderr); continue
         if not p["run"].get("pagesRead"): print(f"{f.name}: no pages read; skipped", file=sys.stderr); continue
         by[p["run"]["doc"]] = p
-    return list(by.values())
+    out = {}
+    for p in by.values(): out.setdefault(p["run"]["ticker"], []).append(p)
+    return out
 
 
 def report(result):
@@ -837,18 +840,30 @@ def main():
             (RUNS / f"{p['run']['id']}.json").write_text(json.dumps(p, ensure_ascii=False) + "\n")
         new.append(p)
     if a.locate_only: return
-    payloads = latest_payloads() if not a.replay else new
-    if not payloads: sys.exit("no stored runs to combine")
-    result, docs, inst, alloc, imp, prim, dmap, ctx = assemble(payloads, spec)
-    OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
-    if not a.replay:
-        from gpf_analysis import build
-        an = build(ctx, dmap, result)
-        (OUT.parent / "analysis.json").write_text(json.dumps(an, ensure_ascii=False, indent=1) + "\n")
-        print(f"analysis: {len(an['charts'])} charts, {len(an['headline'])} headline indicators, {len(an['heldBack'])} items held back")
-    report(result)
+    groups = latest_payloads()
+    if a.replay:
+        groups = {}
+        for p in new: groups.setdefault(p["run"]["ticker"], []).append(p)
+    if not groups: sys.exit("no stored runs to combine")
+    companies = json.loads(COMPANIES.read_text())
+    pilot = next((t for t, c in companies.items() if c.get("pilot")), None)
+    results, analyses, stored = {}, {}, [[], [], [], [], set()]
+    for ticker in sorted(groups, key=lambda t: (t != pilot, t)):
+        # the hand-read figures in the definitions workbook belong to the pilot company; other companies are not scored against them
+        spec_t = spec if ticker == pilot else {**spec, "answerKey": [], "allocationKey": []}
+        result, docs, inst, alloc, imp, prim, dmap, ctx = assemble(groups[ticker], spec_t)
+        results[ticker] = result
+        if not a.replay:
+            from gpf_analysis import build
+            company = {"ticker": ticker, "name": ticker, **companies.get(ticker, {})}
+            analyses[ticker] = an = build(ctx, dmap, result, company)
+            print(f"{ticker} analysis: {len(an['charts'])} charts, {len(an['headline'])} headline indicators, {len(an['heldBack'])} items held back")
+        print(f"== {ticker}"); report(result)
+        stored[0] += docs; stored[1] += inst; stored[2] += alloc; stored[3] += imp; stored[4] |= prim
+    OUT.write_text(json.dumps(results, ensure_ascii=False, indent=1) + "\n")
+    if not a.replay: (OUT.parent / "analysis.json").write_text(json.dumps(analyses, ensure_ascii=False, indent=1) + "\n")
     if not a.no_db and not a.replay and os.environ.get("DATABASE_URL"):
-        try: store(docs, inst, alloc, imp, prim, dmap)
+        try: store(*stored, dmap)
         except Exception as e: print(f"database write failed ({type(e).__name__}: {e}); the results file was written", file=sys.stderr)
 
 

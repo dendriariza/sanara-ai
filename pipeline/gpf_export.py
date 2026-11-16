@@ -161,7 +161,7 @@ def main():
              "Audited financial statements 2025": ("Bank Mandiri", "https://www.bankmandiri.co.id/en/web/ir/audited-financials", "Loans by sector; related-party balances")}
     run_path = ROOT / "lib/gpf/run.json"
     if run_path.exists():
-        read = {RUN_TITLE.get(x["label"].upper() if "review" in x["label"].lower() else x["label"], x["label"]): x["pagesRead"] for x in json.loads(run_path.read_text())["runs"]}
+        read = {RUN_TITLE.get(x["label"].upper() if "review" in x["label"].lower() else x["label"], x["label"]): x["pagesRead"] for x in json.loads(run_path.read_text()).get("BMRI", {}).get("runs", [])}
         have = {d["title"] for d in docs}
         for t, (pub, url, use) in EXTRA.items():
             if t in read and t not in have: docs.append({"title": t, "publisher": pub, "url": url, "state": "none", "label": "", "use": use})
