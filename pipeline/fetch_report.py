@@ -60,15 +60,56 @@ def get_pdf(url, page):
     return None, "no method returned a PDF"
 
 
+PDF_ANY = re.compile(r'(?:https?:)?[\\/]*[A-Za-z0-9_.~%:/\\-]+\.pdf', re.I)
+
+
+def pdfs_in(text, base):
+    """Every .pdf address written anywhere in a page or data file, whether in a link or inside the data a page is built from."""
+    out = set()
+    for l in re.findall(r'href=["\']([^"\']+\.pdf[^"\']*)["\']', text, re.I): out.add(urllib.parse.urljoin(base, l))
+    for l in PDF_ANY.findall(text):
+        l = l.replace("\\/", "/").replace("\\", "")
+        if len(l) > 8: out.add(urllib.parse.urljoin(base, l))
+    return out
+
+
 def list_links(page, match):
+    """PDF addresses on a report page. Many sites build the list in the browser from a data address; when the page itself has none,
+    the page's own scripts are read for data addresses on the same site, and those are read too. Nothing behind a login is tried."""
     op, _ = opener()
     st, body, note = fetch(page, BROWSER, op)
     if not body: sys.exit(f"could not read {page}: status {st} {note}")
     html = body.decode("utf-8", "replace")
-    links = sorted({urllib.parse.urljoin(page, l) for l in re.findall(r'href=["\']([^"\']+\.pdf[^"\']*)["\']', html, re.I)})
-    links = [l for l in links if not match or re.search(match, l, re.I)]
+    site = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(page))
+    links = pdfs_in(html, page); seen = {}
+    if not links:
+        scripts = [urllib.parse.urljoin(page, x) for x in re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', html)]
+        scripts = [x for x in scripts if x.startswith(site)][:25]
+        print(f"no PDF links in the page itself; reading {len(scripts)} of its scripts for data addresses")
+        apis = set()
+        for src in scripts:
+            time.sleep(1); st, js, _ = fetch(src, {**BROWSER, "Referer": page}, op)
+            if not js: continue
+            js = js.decode("utf-8", "replace")
+            for a in re.findall(r'["\'`]((?:https?://[^"\'`\s]+)?/api/[A-Za-z0-9_./?=&{}$-]*)["\'`]', js): apis.add(a)
+            for x in re.findall(r'["\'`](https?://[^"\'`\s]+)["\'`]', js):
+                if "api" in x.lower() and urllib.parse.urlsplit(x).netloc.endswith(urllib.parse.urlsplit(page).netloc.replace("www.", "")): apis.add(x)
+        for a in sorted(apis)[:60]: print("   data address:", a)
+        words = [w for w in re.split(r"[^a-z]+", urllib.parse.urlsplit(page).path.lower()) if len(w) > 3]
+        for a in sorted(apis):
+            if "$" in a or "{" in a or not any(w in a.lower() for w in words + ["report", "laporan", "document", "file", "download"]): continue
+            u = urllib.parse.urljoin(site + "/", a)
+            if not u.startswith(site): continue
+            time.sleep(1); st, data, _ = fetch(u, {**BROWSER, "Accept": "application/json, */*", "Referer": page}, op)
+            if not data or st != 200: print(f"   {u}: status {st}"); continue
+            text = data.decode("utf-8", "replace"); found = pdfs_in(text, site + "/")
+            print(f"   {u}: {len(text):,} characters, {len(found)} PDF addresses")
+            for l in found:
+                i = text.replace("\\/", "/").find(l.rsplit("/", 1)[-1]); seen[l] = re.sub(r"\s+", " ", text[max(0, i - 260):i])[-260:] if i >= 0 else ""
+            links |= found
+    links = sorted(l for l in links if not match or re.search(match, l + " " + seen.get(l, ""), re.I))
     print(f"{len(links)} PDF links on {page}" + (f" matching {match!r}" if match else ""))
-    for l in links: print("  ", l)
+    for l in links: print("  ", l, ("   << " + seen[l]) if seen.get(l) else "")
 
 
 def main():
