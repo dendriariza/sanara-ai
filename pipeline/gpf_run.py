@@ -39,6 +39,9 @@ PROMPT_VERSION = "g1.0"
 DATASET = "gpf"                 # which dataset this run is for; use_dataset() swaps the settings below for another one
 RUN_PREFIX = "gpf"              # stored run files are <prefix>_<time>_<id>.json
 TARGET_DPS = {"SF02"}           # datapoints that are themselves a target: the only ones a "target" column is read into
+STRONG = []                     # patterns that make a page worth reading on their own (none for this dataset)
+SKIP_PAGE = None                # function(raw page text) -> True for pages never read (none for this dataset)
+ROUTE = None                    # function(datapoint id, printed unit) -> datapoint id, for datapoints told apart by their unit
 ANALYSIS = "gpf_analysis"       # module whose build() turns the combined figures into the public analysis
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 6)
 
@@ -71,17 +74,24 @@ def locate(pages, defs, max_pages):
         t = texts[p["page"]]
         if len(t) < 200 and not p["layout"]: continue
         if len(re.findall(r"\.{8,}\s*\d{1,3}", p["raw"] or "")) >= 6: continue                 # contents pages
+        if SKIP_PAGE and SKIP_PAGE(p["raw"], p["page"], len(pages)): continue
         hit = {i: sum(k in t for k in ks) for i, ks in kws.items()}
         dps = sorted(i for i, n in hit.items() if n)
         bond = sum(w in t for w in BOND_WORDS)
         policy = sum(w in t for w in POLICY_WORDS) if any(w in t for w in FOSSIL) else 0
         score = len(dps) + sum(min(n, 3) for n in hit.values()) * 0.5 + (3 if p["layout"] else 0) + bond * 1.5 + (6 if policy >= 2 else 0)
         take = len(dps) >= 5 or (p["layout"] and len(dps) >= 3) or bond >= 3 or (p["layout"] and bond >= 2) or policy >= 2
+        if not take and STRONG and any(rx.search(p["raw"] or "") for rx in STRONG): take = True; score += 2
         info[p["page"]] = {"page": p["page"], "score": round(score, 1), "datapoints": dps, "bond": bond, "policy": policy, "table": bool(p["layout"]), "take": take}
     for n in sorted(info):
         prev = info.get(n - 1)
         if not info[n]["take"] and prev and prev["take"] and prev["bond"] >= 2 and (info[n]["bond"] >= 1 or info[n]["table"]):
             info[n]["take"] = True; info[n]["score"] = max(info[n]["score"], prev["score"] - 1)
+    if DATASET != "gpf":                                  # data tables run over several pages: a table page after a chosen table page continues it
+        for n in sorted(info):
+            prev = info.get(n - 1)
+            if not info[n]["take"] and prev and prev["take"] and prev["table"] and info[n]["table"] and info[n]["datapoints"]:
+                info[n]["take"] = True; info[n]["score"] = max(info[n]["score"], prev["score"] - 1)
     out = sorted((x for x in info.values() if x["take"]), key=lambda x: -x["score"])
     return out[:max_pages]
 
@@ -273,6 +283,7 @@ def flatten(page, res, dmap, fy):
         cols = [col_year(c) for c in heads]
         for r in t.get("rows") or []:
             dp = r.get("datapoint_id"); label = (r.get("label") or "").strip()
+            if ROUTE and dp in dmap: dp = ROUTE(dp, (r.get("unit") or "") + " " + label)
             if dp not in dmap:
                 if dp is None and any(parse_number(c) is not None for c in r.get("cells") or []): unmapped.append({"page": page, "table": t.get("title") or "", "label": label})
                 continue
@@ -305,6 +316,7 @@ def flatten(page, res, dmap, fy):
                 cells.append(cs[0])
     for f in res.get("figures") or []:
         dp = f.get("datapoint_id")
+        if ROUTE and dp in dmap: dp = ROUTE(dp, (f.get("unit") or "") + " " + (f.get("value") or ""))
         if dp not in dmap or not f.get("year"): continue
         val = parse_number(f.get("value") or "")
         if val is None: continue
@@ -491,6 +503,7 @@ def same_figure(a, b):
     21.11% and 21.1%). When neither unit could be converted (tonnes against million tonnes), powers of a thousand are tried."""
     if a["norm"] is None or b["norm"] is None: return False
     if same_num(a["norm"], b["norm"]): return True
+    if DATASET != "gpf" and not (a["dash"] or b["dash"]) and abs(a["norm"] - b["norm"]) <= max(step(a), step(b)) + 1e-9 and abs(a["norm"] - b["norm"]) <= 2e-6 * max(abs(a["norm"]), abs(b["norm"])): return True
     if a["dash"] or b["dash"]: return False
     fine, coarse = (a, b) if step(a) <= step(b) else (b, a)
     ks = [1.0]
@@ -880,6 +893,7 @@ def use_dataset(name):
     globals().update(DATASET="ce", RUN_PREFIX="ce", PROMPT_VERSION="c1.0", ANALYSIS="ce_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
                      COMPANIES=base / "companies.json", OUT=ROOT / "lib/ce/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
                      GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS, to_unit=P.to_unit, ukind=P.ukind,
+                     STRONG=P.STRONG, SKIP_PAGE=P.skip_page, ROUTE=P.route,
                      run_checks=lambda rows, snaps, years: P.run_checks(me, rows, years))
 
 

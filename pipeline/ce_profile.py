@@ -4,7 +4,7 @@ Only four things differ: the instructions given with each page, how units are br
 worth reading for policy statements, and the arithmetic checks. Reading, comparing the two readings, the on-page gates and the
 choice of a primary figure are shared code in gpf_run.py.
 """
-import re
+import itertools, re
 
 # keywords too common in a coal miner's report to say anything about one page
 GENERIC = {"solar", "diesel", "direksi", "dewan komisaris", "komite", "committee", "governance", "segmen", "skenario", "independent",
@@ -16,6 +16,39 @@ POLICY_WORDS = ["net zero", "net-zero", "nze", "emission reduction target", "tar
                 "analisis skenario", "internal carbon price", "harga karbon", "carbon pricing", "tcfd", "ifrs s2", "physical risk", "risiko fisik",
                 "transition risk", "risiko transisi", "business as usual", "base year", "tahun dasar", "ptbae", "batas atas emisi", "carbon credit",
                 "kredit karbon", "ghg protocol", "iso 14064", "limited assurance", "operational control"]
+
+
+# a single sentence can carry a datapoint on a page with no other keyword: a page matching any of these is read
+_N = r"\d[\d.,]*"
+STRONG = [re.compile(x, re.I | re.S) for x in (
+    rf"(produksi|production|penjualan|sales)[^.]{{0,90}}{_N}\s*(juta|million)\s*(ton|mt)\b",
+    rf"(cadangan|reserves)[^.]{{0,90}}{_N}\s*(miliar|billion|juta|million)\s*ton",
+    rf"(overburden|tanah penutup|stripping ratio|nisbah kupas)[^.]{{0,90}}{_N}",
+    r"(parent entity|entitas induk)[^.]{0,200}(report|laporan)|(report|laporan)[^.]{0,200}(parent entity|entitas induk)",
+    r"(board|dewan komisaris|direksi|komite|committee)[^.]{0,160}(climate|iklim)",
+    r"assurance statement|pernyataan penjaminan|independent assurance|limited assurance",
+    rf"{_N}\s*(mwp|kwp)\b", rf"(pltu|coal-fired|steam power)[^.]{{0,90}}{_N}\s*mw\b",
+    r"(ghg protocol|iso 14064|ipcc)[^.]{0,160}(emis|emission)", r"(non-coal|non batu ?bara)[^.]{0,120}%")]
+
+
+def skip_page(raw, page, total):
+    """Contents pages at the front and standards index pages at the back name every topic and carry no figures of their own."""
+    raw = raw or ""
+    big = len(re.findall(r"\b\d{1,3}(?:[.,]\d{3})+(?:[.,]\d+)?\b|\b\d+[.,]\d+\b", raw))
+    small = len(re.findall(r"(?<![\d.,])\d{1,3}(?![\d.,%])", raw))
+    if page <= 12 and big <= 2 and small >= 15: return True
+    index = re.search(r"content index|indeks|cross.?reference|referensi silang|alignment of|keselarasan|kesesuaian", raw, re.I)
+    return bool(page > 0.85 * total and index and big <= 2 and not re.search(r"assurance|penjaminan", raw, re.I))
+
+
+def route(dp, unit):
+    """Intensity per tonne and per revenue are two datapoints that pages print side by side; the printed unit decides which one a figure is."""
+    u = (unit or "").lower()
+    per_rev = bool(re.search(r"rp|idr|usd|rupiah|revenue|pendapatan", u)); per_ton = bool(re.search(r"/\s*ton|per\s*ton", u))
+    pair = {"EM11": "EM12", "EM12": "EM11", "EN04": "EN07", "EN07": "EN04"}
+    if dp in ("EM11", "EN04") and per_rev: return pair[dp]
+    if dp in ("EM12", "EN07") and per_ton and not per_rev: return pair[dp]
+    return dp
 
 
 def system(gpf_system):
@@ -98,6 +131,9 @@ def ukind(unit, raw):
 
 
 # ------------------------------------------------------------------------------------------------ checks
+def alts_first(alts): return tuple(a[0] for a in alts)
+
+
 def run_checks(G, rows, years):
     """C1  Scope 1 + Scope 2 against the printed Scope 1 and 2 total
        C2  Scope 1 + land-use change against the printed second total
@@ -113,9 +149,19 @@ def run_checks(G, rows, years):
             ps = [prim(p, y) for p in parts]; t = prim(tot, y)
             if not t or not all(ps) or any(x["norm"] is None for x in ps + [t]): continue
             if any(fam(x) not in ("co2", None) for x in ps + [t]): continue
-            s = sum(x["norm"] for x in ps); diff = s - t["norm"]; room = max(0.5, (sum(G.step(x) for x in ps) + G.step(t)) / 2)
+            # every printed figure is rounded and Scope 1 is itself a sum of rounded rows: half a unit of the coarsest figure, per figure
+            room = max(0.5, (len(ps) + 1) * max(G.step(x) for x in ps + [t]) / 2)
+            # a part printed with two values on neighbouring pages: the total may tie with the other print
+            alts = [[(x["norm"], None)] + [(to_unit(o["value"], o["unit"], "tCO2e"), o["refs"][0]) for o in rows[(p, y)]["others"] if o["kind"] == "conflict"] for p, x in zip(parts, ps)]
+            best = None
+            for combo in itertools.product(*alts):
+                diff = sum(v for v, _ in combo) - t["norm"]
+                if best is None or abs(diff) < abs(best[0]): best = (diff, combo)
+                if abs(sum(v for v, _ in alts_first(alts)) - t["norm"]) <= room + 1e-6: best = (sum(v for v, _ in alts_first(alts)) - t["norm"], alts_first(alts)); break
+            diff, combo = best; s_ = sum(v for v, _ in combo); used = [r for _, r in combo if r]
             out.append({"id": cid, "name": name, "year": y, "ok": abs(diff) <= room + 1e-6,
-                        "detail": f"parts {s:,.0f}; printed {t['norm']:,.0f}; difference {diff:,.0f}" + (" (within rounding)" if 0.5 <= abs(diff) <= room else ""),
+                        "detail": f"parts {s_:,.0f}; printed {t['norm']:,.0f}; difference {diff:,.0f}" + (" (within rounding)" if 0.5 <= abs(diff) <= room else "")
+                                  + (f"; ties using the figure printed on {', '.join(used)}" if used and abs(diff) <= room + 1e-6 else ""),
                         "cells": parts + [tot]})
         e, p, i = prim("EM04", y), prim("OP01", y), prim("EM11", y)
         if e and p and i and all(x["norm"] for x in (e, p, i)) and fam(p) == "tonne" and fam(e) in ("co2", None):

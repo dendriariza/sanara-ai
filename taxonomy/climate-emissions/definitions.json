@@ -1,5 +1,5 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "dataset": "climate-emissions",
  "industry": "Coal mining",
  "datapoints": [
@@ -20,7 +20,9 @@
     "total produksi",
     "production volume",
     "volume produksi",
-    "realisasi produksi"
+    "realisasi produksi",
+    "juta ton",
+    "million tons"
    ],
    "blockName": "Operating base"
   },
@@ -39,7 +41,9 @@
     "penjualan batu bara",
     "penjualan batubara",
     "sales volume",
-    "volume penjualan"
+    "volume penjualan",
+    "juta ton",
+    "million tons"
    ],
    "blockName": "Operating base"
   },
@@ -524,9 +528,9 @@
   {
    "id": "EN04",
    "block": "C",
-   "name": "Energy intensity",
-   "definition": "Energy used per tonne of coal produced, or per unit of revenue, as the company prints it.",
-   "rule": "Record the figure and its unit exactly as printed, for each year column. Record the unit exactly as printed (GJ/ton, GJ/Million Rp). Do not calculate it.",
+   "name": "Energy intensity per tonne of coal",
+   "definition": "Energy used per tonne of coal produced, as the company prints it.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level only. A row for one mine, port, unit or subsidiary is not this datapoint, even when its label is the same; leave it unmapped. If the report prints only site figures and no company figure, record nothing. Do not calculate it.",
    "type": "Number",
    "unit": "GJ per tonne",
    "allowed": "Decimal",
@@ -534,9 +538,7 @@
    "keywords": [
     "energy intensity",
     "intensitas energi",
-    "gj/ton",
-    "gj/juta",
-    "gj/million"
+    "gj/ton"
    ],
    "blockName": "Energy"
   },
@@ -579,6 +581,26 @@
     "sumber energi terbarukan",
     "renewable source",
     "energi baru terbarukan"
+   ],
+   "blockName": "Energy"
+  },
+  {
+   "id": "EN07",
+   "block": "C",
+   "name": "Energy intensity per revenue",
+   "definition": "Energy used per unit of revenue, as the company prints it.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Record the unit exactly as printed (for example 'GJ/Million Rp').",
+   "type": "Number",
+   "unit": "GJ per IDR million",
+   "allowed": "Decimal",
+   "scope": "Company",
+   "keywords": [
+    "energy intensity",
+    "intensitas energi",
+    "gj/juta",
+    "gj/million",
+    "per pendapatan",
+    "per revenue"
    ],
    "blockName": "Energy"
   },
@@ -752,7 +774,7 @@
   {
    "id": "TR09",
    "block": "D",
-   "name": "Carbon credits or offsets used toward the target",
+   "name": "Offsets or sequestration counted toward the target",
    "definition": "Whether the company counts carbon credits, offsets or sequestration toward its emission targets.",
    "rule": "Y only if the report says credits, offsets or sequestration are counted toward a target or the net-zero pathway; copy the sentence. Selling credits is not using them.",
    "type": "Y/N",
@@ -814,7 +836,9 @@
     "terkait iklim",
     "ifrs s2",
     "tcfd",
-    "governance"
+    "governance",
+    "risk monitoring committee",
+    "komite pemantau risiko"
    ],
    "blockName": "Climate risk and governance"
   },

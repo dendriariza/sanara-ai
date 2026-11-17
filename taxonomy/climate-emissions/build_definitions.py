@@ -29,10 +29,10 @@ def stmt(i, name, typ, allowed, definition, rule, kw):
 # ---------------------------------------------------------------- A operating base
 num("OP01", "Coal production", "Million tonnes", "Coal mined by the company and its consolidated mines in the year.",
     f"{PRINTED} {COMPANY} Production, not sales or shipments. A production target or plan is not recorded.",
-    ["coal production", "produksi batu bara", "produksi batubara", "total produksi", "production volume", "volume produksi", "realisasi produksi"])
+    ["coal production", "produksi batu bara", "produksi batubara", "total produksi", "production volume", "volume produksi", "realisasi produksi", "juta ton", "million tons"])
 num("OP02", "Coal sales volume", "Million tonnes", "Coal sold in the year, domestic and export together.",
     f"{PRINTED} {COMPANY} The total only; domestic and export rows are left unmapped.",
-    ["coal sales", "penjualan batu bara", "penjualan batubara", "sales volume", "volume penjualan"])
+    ["coal sales", "penjualan batu bara", "penjualan batubara", "sales volume", "volume penjualan", "juta ton", "million tons"])
 num("OP03", "Overburden removed", "Million bcm", "Waste rock and soil removed to reach the coal, in the year.",
     f"{PRINTED} {COMPANY}", ["overburden", "tanah penutup", "pengupasan", "lapisan penutup", "bcm"])
 num("OP04", "Stripping ratio", "bcm per tonne", "Overburden removed per tonne of coal mined, as the company prints it.",
@@ -110,15 +110,17 @@ num("EN02", "Diesel and biodiesel consumption", "Kilolitres", "Diesel fuel (incl
 num("EN03", "Electricity consumption", "MWh", "Electricity used in the year, purchased and self-generated together where a total is printed.",
     f"{PRINTED} {COMPANY} The unit as printed (kWh, MWh or GJ); do not convert between energy units.",
     ["electricity consumption", "penggunaan listrik", "konsumsi listrik", "kwh", "mwh", "listrik pln", "purchased electricity"])
-num("EN04", "Energy intensity", "GJ per tonne", "Energy used per tonne of coal produced, or per unit of revenue, as the company prints it.",
-    f"{PRINTED} Record the unit exactly as printed (GJ/ton, GJ/Million Rp). Do not calculate it.",
-    ["energy intensity", "intensitas energi", "gj/ton", "gj/juta", "gj/million"], allowed="Decimal")
+num("EN04", "Energy intensity per tonne of coal", "GJ per tonne", "Energy used per tonne of coal produced, as the company prints it.",
+    f"{PRINTED} {COMPANY} Do not calculate it.", ["energy intensity", "intensitas energi", "gj/ton"], allowed="Decimal")
 num("EN05", "Renewable power capacity installed", "MWp", "Solar and other renewable generating capacity the company has installed and operating at year end.",
     f"{PRINTED} Operating capacity only. Capacity that is planned, under study or under construction is not recorded here.",
     ["plts", "solar pv", "mwp", "kwp", "tenaga surya", "renewable capacity", "kapasitas terpasang", "installed capacity", "energi baru terbarukan"])
 num("EN06", "Renewable energy consumed", "GJ", "Energy from renewable sources used inside the organisation in the year, as a printed line.",
     f"{PRINTED} {COMPANY} The biodiesel portion of a blend counts only where the company itself totals it as renewable.",
     ["renewable energy", "energi terbarukan", "sumber energi terbarukan", "renewable source", "energi baru terbarukan"])
+
+num("EN07", "Energy intensity per revenue", "GJ per IDR million", "Energy used per unit of revenue, as the company prints it.",
+    f"{PRINTED} Record the unit exactly as printed (for example 'GJ/Million Rp').", ["energy intensity", "intensitas energi", "gj/juta", "gj/million", "per pendapatan", "per revenue"], allowed="Decimal")
 
 # ---------------------------------------------------------------- D targets and transition
 num("TR01", "Net-zero target year", "Year", "The year by which the company says it will reach net-zero emissions.",
@@ -147,7 +149,7 @@ num("TR07", "Coal-fired power capacity owned", "MW", "Generating capacity of coa
 num("TR08", "Revenue from outside coal", "% of revenue", "Share of revenue that does not come from selling coal.",
     f"{PRINTED} Only a share the report prints. Do not calculate it from segment figures.",
     ["non-coal", "non batu bara", "non-batubara", "diversifikasi", "diversification", "kontribusi pendapatan", "revenue contribution", "segmen"], allowed="0–100")
-stmt("TR09", "Carbon credits or offsets used toward the target", "Y/N", "Y; N",
+stmt("TR09", "Offsets or sequestration counted toward the target", "Y/N", "Y; N",
      "Whether the company counts carbon credits, offsets or sequestration toward its emission targets.",
      "Y only if the report says credits, offsets or sequestration are counted toward a target or the net-zero pathway; copy the sentence. Selling credits is not using them.",
      ["offset", "carbon credit", "kredit karbon", "spe-grk", "sequestration", "penyerapan karbon", "carbon trading", "perdagangan karbon", "reforestation"])
@@ -159,7 +161,7 @@ num("TR10", "Low-carbon capital expenditure", "IDR billion", "Money spent in the
 stmt("CR01", "Board-level oversight of climate", "Y/N", "Y; N",
      "Whether the board of directors or commissioners, or a named board committee, is stated as responsible for climate-related risks and opportunities.",
      "Y only if the report names the body and says it oversees climate matters; copy the sentence.",
-     ["oversight", "pengawasan", "dewan komisaris", "direksi", "committee", "komite", "climate-related", "terkait iklim", "ifrs s2", "tcfd", "governance"])
+     ["oversight", "pengawasan", "dewan komisaris", "direksi", "committee", "komite", "climate-related", "terkait iklim", "ifrs s2", "tcfd", "governance", "risk monitoring committee", "komite pemantau risiko"])
 stmt("CR02", "Climate scenario analysis performed", "Y/N", "Y; N",
      "Whether the company says it has tested its business against climate scenarios.",
      "Y only if the report says a scenario analysis was carried out; copy the sentence. A plan to do one is N.",
@@ -196,6 +198,6 @@ stmt("CR09", "Financial effect of climate risk quantified", "Y/N", "Y; N",
 for d in D: d["blockName"] = B[d["block"]]
 ids = [d["id"] for d in D]
 assert len(ids) == len(set(ids))
-out = {"version": "0.1", "dataset": "climate-emissions", "industry": "Coal mining", "datapoints": D, "answerKey": [], "allocationKey": []}
+out = {"version": "0.2", "dataset": "climate-emissions", "industry": "Coal mining", "datapoints": D, "answerKey": [], "allocationKey": []}
 (pathlib.Path(__file__).parent / "definitions.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
 print(len(D), "datapoints;", {b: sum(d["block"] == b for d in D) for b in B})
