@@ -1,0 +1,46 @@
+{
+ "PTBA": {
+  "company": {
+   "ticker": "PTBA",
+   "name": "Bukit Asam",
+   "industry": "Coal mining"
+  },
+  "years": [
+   2023,
+   2025
+  ],
+  "updated": "17 November 2026",
+  "definitions": "0.1",
+  "lenses": [
+   {
+    "key": "investor",
+    "name": "Investor",
+    "question": "How exposed is the business to the move away from coal?",
+    "charts": []
+   },
+   {
+    "key": "sustainability",
+    "name": "Sustainability",
+    "question": "Are emissions and energy use falling, and against what target?",
+    "charts": []
+   },
+   {
+    "key": "disclosure",
+    "name": "Disclosure quality",
+    "question": "How far do the reports agree with themselves and with each other?",
+    "charts": []
+   }
+  ],
+  "headline": [],
+  "charts": [],
+  "bonds": [],
+  "heldBack": [],
+  "documents": [
+   {
+    "label": "Sustainability Report 2025",
+    "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf",
+    "pages": 58
+   }
+  ]
+ }
+}
