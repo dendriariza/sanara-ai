@@ -2071,8 +2071,8 @@
    },
    {
     "label": "Arithmetic checks that do not tie",
-    "value": "1 of 11",
-    "note": "1 figures printed two ways",
+    "value": "0 of 11",
+    "note": "0 figures printed two ways",
     "lens": "disclosure"
    }
   ],
@@ -2123,13 +2123,13 @@
        {
         "x": "2025",
         "series": "sf",
-        "text": "In 2025 sustainable financing grew 8.6%.",
+        "text": "From 2023 to 2025 sustainable financing grew 8.6%.",
         "n": 1
        },
        {
         "x": "2025",
         "series": "loans",
-        "text": "In 2025 total loans grew 28.6%.",
+        "text": "From 2023 to 2025 total loans grew 28.6%.",
         "n": 2
        }
       ],
@@ -2150,7 +2150,7 @@
       "reading": "The denominator of the share is not printed in the sustainability reports and is worked out here from the share itself."
      }
     },
-    "caveat": null,
+    "caveat": "2024 not drawn: the share of total loans for that year is held or not located, so total loans cannot be implied.",
     "sources": [
      {
       "label": "Sustainability Report 2025, p. 7, 10, 63",
@@ -2454,8 +2454,8 @@
     "kind": "share",
     "unit": "% of proceeds",
     "x": [
-     "Dec 2022",
-     "Dec 2022",
+     "Dec 2022 (SR 2023)",
+     "Dec 2022 (SR 2024)",
      "Dec 2024"
     ],
     "series": [
@@ -2464,8 +2464,8 @@
       "label": "Natural resources and land use",
       "slot": 1,
       "values": [
-       18.3,
        1.4,
+       18.3,
        5.6
       ]
      },
@@ -2474,9 +2474,19 @@
       "label": "Renewable energy",
       "slot": 2,
       "values": [
-       7.9,
        11.2,
+       7.9,
        40.2
+      ]
+     },
+     {
+      "key": "cleantransport",
+      "label": "Clean transportation",
+      "slot": 4,
+      "values": [
+       61.8,
+       53.1,
+       46.5
       ]
      },
      {
@@ -2484,19 +2494,9 @@
       "label": "Green buildings",
       "slot": 5,
       "values": [
-       7.7,
        10.3,
+       7.7,
        6.1
-      ]
-     },
-     {
-      "key": "sustainabletrans",
-      "label": "Sustainable Transportation",
-      "slot": 7,
-      "values": [
-       53.1,
-       61.8,
-       46.5
       ]
      },
      {
@@ -2504,8 +2504,8 @@
       "label": "Waste to energy and waste management",
       "slot": 8,
       "values": [
-       13.0,
        15.3,
+       13.0,
        1.7
       ]
      }
@@ -2516,19 +2516,19 @@
       "emph": [
        "naturalresources",
        "renewable",
+       "cleantransport",
        "greenbuilding",
-       "sustainabletrans",
        "waste"
       ],
       "pins": [
        {
         "x": "Dec 2024",
         "series": null,
-        "text": "Between December 2022 and December 2024, 32% of the allocation moved to different categories.",
+        "text": "Between December 2022 and December 2024, 33% of the allocation moved to different categories.",
         "n": 1
        }
       ],
-      "reading": "The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by 32% between December 2022 and December 2024."
+      "reading": "The amount allocated rose from IDR3,853 billion at December 2022 to IDR5,000 billion at December 2024; each share is of the amount allocated at that date. The categories changed by 33% over the same period."
      },
      "sustainability": {
       "emph": [
@@ -2538,14 +2538,14 @@
        {
         "x": "Dec 2024",
         "series": "renewable",
-        "text": "Renewable energy: 8% of proceeds at December 2022, 40% at December 2024.",
+        "text": "Renewable energy: 11% of proceeds at December 2022, 40% at December 2024.",
         "n": 1
        }
       ],
-      "reading": "The largest shift is in renewable energy, from 8% to 40% of proceeds."
+      "reading": "The largest shift is in renewable energy, from 11% to 40% of proceeds."
      }
     },
-    "caveat": null,
+    "caveat": "Two reports give the same date, December 2022, with different amounts: SR 2023 p. 133 prints IDR3,853 billion and SR 2024 p. 178 prints IDR4,363 billion. Both are shown as printed.",
     "sources": [
      {
       "label": "Sustainability Report 2025, p. 217",
@@ -2699,7 +2699,7 @@
      "disclosure": {
       "emph": [],
       "pins": [],
-      "reading": "1 of 11 arithmetic checks do not tie; 1 figures are printed two ways; 0 figures were restated between reports; 10 of 10 bond allocation checks tie."
+      "reading": "0 of 11 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports; 10 of 10 bond allocation checks tie."
      }
     },
     "caveat": null,
@@ -2709,7 +2709,7 @@
       "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/2025/LKFS-BNI-Bilingual-31-Des2025.pdf"
      },
      {
-      "label": "Sustainability Report 2025, p. 7, 20, 217, 218",
+      "label": "Sustainability Report 2025, p. 217, 218",
       "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf"
      },
      {
@@ -2773,7 +2773,7 @@
      {
       "name": "Green portfolio equals categories 1 to 11",
       "year": 2022,
-      "result": "Does not tie",
+      "result": "Ties",
       "detail": "parts 59,766; printed 59,769 (to the nearest 1); difference -3"
      },
      {
@@ -2789,13 +2789,7 @@
       "detail": "categories 143,266; printed total 143,266; difference 0"
      }
     ],
-    "conflicts": [
-     {
-      "name": "Sustainability-linked loans",
-      "year": 2025,
-      "detail": "primary 6.6 Rp trillion (SR 2025 p. 20); also 397 USD million (SR 2025 p. 7)"
-     }
-    ],
+    "conflicts": [],
     "restated": [],
     "notes": []
    }

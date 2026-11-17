@@ -99,15 +99,18 @@ def build(ctx, dmap, result, company):
         b = yg[0]; sf = {y: V("SF01", y, "growth") for y in yg}; [V("SF03", y, "growth") for y in yg]
         isf = {y: sf[y] / sf[b] * 100 for y in yg}; il = {y: L[y] / L[b] * 100 for y in yg}
         t = yg[-1]; gsf = (sf[t] / sf[yg[-2]] - 1) * 100; gl = (L[t] / L[yg[-2]] - 1) * 100
+        gap = [str(y) for y in range(int(b) + 1, int(t)) if str(y) not in [str(v) for v in yg]]
+        span = f"In {t}" if int(yg[-2]) == int(t) - 1 else f"From {yg[-2]} to {t}"     # a year with no usable share is skipped; say so rather than call a two-year change annual
         chart("growth", f"Sustainable financing and total loans, {b} = 100", "line", f"Index, {b} = 100", yg,
               [{"key": "sf", "label": "Sustainable financing", "slot": 1, "values": [round(isf[y], 1) for y in yg]},
                {"key": "loans", "label": "Total loans (implied)", "slot": 2, "values": [round(il[y], 1) for y in yg]}],
               "Sustainable financing is the printed KKUB total. Total loans = KKUB total / (KKUB share of total loans / 100), both as printed. Each series is divided by its own first year and multiplied by 100.",
-              {"lending": lens(emph=["sf", "loans"], pins=[pin(t, "sf", f"In {t} sustainable financing {grew(gsf)}."), pin(t, "loans", f"In {t} total loans {grew(gl)}.")],
+              {"lending": lens(emph=["sf", "loans"], pins=[pin(t, "sf", f"{span} sustainable financing {grew(gsf)}."), pin(t, "loans", f"{span} total loans {grew(gl)}.")],
                                reading=(f"From {b} to {t}, sustainable financing grew {pct(isf[t] - 100, 0)} and total loans {pct(il[t] - 100, 0)}." if isf[t] >= 100 and il[t] >= 100 else
                                         f"From {b} to {t}, sustainable financing {grew(isf[t] - 100, 0)} and total loans {grew(il[t] - 100, 0)}.")),
                "disclosure": lens(emph=["loans"], pins=[pin(t, "loans", "Total loans are not printed beside the sustainable figure. They are implied from the bank's own share of total loans.")],
-                                  reading="The denominator of the share is not printed in the sustainability reports and is worked out here from the share itself.")})
+                                  reading="The denominator of the share is not printed in the sustainability reports and is worked out here from the share itself.")},
+              caveat=(f"{', '.join(gap)} not drawn: the share of total loans for {'that year' if len(gap) == 1 else 'those years'} is held or not located, so total loans cannot be implied." if gap else None))
 
     # ------------------------------------------------------------------ 2 share
     ys = [y for y in Y if V("SF03", y)]
@@ -235,8 +238,8 @@ def build(ctx, dmap, result, company):
     # ------------------------------------------------------------------ 7 allocation snapshots per bond
     # allocation categories as the bond reports name them, in English or Indonesian: key, label, colour slot, spellings
     CATN = [("renewable", "Renewable energy", 2, ["renewable", "energiterbarukan", "energibaru"]),
-            ("naturalresources", "Natural resources and land use", 1, ["naturalresources", "sumberdayaalam", "penggunaantanah", "penggunaanlahan"]),
-            ("cleantransport", "Clean transportation", 4, ["cleantransport", "transportasiramahlingkungan", "transportasibersih"]),
+            ("naturalresources", "Natural resources and land use", 1, ["naturalresources", "sustainablenatural", "sumberdayaalam", "penggunaantanah", "penggunaanlahan"]),
+            ("cleantransport", "Clean transportation", 4, ["cleantransport", "sustainabletranspor", "greentranspor", "environmentallyfriendlytranspor", "transportasiramahlingkungan", "transportasibersih"]),
             ("water", "Water and wastewater", 6, ["water", "airlimbah", "pengelolaanair"]),
             ("greenbuilding", "Green buildings", 5, ["greenbuilding", "gedungberwawasan", "bangunanberwawasan", "bangunanhijau"]),
             ("waste", "Waste to energy and waste management", 8, ["wastetoenergy", "wastemanagement", "pengolahansampah", "manajemenlimbah"]),
@@ -248,11 +251,19 @@ def build(ctx, dmap, result, company):
     for s in snaps:
         if date_key(s["as_of"]): by.setdefault(s["key"], []).append(s)
     for key, ss in by.items():
-        ss = sorted(ss, key=lambda s: date_key(s["as_of"]))
+        rep = lambda s: min((m.group(1) for r in s["refs"] for m in [re.match(r"(\w+ \d{4})", r)] if m), default="")
+        ss = sorted(ss, key=lambda s: (date_key(s["as_of"]), rep(s)))
         if len(ss) < 2: continue
         cid = "alloc-" + re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
         full = [s["as_of"] for s in ss]; shares = []; keys = {}
         labels = [(lambda k: f"{list(MONTHS)[k[1] - 1][:3].capitalize()} {k[0]}")(date_key(s["as_of"])) for s in ss]      # short axis labels; the full dates are in the text
+        dup = {l for l in labels if labels.count(l) > 1}
+        labels = [f"{l} ({rep(s)})" if l in dup else l for l, s in zip(labels, ss)]          # two reports printing the same date: keep both, named by report
+        tots = [s["total"] if s["total"] is not None else sum(l["amount"] for l in s["lines"]) for s in ss]
+        bn = lambda v, s: f"IDR{v:,.0f} billion" if "billion" in (s["unit"] or "").lower() else f"{v:,.0f}"
+        same = [(a["as_of"], f"{a['refs'][0]} prints {bn(ta, a)} and {b['refs'][0]} prints {bn(tb, b)}")
+                for i, (a, ta) in enumerate(zip(ss, tots)) for b, tb in list(zip(ss, tots))[i + 1:] if a["as_of"] == b["as_of"] and abs(ta - tb) > 0.5]
+        acap = (f"Two reports give the same date, {same[0][0]}, with different amounts: " + "; ".join(t for _, t in same) + ". Both are shown as printed.") if same else None
         for s in ss:
             tot = sum(l["amount"] for l in s["lines"]); d = {}
             for l in s["lines"]:
@@ -271,12 +282,15 @@ def build(ctx, dmap, result, company):
               [{"key": k, "label": keys[k][0], "slot": keys[k][1], "values": [round(d.get(k, 0), 1) for d in shares]} for k in order],
               "Each allocation report's amounts by category, divided by that report's total. Movement between the first and last snapshot = half the sum of the absolute changes in category shares.",
               {"funding": lens(emph=order, pins=[pin(labels[-1], None, f"Between {full[0]} and {full[-1]}, {pct(drift, 0)} of the allocation moved to different categories.")],
-                               reading=f"The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by {pct(drift, 0)} between {full[0]} and {full[-1]}."),
+                               reading=(f"The proceeds were reported as fully allocated at every date; the categories they are allocated to changed by {pct(drift, 0)} between {full[0]} and {full[-1]}."
+                                        if max(tots) - min(tots) <= 0.5 else
+                                        f"The amount allocated rose from {bn(tots[0], ss[0])} at {full[0]} to {bn(tots[-1], ss[-1])} at {full[-1]}; each share is of the amount allocated at that date. "
+                                        f"The categories changed by {pct(drift, 0)} over the same period.")),
                "sustainability": lens(emph=[big] + [k for k in keys if keys[k][0] in gone],
                                       pins=[pin(labels[-1], big, f"{keys[big][0]}: {pct(shares[0].get(big, 0), 0)} of proceeds at {full[0]}, {pct(shares[-1].get(big, 0), 0)} at {full[-1]}."),
                                             gone and pin(labels[0], next(k for k in keys if keys[k][0] == gone[0]), f"{', '.join(gone)}: in the first snapshot, not in the last.")],
                                       reading=f"The largest shift is in {keys[big][0].lower()}, from {pct(shares[0].get(big, 0), 0)} to {pct(shares[-1].get(big, 0), 0)} of proceeds.")},
-              extra={"bond": name})
+              caveat=acap, extra={"bond": name})
 
     # ------------------------------------------------------------------ 8 financed emissions
     ye = [y for y in Y if V("FE04", y) is not None and V("FE05", y) is not None and V("FE06", y) is not None]
@@ -353,6 +367,7 @@ def build(ctx, dmap, result, company):
 
     # ------------------------------------------------------------------ 12 disclosure checks
     HOLD = ("FE01", "SF07", "SF09", "FN08")
+    def pl(n, one, many): return f"{n} {one if n == 1 else many}"
     def unlink(d): return re.sub(r"^[A-Z]{2}\d{2}: ", "", d)
     def subject(c): return dmap[c["cells"][0]]["name"] if c.get("cells") and c["cells"][0] in dmap else ""
     arith = [{"name": c["name"], "year": c["year"], "result": "Does not tie" if c["ok"] is False else "Ties", "detail": c["detail"]} for c in checks if c["id"] in ("C1", "C2") and c["ok"] is not None]
@@ -363,9 +378,9 @@ def build(ctx, dmap, result, company):
         for m in re.finditer(r"\(((?:SR|FS|GBR|SBR)[^()]*?) p\. (\d+)", c["detail"]): used.setdefault("checks", set()).add((m.group(1), int(m.group(2))))
     chart("checks", "Where the reports agree and disagree with themselves", "checks", "", [], [],
           "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report. 'Restated' means a later report prints a different figure for the same year in a table.",
-          {"disclosure": lens(emph=[], pins=[], reading=f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {len(conf)} figures are printed two ways; {len(rest)} figures were restated between reports; "
+          {"disclosure": lens(emph=[], pins=[], reading=f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {pl(len(conf), 'figure is', 'figures are')} printed two ways; {pl(len(rest), 'figure was', 'figures were')} restated between reports; "
                                                         f"{sum(c['ok'] for c in alloc_ok)} of {len(alloc_ok)} bond allocation checks tie." if alloc_ok else
-                                                f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {len(conf)} figures are printed two ways; {len(rest)} figures were restated between reports.")},
+                                                f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {pl(len(conf), 'figure is', 'figures are')} printed two ways; {pl(len(rest), 'figure was', 'figures were')} restated between reports.")},
           extra={"arith": arith, "conflicts": conf, "restated": rest,
                  "notes": [{"text": n["text"], "ref": n["ref"], "url": (DOC_URL[n["doc"]][1] + f"#page={n['page']}") if DOC_URL.get(n.get("doc"), (None, None))[1] else None} for n in company.get("notes") or []]})
 
@@ -385,7 +400,7 @@ def build(ctx, dmap, result, company):
     if V("FU01", t) and t in green: H.append({"label": "Green book covered by labelled funding", "value": pct(V("FU01", t) / green[t] * 100, 0), "note": f"{t}", "lens": "funding"})
     if V("FE04", t) is not None:
         f = min(y for y in Y if V("FE04", y) is not None); H.append({"label": "Coal financed emissions", "value": f"{n2(V('FE04', t))} Mt", "note": f"{t} · {n2(V('FE04', f))} Mt in {f}" if f != t else f"{t}", "lens": "sustainability"})
-    if arith: H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)}", "note": f"{len(conf)} figures printed two ways", "lens": "disclosure"})
+    if arith: H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)}", "note": f"{pl(len(conf), 'figure', 'figures')} printed two ways", "lens": "disclosure"})
 
     # ------------------------------------------------------------------ lending by borrower: third-party estimates, not read from the bank's reports
     ext_path = pathlib.Path(__file__).resolve().parent.parent / "lib" / "gpf" / "external.json"

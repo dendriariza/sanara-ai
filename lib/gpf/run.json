@@ -1,7 +1,7 @@
 {
  "BMRI": {
   "run": {
-   "combined": "2026-11-17T01:08:49Z",
+   "combined": "2026-11-17T01:20:08Z",
    "docs": 9,
    "cost": 7.47,
    "pagesRead": 201,
@@ -7694,7 +7694,7 @@
  },
  "BBNI": {
   "run": {
-   "combined": "2026-11-17T01:08:50Z",
+   "combined": "2026-11-17T01:20:08Z",
    "docs": 5,
    "cost": 1.49,
    "pagesRead": 98,
@@ -8085,9 +8085,7 @@
         "kind": "table",
         "label": "Total Portfolio for Green Financing",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8335,9 +8333,7 @@
         "kind": "table",
         "label": "a. Renewable energy",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8436,9 +8432,7 @@
         "kind": "table",
         "label": "b. Energy efficiency",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8537,9 +8531,7 @@
         "kind": "table",
         "label": "c. Pollution prevention and control",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8637,9 +8629,7 @@
         "kind": "table",
         "label": "d. Natural resource management and sustainable land use",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8737,9 +8727,7 @@
         "kind": "table",
         "label": "e. Conservation of terrestrial and aquatic biodiversity",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8837,9 +8825,7 @@
         "kind": "table",
         "label": "f. Environmentally friendly transportation",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -8937,9 +8923,7 @@
         "kind": "table",
         "label": "g. Sustainable water and effluent management",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -9038,9 +9022,7 @@
         "kind": "table",
         "label": "h. Adaptation to climate change",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -9138,9 +9120,7 @@
         "kind": "table",
         "label": "i. Eco-efficient products",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -9244,9 +9224,7 @@
         "kind": "table",
         "label": "j. Green buildings that meet nationally, regionally, and internationally recognized standards or certification",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -9350,9 +9328,7 @@
         "kind": "table",
         "label": "k. Other environmentally friendly business activities",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2024 p. 36",
@@ -9529,11 +9505,9 @@
         "kind": "figure",
         "label": "BNI also distributed Sustainability-Linked Loans (SLL) amounting to Rp6.6 trillion.",
         "dash": false,
-        "flags": [
-         "printed differently elsewhere"
-        ],
+        "flags": [],
         "others": [
-         "397 USD million (SR 2025 p. 7)"
+         "397 USD million (SR 2025 p. 7) · earlier report"
         ],
         "refs": [
          "SR 2025 p. 20",
@@ -11058,7 +11032,7 @@
     "id": "C2",
     "name": "Green portfolio equals categories 1 to 11",
     "year": 2022,
-    "ok": false,
+    "ok": true,
     "detail": "parts 59,766; printed 59,769 (to the nearest 1); difference -3",
     "cells": [
      "KC01",
@@ -11137,16 +11111,6 @@
     "detail": "FN08: primary 41,931,166 millions of Rupiah (FS 2025 p. 133); also 23,909,171 millions of Rupiah (FS 2025 p. 134)",
     "cells": [
      "FN08"
-    ]
-   },
-   {
-    "id": "C3",
-    "name": "One figure, printed differently in the same report or a report of the same year",
-    "year": 2025,
-    "ok": false,
-    "detail": "SP03: primary 6.6 Rp trillion (SR 2025 p. 20); also 397 USD million (SR 2025 p. 7)",
-    "cells": [
-     "SP03"
     ]
    },
    {

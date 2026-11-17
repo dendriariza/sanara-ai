@@ -424,6 +424,12 @@ def add_split_sums(cs):
     return out
 
 
+def ccy(u):
+    """Currency named in a unit string: 'USD', 'IDR' or '' when none."""
+    u = (u or "").lower()
+    return "USD" if re.search(r"usd|us\$|\$|dollar", u) else "IDR" if re.search(r"\bidr|\brp|rupiah", u) else ""
+
+
 def choose(cells, dmap):
     """Per datapoint and year: one primary value among the agreed ones, and every other printed value.
     Across documents the later report is primary; a different figure that only an earlier report printed is a restatement, not a conflict."""
@@ -451,6 +457,7 @@ def choose(cells, dmap):
                 in_table = any(x["kind"] in ("table", "calculated") for x in g)
                 # an earlier report's rounded headline ("IDR1.1 trillion") beside a later table figure is context, not a restatement
                 kind = ("restated" if in_table else "context") if earlier else "conflict"
+                if ccy(g[0]["unit"]) != ccy(prim["unit"]) and ccy(g[0]["unit"]) and ccy(prim["unit"]): kind = "other currency"   # IDR6.6 trillion beside USD397 million is one figure in two currencies
                 others.append({"value": g[0]["value"], "raw": g[0]["raw"], "unit": g[0]["unit"], "refs": refs(g), "restated": kind == "restated", "kind": kind,
                                "label": g[0]["label"] or g[0]["quote"][:80]})
             if any(o["kind"] == "conflict" for o in others): flags.append("printed differently elsewhere")
@@ -503,7 +510,8 @@ def _c2(rows, y, dp, parts):
     p = prim(dp); ps = [prim(c) for c in parts]
     if not p or any(x is None or x["norm"] is None for x in ps): return None
     st = step(p); tot = sum(x["norm"] for x in ps); diff = tot - p["norm"]
-    return abs(diff) <= st / 2 + 1e-6, f"parts {tot:,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}"
+    room = (st + sum(step(x) for x in ps)) / 2                # every part is rounded too, as in C1
+    return abs(diff) <= max(st / 2, room) + 1e-6, f"parts {tot:,.0f}; printed {p['norm']:,.0f} (to the nearest {st:,.0f}); difference {diff:,.0f}"
 
 
 def green_grouping(rows, years):
