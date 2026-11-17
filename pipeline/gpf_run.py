@@ -932,6 +932,7 @@ def main():
             print(f"{ticker} analysis: {len(an['charts'])} charts, {len(an['headline'])} headline indicators, {len(an['heldBack'])} items held back")
         print(f"== {ticker}"); report(result)
         stored[0] += docs; stored[1] += inst; stored[2] += alloc; stored[3] += imp; stored[4] |= prim
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(results, ensure_ascii=False, indent=1) + "\n")
     if not a.replay: (OUT.parent / "analysis.json").write_text(json.dumps(analyses, ensure_ascii=False, indent=1) + "\n")
     if DATASET == "gpf" and not a.no_db and not a.replay and os.environ.get("DATABASE_URL"):       # the gpf_* tables hold Green Project Financing only
