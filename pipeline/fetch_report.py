@@ -87,10 +87,17 @@ def list_links(page, match):
         scripts = [x for x in scripts if x.startswith(site)][:25]
         print(f"no PDF links in the page itself; reading {len(scripts)} of its scripts for data addresses")
         apis = set()
-        for src in scripts:
-            time.sleep(1); st, js, _ = fetch(src, {**BROWSER, "Referer": page}, op)
-            if not js: continue
+        done = set()
+        while scripts and len(done) < 40:
+            src = scripts.pop(0)
+            if src in done: continue
+            done.add(src); time.sleep(1); st, js, _ = fetch(src, {**BROWSER, "Referer": page}, op)
+            if not js: print(f"   script {src}: status {st}"); continue
             js = js.decode("utf-8", "replace")
+            more = {urllib.parse.urljoin(src, x) for x in re.findall(r'["\'`]((?:\.{0,2}/)?[A-Za-z0-9_./-]+\.js)["\'`]', js)}        # the parts a script loads later
+            scripts += sorted(x for x in more if x.startswith(site) and x not in done)
+            hints = sorted(set(re.findall(r'[A-Za-z0-9_:/.-]{0,60}(?:api|storage)[A-Za-z0-9_:/.?=&-]{0,60}', js)))[:12]
+            print(f"   script {src.rsplit('/', 1)[-1]}: {len(js):,} characters; {len(more)} further parts" + ("; mentions: " + " | ".join(hints) if hints else ""))
             for a in re.findall(r'["\'`]((?:https?://[^"\'`\s]+)?/api/[A-Za-z0-9_./?=&{}$-]*)["\'`]', js): apis.add(a)
             for x in re.findall(r'["\'`](https?://[^"\'`\s]+)["\'`]', js):
                 if "api" in x.lower() and urllib.parse.urlsplit(x).netloc.endswith(urllib.parse.urlsplit(page).netloc.replace("www.", "")): apis.add(x)
