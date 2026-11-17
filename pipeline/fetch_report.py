@@ -83,7 +83,10 @@ def list_links(page, match):
     site = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(page))
     links = pdfs_in(html, page); seen = {}
     if not links:
-        scripts = [urllib.parse.urljoin(page, x) for x in re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', html)]
+        b = re.search(r'<base[^>]+href=["\']([^"\']+)["\']', html)                    # relative script names resolve against <base>, not the page
+        root = urllib.parse.urljoin(page, b.group(1)) if b else page
+        scripts = [urllib.parse.urljoin(root, x) for x in re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', html)]
+        scripts += [urllib.parse.urljoin(root, x) for x in re.findall(r'<link[^>]+href=["\']([^"\']+\.js)["\']', html)]
         scripts = [x for x in scripts if x.startswith(site)][:25]
         print(f"no PDF links in the page itself; reading {len(scripts)} of its scripts for data addresses")
         apis = set()
@@ -96,7 +99,8 @@ def list_links(page, match):
             js = js.decode("utf-8", "replace")
             more = {urllib.parse.urljoin(src, x) for x in re.findall(r'["\'`]((?:\.{0,2}/)?[A-Za-z0-9_./-]+\.js)["\'`]', js)}        # the parts a script loads later
             scripts += sorted(x for x in more if x.startswith(site) and x not in done)
-            hints = sorted(set(re.findall(r'[A-Za-z0-9_:/.-]{0,60}(?:api|storage)[A-Za-z0-9_:/.?=&-]{0,60}', js)))[:12]
+            if js.lstrip().lower().startswith("<!doctype") or js.lstrip().startswith("<html"): print(f"   script {src.rsplit('/', 1)[-1]}: the site returned a page, not a script"); continue
+            hints = sorted(set(re.findall(r'[A-Za-z0-9_:/.-]{0,60}(?:/api/|apiUrl|baseUrl|storage/)[A-Za-z0-9_:/.?=&-]{0,60}', js)))[:14]
             print(f"   script {src.rsplit('/', 1)[-1]}: {len(js):,} characters; {len(more)} further parts" + ("; mentions: " + " | ".join(hints) if hints else ""))
             for a in re.findall(r'["\'`]((?:https?://[^"\'`\s]+)?/api/[A-Za-z0-9_./?=&{}$-]*)["\'`]', js): apis.add(a)
             for x in re.findall(r'["\'`](https?://[^"\'`\s]+)["\'`]', js):
