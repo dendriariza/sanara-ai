@@ -1,0 +1,39 @@
+name: fetch-report
+
+# Download report PDFs from an issuer's own website into reports/, or list the PDF links on a report page.
+on:
+  workflow_dispatch:
+    inputs:
+      files: { description: "one or more NAME=URL separated by spaces, e.g. BBNI_SR_2024.pdf=https://...pdf", required: false, default: "" }
+      page:  { description: "the report page the links appear on (referrer and cookie)", required: false, default: "" }
+      list:  { description: "instead of downloading: list the PDF links on this page", required: false, default: "" }
+      match: { description: "with list: only links matching this text", required: false, default: "" }
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch
+        env:
+          FILES: ${{ inputs.files }}
+          PAGE: ${{ inputs.page }}
+          LIST: ${{ inputs.list }}
+          MATCH: ${{ inputs.match }}
+        run: |
+          set -o pipefail
+          if [ -n "$LIST" ]; then python3 -I pipeline/fetch_report.py --list "$LIST" --match "$MATCH"; exit $?; fi
+          args=(); for f in $FILES; do args+=(--get "$f"); done
+          status=0; python3 -I pipeline/fetch_report.py "${args[@]}" --page "$PAGE" || status=$?
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add reports
+          if ! git diff --cached --quiet; then
+            git commit -m "reports: fetch $(git diff --cached --name-only | xargs -n1 basename | tr '\n' ' ')"
+            git pull --rebase && git push
+          fi
+          exit $status
