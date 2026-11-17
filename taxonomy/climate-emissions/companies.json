@@ -1,0 +1,13 @@
+{
+ "PTBA": {
+  "name": "Bukit Asam",
+  "industry": "Coal mining",
+  "pilot": true,
+  "documents": {
+   "SR 2025": ["Sustainability Report 2025", "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf"]
+  },
+  "notes": [],
+  "heldBack": [],
+  "caveats": {}
+ }
+}

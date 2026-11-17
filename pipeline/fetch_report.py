@@ -108,6 +108,7 @@ def list_links(page, match):
         for a in sorted(apis)[:60]: print("   data address:", a)
         words = [w for w in re.split(r"[^a-z]+", urllib.parse.urlsplit(page).path.lower()) if len(w) > 3]
         for a in sorted(apis):
+            if a.lower().split("?")[0].endswith(".pdf"): links.add(urllib.parse.urljoin(site + "/", a)); continue       # a document named in the script itself
             if "$" in a or "{" in a or not any(w in a.lower() for w in words + ["report", "laporan", "document", "file", "download"]): continue
             u = urllib.parse.urljoin(site + "/", a)
             if not u.startswith(site): continue
