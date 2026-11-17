@@ -1,7 +1,7 @@
 {
  "BMRI": {
   "run": {
-   "combined": "2026-11-16T21:30:16Z",
+   "combined": "2026-11-17T00:41:03Z",
    "docs": 9,
    "cost": 7.47,
    "pagesRead": 201,
@@ -7694,11 +7694,11 @@
  },
  "BBNI": {
   "run": {
-   "combined": "2026-11-16T21:30:16Z",
+   "combined": "2026-11-17T00:41:03Z",
    "docs": 1,
-   "cost": 0.57,
-   "pagesRead": 31,
-   "pagesChosen": 31,
+   "cost": 0.56,
+   "pagesRead": 37,
+   "pagesChosen": 37,
    "model": "claude-sonnet-5-5",
    "prompt": "g1.0",
    "definitions": "0.2",
@@ -7706,30 +7706,30 @@
   },
   "runs": [
    {
-    "id": "gpf_20261116T193615_aeae2e",
+    "id": "gpf_20261117T003448_25ae3b",
     "doc": "reports/BBNI_SR_2025.pdf",
     "label": "SR 2025",
     "fy": 2025,
     "type": "SR",
     "model": "claude-sonnet-5-5",
-    "finished": "2026-11-16T19:41:58Z",
-    "pagesChosen": 31,
-    "pagesRead": 31,
+    "finished": "2026-11-17T00:41:02Z",
+    "pagesChosen": 37,
+    "pagesRead": 37,
     "pagesFailed": [],
-    "cost": 0.57,
+    "cost": 0.56,
     "budget": 3.0,
     "status": "complete"
    }
   ],
   "totals": {
-   "cells": 81,
-   "agree": 64,
-   "differ": 2,
-   "one": 15,
+   "cells": 85,
+   "agree": 71,
+   "differ": 9,
+   "one": 5,
    "notOnPage": 0,
    "yearCheckFailed": 0,
-   "primary": 52,
-   "held": 10,
+   "primary": 54,
+   "held": 5,
    "datapointsWithValue": 24
   },
   "score": {
@@ -7760,11 +7760,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "196.748",
+        "value": "196,748",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "Jumlah Portofolio Pembiayaan Kategori Kegiatan Usaha Berkelanjutan (KKUB)",
+        "label": "Total Portfolio for Sustainable Financing",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -7780,11 +7780,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "190.514",
+        "value": "190,514",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "Jumlah Portofolio Pembiayaan Kategori Kegiatan Usaha Berkelanjutan (KKUB)",
+        "label": "Total Portfolio for Sustainable Financing",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -7797,11 +7797,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "181.106",
+        "value": "181,106",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "Jumlah Portofolio Pembiayaan Kategori Kegiatan Usaha Berkelanjutan (KKUB)",
+        "label": "Total Portfolio for Sustainable Financing",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -7826,7 +7826,7 @@
          "one reading only"
         ],
         "tried": [
-         "75,5 Rp triliun (SR 2025 p. 63)"
+         "75.5 Rp trillion (SR 2025 p. 63)"
         ]
        }
       }
@@ -7839,11 +7839,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "22,3%",
-        "unit": "% dari total kredit",
+        "value": "22.3%",
+        "unit": "% of total loans",
         "ref": "SR 2025 p. 7",
         "kind": "figure",
-        "label": "Pembiayaan Kategori Kegiatan Usaha Berkelanjutan (KKUB) 22,3% dari total kredit",
+        "label": "Sustainable Financing reached 22.3% of total loans (Bank only)",
         "dash": false,
         "flags": [],
         "others": [],
@@ -7855,19 +7855,25 @@
        "2024": {
         "state": "held",
         "why": [
-         "quote not found on the page"
+         "readings differ"
         ],
         "tried": [
-         "25,0 % (SR 2025 p. 10)"
+         "22.3 % (SR 2025 p. 10)",
+         "25.0 % (SR 2025 p. 10)"
         ]
        },
        "2023": {
-        "state": "held",
-        "why": [
-         "quote not found on the page"
-        ],
-        "tried": [
-         "26,4 % (SR 2025 p. 10)"
+        "state": "ok",
+        "value": "26.4",
+        "unit": "%",
+        "ref": "SR 2025 p. 10",
+        "kind": "table",
+        "label": "Percentage of total sustainability financing portfolio to total loan",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 10"
         ]
        }
       }
@@ -7879,36 +7885,48 @@
       "type": "Number",
       "years": {
        "2025": {
-        "state": "held",
-        "why": [
-         "one reading only",
-         "readings differ"
-        ],
-        "tried": [
-         "77.994 (SR 2025 p. 63)",
-         "78,0 Rp triliun (SR 2025 p. 10)",
-         "78,0 Rp triliun (SR 2025 p. 20)",
-         "78,0 triliun (SR 2025 p. 7)"
+        "state": "ok",
+        "value": "78.0",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 10",
+        "kind": "table",
+        "label": "Green Financing (KUBL)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 10",
+         "SR 2025 p. 20",
+         "SR 2025 p. 63",
+         "SR 2025 p. 7"
         ]
        },
        "2024": {
-        "state": "held",
-        "why": [
-         "one reading only"
-        ],
-        "tried": [
-         "73,4 Rp triliun (SR 2025 p. 10)",
-         "73.393 (SR 2025 p. 63)"
+        "state": "ok",
+        "value": "73.4",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 10",
+        "kind": "table",
+        "label": "Green Financing (KUBL)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 10"
         ]
        },
        "2023": {
-        "state": "held",
-        "why": [
-         "one reading only"
-        ],
-        "tried": [
-         "67,9 Rp triliun (SR 2025 p. 10)",
-         "67.882 (SR 2025 p. 63)"
+        "state": "ok",
+        "value": "67.9",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 10",
+        "kind": "table",
+        "label": "Green Financing (KUBL)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 10"
         ]
        }
       }
@@ -7921,16 +7939,17 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "8,8%",
+        "value": "8.8%",
         "unit": "% of total loans",
-        "ref": "SR 2025 p. 63",
+        "ref": "SR 2025 p. 7",
         "kind": "figure",
-        "label": "atau setara dengan sekitar 8,8% dari total portofolio kredit",
+        "label": "Rp78.0  trillion (8.8% of total loans) Green Financing",
         "dash": false,
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 63"
+         "SR 2025 p. 63",
+         "SR 2025 p. 7"
         ]
        }
       }
@@ -7943,15 +7962,16 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "118,8",
-        "unit": "Rp triliun",
+        "value": "118.8",
+        "unit": "Rp trillion",
         "ref": "SR 2025 p. 7",
         "kind": "figure",
-        "label": "Rp118,8 triliun (13,4% dari total kredit bank) adalah Usaha Mikro, Kecil, dan Menengah (UMKM)",
+        "label": "Rp118.8  trillion (13.4% of total loans) micro, small, and medium enterprises (MSMEs) Financing",
         "dash": false,
         "flags": [],
         "others": [],
         "refs": [
+         "SR 2025 p. 20",
          "SR 2025 p. 7"
         ]
        }
@@ -7973,13 +7993,13 @@
        "2025": {
         "state": "ok",
         "value": "64",
-        "unit": "Jumlah",
+        "unit": "",
         "ref": "SR 2025 p. 83",
         "kind": "table",
         "label": "RSPO/ISPO",
         "dash": false,
         "flags": [
-         "unit as printed: Jumlah"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -7989,13 +8009,13 @@
        "2024": {
         "state": "ok",
         "value": "49",
-        "unit": "Jumlah",
+        "unit": "",
         "ref": "SR 2025 p. 83",
         "kind": "table",
         "label": "RSPO/ISPO",
         "dash": false,
         "flags": [
-         "unit as printed: Jumlah"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -8005,13 +8025,13 @@
        "2023": {
         "state": "ok",
         "value": "49",
-        "unit": "Jumlah",
+        "unit": "",
         "ref": "SR 2025 p. 83",
         "kind": "table",
         "label": "RSPO/ISPO",
         "dash": false,
         "flags": [
-         "unit as printed: Jumlah"
+         "no unit printed"
         ],
         "others": [],
         "refs": [
@@ -8041,11 +8061,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "11.665",
-        "unit": "Rp miliar",
+        "value": "11,665",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "1. Energi terbarukan",
+        "label": "1. Renewable energy",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8055,11 +8075,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "13.003",
-        "unit": "Rp miliar",
+        "value": "13,003",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "1. Energi terbarukan",
+        "label": "1. Renewable energy",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8069,11 +8089,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "10.216",
-        "unit": "Rp miliar",
+        "value": "10,216",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "1. Energi terbarukan",
+        "label": "1. Renewable energy",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8091,11 +8111,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "12.502",
-        "unit": "Rp miliar",
+        "value": "12,502",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "2. Efisiensi energi",
+        "label": "2. Energy efficiency",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8105,11 +8125,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "13.635",
-        "unit": "Rp miliar",
+        "value": "13,635",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "2. Efisiensi energi",
+        "label": "2. Energy efficiency",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8119,11 +8139,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "14.460",
-        "unit": "Rp miliar",
+        "value": "14,460",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "2. Efisiensi energi",
+        "label": "2. Energy efficiency",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8141,11 +8161,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "1.067",
-        "unit": "Rp miliar",
+        "value": "1,067",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "3. Pencegahan dan pengendalian polusi",
+        "label": "3. Pollution prevention and control",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8155,11 +8175,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "2.913",
-        "unit": "Rp miliar",
+        "value": "2,913",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "3. Pencegahan dan pengendalian polusi",
+        "label": "3. Pollution prevention and control",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8169,11 +8189,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "3.855",
-        "unit": "Rp miliar",
+        "value": "3,855",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "3. Pencegahan dan pengendalian polusi",
+        "label": "3. Pollution prevention and control",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8191,11 +8211,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "41.359",
-        "unit": "Rp miliar",
+        "value": "41,359",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "4. Pengelolaan SDA dan penggunaan lahan yang berkelanjutan",
+        "label": "4. Natural resource management and sustainable land use",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8205,11 +8225,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "32.401",
-        "unit": "Rp miliar",
+        "value": "32,401",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "4. Pengelolaan SDA dan penggunaan lahan yang berkelanjutan",
+        "label": "4. Natural resource management and sustainable land use",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8219,11 +8239,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "26.599",
-        "unit": "Rp miliar",
+        "value": "26,599",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "4. Pengelolaan SDA dan penggunaan lahan yang berkelanjutan",
+        "label": "4. Natural resource management and sustainable land use",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8242,10 +8262,10 @@
        "2025": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "5. Konservasi keanekaragaman hayati darat dan air",
+        "label": "5. Conservation of terrestrial and aquatic biodiversity",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8256,10 +8276,10 @@
        "2024": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "5. Konservasi keanekaragaman hayati darat dan air",
+        "label": "5. Conservation of terrestrial and aquatic biodiversity",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8270,10 +8290,10 @@
        "2023": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "5. Konservasi keanekaragaman hayati darat dan air",
+        "label": "5. Conservation of terrestrial and aquatic biodiversity",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8291,11 +8311,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "4.475",
-        "unit": "Rp miliar",
+        "value": "4,475",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "6. Transportasi ramah lingkungan",
+        "label": "6. Environmentally friendly transportation",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8305,11 +8325,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "2.333",
-        "unit": "Rp miliar",
+        "value": "2,333",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "6. Transportasi ramah lingkungan",
+        "label": "6. Environmentally friendly transportation",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8319,11 +8339,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "2.317",
-        "unit": "Rp miliar",
+        "value": "2,317",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "6. Transportasi ramah lingkungan",
+        "label": "6. Environmentally friendly transportation",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8342,10 +8362,10 @@
        "2025": {
         "state": "ok",
         "value": "971",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "7. Pengelolaan air dan air limbah yang berkelanjutan",
+        "label": "7. Sustainable water and effluent management",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8356,10 +8376,10 @@
        "2024": {
         "state": "ok",
         "value": "897",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "7. Pengelolaan air dan air limbah yang berkelanjutan",
+        "label": "7. Sustainable water and effluent management",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8370,10 +8390,10 @@
        "2023": {
         "state": "ok",
         "value": "572",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "7. Pengelolaan air dan air limbah yang berkelanjutan",
+        "label": "7. Sustainable water and effluent management",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8392,10 +8412,10 @@
        "2025": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "8. Adaptasi perubahan iklim",
+        "label": "8. Adaptation to climate change",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8406,10 +8426,10 @@
        "2024": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "8. Adaptasi perubahan iklim",
+        "label": "8. Adaptation to climate change",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8420,10 +8440,10 @@
        "2023": {
         "state": "ok",
         "value": "0",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "8. Adaptasi perubahan iklim",
+        "label": "8. Adaptation to climate change",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8442,10 +8462,10 @@
        "2025": {
         "state": "ok",
         "value": "143",
-        "unit": "Rp miliar",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "9. Produk yang dapat mengurangi sumber daya dan menghasilkan lebih sedikit polusi (eco-efficient)",
+        "label": "9. Eco-efficient products",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8455,11 +8475,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "1.650",
-        "unit": "Rp miliar",
+        "value": "1,650",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "9. Produk yang dapat mengurangi sumber daya dan menghasilkan lebih sedikit polusi (eco-efficient)",
+        "label": "9. Eco-efficient products",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8469,11 +8489,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "1.190",
-        "unit": "Rp miliar",
+        "value": "1,190",
+        "unit": "Rp billion",
         "ref": "SR 2025 p. 62",
         "kind": "table",
-        "label": "9. Produk yang dapat mengurangi sumber daya dan menghasilkan lebih sedikit polusi (eco-efficient)",
+        "label": "9. Eco-efficient products",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8491,44 +8511,50 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "4.273",
-        "unit": "Rp miliar",
-        "ref": "SR 2025 p. 62",
+        "value": "4,273",
+        "unit": "",
+        "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "10. Bangunan berwawasan lingkungan yang memenuhi standar atau sertifikasi yang diakui secara nasional, regional, atau internasional",
+        "label": "10. Green buildings that meet nationally, regionally, and internationally recognized standards or certification",
         "dash": false,
-        "flags": [],
+        "flags": [
+         "no unit printed"
+        ],
         "others": [],
         "refs": [
-         "SR 2025 p. 62"
+         "SR 2025 p. 63"
         ]
        },
        "2024": {
         "state": "ok",
-        "value": "4.522",
-        "unit": "Rp miliar",
-        "ref": "SR 2025 p. 62",
+        "value": "4,522",
+        "unit": "",
+        "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "10. Bangunan berwawasan lingkungan yang memenuhi standar atau sertifikasi yang diakui secara nasional, regional, atau internasional",
+        "label": "10. Green buildings that meet nationally, regionally, and internationally recognized standards or certification",
         "dash": false,
-        "flags": [],
+        "flags": [
+         "no unit printed"
+        ],
         "others": [],
         "refs": [
-         "SR 2025 p. 62"
+         "SR 2025 p. 63"
         ]
        },
        "2023": {
         "state": "ok",
-        "value": "5.620",
-        "unit": "Rp miliar",
-        "ref": "SR 2025 p. 62",
+        "value": "5,620",
+        "unit": "",
+        "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "10. Bangunan berwawasan lingkungan yang memenuhi standar atau sertifikasi yang diakui secara nasional, regional, atau internasional",
+        "label": "10. Green buildings that meet nationally, regionally, and internationally recognized standards or certification",
         "dash": false,
-        "flags": [],
+        "flags": [
+         "no unit printed"
+        ],
         "others": [],
         "refs": [
-         "SR 2025 p. 62"
+         "SR 2025 p. 63"
         ]
        }
       }
@@ -8541,11 +8567,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "1.540",
+        "value": "1,540",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "11. Kegiatan usaha dan/atau kegiatan lain yang berwawasan lingkungan lainnya",
+        "label": "11. Other environmentally friendly business activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8557,11 +8583,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "2.039",
+        "value": "2,039",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "11. Kegiatan usaha dan/atau kegiatan lain yang berwawasan lingkungan lainnya",
+        "label": "11. Other environmentally friendly business activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8573,11 +8599,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "3.053",
+        "value": "3,053",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "11. Kegiatan usaha dan/atau kegiatan lain yang berwawasan lingkungan lainnya",
+        "label": "11. Other environmentally friendly business activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8597,11 +8623,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "118.754",
+        "value": "118,754",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "12. Kegiatan UMKM",
+        "label": "12. MSME Activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8613,11 +8639,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "117.121",
+        "value": "117,121",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "12. Kegiatan UMKM",
+        "label": "12. MSME Activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8629,11 +8655,11 @@
        },
        "2023": {
         "state": "ok",
-        "value": "113.224",
+        "value": "113,224",
         "unit": "",
         "ref": "SR 2025 p. 63",
         "kind": "table",
-        "label": "12. Kegiatan UMKM",
+        "label": "12. MSME Activities",
         "dash": false,
         "flags": [
          "no unit printed"
@@ -8673,14 +8699,18 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "6,6",
-        "unit": "Rp triliun",
-        "ref": "SR 2025 p. 7",
+        "value": "6.6",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 20",
         "kind": "figure",
-        "label": "USD397 juta atau ekuivalen Rp6,6 triliun BNI telah menyalurkan Sustainability Linked Loan (SLL)",
+        "label": "BNI also distributed Sustainability-Linked Loans (SLL) amounting to Rp6.6 trillion.",
         "dash": false,
-        "flags": [],
-        "others": [],
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "397 USD million (SR 2025 p. 7)"
+        ],
         "refs": [
          "SR 2025 p. 20",
          "SR 2025 p. 64",
@@ -8693,7 +8723,7 @@
          "one reading only"
         ],
         "tried": [
-         "6,0 Rp triliun (SR 2025 p. 64)"
+         "6.0 Rp trillion (SR 2025 p. 64)"
         ]
        },
        "2023": {
@@ -8702,7 +8732,7 @@
          "one reading only"
         ],
         "tried": [
-         "4,6 Rp triliun (SR 2025 p. 64)"
+         "4.6 Rp trillion (SR 2025 p. 64)"
         ]
        }
       }
@@ -8753,7 +8783,17 @@
       "name": "Sustainable funding outstanding",
       "unit": "IDR billion",
       "type": "Number",
-      "years": {}
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "7,064.5 Rp billion (SR 2025 p. 7)"
+        ]
+       }
+      }
      },
      {
       "id": "FU02",
@@ -8781,17 +8821,7 @@
       "name": "Green bonds held",
       "unit": "IDR billion",
       "type": "Number",
-      "years": {
-       "2025": {
-        "state": "held",
-        "why": [
-         "one reading only"
-        ],
-        "tried": [
-         "7.064,5 Rp miliar (SR 2025 p. 7)"
-        ]
-       }
-      }
+      "years": {}
      },
      {
       "id": "FU06",
@@ -8813,17 +8843,24 @@
       "type": "Number",
       "years": {
        "2025": {
-        "state": "held",
-        "why": [
-         "one reading only"
+        "state": "ok",
+        "value": "44,641,144",
+        "unit": "Ton CO2eq",
+        "ref": "SR 2025 p. 87",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [
+         "unit as printed: Ton CO2eq"
         ],
-        "tried": [
-         "44.641.144 Ton CO2eq (SR 2025 p. 87)"
+        "others": [],
+        "refs": [
+         "SR 2025 p. 87"
         ]
        },
        "2024": {
         "state": "ok",
-        "value": "33.233.262",
+        "value": "33,233,262",
         "unit": "Ton CO2eq",
         "ref": "SR 2025 p. 87",
         "kind": "table",
@@ -8854,11 +8891,11 @@
       "years": {
        "2025": {
         "state": "ok",
-        "value": "90,5%",
+        "value": "90.5%",
         "unit": "% of productive loan portfolio",
         "ref": "SR 2025 p. 87",
         "kind": "figure",
-        "label": "Perhitungan emisi GRK dari pembiayaan pada tahun 2025 mencakup 90,5% dari portofolio kredit produktif",
+        "label": "The calculation of GHG emissions from financing in 2025 covered 90.5% of the productive loan portfolio",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8868,11 +8905,11 @@
        },
        "2024": {
         "state": "ok",
-        "value": "70,3%",
-        "unit": "% of productive loan portfolio",
+        "value": "70.3%",
+        "unit": "% of productive credit portfolio",
         "ref": "SR 2025 p. 87",
         "kind": "figure",
-        "label": "dibandingkan tahun 2024 yang baru mencakup 70,3% portofolio kredit produktif.",
+        "label": "compared to 2024, which only covered 70.3% of the productive credit portfolio.",
         "dash": false,
         "flags": [],
         "others": [],
@@ -8921,7 +8958,12 @@
       "name": "Policy on new coal-fired power plants",
       "unit": "—",
       "type": "Category",
-      "statement": null
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
      },
      {
       "id": "PO03",
@@ -8938,7 +8980,7 @@
       "statement": {
        "state": "ok",
        "answer": "2060",
-       "quote": "mendukung target NZE pembiayaan pada 2060.",
+       "quote": "These efforts are part of BNI’s commitment to achieving our operational NZE target by 2028 and supporting the financing NZE target by 2060.",
        "ref": "SR 2025 p. 19",
        "more": [],
        "conflict": false
@@ -8971,14 +9013,24 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "POJK No. 60/POJK.04/2017; Green Bond Principles 2021; Green Bond Framework BNI",
-       "quote": "dengan memperhatikan Peraturan OJK No. 60/POJK.04/2017 tentang Penerbitan dan Persyaratan Efek Bersifat Utang Berwawasan Lingkungan (Green Bond).",
+       "answer": "OJK Regulation No. 60/POJK.04/2017; BNI Green Bond Framework; 2021 Green Bond Principles",
+       "quote": "as stipulated in OJK Regulation No. 60/POJK.04/2017 concerning the Issuance and Requirements of Environmentally Friendly Debt Securities (Green Bonds).",
        "ref": "SR 2025 p. 70",
        "more": [
         {
          "answer": "POJK No. 18/2023; ICMA Sustainability Bond Principles; ASEAN ACMF Sustainability Bond Standard 2018",
-         "quote": "framework sustainability bond yang diterbitkan oleh BNI mengacu kepada POJK No. 18/2023, Sustainability Bond Principle yang diterbitkan oleh ICMA dan ASEAN ACMF sustainability bond standard 2018",
+         "quote": "The sustainability bond framework issued by BNI refers to POJK No. 18/2023, the Sustainability Bond Principles issued by ICMA and the ASEAN ACMF Sustainability Bond Standard 2018",
          "ref": "SR 2025 p. 71"
+        },
+        {
+         "answer": "Indonesian Sustainable Finance Taxonomy (TKBI); Indonesian Green Taxonomy (THI)",
+         "quote": "BNI is gradually integrating TKBI as an improvement to the Indonesian Green Taxonomy (THI) within the framework of climate risk management and sustainable financing.",
+         "ref": "SR 2025 p. 84"
+        },
+        {
+         "answer": "POJK No. 60/POJK.04/2017; Green Bond Principles 2021 (ICMA); ASEAN Green Bond Standards 2018",
+         "quote": "BNI has aligned the Green Bond Framework with the Provisions of the Financial Services Authority Regulation (Peraturan OJK, “POJK”) No. 60/POJK.04/2017",
+         "ref": "SR 2025 p. 214"
         }
        ],
        "conflict": false
@@ -8992,17 +9044,17 @@
       "statement": {
        "state": "ok",
        "answer": "Sustainalytics",
-       "quote": "Green Bond Framework BNI yang telah memperoleh reviu independen melalui second party opinion dari Sustainalytics",
+       "quote": "BNI’s Green Bond Framework, which has undergone an independent review through a second-party opinion from Sustainalytics",
        "ref": "SR 2025 p. 70",
        "more": [
         {
          "answer": "Sustainalytics",
-         "quote": "telah mendapatkan opini independen dari Sustainalytics yang menyatakan bahwa kerangka Sustainability Bond BNI kredibel dan sesuai dengan standar internasional dan ASEAN.",
+         "quote": "has received a Second Party Opinion (SPO) from Sustainalitycs with credible & impactful results.",
          "ref": "SR 2025 p. 71"
         },
         {
          "answer": "Sustainalytics",
-         "quote": "BNI telah mengembangkan Kerangka Kerja Obligasi Berwawasan Lingkungan dan melibatkan Sustainalytics untuk memberikan Opini Pihak Kedua (SPO).",
+         "quote": "Prior to the Green Bond Issue in June 2022, BNI has developed a Green Bond Framework and engaged Sustainalytics to issue a Second-Party Opinion (SPO).",
          "ref": "SR 2025 p. 214"
         }
        ],
@@ -9014,12 +9066,7 @@
       "name": "External review of allocation and impact reports",
       "unit": "—",
       "type": "Text",
-      "statement": {
-       "state": "held",
-       "why": [
-        "one reading only"
-       ]
-      }
+      "statement": null
      }
     ]
    },
@@ -9046,50 +9093,7 @@
       "name": "Net profit (consolidated)",
       "unit": "IDR billion",
       "type": "Number",
-      "years": {
-       "2025": {
-        "state": "ok",
-        "value": "20,0",
-        "unit": "Rp triliun",
-        "ref": "SR 2025 p. 10",
-        "kind": "figure",
-        "label": "Laba bersih (Rp triliun)",
-        "dash": false,
-        "flags": [],
-        "others": [],
-        "refs": [
-         "SR 2025 p. 10"
-        ]
-       },
-       "2024": {
-        "state": "ok",
-        "value": "21,5",
-        "unit": "Rp triliun",
-        "ref": "SR 2025 p. 10",
-        "kind": "figure",
-        "label": "Laba bersih (Rp triliun)",
-        "dash": false,
-        "flags": [],
-        "others": [],
-        "refs": [
-         "SR 2025 p. 10"
-        ]
-       },
-       "2023": {
-        "state": "ok",
-        "value": "20,9",
-        "unit": "Rp triliun",
-        "ref": "SR 2025 p. 10",
-        "kind": "figure",
-        "label": "Laba bersih (Rp triliun)",
-        "dash": false,
-        "flags": [],
-        "others": [],
-        "refs": [
-         "SR 2025 p. 10"
-        ]
-       }
-      }
+      "years": {}
      },
      {
       "id": "FN04",
@@ -9137,7 +9141,7 @@
     "fields": [
      {
       "field": "name",
-      "value": "Sustainability Bond Berkelanjutan I Tahap I Tahun 2025",
+      "value": "2025 Phase I Sustainability Bond",
       "refs": [
        "SR 2025 p. 20",
        "SR 2025 p. 71"
@@ -9147,7 +9151,7 @@
      },
      {
       "field": "nominal",
-      "value": "Rp5 triliun",
+      "value": "Rp5 trillion",
       "refs": [
        "SR 2025 p. 20",
        "SR 2025 p. 7",
@@ -9165,14 +9169,16 @@
      },
      {
       "field": "series tenor coupon",
-      "value": null,
-      "refs": [],
+      "value": "Series A 3-year tenor; Series B 5-year tenor; quarterly interest payments, bullet payment of principal at maturity",
+      "refs": [
+       "SR 2025 p. 71"
+      ],
       "others": [],
-      "held": true
+      "held": false
      },
      {
       "field": "framework",
-      "value": "Framework Sustainability Bond BNI",
+      "value": "BNI Sustainability Bond Framework",
       "refs": [
        "SR 2025 p. 20"
       ],
@@ -9190,12 +9196,10 @@
      },
      {
       "field": "external review",
-      "value": "Pefindo rating idAAA",
-      "refs": [
-       "SR 2025 p. 71"
-      ],
+      "value": null,
+      "refs": [],
       "others": [],
-      "held": false
+      "held": true
      }
     ],
     "impacts": []
@@ -9207,9 +9211,8 @@
     "fields": [
      {
       "field": "name",
-      "value": "Obligasi Berwawasan Lingkungan (Green Bond)",
+      "value": "BNI Green Bond",
       "refs": [
-       "SR 2025 p. 213",
        "SR 2025 p. 214"
       ],
       "others": [],
@@ -9217,31 +9220,30 @@
      },
      {
       "field": "nominal",
-      "value": "Rp5 triliun",
+      "value": "IDR5 trillion",
       "refs": [
        "SR 2025 p. 213"
       ],
       "others": [
-       "Rp. 5.000.000.000.000 (Lima Triliun Rupiah) (SR 2025 p. 216)",
-       "Rp. 5.000 Miliar (SR 2025 p. 217)"
+       "IDR 5,000,000,000,000 (Five Trillion Rupiah) (SR 2025 p. 216)"
       ],
       "held": false
      },
      {
       "field": "issue date",
-      "value": "Juni 2022",
+      "value": "June 2022",
       "refs": [
        "SR 2025 p. 213",
        "SR 2025 p. 214"
       ],
       "others": [
-       "21 Juni 2022 (SR 2025 p. 216)"
+       "June 21, 2022 (SR 2025 p. 216)"
       ],
       "held": false
      },
      {
       "field": "maturity",
-      "value": "Seri A : 21 Juni 2025; Seri B : 21 Juni 2027",
+      "value": "A Series : June 21, 2025; B Series : June 21, 2027",
       "refs": [
        "SR 2025 p. 216"
       ],
@@ -9250,7 +9252,7 @@
      },
      {
       "field": "series tenor coupon",
-      "value": "Seri A Tenor 3 Tahun 6,35% sebesar Rp. 4 Triliun; Seri B Tenor 5 Tahun 6,85% sebesar Rp. 1 Triliun; Average tenor 3,4 tahun dan Kupon di 6,45%",
+      "value": "A Series 3 years Term 6.35% in the amount of IDR 4 Trillion; B Series 5 years Term 6.85% in the amount of IDR 1 Trillion; Average term of 3.4 years and Coupon of 6.45%",
       "refs": [
        "SR 2025 p. 216"
       ],
@@ -9259,7 +9261,7 @@
      },
      {
       "field": "oversubscription",
-      "value": "3,1x",
+      "value": "3.1x",
       "refs": [
        "SR 2025 p. 216"
       ],
@@ -9268,16 +9270,18 @@
      },
      {
       "field": "framework",
-      "value": "Kerangka Kerja Obligasi Berwawasan Lingkungan BNI, aligned with POJK No.60/POJK.04/2017, Green Bond Principles 2021 (ICMA) and ASEAN Green Bond Standards 2018",
+      "value": "POJK 60/2017",
       "refs": [
-       "SR 2025 p. 214"
+       "SR 2025 p. 216"
       ],
-      "others": [],
+      "others": [
+       "BNI Green Bond Framework (SR 2025 p. 227)"
+      ],
       "held": false
      },
      {
       "field": "minimum allocation",
-      "value": "minimal 70% pembiayaan kategori KUBL",
+      "value": "minimum 70% financing for Green Business Activities",
       "refs": [
        "SR 2025 p. 216"
       ],
@@ -9292,24 +9296,9 @@
       ],
       "others": [],
       "held": false
-     },
-     {
-      "field": "external review",
-      "value": null,
-      "refs": [],
-      "others": [],
-      "held": true
      }
     ],
-    "impacts": [
-     {
-      "project": "Obligasi Berwawasan Lingkungan 2022",
-      "indicator": "Penghindaran emisi gas rumah kaca (GRK)",
-      "value": "2.534.594",
-      "unit": "ton CO2eq",
-      "ref": "SR 2025 p. 20"
-     }
-    ]
+    "impacts": []
    },
    {
     "key": "green_bond|IDR||2025",
@@ -9318,21 +9307,10 @@
     "fields": [
      {
       "field": "name",
-      "value": "Green Bond",
-      "refs": [
-       "SR 2025 p. 7"
-      ],
+      "value": null,
+      "refs": [],
       "others": [],
-      "held": false
-     },
-     {
-      "field": "nominal",
-      "value": "Rp5,0 triliun",
-      "refs": [
-       "SR 2025 p. 7"
-      ],
-      "others": [],
-      "held": false
+      "held": true
      },
      {
       "field": "framework",
@@ -9350,28 +9328,6 @@
      },
      {
       "field": "second party opinion",
-      "value": null,
-      "refs": [],
-      "others": [],
-      "held": true
-     }
-    ],
-    "impacts": []
-   },
-   {
-    "key": "sustainability_linked|USD||2025",
-    "name": "Sustainability-linked facility USD (2025)",
-    "identified": true,
-    "fields": [
-     {
-      "field": "name",
-      "value": null,
-      "refs": [],
-      "others": [],
-      "held": true
-     },
-     {
-      "field": "nominal",
       "value": null,
       "refs": [],
       "others": [],
@@ -9387,13 +9343,6 @@
     "fields": [
      {
       "field": "name",
-      "value": null,
-      "refs": [],
-      "others": [],
-      "held": true
-     },
-     {
-      "field": "nominal",
       "value": null,
       "refs": [],
       "others": [],
@@ -9437,46 +9386,48 @@
      },
      {
       "field": "minimum allocation",
-      "value": null,
-      "refs": [],
+      "value": "70% of the issued bond value",
+      "refs": [
+       "SR 2025 p. 218"
+      ],
       "others": [],
-      "held": true
+      "held": false
      }
     ],
     "impacts": [
      {
-      "project": "Pembangkit Listrik Tenaga Mini Hidro (PLTMH)",
-      "indicator": "Emisi GRK yang terhindarkan per tahun",
-      "value": "19.384",
-      "unit": "tCO2eq/tahun",
+      "project": "Mini-Hydro Power Plants (PLTMH)",
+      "indicator": "Avoided GHG Emission per year",
+      "value": "19,384",
+      "unit": "tCO2eq/year",
       "ref": "SR 2025 p. 219"
      },
      {
-      "project": "Pembangkit Listrik Tenaga Mini Hidro (PLTMH)",
-      "indicator": "Energi yang dihasilkan per tahun",
-      "value": "22.280",
-      "unit": "MWh/tahun",
+      "project": "Mini-Hydro Power Plants (PLTMH)",
+      "indicator": "Energy Produced per year",
+      "value": "22,280",
+      "unit": "MWh/year",
       "ref": "SR 2025 p. 219"
      },
      {
-      "project": "Pembangkit Listrik Tenaga Mini Hidro (PLTMH)",
-      "indicator": "Jumlah pekerja yang menerima pelatihan berkaitan dengan pengoperasian proyek",
+      "project": "Mini-Hydro Power Plants (PLTMH)",
+      "indicator": "Total employees receiving training on project operation",
       "value": "8",
-      "unit": "Orang",
+      "unit": "People",
       "ref": "SR 2025 p. 219"
      },
      {
-      "project": "Pembangkit Listrik Tenaga Mini Hidro (PLTMH)",
-      "indicator": "Jumlah masyarakat lokal yang dipekerjakan",
+      "project": "Mini-Hydro Power Plants (PLTMH)",
+      "indicator": "Total local people employed",
       "value": "24",
-      "unit": "Orang",
+      "unit": "People",
       "ref": "SR 2025 p. 219"
      },
      {
-      "project": "Pembangkit Listrik Tenaga Mini Hidro (PLTMH)",
-      "indicator": "Akses energi bersih dan terjangkau",
-      "value": "5.500",
-      "unit": "Kepala Keluarga",
+      "project": "Mini-Hydro Power Plants (PLTMH)",
+      "indicator": "Access to clean and affordable energy",
+      "value": "5,500",
+      "unit": "Heads of Households",
       "ref": "SR 2025 p. 219"
      }
     ]
@@ -9486,46 +9437,87 @@
    {
     "name": "Green Bond IDR (2022)",
     "asOf": "December 2024",
-    "unit": "Miliar",
+    "unit": "IDR Billion",
     "total": 5000.0,
     "refs": [
      "SR 2025 p. 217"
     ],
     "lines": [
      {
-      "category": "Energi Terbarukan",
-      "basis": "Dibiayai",
+      "category": "Renewable Energy",
+      "basis": "Financed",
       "amount": 1915.0,
       "share": 38.3
      },
      {
-      "category": "Energi Terbarukan",
-      "basis": "Dibiayai Kembali",
+      "category": "Renewable Energy",
+      "basis": "Refinanced",
       "amount": 93.0,
       "share": 1.86
      },
      {
-      "category": "Transportasi Ramah Lingkungan",
-      "basis": "Dibiayai Kembali",
+      "category": "Sustainable Transportation",
+      "basis": "Refinanced",
       "amount": 2324.0,
       "share": 46.48
      },
      {
-      "category": "Gedung Berwawasan Lingkungan",
-      "basis": "Dibiayai Kembali",
+      "category": "Green Buildings",
+      "basis": "Refinanced",
       "amount": 305.0,
       "share": 6.1
      },
      {
-      "category": "Pengolahan Sampah menjadi Energi dan Manajemen Limbah",
-      "basis": "Dibiayai Kembali",
+      "category": "Waste to Energy and Waste Management",
+      "basis": "Refinanced",
       "amount": 83.0,
       "share": 1.66
      },
      {
-      "category": "Penggunaan Sumber Daya Alam dan Penggunaan Tanah yang Berkelanjutan",
-      "basis": "Dibiayai Kembali",
+      "category": "Sustainable Natural Resources and Land Use",
+      "basis": "Refinanced",
       "amount": 280.0,
+      "share": 5.6
+     }
+    ]
+   },
+   {
+    "name": "Green Bond",
+    "asOf": "",
+    "unit": "%",
+    "total": 100.0,
+    "refs": [
+     "SR 2025 p. 218"
+    ],
+    "lines": [
+     {
+      "category": "Renewable Energy",
+      "basis": "",
+      "amount": 40.18,
+      "share": 40.18
+     },
+     {
+      "category": "Green Transportation",
+      "basis": "",
+      "amount": 46.48,
+      "share": 46.48
+     },
+     {
+      "category": "Green Buildings",
+      "basis": "",
+      "amount": 6.08,
+      "share": 6.08
+     },
+     {
+      "category": "Waste to Energy and Waste Management",
+      "basis": "",
+      "amount": 1.66,
+      "share": 1.66
+     },
+     {
+      "category": "Sustainable Natural Resources and Land Use",
+      "basis": "",
+      "amount": 5.6,
       "share": 5.6
      }
     ]
@@ -9552,6 +9544,27 @@
      "KC11",
      "KC12",
      "SF01"
+    ]
+   },
+   {
+    "id": "C2",
+    "name": "Green portfolio equals categories 1 to 11",
+    "year": 2025,
+    "ok": true,
+    "detail": "parts 77,995; printed 78,000 (to the nearest 100); difference -5",
+    "cells": [
+     "KC01",
+     "KC02",
+     "KC03",
+     "KC04",
+     "KC05",
+     "KC06",
+     "KC07",
+     "KC08",
+     "KC09",
+     "KC10",
+     "KC11",
+     "SF04"
     ]
    },
    {
@@ -9588,6 +9601,27 @@
     ]
    },
    {
+    "id": "C2",
+    "name": "Green portfolio equals categories 1 to 11",
+    "year": 2024,
+    "ok": true,
+    "detail": "parts 73,393; printed 73,400 (to the nearest 100); difference -7",
+    "cells": [
+     "KC01",
+     "KC02",
+     "KC03",
+     "KC04",
+     "KC05",
+     "KC06",
+     "KC07",
+     "KC08",
+     "KC09",
+     "KC10",
+     "KC11",
+     "SF04"
+    ]
+   },
+   {
     "id": "C1",
     "name": "The twelve categories add up to the printed total",
     "year": 2023,
@@ -9610,6 +9644,37 @@
     ]
    },
    {
+    "id": "C2",
+    "name": "Green portfolio equals categories 1 to 11",
+    "year": 2023,
+    "ok": true,
+    "detail": "parts 67,882; printed 67,900 (to the nearest 100); difference -18",
+    "cells": [
+     "KC01",
+     "KC02",
+     "KC03",
+     "KC04",
+     "KC05",
+     "KC06",
+     "KC07",
+     "KC08",
+     "KC09",
+     "KC10",
+     "KC11",
+     "SF04"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2025,
+    "ok": false,
+    "detail": "SP03: primary 6.6 Rp trillion (SR 2025 p. 20); also 397 USD million (SR 2025 p. 7)",
+    "cells": [
+     "SP03"
+    ]
+   },
+   {
     "id": "C5",
     "name": "Bond allocation lines add up to the printed total",
     "year": null,
@@ -9624,169 +9689,275 @@
     "ok": true,
     "detail": "Green Bond IDR (2022) as of December 2024 (SR 2025 p. 217): shares add to 100%",
     "cells": []
+   },
+   {
+    "id": "C5",
+    "name": "Bond allocation lines add up to the printed total",
+    "year": null,
+    "ok": true,
+    "detail": "Green Bond as of date not printed (SR 2025 p. 218): lines 100; printed 100; difference 0",
+    "cells": []
+   },
+   {
+    "id": "C5",
+    "name": "Bond allocation shares add up to 100%",
+    "year": null,
+    "ok": true,
+    "detail": "Green Bond as of date not printed (SR 2025 p. 218): shares add to 100%",
+    "cells": []
    }
   ],
   "unmapped": [
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
     "label": "Corporate",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
     "label": "Medium (Enterprise & Commercial)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
     "label": "Small",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
     "label": "Consumer",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
-    "label": "Perusahaan Anak",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
+    "label": "Subsidiaries",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 62,
-    "table": "Portofolio Kredit Berdasarkan Kategori (dalam Rp miliar)",
-    "label": "Total Kredit",
+    "table": "Loan Portfolio Based on Category (in Rp billion)",
+    "label": "Total Loan",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 62"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "PROPER Emas",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "PROPER Gold",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "Proses memperoleh RSPO/ISPO",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "In the process of obtaining RSPO/ISPO",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "PROPER Merah",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "PROPER Red",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "PROPER Biru",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "PROPER Blue",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "PROPER Hijau",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "PROPER Green",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 83,
-    "table": "Kepemilikan Sertifikat Pengelolaan Aspek Lingkungan oleh Debitur [FS11]",
-    "label": "Sistem Verifikasi Legalitas Kayu (SVLK)",
+    "table": "Ownership of Environmental Aspect Management Certificate by Debtor [FS11]",
+    "label": "Timber Legality Verification System (SVLK)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 83"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
+    "table": "Financed GHG Emissions by Asset Class",
+    "label": "Business Loans",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "Financed GHG Emissions by Asset Class",
+    "label": "Project Finance",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities by Loan Segment",
     "label": "Corporate",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
+    "table": "GHG Emissions from Financing Activities by Loan Segment",
     "label": "Enterprise",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
+    "table": "GHG Emissions from Financing Activities by Loan Segment",
     "label": "Commercial",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
+    "table": "GHG Emissions from Financing Activities by Loan Segment",
     "label": "Total",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
+    "table": "GHG Emissions from Financing Activities by Loan Segment",
     "label": "Retail Productive",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    },
    {
     "page": 87,
-    "table": "Emisi GRK dari Aktivitas Pembiayaan per Segmen Kredit",
-    "label": "Grand Total (2025: 2 columns, not attributed to FE01)",
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Processing Industry",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "gpf_20261116T193615_aeae2e",
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Trade",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Mining & Exploration",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Transportation, Support & Warehousing",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Electricity, Gas, and Water",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Agriculture, Forestry, & Fisheries",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Real Estate",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Construction",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
+    "ref": "SR 2025 p. 87"
+   },
+   {
+    "page": 87,
+    "table": "GHG Emissions from Financing Activities based on Business Sector",
+    "label": "Other",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "gpf_20261117T003448_25ae3b",
     "ref": "SR 2025 p. 87"
    }
   ]

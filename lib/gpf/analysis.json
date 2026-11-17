@@ -9,7 +9,7 @@
    2020,
    2025
   ],
-  "updated": "16 November 2026",
+  "updated": "17 November 2026",
   "definitions": "0.2",
   "lenses": [
    {
@@ -2006,7 +2006,7 @@
    2023,
    2025
   ],
-  "updated": "16 November 2026",
+  "updated": "17 November 2026",
   "definitions": "0.2",
   "lenses": [
    {
@@ -2047,13 +2047,13 @@
    {
     "label": "Sustainable share of loans",
     "value": "22.3%",
-    "note": "2025",
+    "note": "2025 · 26.4% in 2023",
     "lens": "lending"
    },
    {
     "label": "Green outside land use",
     "value": "4.2%",
-    "note": "of loans, 2025",
+    "note": "of loans, 2025 · 6.0% in 2023",
     "lens": "sustainability"
    },
    {
@@ -2064,8 +2064,8 @@
    },
    {
     "label": "Arithmetic checks that do not tie",
-    "value": "0 of 4",
-    "note": "0 figures printed two ways",
+    "value": "0 of 7",
+    "note": "1 figures printed two ways",
     "lens": "disclosure"
    }
   ],
@@ -2198,7 +2198,7 @@
     "sources": [
      {
       "label": "Sustainability Report 2025, p. 62, 63",
-      "url": null
+      "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf"
      }
     ]
    },
@@ -2245,7 +2245,7 @@
     "sources": [
      {
       "label": "Sustainability Report 2025, p. 83",
-      "url": null
+      "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf"
      }
     ]
    },
@@ -2273,7 +2273,7 @@
     "sources": [
      {
       "label": "Sustainability Report 2025, p. 19",
-      "url": null
+      "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf"
      }
     ],
     "rows": [
@@ -2287,7 +2287,7 @@
      {
       "id": "PO02",
       "name": "Policy on new coal-fired power plants",
-      "answer": "Not located in the documents read",
+      "answer": "Read once only; held until confirmed",
       "quote": null,
       "ref": null
      },
@@ -2302,7 +2302,7 @@
       "id": "PO04",
       "name": "Net zero target year for financing",
       "answer": "2060",
-      "quote": "mendukung target NZE pembiayaan pada 2060.",
+      "quote": "These efforts are part of BNI’s commitment to achieving our operational NZE target by 2028 and supporting the financing NZE target by 2060.",
       "ref": "SR 2025 p. 19"
      },
      {
@@ -2333,14 +2333,14 @@
      "disclosure": {
       "emph": [],
       "pins": [],
-      "reading": "0 of 4 arithmetic checks do not tie; 0 figures are printed two ways; 0 figures were restated between reports; 2 of 2 bond allocation checks tie."
+      "reading": "0 of 7 arithmetic checks do not tie; 1 figures are printed two ways; 0 figures were restated between reports; 4 of 4 bond allocation checks tie."
      }
     },
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 217",
-      "url": null
+      "label": "Sustainability Report 2025, p. 7, 20, 217, 218",
+      "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf"
      }
     ],
     "arith": [
@@ -2349,6 +2349,12 @@
       "year": 2025,
       "result": "Ties",
       "detail": "categories 196,749; printed total 196,748; difference 1 (within rounding)"
+     },
+     {
+      "name": "Green portfolio equals categories 1 to 11",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "parts 77,995; printed 78,000 (to the nearest 100); difference -5"
      },
      {
       "name": "Social portfolio equals the MSME category",
@@ -2363,13 +2369,31 @@
       "detail": "categories 190,514; printed total 190,514; difference 0"
      },
      {
+      "name": "Green portfolio equals categories 1 to 11",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "parts 73,393; printed 73,400 (to the nearest 100); difference -7"
+     },
+     {
       "name": "The twelve categories add up to the printed total",
       "year": 2023,
       "result": "Ties",
       "detail": "categories 181,106; printed total 181,106; difference 0"
+     },
+     {
+      "name": "Green portfolio equals categories 1 to 11",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "parts 67,882; printed 67,900 (to the nearest 100); difference -18"
      }
     ],
-    "conflicts": [],
+    "conflicts": [
+     {
+      "name": "Sustainability-linked loans",
+      "year": 2025,
+      "detail": "primary 6.6 Rp trillion (SR 2025 p. 20); also 397 USD million (SR 2025 p. 7)"
+     }
+    ],
     "restated": [],
     "notes": []
    }
@@ -2378,10 +2402,10 @@
    {
     "name": "Green Bond IDR (2022)",
     "year": 2022,
-    "nominal": "Rp5 triliun",
-    "issued": "Juni 2022",
+    "nominal": "IDR5 trillion",
+    "issued": "June 2022",
     "oversub": 3.1,
-    "maturity": "Seri A : 21 Juni 2025; Seri B : 21 Juni 2027",
+    "maturity": "A Series : June 21, 2025; B Series : June 21, 2027",
     "matYears": [
      2025,
      2027
@@ -2397,8 +2421,8 @@
   "documents": [
    {
     "label": "Sustainability Report 2025",
-    "url": null,
-    "pages": 31
+    "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/SR-BNI-2025-EN.pdf",
+    "pages": 37
    }
   ]
  }
