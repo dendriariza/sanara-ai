@@ -36,6 +36,10 @@ OUT = ROOT / "lib/gpf/run.json"
 RUNS = ROOT / "taxonomy/green-financing/runs"
 COMPANIES = ROOT / "taxonomy/green-financing/companies.json"
 PROMPT_VERSION = "g1.0"
+DATASET = "gpf"                 # which dataset this run is for; use_dataset() swaps the settings below for another one
+RUN_PREFIX = "gpf"              # stored run files are <prefix>_<time>_<id>.json
+TARGET_DPS = {"SF02"}           # datapoints that are themselves a target: the only ones a "target" column is read into
+ANALYSIS = "gpf_analysis"       # module whose build() turns the combined figures into the public analysis
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 6)
 
 # ------------------------------------------------------------------------------------------------ 1 locate
@@ -278,7 +282,7 @@ def flatten(page, res, dmap, fy):
             for (yr, is_target), head, raw in zip(cols, heads, r.get("cells") or []):
                 raw = (raw or "").strip()
                 if not raw or yr is None: continue
-                if is_target and dp != "SF02": continue          # a target column belongs to the target datapoint only
+                if is_target and dp not in TARGET_DPS: continue  # a target column belongs to the target datapoint only
                 dash = bool(DASH.match(raw))
                 # a percentage cell under a rupiah datapoint (or the reverse) is another measure printed beside it: "Value (Rp Billion)" and "% of total"
                 got = ukind(head + " " + unit if not DASH.match(raw) and "%" not in raw else head, raw)
@@ -293,6 +297,8 @@ def flatten(page, res, dmap, fy):
                     # two columns for one year ("Certified" and "On progress"): keep the column whose header words are in the datapoint's name
                     name = squash(dmap[dp]["name"])
                     fit = [c for c in cs if any(len(w) >= 5 and w in name for w in head_words(c["head"]))]
+                    if len(fit) != 1 and DATASET != "gpf":       # "2025 (GJ)" beside "2025 (tCO2e)": the column whose header carries the datapoint's unit
+                        u = squash(dmap[dp]["unit"]); fit = [c for c in cs if u and u in squash(c["head"])]
                     if len(fit) != 1:
                         unmapped.append({"page": page, "table": t.get("title") or "", "label": f"{label} ({yr}: {len(cs)} columns, not attributed to {dp})"}); continue
                     cs = fit
@@ -525,6 +531,22 @@ def green_grouping(rows, years):
     return (1 if votes[1] > votes[0] else 0), max(votes) > 0
 
 
+def consistency_checks(rows):
+    """C3 and C4, the same for every dataset: one figure printed with different values, and a figure a later report restated."""
+    out = []
+    for (dp, y), r in sorted(rows.items()):
+        p = r["primary"]
+        conf = [o for o in r["others"] if o["kind"] == "conflict"]; rest = [o for o in r["others"] if o["kind"] == "restated"]
+        alt = lambda os: "; ".join(f"{shown(o['raw'], o['unit'])} ({', '.join(o['refs'])})" for o in os)
+        if conf:
+            out.append({"id": "C3", "name": "One figure, printed differently in the same report or a report of the same year", "year": y, "ok": False,
+                        "detail": f"{dp}: primary {shown(p['raw'], p['unit'])} ({ref(p)}); also {alt(conf)}", "cells": [dp]})
+        if rest:
+            out.append({"id": "C4", "name": "Figure restated in a later report", "year": y, "ok": None, "result": "Restated",
+                        "detail": f"{dp}: {shown(p['raw'], p['unit'])} ({ref(p)}); earlier {alt(rest)}", "cells": [dp]})
+    return out
+
+
 def run_checks(rows, alloc_snaps, years):
     v = lambda dp, y: (rows.get((dp, y)) or {}).get("primary") and rows[(dp, y)]["primary"]["norm"]
     out = []
@@ -544,16 +566,7 @@ def run_checks(rows, alloc_snaps, years):
         for dp, parts, name in (("SF04", cats[:grp["green"]], grp["green_name"]), ("SF06", grp["social"], grp["social_name"])):
             r = _c2(rows, y, dp, parts)
             if r: out.append({"id": "C2", "name": name, "year": y, "ok": r[0], "detail": r[1], "cells": parts + [dp]})
-    for (dp, y), r in sorted(rows.items()):
-        p = r["primary"]
-        conf = [o for o in r["others"] if o["kind"] == "conflict"]; rest = [o for o in r["others"] if o["kind"] == "restated"]
-        alt = lambda os: "; ".join(f"{shown(o['raw'], o['unit'])} ({', '.join(o['refs'])})" for o in os)
-        if conf:
-            out.append({"id": "C3", "name": "One figure, printed differently in the same report or a report of the same year", "year": y, "ok": False,
-                        "detail": f"{dp}: primary {shown(p['raw'], p['unit'])} ({ref(p)}); also {alt(conf)}", "cells": [dp]})
-        if rest:
-            out.append({"id": "C4", "name": "Figure restated in a later report", "year": y, "ok": None, "result": "Restated",
-                        "detail": f"{dp}: {shown(p['raw'], p['unit'])} ({ref(p)}); earlier {alt(rest)}", "cells": [dp]})
+    out += consistency_checks(rows)
     for s in alloc_snaps:
         if s["total"] is not None:
             d = sum(l["amount"] for l in s["lines"]) - s["total"]
@@ -642,7 +655,7 @@ MINING = re.compile(r"\btambang\b|pertambangan|\bmining\b", re.I)
 
 def choose_pages(path, pages, defs, max_pages):
     m = doc_meta(path)
-    if m["type"] == "FIN":                               # financial statements: only the loans-by-economic-sector tables
+    if m["type"] == "FIN" and DATASET == "gpf":          # financial statements: only the loans-by-economic-sector tables
         return [{"page": p["page"], "score": 0, "datapoints": ["FN08"], "bond": 0, "policy": 0, "table": bool(p["layout"])}
                 for p in pages if SECTOR.search(p["raw"] or "") and MINING.search(p["raw"] or "")][:max_pages]
     if len(pages) <= 20:                                 # bond reports and reviews are short: read every page with text
@@ -662,7 +675,7 @@ def read_doc(path, spec, budget, max_pages, only_pages=None, replay=None):
         chosen = [c for c in chosen if c["page"] in only_pages] + [{"page": p, "score": 0, "datapoints": [], "bond": 0, "policy": 0, "table": bool(pmap[p]["layout"])}
                                                                    for p in only_pages if p not in {c["page"] for c in chosen}]
     print(f"{path}: {len(pages)} pages; {len(chosen)} chosen: {sorted(c['page'] for c in chosen)}", flush=True)
-    run_id = "gpf_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S") + "_" + uuid.uuid4().hex[:6]
+    run_id = RUN_PREFIX + "_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S") + "_" + uuid.uuid4().hex[:6]
     started = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     lock = threading.Lock()
     def render(page_no, long_side=1568):
@@ -680,7 +693,7 @@ def read_doc(path, spec, budget, max_pages, only_pages=None, replay=None):
         from llm import collecting, prefetch
         with collecting() as reqs:
             for j in jobs: read_page(j)
-        prefetch(reqs, f"gpf {path}")
+        prefetch(reqs, f"{RUN_PREFIX} {path}")
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         it = iter(jobs); live = {}
         def submit():
@@ -764,7 +777,7 @@ def assemble(payloads, spec):
     top = max(p["run"]["fy"] for p in payloads)
     years = [y for y in all_years if 2020 <= y <= top]
     checks = run_checks(rows, snaps, years)
-    failing = {(c, ch["year"]) for ch in checks if ch["ok"] is False and ch["id"] not in ("C3", "C4") for c in ch["cells"]}
+    failing = {(c, ch["year"]) for ch in checks if ch["ok"] is False and ch["id"] not in ("C3", "C4", "C6") for c in ch["cells"]}
     sc = score(rows, spec["answerKey"], dmap); sca = score_alloc(snaps, spec["allocationKey"])
 
     def cell(r):
@@ -829,7 +842,7 @@ def assemble(payloads, spec):
         "unmapped": [{**u, "ref": f"{u.get('src', '')} p. {u['page']}"} for d in docs for u in d["unmapped"]][:300],
     }
     prim = {(r["dp"], r["year"], r["primary"]["src"], r["primary"]["page"], r["primary"]["raw"]) for r in rows.values() if r["primary"]}
-    gi, tied = green_grouping(rows, years)
+    gi, tied = green_grouping(rows, years) if DATASET == "gpf" else (0, False)
     ctx = {"rows": rows, "snaps": snaps, "checks": checks, "instruments": instruments, "top": top, "greenCats": GROUPINGS[gi]["green"], "greenTied": tied}
     return result, docs, inst, alloc, imp, prim, dmap, ctx
 
@@ -837,7 +850,7 @@ def assemble(payloads, spec):
 def latest_payloads():
     """The latest stored run for each document, grouped by company: {ticker: [payload, ...]}."""
     by = {}
-    for f in sorted(RUNS.glob("gpf_*.json")):
+    for f in sorted(RUNS.glob(f"{RUN_PREFIX}_*.json")):
         p = json.loads(f.read_text())
         if "pagetext" not in p: print(f"{f.name}: no page texts stored; skipped (re-run that document)", file=sys.stderr); continue
         if not p["run"].get("pagesRead"): print(f"{f.name}: no pages read; skipped", file=sys.stderr); continue
@@ -857,6 +870,19 @@ def report(result):
         if c["ok"] is False or c.get("result"): print(f"   check {c['id']} {c['year'] or ''}: {c['detail']}")
 
 
+def use_dataset(name):
+    """Point the pipeline at another dataset: its definitions, stored runs, results file, page instructions, units and checks.
+    The reader, the two-reading comparison, the gates and the choice of a primary figure are shared."""
+    if name == "gpf": return
+    import ce_profile as P
+    me = sys.modules[__name__]
+    base = ROOT / "taxonomy/climate-emissions"
+    globals().update(DATASET="ce", RUN_PREFIX="ce", PROMPT_VERSION="c1.0", ANALYSIS="ce_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
+                     COMPANIES=base / "companies.json", OUT=ROOT / "lib/ce/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
+                     GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS, to_unit=P.to_unit, ukind=P.ukind,
+                     run_checks=lambda rows, snaps, years: P.run_checks(me, rows, years))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--doc", default="", help="one or more PDFs under reports/, comma-separated; ticker and year are taken from the file name")
@@ -864,7 +890,9 @@ def main():
     ap.add_argument("--pages", default=""); ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default="")
     ap.add_argument("--combine-only", action="store_true", help="no model calls: combine the latest stored run of every document")
     ap.add_argument("--no-db", action="store_true")
+    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce"], help="gpf = Green Project Financing; ce = Climate and Emissions")
     a = ap.parse_args()
+    use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())
     new = []
     for path in [x.strip() for x in a.doc.split(",") if x.strip()]:
@@ -898,7 +926,7 @@ def main():
         result, docs, inst, alloc, imp, prim, dmap, ctx = assemble(groups[ticker], spec_t)
         results[ticker] = result
         if not a.replay:
-            from gpf_analysis import build
+            build = __import__(ANALYSIS).build
             company = {"ticker": ticker, "name": ticker, **companies.get(ticker, {})}
             analyses[ticker] = an = build(ctx, dmap, result, company)
             print(f"{ticker} analysis: {len(an['charts'])} charts, {len(an['headline'])} headline indicators, {len(an['heldBack'])} items held back")
@@ -906,7 +934,7 @@ def main():
         stored[0] += docs; stored[1] += inst; stored[2] += alloc; stored[3] += imp; stored[4] |= prim
     OUT.write_text(json.dumps(results, ensure_ascii=False, indent=1) + "\n")
     if not a.replay: (OUT.parent / "analysis.json").write_text(json.dumps(analyses, ensure_ascii=False, indent=1) + "\n")
-    if not a.no_db and not a.replay and os.environ.get("DATABASE_URL"):
+    if DATASET == "gpf" and not a.no_db and not a.replay and os.environ.get("DATABASE_URL"):       # the gpf_* tables hold Green Project Financing only
         try: store(*stored, dmap)
         except Exception as e: print(f"database write failed ({type(e).__name__}: {e}); the results file was written", file=sys.stderr)
 

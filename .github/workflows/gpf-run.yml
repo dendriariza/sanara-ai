@@ -8,6 +8,7 @@ on:
       doc:       { description: "PDFs under reports/, comma-separated (ticker and year come from the file name); blank = combine stored runs only", required: false, default: "" }
       budget:    { description: "spending cap per document, USD", required: true, default: "4" }
       max_pages: { description: "most pages to read per document", required: true, default: "70" }
+      dataset:   { description: "gpf = Green Project Financing; ce = Climate and Emissions", required: false, default: "gpf" }
       pages:     { description: "optional: read exactly these pages (comma-separated) instead of the located ones; one document only", required: false, default: "" }
 
 concurrency: { group: gpf-run, cancel-in-progress: false }
@@ -28,6 +29,7 @@ jobs:
       BUDGET: ${{ inputs.budget }}
       MAX_PAGES: ${{ inputs.max_pages }}
       PAGES: ${{ inputs.pages }}
+      DATASET: ${{ inputs.dataset }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,6 +38,7 @@ jobs:
       - name: Run
         run: |
           set -euo pipefail
+          case "$DATASET" in gpf|ce) ;; *) echo "dataset must be gpf or ce"; exit 1;; esac
           IFS=',' read -ra DOCS <<< "$DOC"
           for d in "${DOCS[@]}"; do
             d="$(echo "$d" | xargs)"; [ -z "$d" ] && continue
@@ -44,16 +47,17 @@ jobs:
             test -f "$d" || { echo "not in the repository: $d"; exit 1; }
           done
           if [ -z "$(echo "$DOC" | xargs)" ]; then
-            python3 -I pipeline/gpf_run.py --combine-only 2>&1 | tee run.log
+            python3 -I pipeline/gpf_run.py --dataset "$DATASET" --combine-only 2>&1 | tee run.log
           else
             case "$PAGES" in *[!0-9,\ ]*) echo "pages must be numbers separated by commas"; exit 1;; esac
             PAGES="$(echo "$PAGES" | tr -d ' ')"
-            python3 -I pipeline/gpf_run.py --doc "$DOC" --budget "$BUDGET" --max-pages "$MAX_PAGES" ${PAGES:+--pages "$PAGES"} 2>&1 | tee run.log
+            python3 -I pipeline/gpf_run.py --dataset "$DATASET" --doc "$DOC" --budget "$BUDGET" --max-pages "$MAX_PAGES" ${PAGES:+--pages "$PAGES"} 2>&1 | tee run.log
           fi
       - name: Commit results
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
           git add lib/gpf/run.json lib/gpf/analysis.json taxonomy/green-financing/runs
+          if [ "$DATASET" = ce ]; then git add lib/ce taxonomy/climate-emissions/runs; fi
           git diff --cached --quiet && exit 0
-          git commit -m "gpf: pilot run on $DOC"
+          git commit -m "$DATASET: pilot run on $DOC"
           git pull --rebase && git push
