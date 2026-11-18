@@ -66,7 +66,7 @@ def build(ctx, dmap, result, company):
             l["pins"] = [p for p in l.get("pins", []) if p]
             for i, p in enumerate(l["pins"], 1): p["n"] = i
         c = {"id": cid, "title": title, "kind": kind, "unit": unit, "x": [str(v) for v in x], "series": series, "method": method, "lenses": lenses,
-             "caveat": caveat, "sources": sources(cid)}
+             "caveat": caveat or (company.get("caveats") or {}).get(cid), "sources": sources(cid)}
         if extra:
             more = extra.pop("moreSources", None)
             c.update(extra)
@@ -122,7 +122,7 @@ def build(ctx, dmap, result, company):
         s12m = (V("EM01", t, "soldcoal") + V("EM02", t, "soldcoal")) / 1e6
         bars = [("Estimated: burning the coal " + what, est), ("Scope 1 and 2 (printed)", s12m)]
         if V("EM08", t) is not None: bars.append(("Land-use change (printed)", V("EM08", t, "soldcoal") / 1e6))
-        if V("EM05", t) is not None: bars.append(("Scope 3 (printed)", V("EM05", t, "soldcoal") / 1e6))
+        if V("EM05", t) is not None: bars.append((f"Scope 3 (printed: {V('EM05', t):,.0f} tCO2e)", V("EM05", t, "soldcoal") / 1e6))
         chart("soldcoal", f"Emissions from burning the coal {what}, estimated, beside what the company prints, {t}", "hbars", "Million tCO2e", [b[0] for b in bars],
               [{"key": "x", "label": "Million tCO2e", "slot": 1, "values": [round(b[1], 3 if b[1] < 0.1 else 2) for b in bars]}],
               f"Estimate = coal {what} ({vol:,.2f} million tonnes, as printed) x {IPCC_T:.3f} tCO2 per tonne. The factor is the IPCC 2006 default for sub-bituminous coal: "
@@ -153,7 +153,7 @@ def build(ctx, dmap, result, company):
               {"sustainability": lens(emph=["printed"], pins=[pin(t, "printed", f"{V('EM11', t) * 1000:,.1f} kg per tonne in {t}; {V('EM11', f) * 1000:,.1f} in {f}.")],
                                       reading=f"Printed intensity {'rose' if V('EM11', t) > V('EM11', f) else 'fell' if V('EM11', t) < V('EM11', f) else 'was unchanged'} from {V('EM11', f) * 1000:,.1f} to {V('EM11', t) * 1000:,.1f} kg CO2e per tonne between {f} and {t}."),
                "disclosure": lens(emph=["printed", "calc"] if len(ser) > 1 else ["printed"], pins=[],
-                                  reading=(f"{sum(c['ok'] for c in c6)} of {len(c6)} years: the printed intensity equals Scope 1 and 2 divided by production." if c6 else
+                                  reading=(f"In {sum(c['ok'] for c in c6)} of {len(c6)} years the printed intensity equals Scope 1 and 2 divided by company-wide production." if c6 else
                                            "No company-wide production figure was read, so the printed intensity could not be recalculated."))})
 
     # ------------------------------------------------------------------ 4 energy
@@ -172,12 +172,13 @@ def build(ctx, dmap, result, company):
         t = yr[-1]; bau = V("TR06", t, "reductions"); a12 = V("EM04", t) if V("EM04", t) is not None else None
         tgt = said("TR03"); basis = answer("TR04")
         if tgt: cite("reductions", tgt["ref"])
-        f12 = next((y for y in Y if V("EM04", y) is not None), None)
+        e12 = lambda y: V("EM04", y) if V("EM04", y) is not None else (V("EM01", y) + V("EM02", y)) if V("EM01", y) is not None and V("EM02", y) is not None else None
+        f12 = next((y for y in yr if e12(y) is not None), None)
         chart("reductions", "Emission reductions the company reports", "bars", "Thousand tCO2e", yr, [{"key": "red", "label": "Reduction reported for the year", "slot": 2, "values": [round(V("TR05", y, "reductions") / 1000, 1) for y in yr]}],
               "The total the company reports for its emission reduction programmes in each year, as printed. A reduction measured against a business-as-usual projection is the gap between projected and actual emissions; it is not a fall in emissions from the year before.",
               {"sustainability": lens(emph=["red"], pins=[pin(t, "red", f"{kt(V('TR05', t))} reported for {t}" + (f", against business-as-usual emissions of {kt(bau)}." if bau else "."))],
                                       reading=(f"The target is measured against {basis.lower()}. " if basis and basis != "Not stated" else "") +
-                                              (f"Over {f12} to {t}, Scope 1 and 2 emissions {grew((V('EM04', t) / V('EM04', f12) - 1) * 100)}." if a12 and f12 and f12 != t else "")),
+                                              (f"Over {f12} to {t}, Scope 1 and 2 emissions {grew((e12(t) / e12(f12) - 1) * 100)}." if e12(t) and f12 and f12 != t else "")),
                "investor": lens(emph=["red"], pins=[], reading=(f"Stated target: {tgt['answer'][:220]}" if tgt else "No interim reduction target was located."))})
 
     # ------------------------------------------------------------------ statements and single figures, as printed
@@ -188,14 +189,20 @@ def build(ctx, dmap, result, company):
             if not r: continue
             if "statement" in r:
                 st = r.get("statement"); ok = st and st["state"] == "ok"
-                rws.append({"id": i, "name": r["name"], "answer": st["answer"] if ok else "Not located in the documents read" if not st else "Read once only; held until confirmed",
-                            "quote": st.get("quote") if ok else None, "ref": st.get("ref") if ok else None})
+                ans = st["answer"] if ok else "Not located in the documents read" if not st else "Read once only; held until confirmed"
+                if ok and st.get("conflict"):
+                    ans += ". Also stated: " + "; ".join(f"{m['answer']} ({m['ref']})" for m in st["more"])
+                    for m in st["more"]: cite(cid, m["ref"])
+                rws.append({"id": i, "name": r["name"], "answer": ans, "quote": st.get("quote") if ok else None, "ref": st.get("ref") if ok else None})
                 if ok: cite(cid, st["ref"])
             else:
                 ys = [y for y in sorted(r.get("years") or {}, reverse=True) if r["years"][y]["state"] == "ok"]
                 if ys:
-                    c = r["years"][ys[0]]; cite(cid, c["ref"])
+                    c = r["years"][ys[0]]; cite(cid, c["ref"]); p = P(i, int(ys[0])); want = dmap[i]["unit"]
                     val = c["value"] if not c["unit"] or c["unit"].lower() in c["value"].lower() else f"{c['value']} {c['unit']}"
+                    # one English number format for single figures: the value in the datapoint's unit; ranges and ratios stay as printed
+                    if p and p.get("norm") is not None and not re.search(r"[A-Za-z]", c["value"]) and "/" not in c["unit"] and " per " not in want and want != "Year":
+                        n = p["norm"]; val = (f"{n:,.0f}" if abs(n) >= 1000 else f"{n:,.1f}" if abs(n) >= 100 else f"{n:,.2f}") + " " + (want if want.isupper() or want[:1].islower() or want.startswith(("GJ", "MW", "IDR", "tCO2e")) else want[0].lower() + want[1:])
                     rws.append({"id": i, "name": r["name"], "answer": f"{val} ({ys[0]})", "quote": c.get("label") or None, "ref": c["ref"]})
                 else:
                     rws.append({"id": i, "name": r["name"], "answer": "Read once only; held until confirmed" if r.get("years") else "Not located in the documents read", "quote": None, "ref": None})
@@ -219,15 +226,17 @@ def build(ctx, dmap, result, company):
     # ------------------------------------------------------------------ disclosure checks
     def unlink(d): return re.sub(r"^[A-Z]{2}\d{2}: ", "", d)
     def subject(c): return dmap[c["cells"][0]]["name"] if c.get("cells") and c["cells"][0] in dmap else ""
-    arith = [{"name": c["name"], "year": c["year"], "result": "Does not tie" if c["ok"] is False else "Ties", "detail": c["detail"]} for c in checks if c["id"] in ("C1", "C2", "C6") and c["ok"] is not None]
+    arith = [{"name": c["name"], "year": c["year"], "result": "Does not tie" if c["ok"] is False else "Ties", "detail": c["detail"]} for c in checks if c["id"] in ("C1", "C2") and c["ok"] is not None]
+    ties = list(arith)                                                              # the intensity comparison is listed with them but is not counted as an arithmetic check
+    arith += [{"name": c["name"], "year": c["year"], "result": "Matches" if c["ok"] else "Differs", "detail": c["detail"]} for c in checks if c["id"] == "C6"]
     conf = [{"name": subject(c), "year": c["year"], "detail": unlink(c["detail"])} for c in checks if c["id"] == "C3"]
     rest = [{"name": subject(c), "year": c["year"], "detail": unlink(c["detail"])} for c in checks if c["id"] == "C4"]
     for c in checks:
         for m in re.finditer(r"\(?((?:SR|AR|FS) 20\d\d) p\. (\d+)", c["detail"]): used.setdefault("checks", set()).add((m.group(1), int(m.group(2))))
     chart("checks", "Where the reports agree and disagree with themselves", "checks", "", [], [],
           "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report or in two reports of the same year. 'Restated' means a later report prints a different figure for the same year in a table.",
-          {"disclosure": lens(emph=[], pins=[], reading=f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)} arithmetic checks do not tie; {pl(len(conf), 'figure is', 'figures are')} printed two ways; {pl(len(rest), 'figure was', 'figures were')} restated between reports.")},
-          extra={"arith": arith, "conflicts": conf, "restated": rest,
+          {"disclosure": lens(emph=[], pins=[], reading=f"{sum(a['result'] == 'Does not tie' for a in ties)} of {len(ties)} arithmetic checks do not tie; {pl(len(conf), 'figure is', 'figures are')} printed two ways; {pl(len(rest), 'figure was', 'figures were')} restated between reports.")},
+          extra={"arith": arith, "conflicts": conf, "restated": rest, "figUnit": "tCO2e",
                  "notes": [{"text": n["text"], "ref": n["ref"], "url": (DOC_URL[n["doc"]][1] + f"#page={n['page']}") if DOC_URL.get(n.get("doc"), (None, None))[1] else None} for n in company.get("notes") or []]})
 
     # ------------------------------------------------------------------ headline
@@ -239,7 +248,7 @@ def build(ctx, dmap, result, company):
         if s3 is not None: H.append({"label": "Scope 3 as printed", "value": f"{s3:,.0f} t", "note": (cats[0].lower() + cats[1:])[:40] + f", {t}" if cats else f"CO2e, {t}", "lens": "investor"})
     sc = next((c for c in charts if c["id"] == "soldcoal"), None)
     if sc: H.append({"label": "Burning the coal sold, estimated", "value": f"{sc['series'][0]['values'][0]:,.0f} Mt", "note": f"CO2, {top} · SANARA estimate", "lens": "investor"})
-    if arith or conf: H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in arith)} of {len(arith)}", "note": f"{pl(len(conf), 'figure', 'figures')} printed two ways", "lens": "disclosure"})
+    if ties or conf: H.append({"label": "Arithmetic checks that do not tie", "value": f"{sum(a['result'] == 'Does not tie' for a in ties)} of {len(ties)}", "note": f"{pl(len(conf), 'figure', 'figures')} printed two ways", "lens": "disclosure"})
 
     order = {"investor": ["emissions", "soldcoal", "transition", "targets", "risk", "energy"],
              "sustainability": ["emissions", "intensity", "energy", "reductions", "targets"],

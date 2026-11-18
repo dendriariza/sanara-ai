@@ -10,29 +10,879 @@
    2025
   ],
   "updated": "18 November 2026",
-  "definitions": "0.2",
+  "definitions": "0.3",
   "lenses": [
    {
     "key": "investor",
     "name": "Investor",
     "question": "How exposed is the business to the move away from coal?",
-    "charts": []
+    "charts": [
+     "emissions",
+     "soldcoal",
+     "transition",
+     "targets",
+     "risk",
+     "energy"
+    ]
    },
    {
     "key": "sustainability",
     "name": "Sustainability",
     "question": "Are emissions and energy use falling, and against what target?",
-    "charts": []
+    "charts": [
+     "emissions",
+     "intensity",
+     "energy",
+     "reductions",
+     "targets"
+    ]
    },
    {
     "key": "disclosure",
     "name": "Disclosure quality",
     "question": "How far do the reports agree with themselves and with each other?",
-    "charts": []
+    "charts": [
+     "checks",
+     "emissions",
+     "soldcoal",
+     "intensity",
+     "method"
+    ]
    }
   ],
-  "headline": [],
-  "charts": [],
+  "headline": [
+   {
+    "label": "Scope 1 and 2 emissions",
+    "value": "1.18 Mt",
+    "note": "CO2e, 2025 · 0.83 Mt in 2022",
+    "lens": "sustainability"
+   },
+   {
+    "label": "Land-use change, outside the Scope 1 total",
+    "value": "0.85 Mt",
+    "note": "CO2e, 2025",
+    "lens": "investor"
+   },
+   {
+    "label": "Scope 3 as printed",
+    "value": "415 t",
+    "note": "business air travel, 2025",
+    "lens": "investor"
+   },
+   {
+    "label": "Burning the coal sold, estimated",
+    "value": "83 Mt",
+    "note": "CO2, 2025 · SANARA estimate",
+    "lens": "investor"
+   },
+   {
+    "label": "Arithmetic checks that do not tie",
+    "value": "0 of 7",
+    "note": "5 figures printed two ways",
+    "lens": "disclosure"
+   }
+  ],
+  "charts": [
+   {
+    "id": "emissions",
+    "title": "Emissions the company reports, by type",
+    "kind": "stack",
+    "unit": "Thousand tCO2e",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s1",
+      "label": "Scope 1",
+      "slot": 1,
+      "values": [
+       710.8,
+       904.7,
+       959.7,
+       1047.9
+      ]
+     },
+     {
+      "key": "s2",
+      "label": "Scope 2",
+      "slot": 2,
+      "values": [
+       118.1,
+       123.5,
+       131.6,
+       130.7
+      ]
+     },
+     {
+      "key": "lu",
+      "label": "Land-use change (printed outside the Scope 1 total)",
+      "slot": 3,
+      "values": [
+       663.3,
+       1061.3,
+       1090.1,
+       846.2
+      ]
+     }
+    ],
+    "method": "Scope 1, Scope 2 and land-use change emissions as printed, in thousand tonnes of CO2-equivalent. Land-use change is drawn as its own band because the company prints it on a separate line, outside the Scope 1 total it uses for its headline figures. Scope 3 is not drawn: see the marks.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "s1",
+       "s2"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "s1",
+        "text": "Scope 1 and 2: 1,179 thousand tCO2e in 2025; 829 thousand tCO2e in 2022.",
+        "n": 1
+       }
+      ],
+      "reading": "From 2022 to 2025, Scope 1 and 2 emissions rose 42.2%."
+     },
+     "investor": {
+      "emph": [
+       "lu"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "lu",
+        "text": "Land-use change: 846 thousand tCO2e in 2025, 72% of the size of Scope 1 and 2.",
+        "n": 1
+       },
+       {
+        "x": "2025",
+        "series": null,
+        "text": "Scope 3 as printed is 415 tCO2e in 2025 and covers business air travel. Emissions from customers burning the coal are printed as a dash.",
+        "n": 2
+       }
+      ],
+      "reading": "With land-use change, direct emissions in 2025 are 1,894 thousand tCO2e; the Scope 1 total the company uses is 1,048 thousand tCO2e."
+     },
+     "disclosure": {
+      "emph": [
+       "s1",
+       "s2",
+       "lu"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": null,
+        "text": "Scope 3 as printed is 415 tCO2e in 2025 and covers business air travel. Emissions from customers burning the coal are printed as a dash, not as a figure.",
+        "n": 1
+       }
+      ],
+      "reading": "The printed Scope 3 total covers a small part of the value chain; the largest category for a coal producer, the burning of the coal it sells, is not quantified."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 163, 169, 170, 171, 176",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=163"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 169, 170, 171",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=169"
+     }
+    ]
+   },
+   {
+    "id": "soldcoal",
+    "title": "Emissions from burning the coal sold, estimated, beside what the company prints, 2025",
+    "kind": "hbars",
+    "unit": "Million tCO2e",
+    "x": [
+     "Estimated: burning the coal sold",
+     "Scope 1 and 2 (printed)",
+     "Land-use change (printed)",
+     "Scope 3 (printed: 415 tCO2e)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "Million tCO2e",
+      "slot": 1,
+      "values": [
+       82.51,
+       1.18,
+       0.85,
+       0.0
+      ]
+     }
+    ],
+    "method": "Estimate = coal sold (45.43 million tonnes, as printed) x 1.816 tCO2 per tonne. The factor is the IPCC 2006 default for sub-bituminous coal: net calorific value 18.9 TJ per thousand tonnes x 96.1 tCO2 per TJ. CO2 only; methane and nitrous oxide from combustion are left out. With Indonesia's national average for its coal (19.8 TJ per thousand tonnes x 99.718 tCO2 per TJ = 1.974 tCO2 per tonne) the estimate is 89.7 million tCO2.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "x"
+      ],
+      "pins": [
+       {
+        "x": "Estimated: burning the coal sold",
+        "series": "x",
+        "text": "About 83 million tCO2, 70 times the Scope 1 and 2 emissions the company prints for 2025.",
+        "n": 1
+       }
+      ],
+      "reading": "Burning the 45.4 million tonnes of coal sold in 2025 releases an estimated 83 million tCO2. The company does not print this figure."
+     },
+     "disclosure": {
+      "emph": [
+       "x"
+      ],
+      "pins": [
+       {
+        "x": "Estimated: burning the coal sold",
+        "series": "x",
+        "text": "This bar is calculated by SANARA from the printed volume and a default factor. The other bars are the company's printed figures.",
+        "n": 1
+       }
+      ],
+      "reading": "The comparison shows the size of the category the printed Scope 3 total leaves out."
+     }
+    },
+    "caveat": "SANARA estimate, not a figure printed by Bukit Asam. It uses a default factor for a coal rank, not the measured energy content of the company's coal, and should be read as an order of magnitude.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 169, 170, 171, 176, 372",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=169"
+     },
+     {
+      "label": "IPCC 2006 Guidelines, Volume 2, Chapter 1, Tables 1.2 and 1.4",
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_1_Ch1_Introduction.pdf"
+     },
+     {
+      "label": "Ministry of Energy and Mineral Resources: national emission factors for fuel and coal",
+      "url": "https://www.esdm.go.id/assets/media/content/content-faktor-emisi-bahan-bakar-minyak-bbm-dan-batubara.pdf"
+     }
+    ],
+    "badge": "SANARA estimate"
+   },
+   {
+    "id": "intensity",
+    "title": "Emission intensity per tonne of coal",
+    "kind": "line",
+    "unit": "kg CO2e per tonne",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "printed",
+      "label": "As printed",
+      "slot": 1,
+      "values": [
+       24.2,
+       24.9,
+       24.6
+      ]
+     },
+     {
+      "key": "calc",
+      "label": "Scope 1 and 2 divided by production",
+      "slot": 2,
+      "values": [
+       24.52,
+       25.22,
+       24.97
+      ]
+     }
+    ],
+    "method": "The intensity the company prints, converted from tonnes to kilograms of CO2-equivalent per tonne of coal. Where a company-wide production figure was read, Scope 1 and 2 divided by production is drawn beside it.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "printed"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "printed",
+        "text": "24.6 kg per tonne in 2025; 24.2 in 2023.",
+        "n": 1
+       }
+      ],
+      "reading": "Printed intensity rose from 24.2 to 24.6 kg CO2e per tonne between 2023 and 2025."
+     },
+     "disclosure": {
+      "emph": [
+       "printed",
+       "calc"
+      ],
+      "pins": [],
+      "reading": "In 0 of 3 years the printed intensity equals Scope 1 and 2 divided by company-wide production."
+     }
+    },
+    "caveat": "The intensity the report prints as its headline (0.0246 tCO2e per tonne in 2025) is the figure its own table gives for the Tanjung Enim Mining Site: 1,138,231 tCO2e over 46,261,672 tonnes (Sustainability Report 2025, p. 172). The second line divides company-wide Scope 1 and 2 by company-wide production.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 13, 176, 371",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
+     }
+    ]
+   },
+   {
+    "id": "energy",
+    "title": "Energy consumption",
+    "kind": "bars",
+    "unit": "Million GJ",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "gj",
+      "label": "Total energy consumption",
+      "slot": 1,
+      "values": [
+       10.72,
+       13.57,
+       14.42,
+       15.72
+      ]
+     }
+    ],
+    "method": "Total energy used inside the organisation as printed, in million gigajoules.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "gj"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "gj",
+        "text": "15.7 million GJ in 2025; diesel and biodiesel 393,591 kilolitres.",
+        "n": 1
+       }
+      ],
+      "reading": "From 2022 to 2025, energy consumption rose 46.6%."
+     },
+     "investor": {
+      "emph": [
+       "gj"
+      ],
+      "pins": [],
+      "reading": "Energy use rose 46.6% between 2022 and 2025. Renewable energy consumed in 2025: 147 GJ."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 13, 164",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 172",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=172"
+     }
+    ]
+   },
+   {
+    "id": "reductions",
+    "title": "Emission reductions the company reports",
+    "kind": "bars",
+    "unit": "Thousand tCO2e",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "red",
+      "label": "Reduction reported for the year",
+      "slot": 2,
+      "values": [
+       182.8,
+       323.3,
+       305.5,
+       424.1
+      ]
+     }
+    ],
+    "method": "The total the company reports for its emission reduction programmes in each year, as printed. A reduction measured against a business-as-usual projection is the gap between projected and actual emissions; it is not a fall in emissions from the year before.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "red"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "red",
+        "text": "424 thousand tCO2e reported for 2025, against business-as-usual emissions of 1,398 thousand tCO2e.",
+        "n": 1
+       }
+      ],
+      "reading": "The target is measured against business as usual. Over 2022 to 2025, Scope 1 and 2 emissions rose 42.2%."
+     },
+     "investor": {
+      "emph": [
+       "red"
+      ],
+      "pins": [],
+      "reading": "Stated target: Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e"
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 13, 173, 177",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 177",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=177"
+     }
+    ]
+   },
+   {
+    "id": "targets",
+    "title": "What the company states about targets",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each answer is taken from a sentence or figure in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "sustainability": {
+      "emph": [],
+      "pins": [],
+      "reading": "Targets are shown as stated, with the sentence they come from."
+     },
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "What the net-zero commitment covers and what the interim target is measured against."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 110, 162, 173, 177, 185",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=110"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 132, 162",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=132"
+     }
+    ],
+    "rows": [
+     {
+      "id": "TR01",
+      "name": "Net-zero target year",
+      "answer": "2060 (national target). Also stated: 2060 (SR 2024 p. 132); 2050 (national target) (SR 2024 p. 162)",
+      "quote": "These measures further support broader sustainability goals, aligning with Indonesia’s Net Zero Emission (NZE) target by 2060.",
+      "ref": "SR 2025 p. 110"
+     },
+     {
+      "id": "TR02",
+      "name": "Net-zero target coverage",
+      "answer": "Read once only; held until confirmed",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR03",
+      "name": "Interim emission reduction target",
+      "answer": "Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e",
+      "quote": "the Company targets an emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e.",
+      "ref": "SR 2025 p. 177"
+     },
+     {
+      "id": "TR04",
+      "name": "What the reduction target is measured against",
+      "answer": "Business as usual",
+      "quote": "the Company has also established Business as Usual (BAU) emission reduction targets through 2030 as follows:",
+      "ref": "SR 2025 p. 162"
+     },
+     {
+      "id": "TR09",
+      "name": "Offsets or sequestration counted toward the target",
+      "answer": "Y",
+      "quote": "Emission Offsets a. Land reclamation and revegetation b. Carbon market participation c. Carbon and methane capture",
+      "ref": "SR 2025 p. 185"
+     },
+     {
+      "id": "TR06",
+      "name": "Business-as-usual emissions",
+      "answer": "1,397,817 tCO2e (2025)",
+      "quote": "For information, Business As Usual (BAU) emissions for 2025 totaled 1,397,817 tCO2e, resulting in total Company emissions falling below BAU.",
+      "ref": "SR 2025 p. 173"
+     }
+    ]
+   },
+   {
+    "id": "transition",
+    "title": "The business beyond mining coal",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Single figures the reports print about the size of the coal business and what sits beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "Reserves, volumes, coal-fired power owned, and the business outside coal, as printed."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 76, 371, 372",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=76"
+     }
+    ],
+    "rows": [
+     {
+      "id": "OP05",
+      "name": "Coal reserves",
+      "answer": "2.9 to 3 billion tons (2025)",
+      "quote": "The Company currently holds coal reserves of approximately 2.9 to 3 billion tons",
+      "ref": "SR 2025 p. 76"
+     },
+     {
+      "id": "OP01",
+      "name": "Coal production",
+      "answer": "47.19 million tonnes (2025)",
+      "quote": "Production - Realization",
+      "ref": "SR 2025 p. 371"
+     },
+     {
+      "id": "OP02",
+      "name": "Coal sales volume",
+      "answer": "45.43 million tonnes (2025)",
+      "quote": "Total Sales",
+      "ref": "SR 2025 p. 372"
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR08",
+      "name": "Revenue from outside coal",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EN05",
+      "name": "Renewable power capacity installed",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EM10",
+      "name": "Fugitive methane from mining",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     }
+    ]
+   },
+   {
+    "id": "risk",
+    "title": "Climate risk and governance, as stated",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each answer is taken from a sentence in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "Whether climate risk is overseen at board level, tested against scenarios and priced."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 110, 183, 185, 192",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=110"
+     }
+    ],
+    "rows": [
+     {
+      "id": "CR01",
+      "name": "Board-level oversight of climate",
+      "answer": "Y",
+      "quote": "The Board of Commissioners, supported by the Risk Monitoring and Integrated Governance Committee, performs oversight functions for decarbonization strategy implementation and climate change management at PTBA.",
+      "ref": "SR 2025 p. 183"
+     },
+     {
+      "id": "CR02",
+      "name": "Climate scenario analysis performed",
+      "answer": "Y",
+      "quote": "PTBA’s scenario analysis refers to various climate change projections to identify future potential business risks and opportunities.",
+      "ref": "SR 2025 p. 185"
+     },
+     {
+      "id": "CR03",
+      "name": "Scenarios named",
+      "answer": "RCP 4.5, RCP 2.6",
+      "quote": "Under minimum effort assumptions, PTBA uses the RCP 4.5 scenario, projecting a global temperature rise of approximately 2.4°C to 3.2°C by the end of the 21st century.",
+      "ref": "SR 2025 p. 185"
+     },
+     {
+      "id": "CR04",
+      "name": "Physical climate risks identified",
+      "answer": "Y",
+      "quote": "PTBA also faces physical climate change risks, including extreme weather and natural disasters potentially disrupting mining operations and company infrastructure.",
+      "ref": "SR 2025 p. 110"
+     },
+     {
+      "id": "CR05",
+      "name": "Internal carbon price used",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR06",
+      "name": "Carbon price applied",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR08",
+      "name": "Covered by Indonesia's emission cap for power plants",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR09",
+      "name": "Financial effect of climate risk quantified",
+      "answer": "Y",
+      "quote": "This initiative reduces fossil fuel consumption, with a potential financial impact of Rp148.7 billion in savings.",
+      "ref": "SR 2025 p. 192"
+     }
+    ]
+   },
+   {
+    "id": "method",
+    "title": "How the emissions figures are produced",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "The boundary, calculation standard and assurance the report states for its emissions data. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "Boundary, method and assurance as the report states them."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 16, 24, 163, 171, 180, 485",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=16"
+     }
+    ],
+    "rows": [
+     {
+      "id": "EM13",
+      "name": "Emissions boundary",
+      "answer": "Operational activities material to the Company, including production, operational support, logistics, and distribution",
+      "quote": "climate-related disclosures cover operational activities that are material to the Company, including production, operational support, logistics, and distribution.",
+      "ref": "SR 2025 p. 180"
+     },
+     {
+      "id": "EM14",
+      "name": "Calculation standard",
+      "answer": "Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based Climate Change Mitigation Actions",
+      "quote": "Based on the Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based",
+      "ref": "SR 2025 p. 171"
+     },
+     {
+      "id": "EM15",
+      "name": "Emissions data independently assured",
+      "answer": "Y",
+      "quote": "2) Assessment of the accuracy and quality of the specified sustainability performance information contained within the Report, in relation to the agreed scope, which comprised: 1. Environmental management: • Energy • Emission",
+      "ref": "SR 2025 p. 485"
+     },
+     {
+      "id": "EM16",
+      "name": "Assurance provider",
+      "answer": "PT Moores Rowland Indonesia (AA1000AS v3; limited assurance procedures in accordance with ISAE 3000)",
+      "quote": "PTBA has appointed PT Moores Rowland Indonesia as an independent third party to conduct the assurance process.",
+      "ref": "SR 2025 p. 24"
+     },
+     {
+      "id": "EM07",
+      "name": "Scope 3 categories reported",
+      "answer": "Business air travel",
+      "quote": "and other indirect emissions (Scope 3) from business air travel.",
+      "ref": "SR 2025 p. 163"
+     },
+     {
+      "id": "CR07",
+      "name": "Climate reporting frameworks claimed",
+      "answer": "TCFD, CDP",
+      "quote": "Disclosure of environmental performance in TCFD-aligned reporting",
+      "ref": "SR 2025 p. 16"
+     }
+    ]
+   },
+   {
+    "id": "checks",
+    "title": "Where the reports agree and disagree with themselves",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report or in two reports of the same year. 'Restated' means a later report prints a different figure for the same year in a table.",
+    "lenses": {
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "0 of 7 arithmetic checks do not tie; 5 figures are printed two ways; 0 figures were restated between reports."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 13, 164, 169, 170, 172, 371",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 170",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=170"
+     }
+    ],
+    "arith": [
+     {
+      "name": "Scope 1 plus Scope 2 equals the printed Scope 1 and 2 total",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "parts 1,178,549; printed 1,178,549; difference 0"
+     },
+     {
+      "name": "Scope 1 plus land-use change equals the printed second total",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "parts 1,894,067; printed 1,894,068; difference -1 (within rounding)"
+     },
+     {
+      "name": "Scope 1 plus Scope 2 equals the printed Scope 1 and 2 total",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "parts 1,091,330; printed 1,091,329; difference 1 (within rounding)"
+     },
+     {
+      "name": "Scope 1 plus land-use change equals the printed second total",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "parts 2,049,864; printed 2,049,864; difference 0; ties using the figure printed on SR 2025 p. 170"
+     },
+     {
+      "name": "Scope 1 plus Scope 2 equals the printed Scope 1 and 2 total",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "parts 1,028,230; printed 1,028,230; difference 0"
+     },
+     {
+      "name": "Scope 1 plus land-use change equals the printed second total",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "parts 1,966,013; printed 1,966,013; difference 0"
+     },
+     {
+      "name": "Scope 1 plus land-use change equals the printed second total",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "parts 1,374,153; printed 1,374,153; difference 0"
+     },
+     {
+      "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+      "year": 2025,
+      "result": "Differs",
+      "detail": "printed 0,0246 tCO2e/ton; Scope 1 and 2 (1,178,549 tCO2e) divided by production (47.19 million tonnes) = 0.0250 tCO2e per tonne"
+     },
+     {
+      "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+      "year": 2024,
+      "result": "Differs",
+      "detail": "printed 0,0249 tCO2e/ton; Scope 1 and 2 (1,091,329 tCO2e) divided by production (43.28 million tonnes) = 0.0252 tCO2e per tonne"
+     },
+     {
+      "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+      "year": 2023,
+      "result": "Differs",
+      "detail": "printed 0,0242 tCO2e/ton; Scope 1 and 2 (1,028,230 tCO2e) divided by production (41.94 million tonnes) = 0.0245 tCO2e per tonne"
+     }
+    ],
+    "conflicts": [
+     {
+      "name": "Scope 1 emissions",
+      "year": 2024,
+      "detail": "primary 959.697,45 tCO2e (SR 2025 p. 169); also 959.741 tCO2e (SR 2025 p. 170, SR 2024 p. 170)"
+     },
+     {
+      "name": "Total energy consumption",
+      "year": 2023,
+      "detail": "primary 13.570.094 Gigajoule (SR 2025 p. 13); also 13.570.077 Gigajoule (SR 2025 p. 164)"
+     },
+     {
+      "name": "Total energy consumption",
+      "year": 2025,
+      "detail": "primary 15.715.173 Gigajoule (SR 2025 p. 13); also 15.712.195 Gigajoule (SR 2025 p. 164)"
+     },
+     {
+      "name": "Revenue",
+      "year": 2023,
+      "detail": "primary 38.488.867 Million Rupiah (SR 2025 p. 371); also 36.808.613 Million Rp (SR 2025 p. 172)"
+     },
+     {
+      "name": "Revenue",
+      "year": 2024,
+      "detail": "primary 42.764.968 Million Rupiah (SR 2025 p. 371); also 40.980.807 Million Rp (SR 2025 p. 172)"
+     }
+    ],
+    "restated": [],
+    "figUnit": "tCO2e",
+    "notes": [
+     {
+      "text": "The independent assurance statement in the 2025 report lists energy and emission under environmental management within its scope, at a limited level of assurance.",
+      "ref": "Sustainability Report 2025, p. 485",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=485"
+     }
+    ]
+   }
+  ],
   "bonds": [],
   "heldBack": [],
   "documents": [

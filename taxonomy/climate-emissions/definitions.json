@@ -1,5 +1,5 @@
 {
- "version": "0.2",
+ "version": "0.3",
  "dataset": "climate-emissions",
  "industry": "Coal mining",
  "datapoints": [
@@ -210,7 +210,7 @@
    "block": "B",
    "name": "Scope 3 emissions, printed total",
    "definition": "Other indirect emissions in the value chain, as the company totals them.",
-   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level only. A row for one mine, port, unit or subsidiary is not this datapoint, even when its label is the same; leave it unmapped. If the report prints only site figures and no company figure, record nothing. The printed Scope 3 total, whatever categories it covers; the categories covered are recorded in EM07.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level only. A row for one mine, port, unit or subsidiary is not this datapoint, even when its label is the same; leave it unmapped. If the report prints only site figures and no company figure, record nothing. The printed Scope 3 total, whatever categories it covers; the categories covered are recorded in EM07. Where Scope 3 is printed in separate tables for a narrower and a wider group (directors only, then all employees), only the widest is this datapoint.",
    "type": "Number",
    "unit": "tCO2e",
    "allowed": "Number (0 allowed)",

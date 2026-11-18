@@ -42,6 +42,7 @@ TARGET_DPS = {"SF02"}           # datapoints that are themselves a target: the o
 STRONG = []                     # patterns that make a page worth reading on their own (none for this dataset)
 SKIP_PAGE = None                # function(raw page text) -> True for pages never read (none for this dataset)
 ROUTE = None                    # function(datapoint id, printed unit) -> datapoint id, for datapoints told apart by their unit
+WIDEST = set()                  # datapoints printed in nested tables (a narrower group, then a wider one): the largest on a page is the datapoint
 ANALYSIS = "gpf_analysis"       # module whose build() turns the combined figures into the public analysis
 WORKERS = int(os.environ.get("EXTRACT_WORKERS") or 6)
 
@@ -448,16 +449,32 @@ def ccy(u):
     return "USD" if re.search(r"usd|us\$|\$|dollar", u) else "IDR" if re.search(r"\bidr|\brp|rupiah", u) else ""
 
 
+def keep_widest(cs):
+    """For WIDEST datapoints: where one report prints the datapoint for nested groups in separate tables, only the largest figure for a
+    year is the datapoint. The narrower ones are kept in the readings but are not candidates and are not counted as conflicts."""
+    top = {}
+    for c in cs:
+        if c["dp"] in WIDEST and c["value"] is not None: k = (c["dp"], c["year"], c["src"]); top[k] = max(top.get(k, c["value"]), c["value"])
+    for c in cs:
+        k = (c["dp"], c["year"], c["src"])
+        if k in top and c["value"] is not None and c["value"] < 0.99 * top[k]: c["narrower"] = True
+    # a figure one report shows to be a narrower group is the same narrower group when another report prints it without the wider table
+    known = {(c["dp"], c["year"], round(c["value"], 6)) for c in cs if c.get("narrower")}
+    for c in cs:
+        if c["dp"] in WIDEST and c["value"] is not None and (c["dp"], c["year"], round(c["value"], 6)) in known: c["narrower"] = True
+    return cs
+
+
 def choose(cells, dmap):
     """Per datapoint and year: one primary value among the agreed ones, and every other printed value.
     Across documents the later report is primary; a different figure that only an earlier report printed is a restatement, not a conflict."""
     by = {}
-    for c in add_split_sums(cells): by.setdefault((c["dp"], c["year"]), []).append(c)
+    for c in keep_widest(add_split_sums(cells)): by.setdefault((c["dp"], c["year"]), []).append(c)
     rows = {}
     for (dp, yr), cs in by.items():
         want = dmap[dp]["unit"]
         for c in cs: c["norm"] = to_unit(c["value"], c["unit"], want)
-        good = [c for c in cs if usable(c) and not (c.get("part_of_sum") and any(x["kind"] == "calculated" for x in cs))]
+        good = [c for c in cs if usable(c) and not c.get("narrower") and not (c.get("part_of_sum") and any(x["kind"] == "calculated" for x in cs))]
         prim, others, flags = None, [], []
         if good:
             good.sort(key=lambda c: (step(c), c["kind"] not in ("table", "calculated"), -c["fy"], c["page"]))
@@ -475,6 +492,8 @@ def choose(cells, dmap):
                 in_table = any(x["kind"] in ("table", "calculated") for x in g)
                 # an earlier report's rounded headline ("IDR1.1 trillion") beside a later table figure is context, not a restatement
                 kind = ("restated" if in_table else "context") if earlier else "conflict"
+                # a smaller figure in an earlier report may be a narrower group read without its wider table: it is listed, not called a restatement
+                if earlier and dp in WIDEST and g[0]["norm"] is not None and prim["norm"] is not None and g[0]["norm"] < prim["norm"]: kind = "context"
                 if ccy(g[0]["unit"]) != ccy(prim["unit"]) and ccy(g[0]["unit"]) and ccy(prim["unit"]): kind = "other currency"   # IDR6.6 trillion beside USD397 million is one figure in two currencies
                 others.append({"value": g[0]["value"], "raw": g[0]["raw"], "unit": g[0]["unit"], "refs": refs(g), "restated": kind == "restated", "kind": kind,
                                "label": g[0]["label"] or g[0]["quote"][:80]})
@@ -893,7 +912,7 @@ def use_dataset(name):
     globals().update(DATASET="ce", RUN_PREFIX="ce", PROMPT_VERSION="c1.0", ANALYSIS="ce_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
                      COMPANIES=base / "companies.json", OUT=ROOT / "lib/ce/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
                      GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS, to_unit=P.to_unit, ukind=P.ukind,
-                     STRONG=P.STRONG, SKIP_PAGE=P.skip_page, ROUTE=P.route,
+                     STRONG=P.STRONG, SKIP_PAGE=P.skip_page, ROUTE=P.route, WIDEST=P.WIDEST,
                      run_checks=lambda rows, snaps, years: P.run_checks(me, rows, years))
 
 

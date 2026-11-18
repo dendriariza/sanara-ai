@@ -9,7 +9,7 @@ export type Lens = { emph?: string[]; pins?: Pin[]; reading?: string };
 export type Series = { key: string; label: string; slot: number; values: (number | null)[] };
 export type Chart = {
   id: string; title: string; kind: string; unit: string; x: string[]; series: Series[]; method: string; caveat?: string | null;
-  sources: { label: string; url: string | null }[]; badge?: string; lenses: Record<string, Lens>;
+  sources: { label: string; url: string | null }[]; badge?: string; figUnit?: string; lenses: Record<string, Lens>;
   stats?: { label: string; value: string; note: string }[];
   rows?: { id: string; name: string; answer: string; quote: string | null; ref: string | null }[];
   arith?: { name: string; year: number; result: string; detail: string }[];
@@ -265,8 +265,8 @@ export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
         <div className="an-checks">
           <h4>Arithmetic</h4>
           <div className="an-scroll"><table>
-            <thead><tr><th>Check</th><th>Year</th><th>Result</th><th>Figures, IDR billion</th></tr></thead>
-            <tbody>{(c.arith ?? []).map((a, k) => <tr key={k}><td>{a.name}</td><td>{a.year}</td><td><span className={a.result === "Ties" ? "ok" : "no"}>{a.result}</span></td><td>{a.detail}</td></tr>)}</tbody>
+            <thead><tr><th>Check</th><th>Year</th><th>Result</th><th>Figures, {c.figUnit ?? "IDR billion"}</th></tr></thead>
+            <tbody>{(c.arith ?? []).map((a, k) => <tr key={k}><td>{a.name}</td><td>{a.year}</td><td><span className={a.result === "Ties" || a.result === "Matches" ? "ok" : "no"}>{a.result}</span></td><td>{a.detail}</td></tr>)}</tbody>
           </table></div>
           <h4>Printed two ways in the same report</h4>
           <div className="an-scroll"><table><tbody>{(c.conflicts ?? []).map((a, k) => <tr key={k}><td>{a.name}</td><td>{a.year}</td><td>{a.detail}</td></tr>)}</tbody></table></div>

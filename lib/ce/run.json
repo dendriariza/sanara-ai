@@ -1,14 +1,14 @@
 {
  "PTBA": {
   "run": {
-   "combined": "2026-11-18T00:13:27Z",
+   "combined": "2026-11-18T00:19:07Z",
    "docs": 2,
    "cost": 2.2,
    "pagesRead": 139,
    "pagesChosen": 139,
    "model": "claude-sonnet-5-5",
    "prompt": "c1.0",
-   "definitions": "0.2",
+   "definitions": "0.3",
    "status": "complete"
   },
   "runs": [
@@ -623,12 +623,9 @@
         "kind": "table",
         "label": "Total Indirect Emissions (Scope 3)",
         "dash": false,
-        "flags": [
-         "restated: an earlier report printed a different figure"
-        ],
+        "flags": [],
         "others": [
-         "111,80 tCO2e (SR 2024 p. 174) · earlier report",
-         "540,11 tCO2e (SR 2024 p. 174) · earlier report"
+         "540,11 tCO2e (SR 2024 p. 174) · earlier report, outside a table"
         ],
         "refs": [
          "SR 2025 p. 176",
@@ -643,12 +640,9 @@
         "kind": "table",
         "label": "Total Indirect Emissions (Scope 3)",
         "dash": false,
-        "flags": [
-         "restated: an earlier report printed a different figure"
-        ],
+        "flags": [],
         "others": [
-         "41,83 tCO2e (SR 2024 p. 174) · earlier report",
-         "351,36 tCO2e (SR 2024 p. 174) · earlier report"
+         "351,36 tCO2e (SR 2024 p. 174) · earlier report, outside a table"
         ],
         "refs": [
          "SR 2025 p. 176",
@@ -657,18 +651,14 @@
        },
        "2022": {
         "state": "ok",
-        "value": "47,16",
+        "value": "149,93",
         "unit": "tCO2e",
         "ref": "SR 2024 p. 174",
         "kind": "table",
         "label": "Total Emission",
         "dash": false,
-        "flags": [
-         "printed differently elsewhere"
-        ],
-        "others": [
-         "149,93 tCO2e (SR 2024 p. 174)"
-        ],
+        "flags": [],
+        "others": [],
         "refs": [
          "SR 2024 p. 174"
         ]
@@ -2002,38 +1992,6 @@
     "detail": "EM01: primary 959.697,45 tCO2e (SR 2025 p. 169); also 959.741 tCO2e (SR 2025 p. 170, SR 2024 p. 170)",
     "cells": [
      "EM01"
-    ]
-   },
-   {
-    "id": "C3",
-    "name": "One figure, printed differently in the same report or a report of the same year",
-    "year": 2022,
-    "ok": false,
-    "detail": "EM05: primary 47,16 tCO2e (SR 2024 p. 174); also 149,93 tCO2e (SR 2024 p. 174)",
-    "cells": [
-     "EM05"
-    ]
-   },
-   {
-    "id": "C4",
-    "name": "Figure restated in a later report",
-    "year": 2023,
-    "ok": null,
-    "result": "Restated",
-    "detail": "EM05: 692 tCO2e (SR 2025 p. 176); earlier 41,83 tCO2e (SR 2024 p. 174); 351,36 tCO2e (SR 2024 p. 174)",
-    "cells": [
-     "EM05"
-    ]
-   },
-   {
-    "id": "C4",
-    "name": "Figure restated in a later report",
-    "year": 2024,
-    "ok": null,
-    "result": "Restated",
-    "detail": "EM05: 1.316 tCO2e (SR 2025 p. 176); earlier 111,80 tCO2e (SR 2024 p. 174); 540,11 tCO2e (SR 2024 p. 174)",
-    "cells": [
-     "EM05"
     ]
    },
    {

@@ -31,6 +31,10 @@ STRONG = [re.compile(x, re.I | re.S) for x in (
     r"(ghg protocol|iso 14064|ipcc)[^.]{0,160}(emis|emission)", r"(non-coal|non batu ?bara)[^.]{0,120}%")]
 
 
+# Scope 3 is printed in nested tables (directors only; directors and senior staff; everyone): the widest table on a page is the total
+WIDEST = {"EM05"}
+
+
 def skip_page(raw, page, total):
     """Contents pages at the front and standards index pages at the back name every topic and carry no figures of their own."""
     raw = raw or ""

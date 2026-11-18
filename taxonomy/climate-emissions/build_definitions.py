@@ -59,7 +59,8 @@ num("EM04", "Scope 1 and 2 emissions, printed total", "tCO2e", "The company's ow
     f"{PRINTED} {COMPANY} Only a total the page labels as Scope 1 and 2 (or total operational emissions). Never add EM01 and EM02 yourself.",
     ["scope 1 and 2", "scope 1 dan 2", "cakupan 1 dan 2", "total ghg emissions", "total emisi grk", "total emisi", "total emissions"])
 num("EM05", "Scope 3 emissions, printed total", "tCO2e", "Other indirect emissions in the value chain, as the company totals them.",
-    f"{PRINTED} {COMPANY} The printed Scope 3 total, whatever categories it covers; the categories covered are recorded in EM07.",
+    f"{PRINTED} {COMPANY} The printed Scope 3 total, whatever categories it covers; the categories covered are recorded in EM07. Where Scope 3 is printed in "
+    "separate tables for a narrower and a wider group (directors only, then all employees), only the widest is this datapoint.",
     ["scope 3", "cakupan 3", "other indirect", "tidak langsung lainnya", "value chain", "rantai nilai"])
 num("EM06", "Scope 3: use of sold products", "tCO2e", "Emissions from customers burning the coal the company sold (GHG Protocol category 11; in ISO 14064 reports, emissions from the use of the company's products).",
     f"{PRINTED} {COMPANY} A dash or 'not calculated' is recorded as printed and does not mean zero.",
@@ -198,6 +199,6 @@ stmt("CR09", "Financial effect of climate risk quantified", "Y/N", "Y; N",
 for d in D: d["blockName"] = B[d["block"]]
 ids = [d["id"] for d in D]
 assert len(ids) == len(set(ids))
-out = {"version": "0.2", "dataset": "climate-emissions", "industry": "Coal mining", "datapoints": D, "answerKey": [], "allocationKey": []}
+out = {"version": "0.3", "dataset": "climate-emissions", "industry": "Coal mining", "datapoints": D, "answerKey": [], "allocationKey": []}
 (pathlib.Path(__file__).parent / "definitions.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
 print(len(D), "datapoints;", {b: sum(d["block"] == b for d in D) for b in B})
