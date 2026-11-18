@@ -1,43 +1,58 @@
 {
  "PTBA": {
   "run": {
-   "combined": "2026-11-17T23:54:38Z",
-   "docs": 1,
-   "cost": 1.03,
-   "pagesRead": 58,
-   "pagesChosen": 58,
+   "combined": "2026-11-18T00:13:27Z",
+   "docs": 2,
+   "cost": 2.2,
+   "pagesRead": 139,
+   "pagesChosen": 139,
    "model": "claude-sonnet-5-5",
    "prompt": "c1.0",
-   "definitions": "0.1",
+   "definitions": "0.2",
    "status": "complete"
   },
   "runs": [
    {
-    "id": "ce_20261117T234749_42263f",
+    "id": "ce_20261117T235908_8a5f6c",
     "doc": "reports/PTBA_SR_2025.pdf",
     "label": "SR 2025",
     "fy": 2025,
     "type": "SR",
     "model": "claude-sonnet-5-5",
-    "finished": "2026-11-17T23:54:38Z",
-    "pagesChosen": 58,
-    "pagesRead": 58,
+    "finished": "2026-11-18T00:06:33Z",
+    "pagesChosen": 75,
+    "pagesRead": 75,
     "pagesFailed": [],
-    "cost": 1.03,
+    "cost": 1.25,
+    "budget": 3.0,
+    "status": "complete"
+   },
+   {
+    "id": "ce_20261118T000638_469a05",
+    "doc": "reports/PTBA_SR_2024.pdf",
+    "label": "SR 2024",
+    "fy": 2024,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-11-18T00:13:26Z",
+    "pagesChosen": 64,
+    "pagesRead": 64,
+    "pagesFailed": [],
+    "cost": 0.95,
     "budget": 3.0,
     "status": "complete"
    }
   ],
   "totals": {
-   "cells": 72,
-   "agree": 59,
-   "differ": 0,
-   "one": 13,
+   "cells": 187,
+   "agree": 152,
+   "differ": 13,
+   "one": 22,
    "notOnPage": 1,
    "yearCheckFailed": 0,
-   "primary": 44,
-   "held": 6,
-   "datapointsWithValue": 31
+   "primary": 72,
+   "held": 4,
+   "datapointsWithValue": 35
   },
   "score": {
    "hit": 0,
@@ -52,7 +67,10 @@
   "years": [
    "2025",
    "2024",
-   "2023"
+   "2023",
+   "2022",
+   "2021",
+   "2020"
   ],
   "blocks": [
    {
@@ -64,14 +82,182 @@
       "name": "Coal production",
       "unit": "Million tonnes",
       "type": "Number",
-      "years": {}
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "47,19",
+        "unit": "Million Tons",
+        "ref": "SR 2025 p. 371",
+        "kind": "table",
+        "label": "Production - Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 342",
+         "SR 2025 p. 371"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "43,28",
+        "unit": "Million Tons",
+        "ref": "SR 2025 p. 371",
+        "kind": "table",
+        "label": "Production - Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 371",
+         "SR 2024 p. 200",
+         "SR 2024 p. 318",
+         "SR 2024 p. 353"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "41,94",
+        "unit": "Million Tons",
+        "ref": "SR 2025 p. 371",
+        "kind": "table",
+        "label": "Production - Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 371",
+         "SR 2024 p. 353"
+        ]
+       },
+       "2022": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "37,14 Million ton (SR 2024 p. 354)"
+        ]
+       }
+      }
      },
      {
       "id": "OP02",
       "name": "Coal sales volume",
       "unit": "Million tonnes",
       "type": "Number",
-      "years": {}
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "45.428.081",
+        "unit": "tons",
+        "ref": "SR 2025 p. 372",
+        "kind": "table",
+        "label": "Total Sales",
+        "dash": false,
+        "flags": [
+         "unit as printed: tons"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 339",
+         "SR 2025 p. 342",
+         "SR 2025 p. 371",
+         "SR 2025 p. 372"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "42.890.977",
+        "unit": "tons",
+        "ref": "SR 2025 p. 372",
+        "kind": "table",
+        "label": "Total Sales",
+        "dash": false,
+        "flags": [
+         "unit as printed: tons"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 342",
+         "SR 2025 p. 371",
+         "SR 2025 p. 372",
+         "SR 2024 p. 312",
+         "SR 2024 p. 317",
+         "SR 2024 p. 354",
+         "SR 2024 p. 86"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "36.973.561",
+        "unit": "tons",
+        "ref": "SR 2025 p. 372",
+        "kind": "table",
+        "label": "Total Sales",
+        "dash": false,
+        "flags": [
+         "unit as printed: tons"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 342",
+         "SR 2025 p. 371",
+         "SR 2025 p. 372",
+         "SR 2024 p. 317",
+         "SR 2024 p. 354",
+         "SR 2024 p. 86"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "31.65",
+        "unit": "million tons",
+        "ref": "SR 2025 p. 342",
+        "kind": "figure",
+        "label": "increased to 31.65 million tons in 2022",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 342",
+         "SR 2024 p. 317",
+         "SR 2024 p. 354",
+         "SR 2024 p. 86"
+        ]
+       },
+       "2021": {
+        "state": "ok",
+        "value": "28.37",
+        "unit": "million tons",
+        "ref": "SR 2025 p. 342",
+        "kind": "figure",
+        "label": "PTBA’s coal sales amounted to 28.37 million tons in 2021",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 342",
+         "SR 2024 p. 317",
+         "SR 2024 p. 86"
+        ]
+       },
+       "2020": {
+        "state": "ok",
+        "value": "26.12",
+        "unit": "million tons",
+        "ref": "SR 2024 p. 86",
+        "kind": "figure",
+        "label": "coal sales in 2020 were 26.12 million tons",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 317",
+         "SR 2024 p. 86"
+        ]
+       }
+      }
      },
      {
       "id": "OP03",
@@ -106,6 +292,20 @@
         "refs": [
          "SR 2025 p. 76"
         ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "2.93",
+        "unit": "billion tons",
+        "ref": "SR 2024 p. 84",
+        "kind": "figure",
+        "label": "resource base of 5.77 billion tons and reserves reaching 2.93 billion tons.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 84"
+        ]
        }
       }
      },
@@ -116,30 +316,76 @@
       "type": "Number",
       "years": {
        "2025": {
-        "state": "held",
-        "why": [
-         "one reading only"
-        ],
-        "tried": [
-         "42.651.724 Million Rp (SR 2025 p. 172)"
+        "state": "ok",
+        "value": "42.651.724",
+        "unit": "Million Rp",
+        "ref": "SR 2025 p. 172",
+        "kind": "table",
+        "label": "Revenue in reporting year",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 172",
+         "SR 2025 p. 371"
         ]
        },
        "2024": {
-        "state": "held",
-        "why": [
-         "one reading only"
+        "state": "ok",
+        "value": "42.764.968",
+        "unit": "Million Rupiah",
+        "ref": "SR 2025 p. 371",
+        "kind": "table",
+        "label": "Revenue",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
         ],
-        "tried": [
+        "others": [
          "40.980.807 Million Rp (SR 2025 p. 172)"
+        ],
+        "refs": [
+         "SR 2025 p. 172",
+         "SR 2025 p. 371",
+         "SR 2024 p. 318",
+         "SR 2024 p. 353",
+         "SR 2024 p. 86"
         ]
        },
        "2023": {
-        "state": "held",
-        "why": [
-         "one reading only"
+        "state": "ok",
+        "value": "38.488.867",
+        "unit": "Million Rupiah",
+        "ref": "SR 2025 p. 371",
+        "kind": "table",
+        "label": "Revenue",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
         ],
-        "tried": [
+        "others": [
          "36.808.613 Million Rp (SR 2025 p. 172)"
+        ],
+        "refs": [
+         "SR 2025 p. 172",
+         "SR 2025 p. 371",
+         "SR 2024 p. 318",
+         "SR 2024 p. 353"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "42.648.590",
+        "unit": "Million Rupiah",
+        "ref": "SR 2024 p. 318",
+        "kind": "table",
+        "label": "Direct economic value generated - Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 318",
+         "SR 2024 p. 353"
         ]
        }
       }
@@ -180,15 +426,16 @@
         "label": "Total",
         "dash": false,
         "flags": [
-         "printed differently elsewhere",
-         "in a failed check"
+         "printed differently elsewhere"
         ],
         "others": [
-         "959.741 tCO2e (SR 2025 p. 170)"
+         "959.741 tCO2e (SR 2025 p. 170, SR 2024 p. 170)"
         ],
         "refs": [
          "SR 2025 p. 169",
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 169",
+         "SR 2024 p. 170"
         ]
        },
        "2023": {
@@ -203,7 +450,24 @@
         "others": [],
         "refs": [
          "SR 2025 p. 169",
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 169",
+         "SR 2024 p. 170"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "710.834,31",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 169",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 169",
+         "SR 2024 p. 170"
         ]
        }
       }
@@ -220,7 +484,7 @@
         "unit": "tCO2e",
         "ref": "SR 2025 p. 171",
         "kind": "table",
-        "label": "Total Emission",
+        "label": "Total emissions (Scope 2)",
         "dash": false,
         "flags": [],
         "others": [],
@@ -234,14 +498,13 @@
         "unit": "tCO2e",
         "ref": "SR 2025 p. 171",
         "kind": "table",
-        "label": "Total Emission",
+        "label": "Total emissions (Scope 2)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 171"
+         "SR 2025 p. 171",
+         "SR 2024 p. 171"
         ]
        },
        "2023": {
@@ -250,12 +513,27 @@
         "unit": "tCO2e",
         "ref": "SR 2025 p. 171",
         "kind": "table",
-        "label": "Total Emission",
+        "label": "Total emissions (Scope 2)",
         "dash": false,
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 171"
+         "SR 2025 p. 171",
+         "SR 2024 p. 171"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "118.080",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 171",
+        "kind": "table",
+        "label": "Total emission",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 171"
         ]
        }
       }
@@ -295,9 +573,7 @@
         "kind": "table",
         "label": "Total GHG Emissions (Scope 1 and 2)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
          "SR 2025 p. 176"
@@ -347,10 +623,16 @@
         "kind": "table",
         "label": "Total Indirect Emissions (Scope 3)",
         "dash": false,
-        "flags": [],
-        "others": [],
+        "flags": [
+         "restated: an earlier report printed a different figure"
+        ],
+        "others": [
+         "111,80 tCO2e (SR 2024 p. 174) · earlier report",
+         "540,11 tCO2e (SR 2024 p. 174) · earlier report"
+        ],
         "refs": [
-         "SR 2025 p. 176"
+         "SR 2025 p. 176",
+         "SR 2024 p. 174"
         ]
        },
        "2023": {
@@ -361,10 +643,34 @@
         "kind": "table",
         "label": "Total Indirect Emissions (Scope 3)",
         "dash": false,
-        "flags": [],
-        "others": [],
+        "flags": [
+         "restated: an earlier report printed a different figure"
+        ],
+        "others": [
+         "41,83 tCO2e (SR 2024 p. 174) · earlier report",
+         "351,36 tCO2e (SR 2024 p. 174) · earlier report"
+        ],
         "refs": [
-         "SR 2025 p. 176"
+         "SR 2025 p. 176",
+         "SR 2024 p. 174"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "47,16",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 174",
+        "kind": "table",
+        "label": "Total Emission",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "149,93 tCO2e (SR 2024 p. 174)"
+        ],
+        "refs": [
+         "SR 2024 p. 174"
         ]
        }
       }
@@ -432,8 +738,18 @@
        "more": [
         {
          "answer": "Business air travel (Board of Commissioners, Board of Directors, and all employees)",
-         "quote": "In addition to Scope 1 and 2 greenhouse gas emissions, the Company specifically reports other indirect greenhouse gas emissions (Scope 3), namely emissions from business air travel.",
+         "quote": "namely emissions from business air travel.",
          "ref": "SR 2025 p. 173"
+        },
+        {
+         "answer": "Business travel by airplane",
+         "quote": "and (scope 3) other indirect from business travel by airplane.",
+         "ref": "SR 2024 p. 163"
+        },
+        {
+         "answer": "Business travel by aircraft",
+         "quote": "the Company specifically reports other indirect greenhouse gas emissions (scope 3), namely business travel by aircraft.",
+         "ref": "SR 2024 p. 174"
         }
        ],
        "conflict": false
@@ -467,12 +783,11 @@
         "kind": "table",
         "label": "Direct emissions from Land Use, Land Use Change, and Forestry (LULUCF) (Deforestation/tree felling, forest fires, land conversion)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 170"
         ]
        },
        "2023": {
@@ -486,7 +801,22 @@
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 170"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "663.319",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 170",
+        "kind": "table",
+        "label": "Direct Emissions from Land Use, Land Use Change and Forestry/LULUCF (Deforestation/tree felling, forest fires, land conversion)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 170"
         ]
        }
       }
@@ -519,12 +849,11 @@
         "kind": "table",
         "label": "Total (2)",
         "dash": false,
-        "flags": [
-         "in a failed check"
-        ],
+        "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 170"
         ]
        },
        "2023": {
@@ -538,7 +867,22 @@
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 170"
+         "SR 2025 p. 170",
+         "SR 2024 p. 170"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "1.374.153",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 170",
+        "kind": "table",
+        "label": "Total (2)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 170"
         ]
        }
       }
@@ -637,7 +981,8 @@
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 172"
+         "SR 2025 p. 172",
+         "SR 2024 p. 172"
         ]
        },
        "2023": {
@@ -651,7 +996,22 @@
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 172"
+         "SR 2025 p. 172",
+         "SR 2024 p. 172"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "0,02",
+        "unit": "tCO2 e/Million Rupiah",
+        "ref": "SR 2024 p. 172",
+        "kind": "table",
+        "label": "Emission Intensity per Income",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 172"
         ]
        }
       }
@@ -663,10 +1023,16 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "Bukit Asam Business Units within the report boundary; operations owned or controlled by the organization",
-       "quote": "Scope 1: direct gross GHG emissions from operations owned or controlled by the organization (including mining, energy consumption, waste treatment, and chemical",
-       "ref": "SR 2025 p. 169",
-       "more": [],
+       "answer": "Operational activities material to the Company, including production, operational support, logistics, and distribution",
+       "quote": "climate-related disclosures cover operational activities that are material to the Company, including production, operational support, logistics, and distribution.",
+       "ref": "SR 2025 p. 180",
+       "more": [
+        {
+         "answer": "Scope 1 covers gross direct emissions from operations owned or controlled by the organization of the Bukit Asam Business Unit included within the scope of this report.",
+         "quote": "Scope 1: Gross direct greenhouse gas emissions from operations owned or controlled by the organization (including mining, energy use, waste processing, and chemical processes) of the Bukit Asam Business",
+         "ref": "SR 2024 p. 169"
+        }
+       ],
        "conflict": false
       }
      },
@@ -677,10 +1043,21 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "ICAO (International Civil Aviation Organization) standards / ICAO carbon calculator (for business air travel Scope 3 emissions)",
-       "quote": "Calculation of GHG emissions from business travel is carried out in accordance with ICAO (International Civil Aviation Organization) standards.",
-       "ref": "SR 2025 p. 174",
-       "more": [],
+       "answer": "Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based Climate Change Mitigation Actions",
+       "quote": "Based on the Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based",
+       "ref": "SR 2025 p. 171",
+       "more": [
+        {
+         "answer": "ICAO (International Civil Aviation Organization) standards / ICAO carbon calculator (for business air travel emissions)",
+         "quote": "GHG emissions from business travel are calculated in accordance with the International Civil Aviation Organization standards.",
+         "ref": "SR 2025 p. 174"
+        },
+        {
+         "answer": "GHG Protocol Corporate Value Chain Accounting and Reporting Standards; ICAO carbon calculator",
+         "quote": "GHG emissions (Scope 3) from business travel by aircraft are calculated using the ICAO (International Civil Aviation Organization) carbon calculator.",
+         "ref": "SR 2024 p. 174"
+        }
+       ],
        "conflict": false
       }
      },
@@ -692,7 +1069,7 @@
       "statement": {
        "state": "ok",
        "answer": "Y",
-       "quote": "Assessment of the accuracy and quality of the specified sustainability performance information contained within the Report, in relation to the agreed scope, which comprised: 1. Environmental management: • Energy • Emission",
+       "quote": "2) Assessment of the accuracy and quality of the specified sustainability performance information contained within the Report, in relation to the agreed scope, which comprised: 1. Environmental management: • Energy • Emission",
        "ref": "SR 2025 p. 485",
        "more": [],
        "conflict": false
@@ -705,14 +1082,14 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "PT Moores Rowland Indonesia (AA1000AS v3, limited assurance procedures per ISAE 3000)",
+       "answer": "PT Moores Rowland Indonesia (AA1000AS v3; limited assurance procedures in accordance with ISAE 3000)",
        "quote": "PTBA has appointed PT Moores Rowland Indonesia as an independent third party to conduct the assurance process.",
        "ref": "SR 2025 p. 24",
        "more": [
         {
-         "answer": "PT Moores Rowland Indonesia (ISAE3000 (AA1000AS) standard; assurance level not stated)",
-         "quote": "an independent and credible Assurance Services Provider for the assurance service period for the 2025 financial year, namely PT Moores Rowland Indonesia.",
-         "ref": "SR 2025 p. 484"
+         "answer": "PT Moores Rowland Indonesia",
+         "quote": "As disclosed in the Sustainability Reports for fiscal years 2020, 2021, 2022, 2023, 2024, and 2025, the assessments were conducted by PT Moores Rowland Indonesia.",
+         "ref": "SR 2025 p. 444"
         },
         {
          "answer": "PT. Moores Rowland Indonesia (limited level of assurance under ISAE3000; moderate level under AA1000AS v3)",
@@ -720,9 +1097,19 @@
          "ref": "SR 2025 p. 485"
         },
         {
-         "answer": "PT. Moores Rowland Indonesia (limited assurance)",
+         "answer": "PT. Moores Rowland Indonesia (Moores Rowland) – limited assurance",
          "quote": "Based on our limited assurance engagement, nothing has come to our attention that causes us to believe any of the data in the Report is materially misstated.",
          "ref": "SR 2025 p. 486"
+        },
+        {
+         "answer": "PT Moores Rowland Indonesia (limited assurance in accordance with ISAE 3000)",
+         "quote": "PTBA provides assurance for this report by collaborating with an independent third party, PT Moores Rowland Indonesia.",
+         "ref": "SR 2024 p. 23"
+        },
+        {
+         "answer": "PT Moores Rowland Indonesia (independent assurance of the Sustainability Report; level not stated)",
+         "quote": "it is noted that PT Moores Rowland Indonesia has assessed the 2020, 2021, 2022, 2023, and 2024 Sustainability Reports.",
+         "ref": "SR 2024 p. 400"
         }
        ],
        "conflict": false
@@ -743,14 +1130,14 @@
        "2025": {
         "state": "ok",
         "value": "15.715.173",
-        "unit": "Kiloliter | Gigajoule",
+        "unit": "Gigajoule",
         "ref": "SR 2025 p. 13",
         "kind": "table",
         "label": "Total Energy Usage",
         "dash": false,
         "flags": [
          "printed differently elsewhere",
-         "unit as printed: Kiloliter | Gigajoule"
+         "unit as printed: Gigajoule"
         ],
         "others": [
          "15.712.195 Gigajoule (SR 2025 p. 164)"
@@ -763,36 +1150,35 @@
        },
        "2024": {
         "state": "ok",
-        "value": "14.417.817",
+        "value": "14.417.818",
         "unit": "Gigajoule",
-        "ref": "SR 2025 p. 164",
+        "ref": "SR 2025 p. 13",
         "kind": "table",
-        "label": "Total Energy Consumption",
+        "label": "Total Energy Usage",
         "dash": false,
         "flags": [
-         "printed differently elsewhere",
          "unit as printed: Gigajoule"
         ],
-        "others": [
-         "14.417.818 Kiloliter | Gigajoule (SR 2025 p. 13)"
-        ],
+        "others": [],
         "refs": [
          "SR 2025 p. 13",
          "SR 2025 p. 164",
-         "SR 2025 p. 172"
+         "SR 2025 p. 172",
+         "SR 2024 p. 13",
+         "SR 2024 p. 175"
         ]
        },
        "2023": {
         "state": "ok",
         "value": "13.570.094",
-        "unit": "Kiloliter | Gigajoule",
+        "unit": "Gigajoule",
         "ref": "SR 2025 p. 13",
         "kind": "table",
         "label": "Total Energy Usage",
         "dash": false,
         "flags": [
          "printed differently elsewhere",
-         "unit as printed: Kiloliter | Gigajoule"
+         "unit as printed: Gigajoule"
         ],
         "others": [
          "13.570.077 Gigajoule (SR 2025 p. 164)"
@@ -800,7 +1186,26 @@
         "refs": [
          "SR 2025 p. 13",
          "SR 2025 p. 164",
-         "SR 2025 p. 172"
+         "SR 2025 p. 172",
+         "SR 2024 p. 13",
+         "SR 2024 p. 172",
+         "SR 2024 p. 175"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "10.720.399",
+        "unit": "Gj",
+        "ref": "SR 2024 p. 172",
+        "kind": "table",
+        "label": "Energy Consumption Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 13",
+         "SR 2024 p. 172",
+         "SR 2024 p. 175"
         ]
        }
       }
@@ -814,13 +1219,13 @@
        "2025": {
         "state": "ok",
         "value": "393.591",
-        "unit": "Kiloliter | Gigajoule",
+        "unit": "Kiloliter",
         "ref": "SR 2025 p. 13",
         "kind": "table",
-        "label": "Fuel Consumption (Solar) - Kiloliter",
+        "label": "Fuel Consumption (Solar)",
         "dash": false,
         "flags": [
-         "unit as printed: Kiloliter | Gigajoule"
+         "unit as printed: Kiloliter"
         ],
         "others": [],
         "refs": [
@@ -830,33 +1235,51 @@
        "2024": {
         "state": "ok",
         "value": "359.663",
-        "unit": "Kiloliter | Gigajoule",
+        "unit": "Kiloliter",
         "ref": "SR 2025 p. 13",
         "kind": "table",
-        "label": "Fuel Consumption (Solar) - Kiloliter",
+        "label": "Fuel Consumption (Solar)",
         "dash": false,
         "flags": [
-         "unit as printed: Kiloliter | Gigajoule"
+         "unit as printed: Kiloliter"
         ],
         "others": [],
         "refs": [
-         "SR 2025 p. 13"
+         "SR 2025 p. 13",
+         "SR 2024 p. 13"
         ]
        },
        "2023": {
         "state": "ok",
         "value": "338.550",
-        "unit": "Kiloliter | Gigajoule",
+        "unit": "Kiloliter",
         "ref": "SR 2025 p. 13",
         "kind": "table",
-        "label": "Fuel Consumption (Solar) - Kiloliter",
+        "label": "Fuel Consumption (Solar)",
         "dash": false,
         "flags": [
-         "unit as printed: Kiloliter | Gigajoule"
+         "unit as printed: Kiloliter"
         ],
         "others": [],
         "refs": [
-         "SR 2025 p. 13"
+         "SR 2025 p. 13",
+         "SR 2024 p. 13"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "265.415",
+        "unit": "Kiloliter",
+        "ref": "SR 2024 p. 13",
+        "kind": "figure",
+        "label": "265.415 | 10.267.367",
+        "dash": false,
+        "flags": [
+         "unit as printed: Kiloliter"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 13"
         ]
        }
       }
@@ -870,88 +1293,76 @@
        "2025": {
         "state": "held",
         "why": [
-         "one reading only"
+         "readings differ"
         ],
         "tried": [
+         "138.993.170 Kiloliter (SR 2025 p. 13)",
          "500.375 Gigajoule (SR 2025 p. 13)"
         ]
        },
        "2024": {
-        "state": "held",
-        "why": [
-         "one reading only"
+        "state": "ok",
+        "value": "140.034.608",
+        "unit": "kWh",
+        "ref": "SR 2024 p. 13",
+        "kind": "figure",
+        "label": "140.034.608 | 504.462",
+        "dash": false,
+        "flags": [
+         "unit as printed: kWh"
         ],
-        "tried": [
-         "504.462 Gigajoule (SR 2025 p. 13)"
+        "others": [],
+        "refs": [
+         "SR 2024 p. 13"
         ]
        },
        "2023": {
-        "state": "held",
-        "why": [
-         "one reading only"
+        "state": "ok",
+        "value": "131.428.080",
+        "unit": "kWh",
+        "ref": "SR 2024 p. 13",
+        "kind": "figure",
+        "label": "131.428.080 | 473.457",
+        "dash": false,
+        "flags": [
+         "unit as printed: kWh"
         ],
-        "tried": [
-         "473.457 Gigajoule (SR 2025 p. 13)"
+        "others": [],
+        "refs": [
+         "SR 2024 p. 13"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "125.616.851",
+        "unit": "kWh",
+        "ref": "SR 2024 p. 13",
+        "kind": "figure",
+        "label": "125.616.851 | 452.221",
+        "dash": false,
+        "flags": [
+         "unit as printed: kWh"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 13"
         ]
        }
       }
      },
      {
       "id": "EN04",
-      "name": "Energy intensity",
+      "name": "Energy intensity per tonne of coal",
       "unit": "GJ per tonne",
       "type": "Number",
       "years": {
        "2025": {
-        "state": "ok",
-        "value": "0,37",
-        "unit": "GJ/Million Rp",
-        "ref": "SR 2025 p. 172",
-        "kind": "table",
-        "label": "Energy Intensity per Revenue",
-        "dash": false,
-        "flags": [
-         "printed differently elsewhere",
-         "unit as printed: GJ/Million Rp"
+        "state": "held",
+        "why": [
+         "one reading only"
         ],
-        "others": [
-         "0.02542 GJ/ton (SR 2025 p. 205)"
-        ],
-        "refs": [
-         "SR 2025 p. 172",
-         "SR 2025 p. 205"
-        ]
-       },
-       "2024": {
-        "state": "ok",
-        "value": "0,34",
-        "unit": "GJ/Million Rp",
-        "ref": "SR 2025 p. 172",
-        "kind": "table",
-        "label": "Energy Intensity per Revenue",
-        "dash": false,
-        "flags": [
-         "unit as printed: GJ/Million Rp"
-        ],
-        "others": [],
-        "refs": [
-         "SR 2025 p. 172"
-        ]
-       },
-       "2023": {
-        "state": "ok",
-        "value": "0,37",
-        "unit": "GJ/Million Rp",
-        "ref": "SR 2025 p. 172",
-        "kind": "table",
-        "label": "Energy Intensity per Revenue",
-        "dash": false,
-        "flags": [
-         "unit as printed: GJ/Million Rp"
-        ],
-        "others": [],
-        "refs": [
-         "SR 2025 p. 172"
+        "tried": [
+         "0,02542 GJ/ton (SR 2025 p. 205)"
         ]
        }
       }
@@ -1016,6 +1427,81 @@
         "refs": [
          "SR 2025 p. 164"
         ]
+       },
+       "2022": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "812 Gj (SR 2024 p. 171)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EN07",
+      "name": "Energy intensity per revenue",
+      "unit": "GJ per IDR million",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "0,37",
+        "unit": "GJ/Million Rp",
+        "ref": "SR 2025 p. 172",
+        "kind": "table",
+        "label": "Energy Intensity per Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 172"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "0,34",
+        "unit": "GJ/Million Rp",
+        "ref": "SR 2025 p. 172",
+        "kind": "table",
+        "label": "Energy Intensity per Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 172",
+         "SR 2024 p. 172"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "0,37",
+        "unit": "GJ/Million Rp",
+        "ref": "SR 2025 p. 172",
+        "kind": "table",
+        "label": "Energy Intensity per Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 172",
+         "SR 2024 p. 172"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "0,26",
+        "unit": "Gj/Million Rupiah",
+        "ref": "SR 2024 p. 172",
+        "kind": "table",
+        "label": "Energy Intensity per Income",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 172"
+        ]
        }
       }
      }
@@ -1033,10 +1519,21 @@
       "statement": {
        "state": "ok",
        "answer": "2060 (national target)",
-       "quote": "aligning with Indonesia’s Net Zero Emission (NZE) target by 2060.",
+       "quote": "These measures further support broader sustainability goals, aligning with Indonesia’s Net Zero Emission (NZE) target by 2060.",
        "ref": "SR 2025 p. 110",
-       "more": [],
-       "conflict": false
+       "more": [
+        {
+         "answer": "2060",
+         "quote": "to support the achievement of the Net Zero Emission target by 2060.",
+         "ref": "SR 2024 p. 132"
+        },
+        {
+         "answer": "2050 (national target)",
+         "quote": "PTBA supports the government’s target of achieving zero emissions or Net Zero Emission (NZE) by 2050 or sooner in accelerating the energy transition.",
+         "ref": "SR 2024 p. 162"
+        }
+       ],
+       "conflict": true
       }
      },
      {
@@ -1045,12 +1542,10 @@
       "unit": "—",
       "type": "Category",
       "statement": {
-       "state": "ok",
-       "answer": "Not stated",
-       "quote": "PTBA supports the government’s target to achieve Net Zero Emission (NZE) by 2060, or sooner through accelerated energy transition.",
-       "ref": "SR 2025 p. 162",
-       "more": [],
-       "conflict": false
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
       }
      },
      {
@@ -1060,15 +1555,10 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "Business as Usual (BAU) emission reduction targets through 2030: 2.70% (2025), 4.60% (2026), 7.50% (2027), 11.20% (2028), 12.50% (2029), >12.5-15.5% (2030)",
-       "quote": "the Company has also established Business as Usual (BAU) emission reduction targets through 2030 as follows:",
-       "ref": "SR 2025 p. 162",
+       "answer": "Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e",
+       "quote": "the Company targets an emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e.",
+       "ref": "SR 2025 p. 177",
        "more": [
-        {
-         "answer": "Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025",
-         "quote": "the Company targets an emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e.",
-         "ref": "SR 2025 p. 177"
-        },
         {
          "answer": "Reduction of BaU emissions in the energy sector by 12.5%–15% by 2030; interim target: reduction of BaU emissions by 2.7% by 2025",
          "quote": "Interim Target — Reduction of BaU emissions by 2.7% by 2025",
@@ -1110,23 +1600,25 @@
         "others": [],
         "refs": [
          "SR 2025 p. 13",
-         "SR 2025 p. 178",
          "SR 2025 p. 204",
          "SR 2025 p. 89"
         ]
        },
        "2024": {
         "state": "ok",
-        "value": "321.567*",
-        "unit": "tCO2e",
-        "ref": "SR 2025 p. 178",
+        "value": "305.523",
+        "unit": "",
+        "ref": "SR 2024 p. 177",
         "kind": "table",
-        "label": "Total [1] – [14]",
+        "label": "Total [1] – [13]",
         "dash": false,
-        "flags": [],
+        "flags": [
+         "no unit printed"
+        ],
         "others": [],
         "refs": [
-         "SR 2025 p. 178"
+         "SR 2024 p. 177",
+         "SR 2024 p. 99"
         ]
        },
        "2023": {
@@ -1141,7 +1633,23 @@
         "others": [],
         "refs": [
          "SR 2025 p. 13",
-         "SR 2025 p. 178"
+         "SR 2024 p. 177"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "182.792",
+        "unit": "",
+        "ref": "SR 2024 p. 177",
+        "kind": "table",
+        "label": "Total [1] – [13]",
+        "dash": false,
+        "flags": [
+         "no unit printed"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 177"
         ]
        }
       }
@@ -1163,8 +1671,21 @@
         "flags": [],
         "others": [],
         "refs": [
-         "SR 2025 p. 173",
-         "SR 2025 p. 177"
+         "SR 2025 p. 173"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "1,160,294",
+        "unit": "tCO2e",
+        "ref": "SR 2024 p. 173",
+        "kind": "figure",
+        "label": "As addition, Business as Usual (BAU) emissions for 2024 are 1,160,294 tCO2e.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 173"
         ]
        }
       }
@@ -1185,14 +1706,14 @@
      },
      {
       "id": "TR09",
-      "name": "Carbon credits or offsets used toward the target",
+      "name": "Offsets or sequestration counted toward the target",
       "unit": "—",
       "type": "Y/N",
       "statement": {
        "state": "ok",
        "answer": "Y",
-       "quote": "PTBA has established three key strategies toward achieving net zero emissions: operational decarbonization, reclamation activities, and the development of Carbon Capture, Utilization, and Storage (CCUS) studies.",
-       "ref": "SR 2025 p. 89",
+       "quote": "Emission Offsets a. Land reclamation and revegetation b. Carbon market participation c. Carbon and methane capture",
+       "ref": "SR 2025 p. 185",
        "more": [],
        "conflict": false
       }
@@ -1215,7 +1736,14 @@
       "name": "Board-level oversight of climate",
       "unit": "—",
       "type": "Y/N",
-      "statement": null
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "The Board of Commissioners, supported by the Risk Monitoring and Integrated Governance Committee, performs oversight functions for decarbonization strategy implementation and climate change management at PTBA.",
+       "ref": "SR 2025 p. 183",
+       "more": [],
+       "conflict": false
+      }
      },
      {
       "id": "CR02",
@@ -1238,15 +1766,10 @@
       "type": "Text",
       "statement": {
        "state": "ok",
-       "answer": "RCP 4.5; RCP 2.6",
+       "answer": "RCP 4.5, RCP 2.6",
        "quote": "Under minimum effort assumptions, PTBA uses the RCP 4.5 scenario, projecting a global temperature rise of approximately 2.4°C to 3.2°C by the end of the 21st century.",
        "ref": "SR 2025 p. 185",
        "more": [
-        {
-         "answer": "RCP 4.5, RCP 2.6",
-         "quote": "Temperature Projections Based on Climate Scenarios",
-         "ref": "SR 2025 p. 186"
-        },
         {
          "answer": "RCP 2.6, RCP 4.5",
          "quote": "Mitigation measures are integrated into the corporate roadmap\nand strategy, referring to RCP 2.6 and RCP 4.5 climate scenarios.",
@@ -1296,19 +1819,29 @@
        "ref": "SR 2025 p. 16",
        "more": [
         {
-         "answer": "TCFD; IFRS S1 and S2 (preparation for adoption)",
-         "quote": "Disclosure of environmental performance in the TCFD report",
-         "ref": "SR 2025 p. 18"
-        },
-        {
-         "answer": "SASB (as the primary reference for TCFD reporting)",
+         "answer": "TCFD (using SASB standards as the primary reference)",
          "quote": "In preparing climate-related disclosures, PTBA uses Sustainability Accounting Standards Board (SASB) standards as the primary reference for TCFD reporting.",
          "ref": "SR 2025 p. 180"
         },
         {
          "answer": "TCFD",
-         "quote": "Managing climate-related risks and opportunities follows the four pillars of the Task Force on Climate-Related Financial Disclosure (TCFD) framework: governance, strategy,",
+         "quote": "Managing climate-related risks and opportunities follows the four pillars of the Task Force on Climate-Related Financial Disclosure (TCFD) framework: governance, strategy, risk management, and metrics and targets.",
          "ref": "SR 2025 p. 465"
+        },
+        {
+         "answer": "IFRS S1 & S2, TCFD, CDP",
+         "quote": "Performance reporting according to IFRS S1 & S2 framework",
+         "ref": "SR 2024 p. 16"
+        },
+        {
+         "answer": "CDP, TCFD",
+         "quote": "Carbon Disclosure Program (CDP), International Council on Mining & Metals (ICMM), UN Global Compact, Task Force on Climate-Related Financial Disclosure (TCFD)",
+         "ref": "SR 2024 p. 375"
+        },
+        {
+         "answer": "IFRS S1 and S2; TCFD",
+         "quote": "For more details regarding the integration efforts toward IFRS S1 and S2, PTBA will publish the Task Force on Climate-Related Financial Disclosures (TCFD) report separately from",
+         "ref": "SR 2024 p. 479"
         }
        ],
        "conflict": false
@@ -1366,11 +1899,23 @@
     ]
    },
    {
+    "id": "C6",
+    "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+    "year": 2025,
+    "ok": false,
+    "detail": "printed 0,0246 tCO2e/ton; Scope 1 and 2 (1,178,549 tCO2e) divided by production (47.19 million tonnes) = 0.0250 tCO2e per tonne",
+    "cells": [
+     "EM11",
+     "EM04",
+     "OP01"
+    ]
+   },
+   {
     "id": "C1",
     "name": "Scope 1 plus Scope 2 equals the printed Scope 1 and 2 total",
     "year": 2024,
-    "ok": false,
-    "detail": "parts 1,091,330; printed 1,091,329; difference 1",
+    "ok": true,
+    "detail": "parts 1,091,330; printed 1,091,329; difference 1 (within rounding)",
     "cells": [
      "EM01",
      "EM02",
@@ -1381,12 +1926,24 @@
     "id": "C2",
     "name": "Scope 1 plus land-use change equals the printed second total",
     "year": 2024,
-    "ok": false,
-    "detail": "parts 2,049,820; printed 2,049,864; difference -44",
+    "ok": true,
+    "detail": "parts 2,049,864; printed 2,049,864; difference 0; ties using the figure printed on SR 2025 p. 170",
     "cells": [
      "EM01",
      "EM08",
      "EM09"
+    ]
+   },
+   {
+    "id": "C6",
+    "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+    "year": 2024,
+    "ok": false,
+    "detail": "printed 0,0249 tCO2e/ton; Scope 1 and 2 (1,091,329 tCO2e) divided by production (43.28 million tonnes) = 0.0252 tCO2e per tonne",
+    "cells": [
+     "EM11",
+     "EM04",
+     "OP01"
     ]
    },
    {
@@ -1414,11 +1971,35 @@
     ]
    },
    {
+    "id": "C6",
+    "name": "Printed intensity per tonne equals Scope 1 and 2 divided by production",
+    "year": 2023,
+    "ok": false,
+    "detail": "printed 0,0242 tCO2e/ton; Scope 1 and 2 (1,028,230 tCO2e) divided by production (41.94 million tonnes) = 0.0245 tCO2e per tonne",
+    "cells": [
+     "EM11",
+     "EM04",
+     "OP01"
+    ]
+   },
+   {
+    "id": "C2",
+    "name": "Scope 1 plus land-use change equals the printed second total",
+    "year": 2022,
+    "ok": true,
+    "detail": "parts 1,374,153; printed 1,374,153; difference 0",
+    "cells": [
+     "EM01",
+     "EM08",
+     "EM09"
+    ]
+   },
+   {
     "id": "C3",
     "name": "One figure, printed differently in the same report or a report of the same year",
     "year": 2024,
     "ok": false,
-    "detail": "EM01: primary 959.697,45 tCO2e (SR 2025 p. 169); also 959.741 tCO2e (SR 2025 p. 170)",
+    "detail": "EM01: primary 959.697,45 tCO2e (SR 2025 p. 169); also 959.741 tCO2e (SR 2025 p. 170, SR 2024 p. 170)",
     "cells": [
      "EM01"
     ]
@@ -1426,11 +2007,63 @@
    {
     "id": "C3",
     "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2022,
+    "ok": false,
+    "detail": "EM05: primary 47,16 tCO2e (SR 2024 p. 174); also 149,93 tCO2e (SR 2024 p. 174)",
+    "cells": [
+     "EM05"
+    ]
+   },
+   {
+    "id": "C4",
+    "name": "Figure restated in a later report",
+    "year": 2023,
+    "ok": null,
+    "result": "Restated",
+    "detail": "EM05: 692 tCO2e (SR 2025 p. 176); earlier 41,83 tCO2e (SR 2024 p. 174); 351,36 tCO2e (SR 2024 p. 174)",
+    "cells": [
+     "EM05"
+    ]
+   },
+   {
+    "id": "C4",
+    "name": "Figure restated in a later report",
+    "year": 2024,
+    "ok": null,
+    "result": "Restated",
+    "detail": "EM05: 1.316 tCO2e (SR 2025 p. 176); earlier 111,80 tCO2e (SR 2024 p. 174); 540,11 tCO2e (SR 2024 p. 174)",
+    "cells": [
+     "EM05"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
     "year": 2023,
     "ok": false,
-    "detail": "EN01: primary 13.570.094 Kiloliter | Gigajoule (SR 2025 p. 13); also 13.570.077 Gigajoule (SR 2025 p. 164)",
+    "detail": "EN01: primary 13.570.094 Gigajoule (SR 2025 p. 13); also 13.570.077 Gigajoule (SR 2025 p. 164)",
     "cells": [
      "EN01"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2025,
+    "ok": false,
+    "detail": "EN01: primary 15.715.173 Gigajoule (SR 2025 p. 13); also 15.712.195 Gigajoule (SR 2025 p. 164)",
+    "cells": [
+     "EN01"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2023,
+    "ok": false,
+    "detail": "OP06: primary 38.488.867 Million Rupiah (SR 2025 p. 371); also 36.808.613 Million Rp (SR 2025 p. 172)",
+    "cells": [
+     "OP06"
     ]
    },
    {
@@ -1438,29 +2071,9 @@
     "name": "One figure, printed differently in the same report or a report of the same year",
     "year": 2024,
     "ok": false,
-    "detail": "EN01: primary 14.417.817 Gigajoule (SR 2025 p. 164); also 14.417.818 Kiloliter | Gigajoule (SR 2025 p. 13)",
+    "detail": "OP06: primary 42.764.968 Million Rupiah (SR 2025 p. 371); also 40.980.807 Million Rp (SR 2025 p. 172)",
     "cells": [
-     "EN01"
-    ]
-   },
-   {
-    "id": "C3",
-    "name": "One figure, printed differently in the same report or a report of the same year",
-    "year": 2025,
-    "ok": false,
-    "detail": "EN01: primary 15.715.173 Kiloliter | Gigajoule (SR 2025 p. 13); also 15.712.195 Gigajoule (SR 2025 p. 164)",
-    "cells": [
-     "EN01"
-    ]
-   },
-   {
-    "id": "C3",
-    "name": "One figure, printed differently in the same report or a report of the same year",
-    "year": 2025,
-    "ok": false,
-    "detail": "EN04: primary 0,37 GJ/Million Rp (SR 2025 p. 172); also 0.02542 GJ/ton (SR 2025 p. 205)",
-    "cells": [
-     "EN04"
+     "OP06"
     ]
    }
   ],
@@ -1471,25 +2084,16 @@
     "label": "Fuel Consumption (Solar) - Gigajoule",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 13"
    },
    {
     "page": 13,
     "table": "Environmental Aspect [SEOJK B.2]",
-    "label": "Electricity Consumption - first value",
+    "label": "Electricity Consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 13"
-   },
-   {
-    "page": 13,
-    "table": "Environmental Aspect [SEOJK B.2]",
-    "label": "Electricity Consumption - second value",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 13"
    },
    {
@@ -1498,223 +2102,223 @@
     "label": "Greenhouse Gas Emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 13"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tanjung Enim Mining Site - Solar Panel",
+    "label": "Renewable Energy Sources - Tanjung Enim Mining Site - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tanjung Enim Mining Site - Solar Panel",
+    "label": "Renewable Energy Sources - Tanjung Enim Mining Site - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tanjung Enim Mining Site - Total renewable energy consumption",
+    "label": "Renewable Energy Sources - Tanjung Enim Mining Site - Total renewable energy consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tarahan Port - Solar Panel",
+    "label": "Renewable Energy Sources - Tarahan Port - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tarahan Port - Solar Panel",
+    "label": "Renewable Energy Sources - Tarahan Port - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Tarahan Port - Total renewable energy consumption",
+    "label": "Renewable Energy Sources - Tarahan Port - Total renewable energy consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Kertapati Port - Solar Panel",
+    "label": "Renewable Energy Sources - Kertapati Port - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Kertapati Port - Solar Panel",
+    "label": "Renewable Energy Sources - Kertapati Port - Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Renewable - Kertapati Port - Total renewable energy consumption",
+    "label": "Renewable Energy Sources - Kertapati Port - Total renewable energy consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tanjung Enim Mining Site - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Tanjung Enim Mining Site - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tanjung Enim Mining Site - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Tanjung Enim Mining Site - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tanjung Enim Mining Site - Electricity",
+    "label": "Non Renewable - Tanjung Enim Mining Site - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tanjung Enim Mining Site - Electricity",
+    "label": "Non Renewable - Tanjung Enim Mining Site - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tanjung Enim Mining Site - Total",
+    "label": "Non Renewable - Tanjung Enim Mining Site - Total",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tarahan Port - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Tarahan Port - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tarahan Port - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Tarahan Port - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tarahan Port - Electricity",
+    "label": "Non Renewable - Tarahan Port - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tarahan Port - Electricity",
+    "label": "Non Renewable - Tarahan Port - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Tarahan Port - Total",
+    "label": "Non Renewable - Tarahan Port - Total",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Kertapati Port - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Kertapati Port - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Kertapati Port - Fuel (Diesel & Gasoline)",
+    "label": "Non Renewable - Kertapati Port - Fuel (Diesel & Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Kertapati Port - Electricity",
+    "label": "Non Renewable - Kertapati Port - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Kertapati Port - Electricity",
+    "label": "Non Renewable - Kertapati Port - Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
     "page": 164,
     "table": "Table of Energy Consumption in 2023-2025",
-    "label": "Non-renewable - Kertapati Port - Total",
+    "label": "Non Renewable - Kertapati Port - Total",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
    },
    {
@@ -1723,89 +2327,8 @@
     "label": "Total Non Renewable Energy Consumption All Unit",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 164"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tanjung Enim Mining Site - Total Energy Consumption",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tanjung Enim Mining Site - Total Coal Production",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tanjung Enim Mining Site - Energy Intensity (Coal)",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tarahan Port - Total Energy Consumption",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tarahan Port - Total Coal Shipment",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Tarahan Port - Energy Intensity",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Kertapati Port - Total Energy Consumption",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Kertapati Port - Total Coal Shipment",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
-   },
-   {
-    "page": 166,
-    "table": "Production Realization and Energy Intensity in 2023-2025 (Tanjung Enim Mining Site, Tarahan Port, Kertapati Port)",
-    "label": "Kertapati Port - Energy Intensity",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 166"
    },
    {
     "page": 169,
@@ -1813,7 +2336,7 @@
     "label": "Production Process Emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 169"
    },
    {
@@ -1822,7 +2345,7 @@
     "label": "Supporting Facility Emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 169"
    },
    {
@@ -1831,7 +2354,7 @@
     "label": "Subtotal",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 170"
    },
    {
@@ -1840,7 +2363,7 @@
     "label": "Supporting Facility Emissions - Direct emissions from mobile combustion (Company-owned motor vehicles)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 170"
    },
    {
@@ -1849,7 +2372,7 @@
     "label": "Supporting Facility Emissions - Subtotal",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 170"
    },
    {
@@ -1858,79 +2381,79 @@
     "label": "LULUCF - Subtotal",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 170"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Lampung (GRID PLN Sumatera) - Electricity Consumption",
+    "label": "Lampung - Electricity consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Lampung (GRID PLN Sumatera) - Energy Consumption",
+    "label": "Lampung - Energy consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Lampung (GRID PLN Sumatera) - Total Emissions",
+    "label": "Lampung - Total emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Sumatera Selatan (GRID PLN Sumatera) - Electricity Consumption",
+    "label": "Sumatera Selatan - Electricity consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Sumatera Selatan (GRID PLN Sumatera) - Energy Consumption",
+    "label": "Sumatera Selatan - Energy consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
-    "label": "Sumatera Selatan (GRID PLN Sumatera) - Total Emissions",
+    "label": "Sumatera Selatan - Total emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Energy and Emissions Calculation for Internally Produced Electricity from Renewable Energy Sources (Scope 2) - Solar Panel",
-    "label": "Solar Panel - Electricity Consumption",
+    "label": "Solar Panel - Electricity consumption",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
     "page": 171,
     "table": "Energy and Emissions Calculation for Internally Produced Electricity from Renewable Energy Sources (Scope 2) - Solar Panel",
-    "label": "Solar Panel - Emissions Generated",
+    "label": "Solar Panel - Emissions generated",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 171"
    },
    {
@@ -1939,7 +2462,7 @@
     "label": "Solar Panel",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 172"
    },
    {
@@ -1948,7 +2471,7 @@
     "label": "Fuel (Diesel)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 172"
    },
    {
@@ -1957,7 +2480,7 @@
     "label": "Fuel (Gasoline)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 172"
    },
    {
@@ -1966,16 +2489,7 @@
     "label": "Electricity",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 172"
-   },
-   {
-    "page": 172,
-    "table": "2023–2025 Renewable and Non-Renewable Energy Source Emissions Table",
-    "label": "Total",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 172"
    },
    {
@@ -1984,43 +2498,7 @@
     "label": "Total Emissions",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 172"
-   },
-   {
-    "page": 172,
-    "table": "2023–2025 Energy and Emission Intensity Per Revenue Table",
-    "label": "Revenue in reporting year",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 172"
-   },
-   {
-    "page": 172,
-    "table": "Tanjung Enim Mining Site 2023–2025 Production Realization and Emission Intensity Table",
-    "label": "Total Emission Production",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 172"
-   },
-   {
-    "page": 172,
-    "table": "Tanjung Enim Mining Site 2023–2025 Production Realization and Emission Intensity Table",
-    "label": "Total Coal Production",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 172"
-   },
-   {
-    "page": 172,
-    "table": "Tanjung Enim Mining Site 2023–2025 Production Realization and Emission Intensity Table",
-    "label": "Emission Intensity",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 172"
    },
    {
@@ -2029,224 +2507,962 @@
     "label": "Total GHG Emissions (Scope 1, 2 and 3)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 176"
    },
    {
     "page": 176,
     "table": "Energy and Emissions Recapitulation",
-    "label": "Total Emissions (tCO2e)",
+    "label": "2025",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 176"
    },
    {
-    "page": 178,
-    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "2 Reforestation - Reforestation of post-mined site / land - Tanjung Enim Mining Site",
+    "page": 176,
+    "table": "Energy and Emissions Recapitulation",
+    "label": "2024",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 176"
+   },
+   {
+    "page": 176,
+    "table": "Energy and Emissions Recapitulation",
+    "label": "2023",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 176"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Eco-Mechanized Mining (e-MM) - Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Conveyor extension - Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Capasitor Bank - Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Capasitor Bank - Tarahan Port",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Capasitor Bank - Kertapati Port",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Substitution of Engine Pump (diesel to electric)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Reengineering Rotary Car Dumper",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Electric - Mining Equipment - Copper Winding Motor Implementation",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 177"
+   },
+   {
+    "page": 178,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Reforestation - Reforestation of post-mined site / land - Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "2 Reforestation - Water Sheet Rehabilitation",
+    "label": "Reforestation - Water Sheet Rehabilitation",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "2 Reforestation - Reforestation of seaside - Tarahan Port",
+    "label": "Reforestation - Reforestation of seaside - Tarahan Port",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "Total [2]",
+    "label": "Reforestation - Total [2]",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "3 Hauling road optimization - Tanjung Enim Mining Site",
+    "label": "Hauling road optimization - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "4 Solar Cell for Supporting Facilities - Renewable energy (solar cell) - Dispatch tower",
+    "label": "Solar Cell for Supporting Facilities - Renewable energy (solar cell) - Dispatch tower",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "4 Solar Cell for Supporting Facilities - Renewable energy (solar cell) - Tower lamp",
+    "label": "Solar Cell for Supporting Facilities - Renewable energy (solar cell) - Tower lamp",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "Total [4]",
+    "label": "Solar Cell for Supporting Facilities - Total [4]",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "5 BWE For Coal Handling - Tanjung Enim Mining Site",
+    "label": "BWE For Coal Handling - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "6 CHF Modification - Chute deflector modification (CV 501-A)",
+    "label": "CHF Modification - Chute deflector modification (CV 501-A)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "6 CHF Modification - Screen and chute modification (CV 507)",
+    "label": "CHF Modification - Screen and chute modification (CV 507)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "6 CHF Modification - Feed chute modification (CV 510)",
+    "label": "CHF Modification - Feed chute modification (CV 510)",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "Total [6]",
+    "label": "CHF Modification - Total [6]",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "7 Heavy Equipment Running Hour optimization - Tarahan Port",
+    "label": "Heavy Equipment Running Hour optimization - Tarahan Port",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "8 E Mining reporting System - Tanjung Enim Mining Site",
+    "label": "E Mining reporting System - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "9 Eco Friendly Supporting Facilities - Replacement of Fluorescent Lamps into LED - Tanjung Enim Mining Site",
+    "label": "Eco Friendly Supporting Facilities - Replacement of Fluorescent Lamps into LED - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "9 Eco Friendly Supporting Facilities - Replacement of Fluorescent Lamps into LED - Kertapati Port",
+    "label": "Eco Friendly Supporting Facilities - Replacement of Fluorescent Lamps into LED - Kertapati Port",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "Total [9]",
+    "label": "Eco Friendly Supporting Facilities - Total [9]",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "10 Zero Emission CHF Surveillance - Tanjung Enim Mining Site",
+    "label": "Zero Emission CHF Surveillance - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "11 Stacker Reclaimer optimization - Tarahan Port",
+    "label": "Stacker Reclaimer optimization - Tarahan Port",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "12 Use of electric buses for employee shuttle - Tanjung Enim Mining Site",
+    "label": "Use of electric buses for employee shuttle - Tanjung Enim Mining Site",
     "src": "SR 2025",
     "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
+    "run_id": "ce_20261117T235908_8a5f6c",
     "ref": "SR 2025 p. 178"
    },
    {
     "page": 178,
     "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "EcoLift, Wetland for Heavy Equipment Efficiency",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
+    "label": "Mobile Hauling Safety Digital Video Recorder",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 371,
+    "table": "Table of Financial Performance for 2023-2025 (Realization)",
+    "label": "Cost of Revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 371"
+   },
+   {
+    "page": 371,
+    "table": "Table of Financial Performance for 2023-2025 (Realization)",
+    "label": "Profit for the Year Attributable to: - Owner of Parent Entity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 371"
+   },
+   {
+    "page": 371,
+    "table": "Table of Financial Performance for 2023-2025 (Realization)",
+    "label": "Profit for the Year Attributable to: - Non-controlling interests",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 371"
+   },
+   {
+    "page": 371,
+    "table": "Table of Comparison of Targets and Operational Performance for 2023-2025",
+    "label": "Production - Target",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 371"
+   },
+   {
+    "page": 371,
+    "table": "Table of Comparison of Targets and Operational Performance for 2023-2025",
+    "label": "Sales - Target",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 371"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Tanjung Enim Mining Site - Tambang Air Laya",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Tanjung Enim Mining Site - Muara Tiga Besar",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Tanjung Enim Mining Site - Banko Barat",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Tanjung Enim Mining Site - Banko Tengah",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Total Production of Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Ombilin Mining Site - Peranap",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Total Production of Ombilin Mining Unit",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Subsidiaries and Affiliates - PT Internasional Prima Coal",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Total Production of Subsidiaries and Affiliates",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Coal Purchase - PT Bukit Asam Prima",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Total Coal Purchase",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Production for 2023-2025 (in tons)",
+    "label": "Total Coal Production and Purchase",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Sales for 2023-2025 (in tons)",
+    "label": "Domestic",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 372,
+    "table": "Table of Coal Sales for 2023-2025 (in tons)",
+    "label": "Export",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261117T235908_8a5f6c",
+    "ref": "SR 2025 p. 372"
+   },
+   {
+    "page": 169,
+    "table": "Total Direct Greenhouse Gas Emissions (Scope 1) in 2022-2024",
+    "label": "Production Process Emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 169"
+   },
+   {
+    "page": 169,
+    "table": "Total Direct Greenhouse Gas Emissions (Scope 1) in 2022-2024",
+    "label": "Auxiliary Facility Emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 169"
+   },
+   {
+    "page": 170,
+    "table": "Category 1: Total Direct and Indirect Greenhouse Gas Emissions (Scope 1) in 2022-2024",
+    "label": "Supporting Facilities Emission - Direct emissions from mobile combustion (Company-owned motor vehicles)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 170"
+   },
+   {
+    "page": 170,
+    "table": "Category 1: Total Direct and Indirect Greenhouse Gas Emissions (Scope 1) in 2022-2024",
+    "label": "Supporting Facilities Emission - Sub-total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 170"
+   },
+   {
+    "page": 170,
+    "table": "Category 1: Total Direct and Indirect Greenhouse Gas Emissions (Scope 1) in 2022-2024",
+    "label": "LULUCF - Sub-total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 170"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "Lampung (Sumatera grid) - Electricity consumption",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "South Sumatra (Sumatera grid) - Electricity consumption",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "Lampung - Energy consumption",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "South Sumatra - Energy consumption",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "Lampung - Total emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Category 2: Energy and Emissions from Purchased Electricity (Scope 2)",
+    "label": "South Sumatra - Total emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Calculating Energy and Emissions from Internally Produced Electricity Using Renewable Energy Sources (Scope 2) - Solar Panel",
+    "label": "Solar Panel - Electricity consumption",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Calculating Energy and Emissions from Internally Produced Electricity Using Renewable Energy Sources (Scope 2) - Solar Panel",
+    "label": "Solar Panel - Generated emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 171"
+   },
+   {
+    "page": 172,
+    "table": "Table of Renewable and Non-Renewable Energy in 2022-2024",
+    "label": "Solar Energy",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Renewable and Non-Renewable Energy in 2022-2024",
+    "label": "Fuel (Biodiesel)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Renewable and Non-Renewable Energy in 2022-2024",
+    "label": "Fuel (Gasoline)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Renewable and Non-Renewable Energy in 2022-2024",
+    "label": "Electricity",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Renewable and Non-Renewable Energy in 2022-2024",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Energy and Emission Intensity per Income in 2022-2024",
+    "label": "Total Emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 172,
+    "table": "Table of Energy and Emission Intensity per Income in 2022-2024",
+    "label": "Income for the Reporting Year",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 172"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOD & BOC) in 2022-2024",
+    "label": "Total Trip",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOD & BOC) in 2022-2024",
+    "label": "Total Distance",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOD & BOC) in 2022-2024",
+    "label": "Total Fuel",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, BOD-1 to BOD-2) in 2022-2024",
+    "label": "Total Trip",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, BOD-1 to BOD-2) in 2022-2024",
+    "label": "Total Distance",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 174,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, BOD-1 to BOD-2) in 2022-2024",
+    "label": "Total Fuel",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 174"
+   },
+   {
+    "page": 175,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, and all employees) in 2022-2024",
+    "label": "Total Trip",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, and all employees) in 2022-2024",
+    "label": "Total Distance",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, and all employees) in 2022-2024",
+    "label": "Total Fuel",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Total Indirect Other Greenhouse Gas (Scope 3) Emissions from Business Travel by Aircraft (BOC, BOD, and all employees) in 2022-2024",
+    "label": "Total Emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Energy and Emission Recapitulations",
+    "label": "Total Emission",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 175"
+   },
+   {
+    "page": 177,
+    "table": "Decarbonization Initiative - Emission Reduction Absolute Result",
+    "label": "11 Stacker Reclaimer optimization - Tarahan Port Unit",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "Decarbonization Initiative - Emission Reduction Absolute Result",
+    "label": "12 Use of electric buses for employee shuttles - Tanjung Enim Mining Unit",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 177"
+   },
+   {
+    "page": 177,
+    "table": "Decarbonization Initiative - Emission Reduction Absolute Result",
     "label": "13 EcoLift, Wetland for Heavy Equipment Efficiency",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 178"
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 177"
    },
    {
-    "page": 178,
-    "table": "2023–2025 Direct Greenhouse Gas (Scope 1) Emission Reduction Program Table",
-    "label": "14 Mobile Hauling Safety Digital Video Recorder",
-    "src": "SR 2025",
-    "fy": 2025,
-    "run_id": "ce_20261117T234749_42263f",
-    "ref": "SR 2025 p. 178"
+    "page": 353,
+    "table": "Table of Financial Performance Realization in 2022-2024",
+    "label": "Liabilities",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 353"
+   },
+   {
+    "page": 353,
+    "table": "Table of Financial Performance Realization in 2022-2024",
+    "label": "Equity",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 353"
+   },
+   {
+    "page": 353,
+    "table": "Table of Financial Performance Realization in 2022-2024",
+    "label": "Cost of Revenue",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 353"
+   },
+   {
+    "page": 353,
+    "table": "Table of Financial Performance Realization in 2022-2024",
+    "label": "Profit for the Year Attributable to: - Owner of Parent Entity",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 353"
+   },
+   {
+    "page": 353,
+    "table": "Table of Financial Performance Realization in 2022-2024",
+    "label": "Profit for the Year Attributable to: - Non-controlling interests",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 353"
+   },
+   {
+    "page": 354,
+    "table": "Table of Comparison of Targets and Operational Performance in 2022-2024",
+    "label": "Coal - Production - Target",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Table of Comparison of Targets and Operational Performance in 2022-2024",
+    "label": "Coal - Sales - Target",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Coal Production - Tanjung Enim Mining Unit (UPTE) - Air Laya Mining",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Coal Production - Tanjung Enim Mining Unit (UPTE) - Muara Tiga Besar (MTB)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Coal Production - Tanjung Enim Mining Unit (UPTE) - West Banko",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Coal Production - Tanjung Enim Mining Unit (UPTE) - Central Banko",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Total Production of Tanjung Enim Mining Unit",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Peranap Mining Unit",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "PT Internasional Prima Coal",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Purchasing - BAP Coal Purchasing",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Coal Production and Purchasing",
+    "label": "Total Coal Production and Purchasing",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Table of Coal Sales in 2022-2024",
+    "label": "Domestic",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
+   },
+   {
+    "page": 354,
+    "table": "Table of Coal Sales in 2022-2024",
+    "label": "Export",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "ce_20261118T000638_469a05",
+    "ref": "SR 2024 p. 354"
    }
   ]
  }

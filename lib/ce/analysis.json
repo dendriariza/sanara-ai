@@ -6,11 +6,11 @@
    "industry": "Coal mining"
   },
   "years": [
-   2023,
+   2020,
    2025
   ],
-  "updated": "17 November 2026",
-  "definitions": "0.1",
+  "updated": "18 November 2026",
+  "definitions": "0.2",
   "lenses": [
    {
     "key": "investor",
@@ -39,7 +39,12 @@
    {
     "label": "Sustainability Report 2025",
     "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf",
-    "pages": 58
+    "pages": 75
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf",
+    "pages": 64
    }
   ]
  }
