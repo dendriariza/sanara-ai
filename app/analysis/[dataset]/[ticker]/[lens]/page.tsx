@@ -20,7 +20,8 @@ export default async function LensPage({ params }: P) {
   const l = an && lensesOf(an).find((x) => x.key === lens);
   if (!set || !an || !l) notFound();
   const BASE = baseFor(dataset, an);
-  const estimate = an.charts.some((c) => c.badge);
+  const estimate = an.charts.some((c) => c.badge && c.badge !== "Calculated");
+  const calculated = an.charts.some((c) => c.badge === "Calculated");
   return (
     <BrandPage active="Analysis" wide kicker={<><Link href="/analysis/">Analysis</Link> / {set.name} / <Link href={`${BASE}/`}>{an.company.name}</Link></>}
       title={l.name} lede={l.question}
@@ -33,7 +34,7 @@ export default async function LensPage({ params }: P) {
         {l.charts.map((id) => { const c = an.charts.find((x) => x.id === id); return c ? <ChartCard key={id} c={c} lensKey={l.key} /> : null; })}
       </div>
       <div className="gp-foot">
-        <p>Figures are unreviewed and shown as printed in the {set.subject}’s reports{estimate ? ", except where a chart is marked as an estimate" : ""}.</p>
+        <p>Figures are unreviewed and shown as printed in the {set.subject}’s reports{estimate ? ", except where a chart is marked as an estimate" : calculated ? ", except where a chart is marked as calculated" : ""}.</p>
         <div><Link href={`${BASE}/`} className="b-pill">All lenses</Link> <Link href="/analysis/" className="gp-back">All analyses</Link></div>
       </div>
     </BrandPage>

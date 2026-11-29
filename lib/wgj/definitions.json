@@ -1,0 +1,398 @@
+{
+ "version": "2.1-draft",
+ "dataset": "workers-green-jobs",
+ "industry": "Coal mining",
+ "base": {
+  "version": "2",
+  "datapoints": 50,
+  "applicableOutsideBanking": 48
+ },
+ "datapoints": [
+  {
+   "id": "X01",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Mine closure plan and end date",
+   "definition": "A closure plan exists for the company's coal mines, and the report says when mining is planned to end or the licence expires.",
+   "rule": "Y when a closure plan is stated as prepared or approved. Record the closure year, licence expiry or remaining reserve life as printed, per site when that is how it is printed. A reclamation programme alone is not a closure plan.",
+   "type": "Y/N + Text",
+   "unit": "Y/N; year",
+   "allowed": "Y, N; year or years of reserve life",
+   "scope": "Coal mining",
+   "keywords": [
+    "mine closure",
+    "penutupan tambang",
+    "pascatambang",
+    "post-mining",
+    "life of mine",
+    "umur tambang",
+    "IUPK",
+    "PKP2B",
+    "reserve life"
+   ]
+  },
+  {
+   "id": "X02",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Employees at mines closing by 2040",
+   "definition": "Employees working at coal sites whose stated end date (X01) falls in or before 2040.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. Recorded only when the report prints headcount for the site and an end date for it. Nothing is estimated.",
+   "type": "Number",
+   "unit": "Persons",
+   "allowed": "Number (0 allowed)",
+   "scope": "Coal mining",
+   "keywords": [
+    "headcount by site",
+    "karyawan berdasarkan lokasi",
+    "by work location",
+    "site employees"
+   ]
+  },
+  {
+   "id": "X03",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Reskilling or redeployment for coal workers",
+   "definition": "A programme that prepares the company's own coal workers for other work, inside or outside the company.",
+   "rule": "Y when the report describes a programme for its own workers that it ties to the business moving away from coal. General training does not count. Record the number of participants when printed; a statement without a figure is Disclosed, qualitative.",
+   "type": "Y/N + Number",
+   "unit": "Y/N; Persons",
+   "allowed": "Y, N; participants",
+   "scope": "Coal mining",
+   "keywords": [
+    "reskilling",
+    "upskilling",
+    "redeployment",
+    "alih profesi",
+    "transisi",
+    "just transition",
+    "transition to clean energy roles",
+    "internal mobility"
+   ]
+  },
+  {
+   "id": "X04a",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Revenue from non-coal business",
+   "definition": "Share of the year's revenue that does not come from coal mining, coal trading or coal services.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. The company's own split is used. If only segment revenue in currency is printed, the share is calculated from the same table and marked as calculated.",
+   "type": "Number",
+   "unit": "% of revenue",
+   "allowed": "Number",
+   "scope": "Coal mining",
+   "keywords": [
+    "non-coal revenue",
+    "pendapatan non-batubara",
+    "non coal",
+    "diversification",
+    "segment revenue"
+   ]
+  },
+  {
+   "id": "X04b",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Non-coal revenue target",
+   "definition": "The share of revenue the company says will come from non-coal business, and by when.",
+   "rule": "Record the share and the target year as printed. When a later report moves the year or the share, both are kept and the change is shown as a revision.",
+   "type": "Text",
+   "unit": "% by year",
+   "allowed": "Share and year",
+   "scope": "Coal mining",
+   "keywords": [
+    "50% non-coal",
+    "target",
+    "by 2025",
+    "by 2028",
+    "by 2030",
+    "diversification target"
+   ]
+  },
+  {
+   "id": "X05",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Employees in non-coal businesses",
+   "definition": "Employees working in the company's renewable energy, minerals, electric vehicle, forestry or other non-coal businesses.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. Recorded only when headcount is printed by business, subsidiary or segment. A list of subsidiaries without headcount is Not disclosed.",
+   "type": "Number",
+   "unit": "Persons",
+   "allowed": "Number (0 allowed)",
+   "scope": "Coal mining",
+   "keywords": [
+    "employees by business unit",
+    "karyawan per entitas anak",
+    "by subsidiary",
+    "by segment",
+    "headcount by company"
+   ]
+  },
+  {
+   "id": "X06",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Renewable generating capacity",
+   "definition": "Installed renewable capacity the company owns, alone or through a joint venture.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. Installed capacity only. Capacity under construction or contracted, and capacity targets, go in the notes with their year.",
+   "type": "Number",
+   "unit": "MW",
+   "allowed": "Number (0 allowed)",
+   "scope": "Coal mining",
+   "keywords": [
+    "installed capacity",
+    "kapasitas terpasang",
+    "MWp",
+    "MW",
+    "solar PV",
+    "PLTS",
+    "hydro",
+    "PLTA",
+    "PLTM"
+   ]
+  },
+  {
+   "id": "X07",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Capital spending on non-coal or low-carbon business",
+   "definition": "Capital spending in the year on businesses other than coal, or that the company labels green or low-carbon.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. The company's own label decides. Group capital spending without a split is Not disclosed.",
+   "type": "Number",
+   "unit": "Currency as printed",
+   "allowed": "Number",
+   "scope": "Coal mining",
+   "keywords": [
+    "capital expenditure",
+    "belanja modal",
+    "capex",
+    "green investment",
+    "investasi hijau",
+    "non-coal investment"
+   ]
+  },
+  {
+   "id": "X08",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Outsourced and contractor share of the workforce",
+   "definition": "Workers who are not employees (J03) as a share of employees plus those workers (G10 + J03).",
+   "rule": "Calculated from J03 and G10 when both are printed for the same boundary and year; marked as calculated. Not calculated when one covers the parent only and the other the group.",
+   "type": "Number",
+   "unit": "% of all workers",
+   "allowed": "Number, calculated",
+   "scope": "Coal mining",
+   "keywords": [
+    "outsourced",
+    "alih daya",
+    "contractor workers",
+    "mitra kerja",
+    "workers who are not employees",
+    "GRI 2-8"
+   ]
+  },
+  {
+   "id": "X09",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Local hire share",
+   "definition": "Share of the workforce hired from the area around the company's operations.",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. 'Local' is used as the report defines it (village ring, regency or province); the definition is copied into the boundary note.",
+   "type": "Number",
+   "unit": "% of workforce",
+   "allowed": "Number",
+   "scope": "Coal mining",
+   "keywords": [
+    "local hire",
+    "tenaga kerja lokal",
+    "putra daerah",
+    "local workforce",
+    "local employees",
+    "GRI 202-2"
+   ]
+  },
+  {
+   "id": "X10",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Collective labour agreement coverage",
+   "definition": "Share of employees covered by a collective labour agreement (PKB).",
+   "rule": "Record the figure and its unit exactly as printed, for each year column. Company level (group) first; when the report prints the figure for one subsidiary or site only, record it and name the subsidiary or site in the boundary note. A target or plan is recorded only where the datapoint asks for one. When coverage is printed for one subsidiary, record it and name the subsidiary; do not present it as the group figure.",
+   "type": "Number",
+   "unit": "% of employees",
+   "allowed": "Number",
+   "scope": "Coal mining",
+   "keywords": [
+    "collective bargaining",
+    "perjanjian kerja bersama",
+    "PKB",
+    "serikat pekerja",
+    "labor union",
+    "GRI 2-30"
+   ]
+  },
+  {
+   "id": "X11",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Worker consultation on closure or transition",
+   "definition": "Workers or their unions are consulted on mine closure, diversification or changes to jobs that follow from them.",
+   "rule": "Y when the report describes consultation with workers or unions on these subjects specifically. General grievance channels and town halls do not count.",
+   "type": "Y/N",
+   "unit": "Y/N",
+   "allowed": "Y, N",
+   "scope": "Coal mining",
+   "keywords": [
+    "bipartite",
+    "LKS bipartit",
+    "consultation with workers",
+    "union consultation",
+    "operational changes",
+    "GRI 402-1"
+   ]
+  },
+  {
+   "id": "X12",
+   "block": "X",
+   "blockName": "Transition",
+   "name": "Provinces where the company mines coal",
+   "definition": "The provinces of the company's operating coal mines.",
+   "rule": "List the provinces as printed. Offices, ports and non-coal sites are left out.",
+   "type": "Text",
+   "unit": "Provinces",
+   "allowed": "List",
+   "scope": "Coal mining",
+   "keywords": [
+    "Kalimantan Timur",
+    "East Kalimantan",
+    "Kalimantan Selatan",
+    "South Kalimantan",
+    "Sumatera Selatan",
+    "South Sumatra",
+    "Kalimantan Tengah",
+    "wilayah operasi"
+   ]
+  }
+ ],
+ "amendments": [
+  {
+   "id": "G14a, G14b",
+   "change": "Not applicable outside banking. They are left out of the count of applicable datapoints for other industries, so a non-bank is measured against 48."
+  },
+  {
+   "id": "T03, T04",
+   "change": "Widened from sustainable finance training to environmental, energy-transition or sustainable finance training for the company's own employees."
+  },
+  {
+   "id": "R01",
+   "change": "Now also counts mining competency certificates: operational supervisor certificates (POP, POM, POU) and occupational safety (K3) licences, alongside BNSP and SKKNI-based certificates."
+  },
+  {
+   "id": "R02",
+   "change": "Widened from sustainable finance certifications to environmental and energy certifications (for example environmental supervisor, wastewater operations officer, energy manager, energy auditor)."
+  }
+ ],
+ "tiers": [
+  {
+   "key": "labelled",
+   "name": "Labelled green by the company",
+   "rule": "Jobs or headcount the report itself calls green (G08, G09). Shown as printed."
+  },
+  {
+   "key": "matched",
+   "name": "Matched to the national green occupation map",
+   "rule": "Roles or units the report names (G07, G12, X05) that match a title on the reference list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022). The match is SANARA's and is marked as such; a role named only as a training topic is not a job and is flagged."
+  },
+  {
+   "key": "exposed",
+   "name": "Working in coal",
+   "rule": "Headcount the report places at coal mines or in coal services (X02, and G11 where split by site). Counted only when the report prints it."
+  },
+  {
+   "key": "unsplit",
+   "name": "Not split by the report",
+   "rule": "Everyone else. When a report gives no headcount by business or site, the whole workforce falls here and no tier is estimated."
+  }
+ ],
+ "analyses": [
+  {
+   "key": "structure",
+   "name": "Who the work depends on",
+   "covers": "Permanent, fixed-term and outsourced workers, and the outsourced share against peers.",
+   "status": "built"
+  },
+  {
+   "key": "disclosure",
+   "name": "What the report prints about jobs",
+   "covers": "Datapoints disclosed of those that apply, the green-jobs block, and how the two readings agreed.",
+   "status": "built"
+  },
+  {
+   "key": "terms",
+   "name": "Pay, security and progression as printed",
+   "covers": "Minimum wage, social security, turnover, review and parental leave.",
+   "status": "built"
+  },
+  {
+   "key": "inclusion",
+   "name": "Women in the workforce and in management",
+   "covers": "Against peers, with the basis of each figure.",
+   "status": "built"
+  },
+  {
+   "key": "training",
+   "name": "Training hours",
+   "covers": "Against peers, with the basis of each figure.",
+   "status": "built"
+  },
+  {
+   "key": "safety",
+   "name": "Fatalities and injury rates",
+   "covers": "Employees and contractors separately, as printed.",
+   "status": "built"
+  },
+  {
+   "key": "transition",
+   "name": "How far the shift away from coal has gone",
+   "covers": "Non-coal revenue against its target, renewable capacity, closure plans, reskilling, collective agreements, local hiring.",
+   "status": "pilot: one company"
+  },
+  {
+   "key": "checks",
+   "name": "Whether the workforce figures agree",
+   "covers": "Counts against rates, sums against totals, and figures restated in a later report.",
+   "status": "pilot: one company"
+  },
+  {
+   "key": "tiers",
+   "name": "Green workforce by tier",
+   "covers": "Labelled, matched, working in coal, not split.",
+   "status": "needs headcount by business or site"
+  },
+  {
+   "key": "regional",
+   "name": "Workers by province and regency",
+   "covers": "Employees and contractors in each mining province.",
+   "status": "needs X12 and site headcount for every company"
+  },
+  {
+   "key": "reskilling-gap",
+   "name": "Coal workers against reskilling places",
+   "covers": "Headcount working in coal against participants in transition programmes.",
+   "status": "needs X02 and X03"
+  },
+  {
+   "key": "closure-cost",
+   "name": "Workforce obligations at closure",
+   "covers": "Post-employment obligations in the financial statements and statutory severance for workers at closing sites. A SANARA estimate.",
+   "status": "needs financial statements and X02"
+  },
+  {
+   "key": "adjacency",
+   "name": "Which coal roles map to which green occupations",
+   "covers": "Role by role, on the national occupation map's competency levels.",
+   "status": "needs expert review"
+  }
+ ]
+}

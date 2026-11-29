@@ -4,6 +4,7 @@ import { RowSearch } from "@/components/RowTools";
 import { groupOf, isActive } from "@/lib/disclosure";
 import { DATASETS } from "@/lib/datasets";
 import { Link } from "next-view-transitions";
+import wgj from "@/lib/wgj/definitions.json";
 
 export const revalidate = 300; // ISR: pages refresh from the database every 5 minutes
 
@@ -48,7 +49,27 @@ export default async function Indicators() {
             })}
           </div>
         ))}
+        {/* Version 2.1, in pilot on coal companies: the transition module and the changes that make four datapoints sector-neutral.
+            Written by taxonomy/workers-green-jobs/build_definitions.py; it moves into the database when the pilot is reviewed. */}
+        <div className="ev-group" data-reveal>
+          <h3>Transition · coal mining · pilot</h3>
+          {wgj.datapoints.map((d) => (
+            <details className="ev" key={d.id} data-q={`${d.id} ${d.name} ${d.definition}`.toLowerCase()}>
+              <summary>
+                <span className="id">{d.id}</span>
+                <span className="nm">{d.name}</span>
+                <span className="vl dim">{d.unit}</span>
+                <span className="pg">{d.scope}</span>
+              </summary>
+              <div className="drawer">
+                <div className="q" style={{ fontSize: 19 }}>{d.definition}</div>
+                <div className="s"><b>Counts as disclosed when:</b> {d.rule}<br /><b>Allowed values:</b> {d.allowed}</div>
+              </div>
+            </details>
+          ))}
+        </div>
       </div>
+      <p className="ds-note">The transition datapoints are a pilot, read so far for one coal company. Outside banking, {wgj.amendments[0].id} do not apply, so a coal company is measured against {wgj.base.applicableOutsideBanking} of the {wgj.base.datapoints}. <Link href="/analysis/">See the analyses built from this dataset</Link>.</p>
     </BrandPage>
   );
 }
