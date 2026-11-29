@@ -1,5 +1,6 @@
 import gpfFile from "@/lib/gpf/analysis.json";
 import ceFile from "@/lib/ce/analysis.json";
+import wgjFile from "@/lib/wgj/analysis.json";
 import type { Chart } from "@/components/AnalysisCharts";
 
 /** One analysis per dataset and company. Each dataset's file is written by pipeline/gpf_run.py and keyed by ticker. */
@@ -18,6 +19,7 @@ export type AnalysisSet = { slug: string; name: string; subject: string; industr
 /** live: false keeps a dataset's analyses off the public site until a person has looked at them. Set NEXT_PUBLIC_PREVIEW=1 to build them locally. */
 const ALL: AnalysisSet[] = [
   { slug: "green-project-financing", name: "Green Project Financing", subject: "bank", industry: "Banking", live: true, data: gpfFile as unknown as Record<string, Analysis> },
+  { slug: "workers-green-jobs", name: "Workers and Green Jobs", subject: "company", industry: "Coal mining", live: true, data: wgjFile as unknown as Record<string, Analysis> },
   { slug: "climate-emissions", name: "Climate and Emissions", subject: "company", industry: "Coal mining", live: false, data: ceFile as unknown as Record<string, Analysis> },
 ];
 export const SETS: AnalysisSet[] = ALL.filter((s) => s.live || process.env.NEXT_PUBLIC_PREVIEW === "1");

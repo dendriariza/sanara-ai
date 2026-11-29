@@ -1,0 +1,21 @@
+{
+ "_note": "One entry per coal company in the analysis. pages = pages in the report. Counted from the PDF in reports/ where it is there; for GEMS, HRUM, MBAP and KKGI the PDF is not in reports/ yet and the count is from a public listing of the report, to be replaced when the file is added.",
+ "peers": ["AADI", "BYAN", "GEMS", "HRUM", "INDY", "ITMG", "KKGI", "MBAP", "PTBA"],
+ "heldOut": {"BUMI": "The 2025 reading took the parent company's tables (94 employees). The mining subsidiaries, where almost all of the group's workers are, are printed separately and need their own reading before Bumi Resources can be compared with the others."},
+ "companies": {
+  "AADI": {"name": "Adaro Andalan Indonesia", "pages": 188, "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf"},
+  "BYAN": {"name": "Bayan Resources", "pages": 162, "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf"},
+  "GEMS": {"name": "Golden Energy Mines", "pages": 386, "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf"},
+  "HRUM": {"name": "Harum Energy", "pages": 158, "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf"},
+  "INDY": {"name": "Indika Energy", "pages": 178, "url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/04/Indika-Energy-2025-Sustainability-Report.pdf"},
+  "ITMG": {"name": "Indo Tambangraya Megah", "pages": 188, "url": null},
+  "KKGI": {"name": "Resource Alam Indonesia", "pages": 118, "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf"},
+  "MBAP": {"name": "Mitrabara Adiperdana", "pages": 190, "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf"},
+  "PTBA": {"name": "Bukit Asam", "pages": 532, "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf"}
+ },
+ "basis": {
+  "T01": {"BYAN": "per employee trained", "GEMS": "per employee trained", "KKGI": "per employee trained"},
+  "I01": {"PTBA": "permanent employees only"},
+  "I02": {"INDY": "senior management only"}
+ }
+}

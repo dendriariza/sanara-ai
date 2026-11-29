@@ -17,8 +17,8 @@ export const DATASETS: Dataset[] = [
   {
     slug: "workers-green-jobs",
     name: "Workers and Green Jobs",
-    summary: "Workforce size and composition, pay, job security, safety, training, inclusion, and what the company says about green jobs.",
-    covers: ["Workforce size and composition", "Pay and job security", "Health and safety", "Training and certification", "Inclusion", "Green jobs and just transition"],
+    summary: "Workforce size and composition, pay, job security, safety, training, inclusion, what the company says about green jobs, and, for coal companies, how its workers are placed as the business moves away from coal.",
+    covers: ["Workforce size and composition", "Pay and job security", "Health and safety", "Training and certification", "Inclusion", "Green jobs", "Workforce transition (coal mining, pilot)"],
     industries: ["Banking", "Coal mining"],
     status: "live",
     href: "/indicators/",

@@ -1,0 +1,467 @@
+{
+ "ticker": "INDY",
+ "read": "29 November 2026",
+ "reader": "Read page by page from the three reports' text; not yet reviewed.",
+ "documents": {
+  "SR 2025": [
+   "Sustainability Report 2025",
+   "https://www.indikaenergy.co.id/wp-content/uploads/2026/04/Indika-Energy-2025-Sustainability-Report.pdf",
+   178
+  ],
+  "SR 2024": [
+   "Sustainability Report 2024",
+   "https://www.indikaenergy.co.id/wp-content/uploads/2025/04/2024-Indika-Energy-Sustainability-Report-1.pdf",
+   204
+  ],
+  "SR 2023": [
+   "Sustainability Report 2023",
+   "https://www.indikaenergy.co.id/wp-content/uploads/2024/04/2023-Indika-Energy-Sustainability-Report.pdf",
+   144
+  ]
+ },
+ "series": {
+  "employees": {
+   "2022": [
+    3916,
+    "SR 2023",
+    136
+   ],
+   "2023": [
+    3579,
+    "SR 2023",
+    136
+   ],
+   "2024": [
+    3864,
+    "SR 2024",
+    123
+   ],
+   "2025": [
+    4306,
+    "SR 2025",
+    105
+   ]
+  },
+  "permanent": {
+   "2023": [
+    1993,
+    "SR 2023",
+    136
+   ],
+   "2024": [
+    1512,
+    "SR 2024",
+    197
+   ],
+   "2025": [
+    2539,
+    "SR 2025",
+    107
+   ]
+  },
+  "fixed_term": {
+   "2023": [
+    1586,
+    "SR 2023",
+    136
+   ],
+   "2024": [
+    2352,
+    "SR 2024",
+    197
+   ],
+   "2025": [
+    1767,
+    "SR 2025",
+    107
+   ]
+  },
+  "non_employee": {
+   "2023": [
+    1572,
+    "SR 2024",
+    197
+   ],
+   "2024": [
+    1847,
+    "SR 2024",
+    197
+   ],
+   "2025": [
+    2668,
+    "SR 2025",
+    107
+   ]
+  },
+  "turnover": {
+   "2022": [
+    8.67,
+    "SR 2023",
+    137
+   ],
+   "2023": [
+    4.46,
+    "SR 2025",
+    108
+   ],
+   "2024": [
+    4.45,
+    "SR 2025",
+    108
+   ],
+   "2025": [
+    14.82,
+    "SR 2025",
+    108
+   ]
+  },
+  "involuntary": {
+   "2022": [
+    5.68,
+    "SR 2023",
+    137
+   ],
+   "2023": [
+    2.75,
+    "SR 2025",
+    108
+   ],
+   "2024": [
+    3.62,
+    "SR 2025",
+    108
+   ],
+   "2025": [
+    12.49,
+    "SR 2025",
+    108
+   ]
+  },
+  "voluntary": {
+   "2022": [
+    2.99,
+    "SR 2023",
+    137
+   ],
+   "2023": [
+    1.71,
+    "SR 2025",
+    108
+   ],
+   "2024": [
+    0.83,
+    "SR 2025",
+    108
+   ],
+   "2025": [
+    2.32,
+    "SR 2025",
+    108
+   ]
+  },
+  "leavers": {
+   "2023": [
+    167,
+    "SR 2023",
+    137
+   ],
+   "2024": [
+    847,
+    "SR 2024",
+    198
+   ],
+   "2025": [
+    1240,
+    "SR 2025",
+    108
+   ]
+  },
+  "women": {
+   "2022": [
+    19.08,
+    "SR 2024",
+    123
+   ],
+   "2023": [
+    18.75,
+    "SR 2024",
+    123
+   ],
+   "2024": [
+    20.19,
+    "SR 2024",
+    123
+   ],
+   "2025": [
+    20.3,
+    "SR 2025",
+    107
+   ]
+  },
+  "women_senior": {
+   "2022": [
+    13.97,
+    "SR 2024",
+    123
+   ],
+   "2023": [
+    11.68,
+    "SR 2024",
+    123
+   ],
+   "2024": [
+    11.19,
+    "SR 2024",
+    123
+   ],
+   "2025": [
+    16.08,
+    "SR 2025",
+    107
+   ]
+  },
+  "training": {
+   "2023": [
+    32.08,
+    "SR 2023",
+    138
+   ],
+   "2024": [
+    24.46,
+    "SR 2024",
+    198
+   ],
+   "2025": [
+    26.95,
+    "SR 2025",
+    109
+   ]
+  },
+  "solar_mw": {
+   "2023": [
+    60,
+    "SR 2023",
+    30
+   ],
+   "2024": [
+    60,
+    "SR 2024",
+    78
+   ],
+   "2025": [
+    75.8,
+    "SR 2025",
+    66
+   ]
+  },
+  "fatal_emp": {
+   "2022": [
+    0,
+    "SR 2024",
+    199
+   ],
+   "2023": [
+    0,
+    "SR 2025",
+    115
+   ],
+   "2024": [
+    1,
+    "SR 2025",
+    115
+   ],
+   "2025": [
+    0,
+    "SR 2025",
+    115
+   ]
+  },
+  "fatal_con": {
+   "2022": [
+    1,
+    "SR 2024",
+    199
+   ],
+   "2023": [
+    2,
+    "SR 2025",
+    115
+   ],
+   "2024": [
+    0,
+    "SR 2025",
+    115
+   ],
+   "2025": [
+    2,
+    "SR 2025",
+    115
+   ]
+  }
+ },
+ "notes": {
+  "permanent_sum_2023": "1,590 men + 403 women",
+  "fixed_sum_2023": "1,318 men + 268 women",
+  "permanent_sum_2024": "1,138 men + 374 women",
+  "fixed_sum_2024": "1,946 men + 406 women",
+  "permanent_sum_2025": "1,947 men + 592 women",
+  "fixed_sum_2025": "1,485 men + 282 women",
+  "non_employee_2023": "The 2023 report prints 1,476 outsourced staff, 86 part-time, temporary and internship staff and 10 experts (p. 136). The 2024 report prints the three together, 1,572, under the label outsourced staff (p. 197).",
+  "leavers_2025": "929 men + 311 women",
+  "leavers_2023": "123 men + 44 women"
+ },
+ "transition": [
+  {
+   "id": "X01",
+   "answer": "Y. Closure plans for both Kideco sites; no end date printed",
+   "status": "Disclosed, qualitative",
+   "quote": "Kideco has also developed Mine Closure Plans for each site, with Roto Samurangau’s plan drafted in 2020-2021 and approved in 2022",
+   "doc": "SR 2023",
+   "page": 77
+  },
+  {
+   "id": "X02",
+   "answer": "Not found in the reports",
+   "status": "Not disclosed",
+   "quote": null,
+   "doc": null,
+   "page": null,
+   "note": "Each report states that employees cannot be categorised by work region or location (2025 report, p. 107)."
+  },
+  {
+   "id": "X03",
+   "answer": "Y. Described; no number of participants",
+   "status": "Disclosed, qualitative",
+   "quote": "reskilling programs to support employees transitioning to clean energy roles",
+   "doc": "SR 2024",
+   "page": 117
+  },
+  {
+   "id": "X04a",
+   "answer": "12.0% in 2023. Not printed for 2024 or 2025",
+   "status": "Partially disclosed",
+   "quote": "As of the end of 2023, we recorded 12.0% of revenue from non-coal activities.",
+   "doc": "SR 2023",
+   "page": 5
+  },
+  {
+   "id": "X04b",
+   "answer": "50% by 2028. Until the 2023 report: 50% by 2025",
+   "status": "Disclosed, quantitative",
+   "quote": "we have strategically adjusted our timeline to 2028 to achieve at least 50% revenue from our non-coal business",
+   "doc": "SR 2024",
+   "page": 69
+  },
+  {
+   "id": "X05",
+   "answer": "Not found in the reports",
+   "status": "Not disclosed",
+   "quote": null,
+   "doc": null,
+   "page": null,
+   "note": "The reports name the non-coal subsidiaries but print no headcount for them."
+  },
+  {
+   "id": "X06",
+   "answer": "75.8 MW of solar, through the EMITS joint venture, 2025",
+   "status": "Disclosed, quantitative",
+   "quote": "as of 2025, EMITS has expanded its installed solar PV capacity to 75.80 MW",
+   "doc": "SR 2025",
+   "page": 66
+  },
+  {
+   "id": "X07",
+   "answer": "Not found in the reports",
+   "status": "Not disclosed",
+   "quote": null,
+   "doc": null,
+   "page": null
+  },
+  {
+   "id": "X08",
+   "answer": "38.3% in 2025 (2,668 of 6,974). Calculated",
+   "status": "Disclosed, quantitative",
+   "quote": "Indika Energy Group employed 4,306 individuals across its operations, supported by 2,668 outsourced personnel",
+   "doc": "SR 2025",
+   "page": 105
+  },
+  {
+   "id": "X09",
+   "answer": "44.77% in 2025; 40.40% in 2023",
+   "status": "Disclosed, quantitative",
+   "quote": "In 2025, local hires accounted for 44.77% of the Group’s total workforce",
+   "doc": "SR 2025",
+   "page": 105
+  },
+  {
+   "id": "X10",
+   "answer": "88.89% of Kideco employees in 2025; about 46.77% in 2024. No group figure",
+   "status": "Partially disclosed",
+   "quote": "collective bargaining agreements are in place at Kideco, covering 88.89% of its employees. At the Group level, such agreements are not yet implemented across all subsidiaries.",
+   "doc": "SR 2025",
+   "page": 131
+  },
+  {
+   "id": "X11",
+   "answer": "Notice only. One month's notice of significant changes; no consultation on closure or diversification described",
+   "status": "Disclosed, qualitative",
+   "quote": "future business plans – at least one month prior to implementation",
+   "doc": "SR 2025",
+   "page": 131
+  },
+  {
+   "id": "X12",
+   "answer": "East Kalimantan (Kideco, Paser Regency)",
+   "status": "Disclosed, qualitative",
+   "quote": "full mining life cycle in Paser Regency, East Kalimantan province",
+   "doc": "SR 2025",
+   "page": 73
+  }
+ ],
+ "revisions": [
+  {
+   "name": "Non-coal revenue target year",
+   "year": 2024,
+   "detail": "50% of revenue from non-coal business by 2025 in the 2023 report (p. 5); by 2028 in the 2024 report (p. 69)."
+  },
+  {
+   "name": "Solar capacity target",
+   "year": 2024,
+   "detail": "Up to 500 MW installed by 2025 in the 2023 report (p. 30); 350 MW contracted and installed by 2025 in the 2024 report (p. 78). Installed at the end of 2025: 75.8 MW (2025 report, p. 66)."
+  },
+  {
+   "name": "Male employees, 2024",
+   "year": 2024,
+   "detail": "3,084 in the 2024 report (p. 123); 3,085 in the 2025 report (p. 106)."
+  },
+  {
+   "name": "Workers who are not employees, 2023",
+   "year": 2023,
+   "detail": "1,476 outsourced staff in the 2023 report (p. 136); 1,572 in the 2024 report (p. 197), which adds part-time, internship and expert staff under the same label."
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Lost-time injuries, employees",
+   "year": 2024,
+   "detail": "6,001 lost-time injuries are printed against 12 recordable injuries, which include them (2025 report, p. 115). The printed rate of 631.20 follows from the 6,001."
+  },
+  {
+   "name": "Lost-time injuries, contractors",
+   "year": 2025,
+   "detail": "12,001 lost-time injuries are printed against 2 recordable injuries (2025 report, p. 115); 12,188 against 8 for 2023."
+  }
+ ],
+ "added": {
+  "P02": {
+   "value": 100,
+   "page": 109,
+   "quote": "Percentage of employees receiving performance and career development reviews % 100% 100% 100% 100% 100%"
+  },
+  "J04a": {
+   "value": 0,
+   "page": 115,
+   "quote": "For employees Number of fatalities 0 1 0"
+  }
+ }
+}
