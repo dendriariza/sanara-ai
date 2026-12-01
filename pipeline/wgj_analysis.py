@@ -5,7 +5,9 @@ changes which series keep their colour, the numbered marks and the sentence unde
 Anything SANARA works out from printed figures (a share, a count divided by a total) is labelled as calculated.
 
 Two inputs:
-  qc_exports/QC_<TICKER>_run_*.xlsx       the latest 50-datapoint reading of each company's 2025 report (not reviewed)
+  qc_exports/QC_<TICKER>_run_*.xlsx       50-datapoint readings (not reviewed). Every file is read; for each company and reporting
+                                          year the rows of the latest run are kept, so a later run of one year never drops another
+                                          year. The latest year is the company's main view; earlier years feed the time series.
   taxonomy/workers-green-jobs/readings/   a longer reading of one company's reports over several years, with the transition
                                           module (X01 to X12), where one has been done
 Writes lib/wgj/analysis.json, keyed by ticker.   Run:  python3 -I pipeline/wgj_analysis.py
@@ -16,7 +18,7 @@ import openpyxl
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TAX = ROOT / "taxonomy" / "workers-green-jobs"
 OUT = ROOT / "lib" / "wgj" / "analysis.json"
-YEAR = 2025
+PEER_YEAR = 2025                                       # the year every company in the peer group has a report for
 NOT_APPLICABLE = {"G14a", "G14b"}                       # banks only
 GREEN = ["G05", "G06", "G07", "G08", "G09", "G12", "G15", "G16"]
 LENSES = [("investor", "Investor", "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?"),
@@ -35,18 +37,22 @@ def cut(s, n=260):
     s = clean(s); return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …"
 
 
-def load_qc(ticker):
-    f = sorted(glob.glob(str(ROOT / "qc_exports" / f"QC_{ticker}_run_*.xlsx")))[-1]
-    ws = openpyxl.load_workbook(f, read_only=True, data_only=True)["QC"]
-    rows = list(ws.iter_rows(values_only=True)); head = list(rows[0])
-    out = {}
-    for r in rows[1:]:
-        if not r[0]: continue
-        d = dict(zip(head, r))
-        out[d["Datapoint ID"]] = {"name": d["Datapoint"], "unit": d["Unit"], "value": d["Result"], "status": str(d["Disclosure Status"] or ""),
-                                  "page": d["Page No."], "quote": d["Excerpt / Quote"], "note": d["Boundary note"], "check": str(d["AI check"] or ""),
-                                  "disclosed": str(d["Disclosure Status"] or "").startswith("Disclosed")}
-    return out, pathlib.Path(f).name
+def load_all():
+    """{ticker: {year: rows}} from every QC export; a later run replaces an earlier one year by year."""
+    out, files = {}, {}
+    for f in sorted(glob.glob(str(ROOT / "qc_exports" / "QC_*_run_*.xlsx")), key=lambda f: re.search(r"_run_(\d{8}T\d{6})", f).group(1)):
+        ws = openpyxl.load_workbook(f, read_only=True, data_only=True)["QC"]
+        rows = list(ws.iter_rows(values_only=True)); head = list(rows[0]); byyear = {}
+        for r in rows[1:]:
+            if not r[0]: continue
+            d = dict(zip(head, r))
+            byyear.setdefault((d["COMPANY TICKER"], int(d["Reporting Year"])), {})[d["Datapoint ID"]] = {
+                "name": d["Datapoint"], "unit": d["Unit"], "value": d["Result"], "status": str(d["Disclosure Status"] or ""),
+                "page": d["Page No."], "quote": d["Excerpt / Quote"], "note": d["Boundary note"], "check": str(d["AI check"] or ""),
+                "disclosed": str(d["Disclosure Status"] or "").startswith("Disclosed")}
+        for (t, y), rows_ in byyear.items():
+            out.setdefault(t, {})[y] = rows_; files.setdefault(t, {})[y] = pathlib.Path(f).name
+    return out, files
 
 
 def num(q, k):
@@ -73,23 +79,33 @@ def answer(k, r):
     return f"{x:g}"
 
 
-def build_company(t, qc, C, peers, reading):
-    q = qc[t]; name = C["companies"][t]["name"]; url = C["companies"][t]["url"]
-    doc = f"Sustainability Report {YEAR}"
+def docinfo(C, tk, y):
+    """(url, pages) of a company's report for a year, from companies.json."""
+    e = C["companies"][tk]; d = e.get("docs", {}).get(str(y))
+    if d: return d[0], d[1]
+    return (e["url"], e["pages"]) if y == PEER_YEAR else (None, None)
+
+
+def build_company(t, qc, C, peers, reading, allyears):
+    q = qc[t]; name = C["companies"][t]["name"]; series = allyears[t]; yrs = sorted(series)
+    Y = max(yrs); YEAR = Y
+    url, _ = docinfo(C, t, Y)
+    doc = f"Sustainability Report {Y}"
     used, charts = {}, []
-    def src(chart, k, tk=t):
-        p = qc[tk][k]["page"] if k in qc[tk] else None
-        if p: used.setdefault(chart, {}).setdefault(tk, set()).add(int(p))
+    def src(chart, k, tk=t, y=None):
+        y = y or (Y if tk == t else PEER_YEAR); rows_ = allyears[tk][y]
+        p = rows_[k]["page"] if k in rows_ and rows_[k]["disclosed"] else None
+        if p: used.setdefault(chart, {}).setdefault((tk, y), set()).add(int(p))
     def cite(chart, d, page): used.setdefault(chart, {}).setdefault(("doc", d), set()).add(int(page))
     def sources(chart):
         out = []
         for key, pages in used.get(chart, {}).items():
             pages = sorted(pages)
-            if isinstance(key, tuple):
+            if key[0] == "doc":
                 label, u, _ = reading["documents"][key[1]]; out.append((f"{label}, p. {', '.join(map(str, pages))}", u, pages[0], "0" + label[::-1]))
             else:
-                u = C["companies"][key]["url"]; who = "" if key == t else C["companies"][key]["name"] + ": "
-                out.append((f"{who}{doc}, p. {', '.join(map(str, pages))}", u, pages[0], ("1" if key == t else "2") + key))
+                tk, y = key; u, _ = docinfo(C, tk, y); who = "" if tk == t else C["companies"][tk]["name"] + ": "
+                out.append((f"{who}Sustainability Report {y}, p. {', '.join(map(str, pages))}", u, pages[0], ("1" if tk == t else "2") + tk + str(9999 - y)))
         out.sort(key=lambda x: x[3])
         return [{"label": l, "url": f"{u}#page={p}" if u else None} for l, u, p, _ in out]
     def add(c): c["sources"] = sources(c["id"]); c.setdefault("caveat", None); charts.append(c)
@@ -107,8 +123,10 @@ def build_company(t, qc, C, peers, reading):
     applicable = [k for k in q if k not in NOT_APPLICABLE]
     disclosed = sum(1 for k in applicable if q[k]["disclosed"])
     green = sum(1 for k in GREEN if q[k]["disclosed"])
-    def dcount(tk): return sum(1 for k in qc[tk] if k not in NOT_APPLICABLE and qc[tk][k]["disclosed"])
+    def dcount(tk, y=None):
+        rows_ = allyears[tk][y or PEER_YEAR]; return sum(1 for k in rows_ if k not in NOT_APPLICABLE and rows_[k]["disclosed"])
     med = statistics.median(dcount(p) for p in peers)
+    in_peers = t in peers
     share = outs / (emp + outs) * 100 if outs is not None and emp else None
     basis = C.get("basis", {})
     def lab(tk, k): b = basis.get(k if isinstance(k, str) else k[0], {}).get(tk); return C["companies"][tk]["name"] + (f" ({b})" if b else "")
@@ -131,6 +149,7 @@ def build_company(t, qc, C, peers, reading):
 
     # ---- peer charts: one bar per company whose report prints the figure
     def peer(cid, title, unit, fn, method, key, lens_keys, text, caveat=None, badge=None):
+        if not in_peers: return
         rows = [(lab(p, key), fn(p), p) for p in peers]; missing = [C["companies"][p]["name"] for _, v, p in rows if v is None]
         rows = sorted([r for r in rows if r[1] is not None], key=lambda r: -r[1])
         if len(rows) < 3: return
@@ -148,25 +167,25 @@ def build_company(t, qc, C, peers, reading):
         add(c)
 
     def oshare(p):
-        e, o = num(qc[p], "G10"), num(qc[p], "J03"); return o / (e + o) * 100 if e and o is not None else None
-    peer("peer_outsourced", f"Outsourced and contractor workers as a share of all workers, {YEAR}", "% of all workers", oshare,
+        e, o = num(allyears[p][PEER_YEAR], "G10"), num(allyears[p][PEER_YEAR], "J03"); return o / (e + o) * 100 if e and o is not None else None
+    peer("peer_outsourced", f"Outsourced and contractor workers as a share of all workers, {PEER_YEAR}", "% of all workers", oshare,
          "Workers who are not employees divided by employees plus those workers, each as printed in the company's own report. The categories counted as not employees differ between reports (outsourced staff, subcontractors, business partners).",
          ["J03", "G10"], ["investor"], lambda v, r, n: f"{name}: {pc(v)}, {'the highest' if r == 1 else 'the lowest' if r == n else f'number {r}'} of the {n} companies that print the figure.", badge="Calculated")
-    peer("peer_women", f"Women as a share of employees, {YEAR}", "% of employees", lambda p: num(qc[p], "I01"),
+    peer("peer_women", f"Women as a share of employees, {PEER_YEAR}", "% of employees", lambda p: num(allyears[p][PEER_YEAR], "I01"),
          "Women as a share of total employees, as printed or calculated from the report's own gender table. A basis in brackets marks a figure that covers part of the workforce.",
          "I01", ["workforce"], lambda v, r, n: f"{name}: {pc(v)}, number {r} of {n}.")
-    peer("peer_women_mgmt", f"Women as a share of management, {YEAR}", "% of management", lambda p: num(qc[p], "I02"),
+    peer("peer_women_mgmt", f"Women as a share of management, {PEER_YEAR}", "% of management", lambda p: num(allyears[p][PEER_YEAR], "I02"),
          "Women as a share of management positions. Mid-level and above counts as management; most figures are calculated from the report's table of employees by level and gender.",
          "I02", ["workforce"], lambda v, r, n: f"{name}: {pc(v)}, number {r} of {n}.", caveat="The levels each report counts as management are not the same.")
-    peer("peer_training", f"Training hours per employee, {YEAR}", "Hours per employee", lambda p: num(qc[p], "T01"),
+    peer("peer_training", f"Training hours per employee, {PEER_YEAR}", "Hours per employee", lambda p: num(allyears[p][PEER_YEAR], "T01"),
          "Average training hours per employee in the year, as printed. A basis in brackets marks a report that divides by the employees who were trained, not by all employees, which gives a higher figure.",
          "T01", ["workforce"], lambda v, r, n: f"{name}: {v:g} hours, number {r} of {n}.")
-    peer("peer_disclosure", f"Datapoints the {YEAR} report discloses, of {len(applicable)}", "Datapoints", lambda p: float(dcount(p)),
+    peer("peer_disclosure", f"Datapoints the {PEER_YEAR} report discloses, of {len(applicable)}", "Datapoints", lambda p: float(dcount(p)),
          f"Of the {len(applicable)} datapoints that apply outside banking, the number for which the reading found a figure, a yes or no, or a described policy on a page of the report. Not found is not the same as absent: every gap is still to be confirmed by a reviewer.",
          "G10", ["investor", "disclosure"], lambda v, r, n: f"{name}: {v:.0f} of {len(applicable)}. The median of the {n} companies is {med:g}.")
-    used.pop("peer_disclosure", None); charts[-1]["sources"] = []
+    if in_peers: used.pop("peer_disclosure", None); charts[-1]["sources"] = []
     added = [C["companies"][p]["name"] for p in peers if any(r["check"] == "ADDED" for r in qc[p].values())]
-    if added: charts[-1]["caveat"] = f"The count for {' and '.join(added)} includes datapoints added from a longer reading of the report; the others rest on the first reading alone. " + charts[-1]["caveat"]
+    if added and in_peers: charts[-1]["caveat"] = f"The count for {' and '.join(added)} includes datapoints added from a longer reading of the report; the others rest on the first reading alone. " + charts[-1]["caveat"]
 
     # ---- tables
     def table(cid, title, keys, method, lenses, caveat=None):
@@ -199,13 +218,13 @@ def build_company(t, qc, C, peers, reading):
         {"label": "Outsourced and contractor workers", "value": pc(share, 0) if share is not None else "Not printed", "note": f"of all workers, {YEAR} · {n0(outs)} people" if share is not None else f"{YEAR} report", "lens": "investor"},
         {"label": "Employees on fixed-term contracts", "value": pc(fixed / emp * 100, 0) if fixed is not None and emp else "Not printed", "note": f"{n0(fixed)} of {n0(emp)}, {YEAR}" if fixed is not None and emp else f"{YEAR} report", "lens": "workforce"},
         {"label": "Women in the workforce", "value": pc(women) if women is not None else "Not printed", "note": (f"{YEAR} · {pc(wmgmt)} of management" if wmgmt is not None else f"{YEAR}"), "lens": "workforce"},
-        {"label": "Datapoints disclosed", "value": f"{disclosed} of {len(applicable)}", "note": f"median of {len(peers)} coal companies: {med:g}", "lens": "disclosure"},
+        {"label": "Datapoints disclosed", "value": f"{disclosed} of {len(applicable)}", "note": (f"median of {len(peers)} coal companies: {med:g}" if in_peers else f"{Y} report"), "lens": "disclosure"},
         {"label": "Green-jobs datapoints disclosed", "value": f"{green} of 8", "note": "no job is labelled green" if not q["G08"]["disclosed"] else "", "lens": "disclosure"},
     ]
     held = [{"item": "Injury rates, wage ratios and turnover ranked across companies", "why": "The reports print these on different bases: injury rates per 1,000,000 or 200,000 hours, entry wages as a ratio or a percentage by region, turnover with or without contracts that ended. They are shown company by company until each is put on one basis."},
             {"item": "Green workforce by tier", "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."}]
-    documents = [{"label": doc, "url": url, "pages": C["companies"][t]["pages"]}]
-    years = [YEAR, YEAR]
+    documents = [{"label": f"Sustainability Report {y}", "url": docinfo(C, t, y)[0], "pages": docinfo(C, t, y)[1]} for y in sorted(yrs, reverse=True)]
+    years = [min(yrs), Y]
 
     if reading:
         S, D = reading["series"], reading["documents"]
@@ -294,24 +313,141 @@ def build_company(t, qc, C, peers, reading):
         headline.insert(1, {"label": "Involuntary turnover", "value": pc(at("involuntary", 2025), 1), "note": f"2025 · {pc(at('involuntary', 2024), 1)} in 2024", "lens": "workforce"})
         headline = [h for h in headline if h["label"] != "Employees on fixed-term contracts"]
         held[1] = {"item": "Green workforce by tier", "why": "The three reports state that employees cannot be categorised by work location and print no headcount by business. Workers in solar, electric vehicles and nature-based businesses cannot be counted apart from workers in coal, so no tier is estimated."}
+        years = [min(2022, min(yrs)), Y]
         documents = [{"label": v[0], "url": v[1], "pages": v[2]} for v in D.values()]
-        years = [2022, YEAR]
     else:
-        held.append({"item": "Trends over several years and the transition module", "why": f"Only the {YEAR} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
+        held.append({"item": "The transition module" if len(yrs) > 1 else "Trends over several years and the transition module", "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only." if len(yrs) > 1 else
+                     f"Only the {Y} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
 
+    trends(t, series, yrs, bool(reading), add, used, lens_charts)
     ids = {c["id"] for c in charts}
     today = datetime.date.today()
-    return {"company": {"ticker": t, "name": name, "industry": "Coal mining"}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
+    return {"company": {"ticker": t, "name": name, "industry": C["companies"][t].get("industry", "Coal mining")}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
             "lenses": [{"key": k, "name": n, "question": qn, "charts": [c for c in lens_charts[k] if c in ids]} for k, n, qn in LENSES],
             "headline": headline, "charts": charts, "heldBack": held, "documents": documents}
+
+def trends(t, series, yrs, has_reading, add, used, lens_charts):
+    """Time series from the 50-datapoint readings of each year's report. Nothing is filled in between years: a year whose report
+    does not print a figure is left empty. A company with a longer reading keeps its own series and gets the disclosure count only."""
+    if len(yrs) < 2: return
+    X = [str(y) for y in yrs]
+    BASIS = "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page."
+    def tsrc(chart, k, y):
+        r = series[y].get(k)
+        if r and r["disclosed"] and r["page"]: used.setdefault(chart, {}).setdefault((t, y), set()).add(int(r["page"]))
+    def col(chart, k):
+        out = []
+        for y in yrs:
+            v = num(series[y], k)
+            out.append(None if v is None else round(v, 2))
+            if v is not None: tsrc(chart, k, y)
+        return out
+    def pts(vals): return [(y, v) for y, v in zip(yrs, vals) if v is not None]
+    def enough(*cols): return any(len(pts(c)) >= 2 for c in cols)
+    def span(vals, f):
+        p = pts(vals); (y0, a), (y1, b) = p[0], p[-1]
+        return f"{f(b)} in {y1}, against {f(a)} in {y0}"
+    def lens(*keys, **kw): return {k: dict(kw) for k in keys}
+    def put(cid, where):
+        for k in where: lens_charts[k].append(cid)
+
+    if not has_reading:
+        perm, fixed, outs = col("ts_workers", "J01"), col("ts_workers", "J02"), col("ts_workers", "J03")
+        if enough(perm, fixed, outs):
+            r = {"reading": "; ".join(filter(None, [f"Outsourced and contractor workers: {span(outs, n0)}" if len(pts(outs)) >= 2 else None,
+                                                    f"permanent employees: {span(perm, n0)}" if len(pts(perm)) >= 2 else None])) + "."}
+            add({"id": "ts_workers", "title": "Employees by contract, and workers who are not employees", "kind": "stack", "unit": "People", "x": X,
+                 "series": [{"key": "perm", "label": "Permanent employees", "slot": 1, "values": perm},
+                            {"key": "fixed", "label": "Fixed-term employees", "slot": 2, "values": fixed},
+                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}],
+                 "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])}, "caveat": BASIS})
+            put("ts_workers", ["investor", "workforce"])
+        emp = col("ts_outsourced", "G10")
+        share = [round(o / (e + o) * 100, 1) if o is not None and e else None for e, o in zip(emp, outs)]
+        if len(pts(share)) >= 2:
+            for y, v in zip(yrs, share):
+                if v is not None: tsrc("ts_outsourced", "J03", y)
+            add({"id": "ts_outsourced", "title": "Outsourced and contractor workers as a share of all workers", "kind": "line", "unit": "% of all workers", "x": X,
+                 "series": [{"key": "s", "label": "% of all workers", "slot": 3, "values": share}], "badge": "Calculated",
+                 "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+                 "lenses": lens("investor", reading=f"{span(share, lambda v: pc(v))}."), "caveat": BASIS})
+            put("ts_outsourced", ["investor"])
+        w, wm = col("ts_women", "I01"), col("ts_women", "I02")
+        if enough(w, wm):
+            add({"id": "ts_women", "title": "Women in the workforce and in management", "kind": "line", "unit": "%", "x": X,
+                 "series": [{"key": "all", "label": "Women, % of employees", "slot": 1, "values": w},
+                            {"key": "mgmt", "label": "Women, % of management", "slot": 2, "values": wm}],
+                 "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+                 "lenses": lens("workforce", reading="; ".join(filter(None, [f"Women: {span(w, lambda v: pc(v))}" if len(pts(w)) >= 2 else None,
+                                                                             f"in management: {span(wm, lambda v: pc(v))}" if len(pts(wm)) >= 2 else None])) + "."), "caveat": BASIS})
+            put("ts_women", ["workforce"])
+        tr = col("ts_training", "T01")
+        if enough(tr):
+            add({"id": "ts_training", "title": "Training hours per employee", "kind": "bars", "unit": "Hours per employee", "x": X,
+                 "series": [{"key": "h", "label": "Hours per employee", "slot": 1, "values": tr}],
+                 "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+                 "lenses": lens("workforce", reading=f"{span(tr, lambda v: f'{v:g} hours')}."), "caveat": BASIS})
+            put("ts_training", ["workforce"])
+        to = col("ts_turnover", "J07")
+        if enough(to):
+            add({"id": "ts_turnover", "title": "Employee turnover", "kind": "line", "unit": "% of employees", "x": X,
+                 "series": [{"key": "t", "label": "Turnover", "slot": 1, "values": to}],
+                 "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+                 "lenses": lens("investor", "workforce", reading=f"{span(to, lambda v: pc(v, 2))}."), "caveat": BASIS})
+            put("ts_turnover", ["investor", "workforce"])
+        fe, fc = col("ts_fatal", "J04a"), col("ts_fatal", "J04b")
+        if enough(fe, fc):
+            def tally(vals, who):
+                pp = pts(vals)
+                return f"{sum(v for _, v in pp):g} {who} fatalities in the {len(pp)} reports that print the figure" if pp else f"no report prints {who} fatalities"
+            fat_text = tally(fc, "contractor").capitalize() + "; " + tally(fe, "employee") + "."
+            add({"id": "ts_fatal", "title": "Work-related fatalities", "kind": "bars", "unit": "Lives", "x": X,
+                 "series": [{"key": "emp", "label": "Employees", "slot": 1, "values": fe}, {"key": "con", "label": "Contractors", "slot": 2, "values": fc}],
+                 "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+                 "lenses": lens("investor", "workforce", emph=["con"], reading=fat_text), "caveat": BASIS})
+            put("ts_fatal", ["investor", "workforce"])
+        # checks: totals and large moves
+        arith, moves = [], []
+        for y in yrs:
+            a, b, e = num(series[y], "J01"), num(series[y], "J02"), num(series[y], "G10")
+            if None not in (a, b, e):
+                for k in ("J01", "J02", "G10"): tsrc("ts_checks", k, y)
+                arith.append({"name": "Permanent plus fixed-term, against total employees", "year": y, "result": "Ties" if abs(a + b - e) < 0.5 else "Does not tie",
+                              "detail": f"{n0(a)} + {n0(b)} = {n0(a + b)}; total printed {n0(e)}"})
+        for k, label in (("G10", "Total employees"), ("J03", "Outsourced and contractor workers"), ("I01", "Women, % of employees"), ("T01", "Training hours per employee")):
+            p = pts([num(series[y], k) for y in yrs])
+            for (y0, a), (y1, b) in zip(p, p[1:]):
+                if a and abs(b / a - 1) >= 0.5:
+                    tsrc("ts_checks", k, y0); tsrc("ts_checks", k, y1)
+                    moves.append({"name": label, "year": y1, "detail": f"{b:,.2f}".rstrip("0").rstrip(".") + f" in {y1} against " + f"{a:,.2f}".rstrip("0").rstrip(".") + f" in {y0}: a change of {pc((b / a - 1) * 100, 0)}. A change this large often means the report counted differently."})
+        if arith or moves:
+            ok = sum(1 for a in arith if a["result"] == "Ties")
+            add({"id": "ts_checks", "title": "Do the workforce figures hold together across years?", "kind": "checks", "unit": "", "x": [], "series": [], "figUnit": "as printed",
+                 "arith": arith, "conflicts": [], "restated": moves, "notes": [],
+                 "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+                 "lenses": lens("disclosure", reading=" ".join(filter(None, [f"{ok} of {len(arith)} yearly totals tie." if arith else None,
+                                                                            f"{len(moves)} year-on-year moves of half or more." if moves else "No year-on-year move of half or more."])))})
+            put("ts_checks", ["disclosure"])
+
+    counts = [sum(1 for k in series[y] if k not in NOT_APPLICABLE and series[y][k]["disclosed"]) for y in yrs]
+    green = [sum(1 for k in GREEN if k in series[y] and series[y][k]["disclosed"]) for y in yrs]
+    applicable = len([k for k in series[yrs[-1]] if k not in NOT_APPLICABLE])
+    add({"id": "ts_disclosure", "title": f"Datapoints each year's report discloses, of {applicable}", "kind": "bars", "unit": "Datapoints", "x": X,
+         "series": [{"key": "all", "label": "All datapoints", "slot": 1, "values": counts}, {"key": "green", "label": "Green-jobs datapoints", "slot": 3, "values": green}],
+         "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+         "lenses": lens("disclosure", reading=f"{counts[-1]} in {yrs[-1]} against {counts[0]} in {yrs[0]}. Green-jobs datapoints: {green[-1]} in {yrs[-1]}.")})
+    lens_charts["disclosure"].append("ts_disclosure")
 
 
 def main():
     C = json.loads((TAX / "companies.json").read_text()); peers = C["peers"]
-    qc, files = {}, {}
-    for t in peers: qc[t], files[t] = load_qc(t)
+    allyears, files = load_all()
+    tickers = [t for t in C["companies"] if t in allyears]
+    for t in peers: assert PEER_YEAR in allyears.get(t, {}), f"{t} has no {PEER_YEAR} reading"
+    qc = {t: allyears[t][max(allyears[t])] for t in tickers}
     readings = {}
-    for t in peers:
+    for t in tickers:
         rp = TAX / "readings" / f"{t}.json"
         if not rp.exists(): continue
         readings[t] = json.loads(rp.read_text())
@@ -319,12 +455,11 @@ def main():
         for k, o in readings[t].get("added", {}).items():
             if not qc[t][k]["disclosed"]:
                 qc[t][k].update({"value": o["value"], "status": "Disclosed – quantitative", "page": o["page"], "quote": o["quote"], "check": "ADDED", "disclosed": True})
-    out = {}
-    for t in peers:
-        out[t] = build_company(t, qc, C, peers, readings.get(t))
+    out = {t: build_company(t, qc, C, peers, readings.get(t), allyears) for t in tickers}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    for t, a in out.items(): print(f"{t}: {len(a['charts'])} charts; lenses {[len(l['charts']) for l in a['lenses']]}; from {files[t]}")
+    for t, a in out.items():
+        print(f"{t}: years {sorted(allyears[t])}; {len(a['charts'])} charts; lenses {[len(l['charts']) for l in a['lenses']]}")
 
 
 if __name__ == "__main__":
