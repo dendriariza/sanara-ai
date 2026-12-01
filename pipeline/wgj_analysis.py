@@ -389,7 +389,9 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
                  "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
                  "lenses": lens("workforce", reading=f"{span(tr, lambda v: f'{v:g} hours')}."), "caveat": BASIS})
             put("ts_training", ["workforce"])
-        to = col("ts_turnover", "J07")
+        to = col("ts_turnover", "P01")
+        odd = [(y, v) for y, v in zip(yrs, to) if v is not None and v > 100]   # a rate above 100% is a misread or a different measure: held out of the line, listed under checks
+        to = [None if v is not None and v > 100 else v for v in to]
         if enough(to):
             add({"id": "ts_turnover", "title": "Employee turnover", "kind": "line", "unit": "% of employees", "x": X,
                  "series": [{"key": "t", "label": "Turnover", "slot": 1, "values": to}],
@@ -415,8 +417,11 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
                 for k in ("J01", "J02", "G10"): tsrc("ts_checks", k, y)
                 arith.append({"name": "Permanent plus fixed-term, against total employees", "year": y, "result": "Ties" if abs(a + b - e) < 0.5 else "Does not tie",
                               "detail": f"{n0(a)} + {n0(b)} = {n0(a + b)}; total printed {n0(e)}"})
-        for k, label in (("G10", "Total employees"), ("J03", "Outsourced and contractor workers"), ("I01", "Women, % of employees"), ("T01", "Training hours per employee")):
-            p = pts([num(series[y], k) for y in yrs])
+        for y, v in odd:
+            tsrc("ts_checks", "P01", y)
+            moves.append({"name": "Employee turnover", "year": y, "detail": f"{v:g}% printed for {y}. A rate above 100% is not plotted: it is likely a different measure or a misprint, and needs a reading of the page."})
+        for k, label in (("G10", "Total employees"), ("J03", "Outsourced and contractor workers"), ("I01", "Women, % of employees"), ("I02", "Women, % of management"), ("P01", "Employee turnover"), ("T01", "Training hours per employee")):
+            p = pts([None if k == "P01" and (y, num(series[y], k)) in odd else num(series[y], k) for y in yrs])
             for (y0, a), (y1, b) in zip(p, p[1:]):
                 if a and abs(b / a - 1) >= 0.5:
                     tsrc("ts_checks", k, y0); tsrc("ts_checks", k, y1)

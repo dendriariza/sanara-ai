@@ -6,10 +6,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2024,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -20,7 +20,10 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_outsourced",
+     "ts_turnover"
     ]
    },
    {
@@ -34,7 +37,11 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover"
     ]
    },
    {
@@ -44,7 +51,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -776,6 +785,329 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       2838.0,
+       2911.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       456.0,
+       623.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       1830.0,
+       1705.0
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "Outsourced and contractor workers: 1,705 in 2025, against 1,830 in 2024; permanent employees: 2,911 in 2025, against 2,838 in 2024.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "Outsourced and contractor workers: 1,705 in 2025, against 1,830 in 2024; permanent employees: 2,911 in 2025, against 2,838 in 2024.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 100, 103",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=100"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 108, 112",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       35.7,
+       32.5
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "32.5% in 2025, against 35.7% in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 101, 103",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=101"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 108, 112",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       16.48,
+       16.69
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       20.95,
+       22.4
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 16.7% in 2025, against 16.5% in 2024; in management: 22.4% in 2025, against 20.9% in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 101",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=101"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 109",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       19.61,
+       9.59
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "9.59 hours in 2025, against 19.61 hours in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 105",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=105"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 116",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       2.28,
+       3.59
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "3.59% in 2025, against 2.28% in 2024."
+     },
+     "workforce": {
+      "reading": "3.59% in 2025, against 2.28% in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 105",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=105"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 114",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "2,838 + 456 = 3,294; total printed 3,294"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "2,911 + 623 = 3,534; total printed 3,534"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Employee turnover",
+      "year": 2025,
+      "detail": "3.59 in 2025 against 2.28 in 2024: a change of 57%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2025,
+      "detail": "9.59 in 2025 against 19.61 in 2024: a change of -51%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "2 of 2 yearly totals tie. 2 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 100, 101, 105",
+      "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=100"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 108, 114, 116",
+      "url": null
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       23,
+       23
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       1,
+       1
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "23 in 2025 against 23 in 2024. Green-jobs datapoints: 1 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -788,8 +1120,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -797,6 +1129,11 @@
     "label": "Sustainability Report 2025",
     "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf",
     "pages": 188
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": null,
+    "pages": 236
    }
   ]
  },
@@ -807,10 +1144,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -821,7 +1158,8 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers"
     ]
    },
    {
@@ -835,7 +1173,10 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training"
     ]
    },
    {
@@ -845,7 +1186,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -1559,6 +1902,272 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       2586.0,
+       3402.0,
+       3592.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       783.0,
+       747.0,
+       710.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 3,592 in 2025, against 2,586 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 3,592 in 2025, against 2,586 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 32",
+      "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf#page=32"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 32",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 34",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       11.4,
+       11.64,
+       11.55
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       null,
+       13.37,
+       12.86
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 11.6% in 2025, against 11.4% in 2022; in management: 12.9% in 2025, against 13.4% in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 31, 33",
+      "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf#page=31"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 31",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 33",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2022",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       15.94,
+       16.36,
+       22.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "22 hours in 2025, against 15.94 hours in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 105",
+      "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf#page=105"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 100",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 96",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "2,586 + 783 = 3,369; total printed 3,369"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "3,402 + 747 = 4,149; total printed 4,149"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "3,592 + 710 = 4,302; total printed 4,302"
+     }
+    ],
+    "conflicts": [],
+    "restated": [],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "3 of 3 yearly totals tie. No year-on-year move of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 31, 32",
+      "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf#page=31"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 31, 32",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 33, 34",
+      "url": null
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       15,
+       17,
+       17
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       1,
+       1
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "17 in 2025 against 15 in 2022. Green-jobs datapoints: 1 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -1571,8 +2180,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -1580,6 +2189,16 @@
     "label": "Sustainability Report 2025",
     "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf",
     "pages": 162
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": null,
+    "pages": 146
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": null,
+    "pages": 130
    }
   ]
  },
@@ -1590,10 +2209,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -1604,7 +2223,10 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -1618,7 +2240,12 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -1628,7 +2255,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -2329,6 +2958,384 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       461.0,
+       491.0,
+       579.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       142.0,
+       133.0,
+       95.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       16192.0,
+       null
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 579 in 2025, against 461 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 579 in 2025, against 461 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 173",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=173"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 98, 125",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=98"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 94",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=94"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       19.0,
+       19.23,
+       21.07
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       null,
+       17.07,
+       null
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 21.1% in 2025, against 19.0% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 67",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=67"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 98, 111",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=98"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 94",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=94"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       11.14,
+       null,
+       17.29
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "17.29 hours in 2025, against 11.14 hours in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 182",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=182"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 100",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=100"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       8.3,
+       8.2,
+       5.0
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "5.00% in 2025, against 8.30% in 2022."
+     },
+     "workforce": {
+      "reading": "5.00% in 2025, against 8.30% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 176",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=176"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 101",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=101"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 97",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=97"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       0.0,
+       2.0,
+       0.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 2 employee fatalities in the 3 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 2 employee fatalities in the 3 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 67",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=67"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 21",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=21"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 135",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=135"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "461 + 142 = 603; total printed 603"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "491 + 133 = 624; total printed 624"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "579 + 95 = 674; total printed 674"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Training hours per employee",
+      "year": 2025,
+      "detail": "17.29 in 2025 against 11.14 in 2022: a change of 55%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "3 of 3 yearly totals tie. 1 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 173, 182",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=173"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 97, 98",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=97"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 4, 94, 100",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=4"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       22,
+       25,
+       22
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "22 in 2025 against 22 in 2022. Green-jobs datapoints: 0 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -2341,8 +3348,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -2350,6 +3357,16 @@
     "label": "Sustainability Report 2025",
     "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf",
     "pages": 386
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf",
+    "pages": 291
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf",
+    "pages": 274
    }
   ]
  },
@@ -2360,10 +3377,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -2374,7 +3391,10 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -2388,7 +3408,12 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -2398,7 +3423,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -3128,6 +4155,434 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       421.0,
+       447.0,
+       2498.0,
+       2202.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       313.0,
+       338.0,
+       1169.0,
+       1540.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       null,
+       2927.0
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 2,202 in 2025, against 421 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 2,202 in 2025, against 421 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 91, 95",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=91"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 64",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=64"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 56",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 52",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=52"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       8.31,
+       8.79,
+       11.43,
+       6.68
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       null,
+       26.98,
+       18.56,
+       20.12
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 6.7% in 2025, against 8.3% in 2022; in management: 20.1% in 2025, against 27.0% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 93",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=93"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 66",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=66"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 56, 57",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 53",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=53"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       null,
+       null,
+       0.6,
+       28.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "28 hours in 2025, against 0.6 hours in 2024."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 97",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=97"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 69",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=69"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       6.9,
+       5.8,
+       null,
+       81.9
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "81.90% in 2025, against 6.90% in 2022."
+     },
+     "workforce": {
+      "reading": "81.90% in 2025, against 6.90% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 95",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=95"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 66",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=66"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 58",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf#page=58"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 54",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=54"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       0.0,
+       null,
+       1.0,
+       null
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 1 employee fatalities in the 2 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 1 employee fatalities in the 2 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 58",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=58"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 9",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=9"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "421 + 313 = 734; total printed 734"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "447 + 338 = 785; total printed 785"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "2,498 + 1,169 = 3,667; total printed 3,667"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "2,202 + 1,540 = 3,742; total printed 3,742"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Employee turnover",
+      "year": 2024,
+      "detail": "107.1% printed for 2024. A rate above 100% is not plotted: it is likely a different measure or a misprint, and needs a reading of the page."
+     },
+     {
+      "name": "Total employees",
+      "year": 2024,
+      "detail": "3,667 in 2024 against 785 in 2023: a change of 367%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Employee turnover",
+      "year": 2025,
+      "detail": "81.9 in 2025 against 5.8 in 2023: a change of 1312%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2025,
+      "detail": "28 in 2025 against 0.6 in 2024: a change of 4567%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "4 of 4 yearly totals tie. 4 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 91, 95, 97",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=91"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 64, 66, 69",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=64"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 56, 58",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 52",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=52"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       14,
+       17,
+       22,
+       25
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "25 in 2025 against 14 in 2022. Green-jobs datapoints: 1 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -3140,8 +4595,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -3149,6 +4604,21 @@
     "label": "Sustainability Report 2025",
     "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf",
     "pages": 158
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf",
+    "pages": 121
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf",
+    "pages": 116
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf",
+    "pages": 103
    }
   ]
  },
@@ -3162,7 +4632,7 @@
    2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -3205,7 +4675,8 @@
      "peer_disclosure",
      "greenjobs",
      "transition",
-     "readings"
+     "readings",
+     "ts_disclosure"
     ]
    }
   ],
@@ -4538,6 +6009,47 @@
      }
     ],
     "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       20,
+       24,
+       24
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       3,
+       1
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "24 in 2025 against 20 in 2023. Green-jobs datapoints: 1 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -4575,10 +6087,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2023,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -4589,7 +6101,11 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_outsourced",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -4603,7 +6119,12 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -4613,7 +6134,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -5347,6 +6870,374 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       1883.0,
+       1518.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       382.0,
+       143.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       672.0,
+       671.0
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "Outsourced and contractor workers: 671 in 2025, against 672 in 2023; permanent employees: 1,518 in 2025, against 1,883 in 2023.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "Outsourced and contractor workers: 671 in 2025, against 672 in 2023; permanent employees: 1,518 in 2025, against 1,883 in 2023.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 160",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 133, 135",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=133"
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       22.9,
+       28.8
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "28.8% in 2025, against 22.9% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 160",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 135",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=135"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       12.19,
+       16.56
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       null,
+       20.4
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 16.6% in 2025, against 12.2% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 99, 161",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 135",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=135"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       53.0,
+       32.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "32 hours in 2025, against 53 hours in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 106",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 88",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=88"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       3.5,
+       2.05
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "2.05% in 2025, against 3.50% in 2023."
+     },
+     "workforce": {
+      "reading": "2.05% in 2025, against 3.50% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 97",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 136",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=136"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 93",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 32",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=32"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "1,883 + 382 = 2,265; total printed 2,265"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "1,518 + 143 = 1,661; total printed 1,661"
+     }
+    ],
+    "conflicts": [],
+    "restated": [],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "2 of 2 yearly totals tie. No year-on-year move of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 160",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 133, 135",
+      "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf#page=133"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       26,
+       31
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       2
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "31 in 2025 against 26 in 2023. Green-jobs datapoints: 2 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -5359,8 +7250,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -5368,6 +7259,11 @@
     "label": "Sustainability Report 2025",
     "url": null,
     "pages": 188
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf",
+    "pages": 168
    }
   ]
  },
@@ -5378,10 +7274,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -5392,7 +7288,9 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_turnover"
     ]
    },
    {
@@ -5406,7 +7304,11 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover"
     ]
    },
    {
@@ -5416,7 +7318,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -6120,6 +8024,371 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       360.0,
+       402.0,
+       412.0,
+       327.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       221.0,
+       242.0,
+       245.0,
+       405.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 327 in 2025, against 360 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 327 in 2025, against 360 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 22",
+      "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf#page=22"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 26",
+      "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf#page=26"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 28",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf#page=28"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 23",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf#page=23"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       16.52,
+       14.44,
+       15.83,
+       12.57
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       11.63,
+       11.7,
+       17.14,
+       15.38
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 12.6% in 2025, against 16.5% in 2022; in management: 15.4% in 2025, against 11.6% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 22",
+      "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf#page=22"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 26",
+      "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf#page=26"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 29",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf#page=29"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 23, 24",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf#page=23"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       8.0,
+       9.5,
+       17.1,
+       19.7
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "19.7 hours in 2025, against 8 hours in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 73",
+      "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf#page=73"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 27",
+      "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf#page=27"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 61",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf#page=61"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 63",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf#page=63"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       23.92,
+       null,
+       9.5,
+       33.74
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "33.74% in 2025, against 23.92% in 2022."
+     },
+     "workforce": {
+      "reading": "33.74% in 2025, against 23.92% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 23",
+      "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf#page=23"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 27",
+      "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf#page=27"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 24",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf#page=24"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "360 + 221 = 581; total printed 581"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "402 + 242 = 644; total printed 644"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "412 + 245 = 657; total printed 657"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "327 + 405 = 732; total printed 732"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Employee turnover",
+      "year": 2024,
+      "detail": "9.5 in 2024 against 23.92 in 2022: a change of -60%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Employee turnover",
+      "year": 2025,
+      "detail": "33.74 in 2025 against 9.5 in 2024: a change of 255%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2024,
+      "detail": "17.1 in 2024 against 9.5 in 2023: a change of 80%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "4 of 4 yearly totals tie. 3 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 22, 23",
+      "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf#page=22"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 25, 26, 27",
+      "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf#page=25"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 28, 61",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf#page=28"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 23, 24",
+      "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf#page=23"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       13,
+       11,
+       11,
+       13
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "13 in 2025 against 13 in 2022. Green-jobs datapoints: 0 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -6132,8 +8401,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -6141,6 +8410,21 @@
     "label": "Sustainability Report 2025",
     "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf",
     "pages": 118
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf",
+    "pages": 106
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf",
+    "pages": 84
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf",
+    "pages": 92
    }
   ]
  },
@@ -6151,10 +8435,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2023,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -6165,7 +8449,9 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_fatal"
     ]
    },
    {
@@ -6179,7 +8465,11 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_fatal"
     ]
    },
    {
@@ -6189,7 +8479,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -6908,6 +9200,331 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       441.0,
+       480.0,
+       573.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       334.0,
+       453.0,
+       644.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       0.0
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 573 in 2025, against 441 in 2023.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 573 in 2025, against 441 in 2023.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 56, 57",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 68",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf#page=68"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 79",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf#page=79"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       14.45,
+       12.43,
+       13.15
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       18.64,
+       14.67,
+       18.11
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 13.2% in 2025, against 14.4% in 2023; in management: 18.1% in 2025, against 18.6% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 55, 56",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=55"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 67, 68",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf#page=67"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 78, 79",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf#page=78"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       12.29,
+       10.98,
+       10.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "10 hours in 2025, against 12.29 hours in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 140",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=140"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 77",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf#page=77"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 86",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf#page=86"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       null,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 143",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=143"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 28",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf#page=28"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "441 + 334 = 775; total printed 775"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "480 + 453 = 933; total printed 933"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "573 + 644 = 1,217; total printed 1,217"
+     }
+    ],
+    "conflicts": [],
+    "restated": [],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "3 of 3 yearly totals tie. No year-on-year move of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 56",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 68",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf#page=68"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 79",
+      "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf#page=79"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       17,
+       18,
+       22
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "22 in 2025 against 17 in 2023. Green-jobs datapoints: 0 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -6920,8 +9537,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -6929,6 +9546,16 @@
     "label": "Sustainability Report 2025",
     "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf",
     "pages": 190
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf",
+    "pages": 136
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf",
+    "pages": 122
    }
   ]
  },
@@ -6939,10 +9566,10 @@
    "industry": "Coal mining"
   },
   "years": [
-   2025,
+   2022,
    2025
   ],
-  "updated": "30 November 2026",
+  "updated": "1 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -6953,7 +9580,11 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "ts_workers",
+     "ts_outsourced",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -6967,7 +9598,12 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover",
+     "ts_fatal"
     ]
    },
    {
@@ -6977,7 +9613,9 @@
     "charts": [
      "peer_disclosure",
      "greenjobs",
-     "readings"
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
     ]
    }
   ],
@@ -7707,6 +10345,492 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       1599.0,
+       1561.0,
+       1679.0,
+       1679.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       145.0,
+       118.0,
+       96.0,
+       80.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       12458.0,
+       15280.0,
+       15351.0,
+       6498.0
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "Outsourced and contractor workers: 6,498 in 2025, against 12,458 in 2022; permanent employees: 1,679 in 2025, against 1,599 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "Outsourced and contractor workers: 6,498 in 2025, against 12,458 in 2022; permanent employees: 1,679 in 2025, against 1,599 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 279",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=279"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 255",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 237, 238",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 71",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       87.7,
+       90.1,
+       90.1,
+       78.7
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "78.7% in 2025, against 87.7% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 277, 279",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 253, 255",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 238",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 71, 302",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       18.26,
+       19.09,
+       19.71,
+       20.01
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       15.44,
+       15.8,
+       16.3,
+       16.87
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 20.0% in 2025, against 18.3% in 2022; in management: 16.9% in 2025, against 15.4% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 277, 279",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 253",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 234, 235",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 69, 70",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       75.67,
+       233.46,
+       55.93,
+       70.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "70 hours in 2025, against 75.67 hours in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 289",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=289"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 266",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 242",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 317",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       0.31,
+       0.26,
+       0.36,
+       0.24
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "0.24% in 2025, against 0.31% in 2022."
+     },
+     "workforce": {
+      "reading": "0.24% in 2025, against 0.31% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 15",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=15"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 260",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 232",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 302",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       0.0,
+       null,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 3 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 3 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 88",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=88"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 247",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 339",
+      "url": null
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "1,599 + 145 = 1,744; total printed 1,744"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "1,561 + 118 = 1,679; total printed 1,679"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Does not tie",
+      "detail": "1,679 + 96 = 1,775; total printed 1,679"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "1,679 + 80 = 1,759; total printed 1,759"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Outsourced and contractor workers",
+      "year": 2025,
+      "detail": "6,498 in 2025 against 15,351 in 2024: a change of -58%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2023,
+      "detail": "233.46 in 2023 against 75.67 in 2022: a change of 209%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2024,
+      "detail": "55.93 in 2024 against 233.46 in 2023: a change of -76%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "3 of 4 yearly totals tie. 3 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 277, 279",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 253, 255, 266",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2023, p. 237, 238, 242",
+      "url": null
+     },
+     {
+      "label": "Sustainability Report 2022, p. 71, 302, 317",
+      "url": null
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       27,
+       26,
+       26,
+       29
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "29 in 2025 against 27 in 2022. Green-jobs datapoints: 1 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
    }
   ],
   "heldBack": [
@@ -7719,8 +10843,8 @@
     "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
    },
    {
-    "item": "Trends over several years and the transition module",
-    "why": "Only the 2025 report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
    }
   ],
   "documents": [
@@ -7728,6 +10852,1557 @@
     "label": "Sustainability Report 2025",
     "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf",
     "pages": 532
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": null,
+    "pages": 482
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": null,
+    "pages": 411
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": null,
+    "pages": 406
+   }
+  ]
+ },
+ "UNTR": {
+  "company": {
+   "ticker": "UNTR",
+   "name": "United Tractors",
+   "industry": "Mining contractor"
+  },
+  "years": [
+   2023,
+   2025
+  ],
+  "updated": "1 December 2026",
+  "definitions": "2.1 draft",
+  "lenses": [
+   {
+    "key": "investor",
+    "name": "Investor",
+    "question": "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?",
+    "charts": [
+     "structure",
+     "safety",
+     "ts_workers",
+     "ts_turnover",
+     "ts_fatal"
+    ]
+   },
+   {
+    "key": "workforce",
+    "name": "Workforce",
+    "question": "Who does the work, on what terms, and how are they being prepared for change?",
+    "charts": [
+     "structure",
+     "terms",
+     "safety",
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_training",
+     "ts_turnover",
+     "ts_fatal"
+    ]
+   },
+   {
+    "key": "disclosure",
+    "name": "Disclosure quality",
+    "question": "What do the reports print about jobs, and what do they leave out?",
+    "charts": [
+     "greenjobs",
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
+    ]
+   }
+  ],
+  "headline": [
+   {
+    "label": "Outsourced and contractor workers",
+    "value": "Not printed",
+    "note": "2025 report",
+    "lens": "investor"
+   },
+   {
+    "label": "Employees on fixed-term contracts",
+    "value": "30%",
+    "note": "11,732 of 38,775, 2025",
+    "lens": "workforce"
+   },
+   {
+    "label": "Women in the workforce",
+    "value": "3.6%",
+    "note": "2025 · 9.4% of management",
+    "lens": "workforce"
+   },
+   {
+    "label": "Datapoints disclosed",
+    "value": "19 of 48",
+    "note": "2025 report",
+    "lens": "disclosure"
+   },
+   {
+    "label": "Green-jobs datapoints disclosed",
+    "value": "0 of 8",
+    "note": "no job is labelled green",
+    "lens": "disclosure"
+   }
+  ],
+  "charts": [
+   {
+    "id": "structure",
+    "title": "Who the work depends on, 2025",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Permanent employees",
+     "Fixed-term employees"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       27043.0,
+       11732.0
+      ]
+     }
+    ],
+    "method": "Permanent employees, fixed-term employees and workers who are not employees (outsourced, subcontractor or third-party workers), as the report prints them at year end. The shares in the marks are calculated from these figures.",
+    "lenses": {
+     "investor": {
+      "reading": "The report does not print how many outsourced or contractor workers the company uses."
+     },
+     "workforce": {
+      "pins": [
+       {
+        "n": 1,
+        "x": "Fixed-term employees",
+        "series": null,
+        "text": "11,732 of 38,775 employees are on fixed-term contracts."
+       }
+      ],
+      "reading": "30.3% of employees are on fixed-term contracts in 2025."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 174",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=174"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "greenjobs",
+    "title": "What the report says about green jobs",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "rows": [
+     {
+      "id": "G05",
+      "name": "Mentions green jobs / green skills",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G06",
+      "name": "Definition of green jobs provided",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G07",
+      "name": "Green job titles named",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G08",
+      "name": "Number of green workers",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G09",
+      "name": "Green workers as % of total workforce",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G12",
+      "name": "Headcount in sustainability / ESG unit",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G15",
+      "name": "Green workforce plan or just-transition commitment",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G16",
+      "name": "References national green-jobs policy",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     }
+    ],
+    "lenses": {
+     "workforce": {
+      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+     },
+     "disclosure": {
+      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+     }
+    },
+    "caveat": null,
+    "sources": []
+   },
+   {
+    "id": "terms",
+    "title": "Pay, security and progression, as printed",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each row is one datapoint as the report prints it, with the sentence or table row it was read from. Reports print wage ratios and turnover on different bases, so these are shown company by company and not ranked.",
+    "rows": [
+     {
+      "id": "C01",
+      "name": "Minimum wage compliance statement",
+      "answer": "Y",
+      "quote": "In 2025, the Company maintained the wage ratio of every new employee in entry-level positions receives compensation aligned with the provincial minimum wage (UMP), consisting of a base salary and a fixed allowance amounting to 120% of the UMP.",
+      "ref": "Sustainability Report 2025, p. 175"
+     },
+     {
+      "id": "C02",
+      "name": "Entry-level wage vs regional minimum wage",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "C03",
+      "name": "Gender pay ratio",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "J07",
+      "name": "Social security (BPJS) coverage",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "P01",
+      "name": "Employee turnover rate",
+      "answer": "7.09%",
+      "quote": "% 7.09% 5.66% 6.94%",
+      "ref": "Sustainability Report 2025, p. 171"
+     },
+     {
+      "id": "P02",
+      "name": "Employees receiving regular performance review",
+      "answer": "100%",
+      "quote": "In 2025, the Company completed performance evaluations for 100% of total employees across all levels.",
+      "ref": "Sustainability Report 2025, p. 187"
+     },
+     {
+      "id": "P04",
+      "name": "Career development programme",
+      "answer": "Y",
+      "quote": "The Company adopts the free flow of competence concept, which enables employees to choose between a generalist path (leadership pipeline) and an expert path (specialized expertise).",
+      "ref": "Sustainability Report 2025, p. 185"
+     },
+     {
+      "id": "F03",
+      "name": "Return-to-work rate after parental leave",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     }
+    ],
+    "lenses": {
+     "workforce": {
+      "reading": "4 of 8 disclosed."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 171, 175, 185, 187",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=171"
+     }
+    ]
+   },
+   {
+    "id": "safety",
+    "title": "Fatalities and injury rates, as printed",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Work-related fatalities for employees and for contractors, the lost-time injury frequency rate and safety management certification, as printed. Injury rates are per 1,000,000 hours in some reports and per 200,000 in others, and some do not state the base.",
+    "rows": [
+     {
+      "id": "J04a",
+      "name": "Work-related fatalities – employees",
+      "answer": "1",
+      "quote": "Number of Fatality Cases",
+      "ref": "Sustainability Report 2025, p. 97"
+     },
+     {
+      "id": "J04b",
+      "name": "Work-related fatalities – contractors",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "J05",
+      "name": "Lost Time Injury Frequency Rate (LTIFR)",
+      "answer": "0.1 (base as the report states it)",
+      "quote": "Lost Time Injury Frequency Rate Per 1 juta Lost Time Injury Frequency Rate jam kerja 0.10 0.12 0.10",
+      "ref": "Sustainability Report 2025, p. 97"
+     },
+     {
+      "id": "J06",
+      "name": "OHS management certification",
+      "answer": "Y",
+      "quote": "PT United Tractors Tbk - Kantor Pusat | 2025-2029 LRQA Limited",
+      "ref": "Sustainability Report 2025, p. 23"
+     }
+    ],
+    "lenses": {
+     "investor": {
+      "reading": "The reading found no separate figure for contractor fatalities."
+     },
+     "workforce": {
+      "reading": "The reading found no separate figure for contractor fatalities."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 23, 97",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=23"
+     }
+    ]
+   },
+   {
+    "id": "readings",
+    "title": "How the datapoints were read",
+    "kind": "hbars",
+    "unit": "Datapoints",
+    "x": [
+     "Both readings agree",
+     "Found by one reading only",
+     "Failed an on-page check",
+     "Not found in the report",
+     "Recorded by rule or left for a reviewer"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "Datapoints",
+      "slot": 1,
+      "values": [
+       12,
+       2,
+       3,
+       27,
+       4
+      ]
+     }
+    ],
+    "method": "Each report is read twice, once from the page text and once from the page image, and each figure is then checked against the page: the quote must be on the page and the year column must be the reporting year. A reviewer has not yet looked at any of these rows.",
+    "lenses": {
+     "disclosure": {
+      "reading": "12 of 48 datapoints were read the same way twice; 27 were not found."
+     }
+    },
+    "sources": [],
+    "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       null,
+       27125.0,
+       27043.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       null,
+       12219.0,
+       11732.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 27,043 in 2025, against 27,125 in 2024.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 27,043 in 2025, against 27,125 in 2024.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 174",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=174"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 224",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       null,
+       3.28,
+       3.62
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       20.0,
+       8.99,
+       9.45
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 3.6% in 2025, against 3.3% in 2024; in management: 9.4% in 2025, against 20.0% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 173, 174",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=173"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 224",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 206",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
+     }
+    ]
+   },
+   {
+    "id": "ts_training",
+    "title": "Training hours per employee",
+    "kind": "bars",
+    "unit": "Hours per employee",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "h",
+      "label": "Hours per employee",
+      "slot": 1,
+      "values": [
+       225.0,
+       null,
+       68.0
+      ]
+     }
+    ],
+    "method": "Average training hours per employee, as printed. Some reports divide by employees trained rather than all employees.",
+    "lenses": {
+     "workforce": {
+      "reading": "68 hours in 2025, against 225 hours in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 185",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=185"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 217",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=217"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       2.2,
+       null,
+       7.09
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "7.09% in 2025, against 2.20% in 2023."
+     },
+     "workforce": {
+      "reading": "7.09% in 2025, against 2.20% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 171",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=171"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 217",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=217"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       3.0,
+       null,
+       1.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 4 employee fatalities in the 2 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 4 employee fatalities in the 2 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 97",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=97"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 101",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=101"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "27,125 + 12,219 = 39,344; total printed 39,344"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2025,
+      "result": "Ties",
+      "detail": "27,043 + 11,732 = 38,775; total printed 38,775"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Women, % of management",
+      "year": 2024,
+      "detail": "8.99 in 2024 against 20 in 2023: a change of -55%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Employee turnover",
+      "year": 2025,
+      "detail": "7.09 in 2025 against 2.2 in 2023: a change of 222%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Training hours per employee",
+      "year": 2025,
+      "detail": "68 in 2025 against 225 in 2023: a change of -70%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "2 of 2 yearly totals tie. 3 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 171, 173, 174, 185",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf#page=171"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 224",
+      "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 206, 217",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       16,
+       16,
+       19
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       1,
+       1,
+       0
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "19 in 2025 against 16 in 2023. Green-jobs datapoints: 0 in 2025."
+     }
+    },
+    "sources": [],
+    "caveat": null
+   }
+  ],
+  "heldBack": [
+   {
+    "item": "Injury rates, wage ratios and turnover ranked across companies",
+    "why": "The reports print these on different bases: injury rates per 1,000,000 or 200,000 hours, entry wages as a ratio or a percentage by region, turnover with or without contracts that ended. They are shown company by company until each is put on one basis."
+   },
+   {
+    "item": "Green workforce by tier",
+    "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
+   },
+   {
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
+   }
+  ],
+  "documents": [
+   {
+    "label": "Sustainability Report 2025",
+    "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf",
+    "pages": 298
+   },
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf",
+    "pages": 290
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf",
+    "pages": 292
+   }
+  ]
+ },
+ "DOID": {
+  "company": {
+   "ticker": "DOID",
+   "name": "BUMA Internasional Grup (Delta Dunia Makmur)",
+   "industry": "Mining contractor"
+  },
+  "years": [
+   2022,
+   2024
+  ],
+  "updated": "1 December 2026",
+  "definitions": "2.1 draft",
+  "lenses": [
+   {
+    "key": "investor",
+    "name": "Investor",
+    "question": "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?",
+    "charts": [
+     "structure",
+     "safety",
+     "ts_workers",
+     "ts_turnover",
+     "ts_fatal"
+    ]
+   },
+   {
+    "key": "workforce",
+    "name": "Workforce",
+    "question": "Who does the work, on what terms, and how are they being prepared for change?",
+    "charts": [
+     "structure",
+     "terms",
+     "safety",
+     "greenjobs",
+     "ts_workers",
+     "ts_women",
+     "ts_turnover",
+     "ts_fatal"
+    ]
+   },
+   {
+    "key": "disclosure",
+    "name": "Disclosure quality",
+    "question": "What do the reports print about jobs, and what do they leave out?",
+    "charts": [
+     "greenjobs",
+     "readings",
+     "ts_checks",
+     "ts_disclosure"
+    ]
+   }
+  ],
+  "headline": [
+   {
+    "label": "Outsourced and contractor workers",
+    "value": "Not printed",
+    "note": "2024 report",
+    "lens": "investor"
+   },
+   {
+    "label": "Employees on fixed-term contracts",
+    "value": "2%",
+    "note": "274 of 15,537, 2024",
+    "lens": "workforce"
+   },
+   {
+    "label": "Women in the workforce",
+    "value": "4.7%",
+    "note": "2024 · 37.0% of management",
+    "lens": "workforce"
+   },
+   {
+    "label": "Datapoints disclosed",
+    "value": "22 of 48",
+    "note": "2024 report",
+    "lens": "disclosure"
+   },
+   {
+    "label": "Green-jobs datapoints disclosed",
+    "value": "2 of 8",
+    "note": "no job is labelled green",
+    "lens": "disclosure"
+   }
+  ],
+  "charts": [
+   {
+    "id": "structure",
+    "title": "Who the work depends on, 2024",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Permanent employees",
+     "Fixed-term employees"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       15263.0,
+       274.0
+      ]
+     }
+    ],
+    "method": "Permanent employees, fixed-term employees and workers who are not employees (outsourced, subcontractor or third-party workers), as the report prints them at year end. The shares in the marks are calculated from these figures.",
+    "lenses": {
+     "investor": {
+      "reading": "The report does not print how many outsourced or contractor workers the company uses."
+     },
+     "workforce": {
+      "pins": [
+       {
+        "n": 1,
+        "x": "Fixed-term employees",
+        "series": null,
+        "text": "274 of 15,537 employees are on fixed-term contracts."
+       }
+      ],
+      "reading": "1.8% of employees are on fixed-term contracts in 2024."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 29",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=29"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "greenjobs",
+    "title": "What the report says about green jobs",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "rows": [
+     {
+      "id": "G05",
+      "name": "Mentions green jobs / green skills",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G06",
+      "name": "Definition of green jobs provided",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G07",
+      "name": "Green job titles named",
+      "answer": "Deputy Director ESG; General Manager ESG; General Manager ESG Financing Development; ESG PMO and Business Portfolios Manager",
+      "quote": "Achmad Zulfikar Khomaini Manajer PMO ESG dan Portfolio Bisnis ESG PMO and Business Portfolios Manager",
+      "ref": "Sustainability Report 2024, p. 57"
+     },
+     {
+      "id": "G08",
+      "name": "Number of green workers",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G09",
+      "name": "Green workers as % of total workforce",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G12",
+      "name": "Headcount in sustainability / ESG unit",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "G15",
+      "name": "Green workforce plan or just-transition commitment",
+      "answer": "Y",
+      "quote": "it remains firmly committed to the principles of a just transition.",
+      "ref": "Sustainability Report 2024, p. 126"
+     },
+     {
+      "id": "G16",
+      "name": "References national green-jobs policy",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     }
+    ],
+    "lenses": {
+     "workforce": {
+      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+     },
+     "disclosure": {
+      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+     }
+    },
+    "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 57, 126",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=57"
+     }
+    ]
+   },
+   {
+    "id": "terms",
+    "title": "Pay, security and progression, as printed",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each row is one datapoint as the report prints it, with the sentence or table row it was read from. Reports print wage ratios and turnover on different bases, so these are shown company by company and not ranked.",
+    "rows": [
+     {
+      "id": "C01",
+      "name": "Minimum wage compliance statement",
+      "answer": "Y",
+      "quote": "Each year, the lowest wage paid by the Company is consistently exceeding the minimum wage requirements.",
+      "ref": "Sustainability Report 2024, p. 139"
+     },
+     {
+      "id": "C02",
+      "name": "Entry-level wage vs regional minimum wage",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "C03",
+      "name": "Gender pay ratio",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "J07",
+      "name": "Social security (BPJS) coverage",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "P01",
+      "name": "Employee turnover rate",
+      "answer": "19%",
+      "quote": "Rasion Pergantian karyawan (b/c*100)",
+      "ref": "Sustainability Report 2024, p. 129"
+     },
+     {
+      "id": "P02",
+      "name": "Employees receiving regular performance review",
+      "answer": "100%",
+      "quote": "In 2024, 100% of employees have undergone performance review.",
+      "ref": "Sustainability Report 2024, p. 139"
+     },
+     {
+      "id": "P04",
+      "name": "Career development programme",
+      "answer": "Y",
+      "quote": "BUMA Leadership Academy is a flagship leadership development initiative aimed at strengthening the leadership and management capabilities of BUMA Indonesia’s future leaders.",
+      "ref": "Sustainability Report 2024, p. 145"
+     },
+     {
+      "id": "F03",
+      "name": "Return-to-work rate after parental leave",
+      "answer": "98.80%",
+      "quote": "100% 100% 75% 0% 98,8%",
+      "ref": "Sustainability Report 2024, p. 138"
+     }
+    ],
+    "lenses": {
+     "workforce": {
+      "reading": "5 of 8 disclosed."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 129, 138, 139, 145",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=129"
+     }
+    ]
+   },
+   {
+    "id": "safety",
+    "title": "Fatalities and injury rates, as printed",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Work-related fatalities for employees and for contractors, the lost-time injury frequency rate and safety management certification, as printed. Injury rates are per 1,000,000 hours in some reports and per 200,000 in others, and some do not state the base.",
+    "rows": [
+     {
+      "id": "J04a",
+      "name": "Work-related fatalities – employees",
+      "answer": "0",
+      "quote": "Number of fatalities as a result of work-related injury Kasus case 0 1 0",
+      "ref": "Sustainability Report 2024, p. 167"
+     },
+     {
+      "id": "J04b",
+      "name": "Work-related fatalities – contractors",
+      "answer": "Not found in the report",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "J05",
+      "name": "Lost Time Injury Frequency Rate (LTIFR)",
+      "answer": "0.05 (base as the report states it)",
+      "quote": "Rate of High-Consequence Work-Related Injuries, Excluding Fatalities (LTIFR) 0,05 0,07 0,08",
+      "ref": "Sustainability Report 2024, p. 147"
+     },
+     {
+      "id": "J06",
+      "name": "OHS management certification",
+      "answer": "Y",
+      "quote": "The Company demonstrates its commitment to sustainability by adhering to internationally recognized standards, such as ISO 14001:2015 and ISO 45001:2018.",
+      "ref": "Sustainability Report 2024, p. 31"
+     }
+    ],
+    "lenses": {
+     "investor": {
+      "reading": "The reading found no separate figure for contractor fatalities."
+     },
+     "workforce": {
+      "reading": "The reading found no separate figure for contractor fatalities."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 31, 147, 167",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=31"
+     }
+    ]
+   },
+   {
+    "id": "readings",
+    "title": "How the datapoints were read",
+    "kind": "hbars",
+    "unit": "Datapoints",
+    "x": [
+     "Both readings agree",
+     "The two readings disagree",
+     "Failed an on-page check",
+     "Not found in the report",
+     "Recorded by rule or left for a reviewer"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "Datapoints",
+      "slot": 1,
+      "values": [
+       17,
+       1,
+       2,
+       24,
+       4
+      ]
+     }
+    ],
+    "method": "Each report is read twice, once from the page text and once from the page image, and each figure is then checked against the page: the quote must be on the page and the year column must be the reporting year. A reviewer has not yet looked at any of these rows.",
+    "lenses": {
+     "disclosure": {
+      "reading": "17 of 48 datapoints were read the same way twice; 24 were not found."
+     }
+    },
+    "sources": [],
+    "caveat": null
+   },
+   {
+    "id": "ts_workers",
+    "title": "Employees by contract, and workers who are not employees",
+    "kind": "stack",
+    "unit": "People",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "perm",
+      "label": "Permanent employees",
+      "slot": 1,
+      "values": [
+       15069.0,
+       16628.0,
+       15263.0
+      ]
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed-term employees",
+      "slot": 2,
+      "values": [
+       137.0,
+       276.0,
+       274.0
+      ]
+     },
+     {
+      "key": "out",
+      "label": "Outsourced and contractor workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "lenses": {
+     "investor": {
+      "reading": "permanent employees: 15,263 in 2024, against 15,069 in 2022.",
+      "emph": [
+       "out"
+      ]
+     },
+     "workforce": {
+      "reading": "permanent employees: 15,263 in 2024, against 15,069 in 2022.",
+      "emph": [
+       "perm",
+       "fixed"
+      ]
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 29",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=29"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 31",
+      "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=31"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 100",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=100"
+     }
+    ]
+   },
+   {
+    "id": "ts_women",
+    "title": "Women in the workforce and in management",
+    "kind": "line",
+    "unit": "%",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "Women, % of employees",
+      "slot": 1,
+      "values": [
+       3.11,
+       5.0,
+       4.7
+      ]
+     },
+     {
+      "key": "mgmt",
+      "label": "Women, % of management",
+      "slot": 2,
+      "values": [
+       null,
+       16.84,
+       37.0
+      ]
+     }
+    ],
+    "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
+    "lenses": {
+     "workforce": {
+      "reading": "Women: 4.7% in 2024, against 3.1% in 2022; in management: 37.0% in 2024, against 16.8% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 123, 136",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=123"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 201, 211",
+      "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=201"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 99",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=99"
+     }
+    ]
+   },
+   {
+    "id": "ts_turnover",
+    "title": "Employee turnover",
+    "kind": "line",
+    "unit": "% of employees",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "t",
+      "label": "Turnover",
+      "slot": 1,
+      "values": [
+       14.0,
+       11.61,
+       19.0
+      ]
+     }
+    ],
+    "method": "Turnover rate as printed. Reports differ on whether contracts that ended count as turnover.",
+    "lenses": {
+     "investor": {
+      "reading": "19.00% in 2024, against 14.00% in 2022."
+     },
+     "workforce": {
+      "reading": "19.00% in 2024, against 14.00% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 129",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=129"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 204",
+      "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=204"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 106",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=106"
+     }
+    ]
+   },
+   {
+    "id": "ts_fatal",
+    "title": "Work-related fatalities",
+    "kind": "bars",
+    "unit": "Lives",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "emp",
+      "label": "Employees",
+      "slot": 1,
+      "values": [
+       0.0,
+       null,
+       0.0
+      ]
+     },
+     {
+      "key": "con",
+      "label": "Contractors",
+      "slot": 2,
+      "values": [
+       null,
+       null,
+       null
+      ]
+     }
+    ],
+    "method": "Fatalities as printed, employees and contractors separately. An empty year means the report gives no figure for that group, not zero.",
+    "lenses": {
+     "investor": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     },
+     "workforce": {
+      "emph": [
+       "con"
+      ],
+      "reading": "No report prints contractor fatalities; 0 employee fatalities in the 2 reports that print the figure."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 167",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=167"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 15",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=15"
+     }
+    ]
+   },
+   {
+    "id": "ts_checks",
+    "title": "Do the workforce figures hold together across years?",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "figUnit": "as printed",
+    "arith": [
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2022,
+      "result": "Ties",
+      "detail": "15,069 + 137 = 15,206; total printed 15,206"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2023,
+      "result": "Ties",
+      "detail": "16,628 + 276 = 16,904; total printed 16,904"
+     },
+     {
+      "name": "Permanent plus fixed-term, against total employees",
+      "year": 2024,
+      "result": "Ties",
+      "detail": "15,263 + 274 = 15,537; total printed 15,537"
+     }
+    ],
+    "conflicts": [],
+    "restated": [
+     {
+      "name": "Women, % of employees",
+      "year": 2023,
+      "detail": "5 in 2023 against 3.11 in 2022: a change of 61%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Women, % of management",
+      "year": 2024,
+      "detail": "37 in 2024 against 16.84 in 2023: a change of 120%. A change this large often means the report counted differently."
+     },
+     {
+      "name": "Employee turnover",
+      "year": 2024,
+      "detail": "19 in 2024 against 11.61 in 2023: a change of 64%. A change this large often means the report counted differently."
+     }
+    ],
+    "notes": [],
+    "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
+    "lenses": {
+     "disclosure": {
+      "reading": "3 of 3 yearly totals tie. 3 year-on-year moves of half or more."
+     }
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 29, 121, 129, 136",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=29"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 31, 201, 204, 211",
+      "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=31"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 99, 100",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=99"
+     }
+    ],
+    "caveat": null
+   },
+   {
+    "id": "ts_disclosure",
+    "title": "Datapoints each year's report discloses, of 48",
+    "kind": "bars",
+    "unit": "Datapoints",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "all",
+      "label": "All datapoints",
+      "slot": 1,
+      "values": [
+       25,
+       23,
+       22
+      ]
+     },
+     {
+      "key": "green",
+      "label": "Green-jobs datapoints",
+      "slot": 3,
+      "values": [
+       0,
+       0,
+       2
+      ]
+     }
+    ],
+    "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
+    "lenses": {
+     "disclosure": {
+      "reading": "22 in 2024 against 25 in 2022. Green-jobs datapoints: 2 in 2024."
+     }
+    },
+    "sources": [],
+    "caveat": null
+   }
+  ],
+  "heldBack": [
+   {
+    "item": "Injury rates, wage ratios and turnover ranked across companies",
+    "why": "The reports print these on different bases: injury rates per 1,000,000 or 200,000 hours, entry wages as a ratio or a percentage by region, turnover with or without contracts that ended. They are shown company by company until each is put on one basis."
+   },
+   {
+    "item": "Green workforce by tier",
+    "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."
+   },
+   {
+    "item": "The transition module",
+    "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only."
+   }
+  ],
+  "documents": [
+   {
+    "label": "Sustainability Report 2024",
+    "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf",
+    "pages": 232
+   },
+   {
+    "label": "Sustainability Report 2023",
+    "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf",
+    "pages": 274
+   },
+   {
+    "label": "Sustainability Report 2022",
+    "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf",
+    "pages": 213
    }
   ]
  }
