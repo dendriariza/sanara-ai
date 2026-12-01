@@ -39,7 +39,7 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 360   # the most a GitHub-hosted job may run; a run cut off here can be started again and reuses stored batch answers (db/026)
     permissions:
       contents: write
     env:

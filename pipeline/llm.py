@@ -174,9 +174,9 @@ def prefetch(requests, label="batch"):
     if not todo: print(f"[llm] {label}: all {len(requests)} requests already answered", flush=True); return
     c = _store(); waiting = []
     if c:   # a batch still running from an earlier attempt that holds these requests: wait for it instead of resending
-        with c:
-            for b, keys in c.execute("select batch_id, keys from llm_batches where status='submitted' and keys && %s", (list(todo),)).fetchall():
-                waiting.append(b); todo = {k: p for k, p in todo.items() if k not in set(keys)}
+        # no `with c:` here: leaving a psycopg connection block closes the connection, and it is used again below
+        for b, keys in c.execute("select batch_id, keys from llm_batches where status='submitted' and keys && %s", (list(todo),)).fetchall():
+            waiting.append(b); todo = {k: p for k, p in todo.items() if k not in set(keys)}
     chunk, size, chunks = [], 0, []
     for k, p in todo.items():
         n = len(json.dumps(p))
