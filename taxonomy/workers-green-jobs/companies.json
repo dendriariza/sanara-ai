@@ -1,21 +1,211 @@
 {
- "_note": "One entry per coal company in the analysis. pages = pages in the report. Counted from the PDF in reports/ where it is there; for GEMS, HRUM, MBAP and KKGI the PDF is not in reports/ yet and the count is from a public listing of the report, to be replaced when the file is added.",
- "peers": ["AADI", "BYAN", "GEMS", "HRUM", "INDY", "ITMG", "KKGI", "MBAP", "PTBA"],
- "heldOut": {"BUMI": "The 2025 reading took the parent company's tables (94 employees). The mining subsidiaries, where almost all of the group's workers are, are printed separately and need their own reading before Bumi Resources can be compared with the others."},
+ "_note": "One entry per company in the analysis. url and pages: the 2025 report (for the coal companies, the peer year). docs: other years as [public link or null, pages]; null where the report was fetched into reports/ without its link being recorded. Contractors (industry 'Mining contractor') are left out of the peer charts, which compare coal mining companies.",
+ "peers": [
+  "AADI",
+  "BYAN",
+  "GEMS",
+  "HRUM",
+  "INDY",
+  "ITMG",
+  "KKGI",
+  "MBAP",
+  "PTBA"
+ ],
+ "heldOut": {
+  "BUMI": "The 2025 reading took the parent company's tables (94 employees). The mining subsidiaries, where almost all of the group's workers are, are printed separately and need their own reading before Bumi Resources can be compared with the others."
+ },
  "companies": {
-  "AADI": {"name": "Adaro Andalan Indonesia", "pages": 188, "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf"},
-  "BYAN": {"name": "Bayan Resources", "pages": 162, "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf"},
-  "GEMS": {"name": "Golden Energy Mines", "pages": 386, "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf"},
-  "HRUM": {"name": "Harum Energy", "pages": 158, "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf"},
-  "INDY": {"name": "Indika Energy", "pages": 178, "url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/04/Indika-Energy-2025-Sustainability-Report.pdf"},
-  "ITMG": {"name": "Indo Tambangraya Megah", "pages": 188, "url": null},
-  "KKGI": {"name": "Resource Alam Indonesia", "pages": 118, "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf"},
-  "MBAP": {"name": "Mitrabara Adiperdana", "pages": 190, "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf"},
-  "PTBA": {"name": "Bukit Asam", "pages": 532, "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf"}
+  "AADI": {
+   "name": "Adaro Andalan Indonesia",
+   "pages": 188,
+   "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf",
+   "docs": {
+    "2024": [
+     null,
+     236
+    ]
+   }
+  },
+  "BYAN": {
+   "name": "Bayan Resources",
+   "pages": 162,
+   "url": "https://www.bayan.com.sg/cfind/source/files/annual-report/sustanaibility-report/sustainability-report-byan-2025-ojk.pdf",
+   "docs": {
+    "2022": [
+     null,
+     130
+    ],
+    "2024": [
+     null,
+     146
+    ]
+   }
+  },
+  "GEMS": {
+   "name": "Golden Energy Mines",
+   "pages": 386,
+   "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf",
+   "docs": {
+    "2022": [
+     "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf",
+     274
+    ],
+    "2023": [
+     "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf",
+     291
+    ]
+   }
+  },
+  "HRUM": {
+   "name": "Harum Energy",
+   "pages": 158,
+   "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf",
+   "docs": {
+    "2022": [
+     "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf",
+     103
+    ],
+    "2023": [
+     "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf",
+     116
+    ],
+    "2024": [
+     "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf",
+     121
+    ]
+   }
+  },
+  "INDY": {
+   "name": "Indika Energy",
+   "pages": 178,
+   "url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/04/Indika-Energy-2025-Sustainability-Report.pdf",
+   "docs": {
+    "2023": [
+     "https://www.indikaenergy.co.id/wp-content/uploads/2024/04/2023-Indika-Energy-Sustainability-Report.pdf",
+     144
+    ],
+    "2024": [
+     "https://www.indikaenergy.co.id/wp-content/uploads/2025/04/2024-Indika-Energy-Sustainability-Report-1.pdf",
+     204
+    ]
+   }
+  },
+  "ITMG": {
+   "name": "Indo Tambangraya Megah",
+   "pages": 188,
+   "url": null,
+   "docs": {
+    "2023": [
+     "https://www.itmg.co.id/files/sustainability_assets/SR%20ITM%202023.pdf",
+     168
+    ]
+   }
+  },
+  "KKGI": {
+   "name": "Resource Alam Indonesia",
+   "pages": 118,
+   "url": "https://raintbk.com/wp-content/uploads/2026/04/Sustainability-Report-Rain-Tbk-KKGI-2025.pdf",
+   "docs": {
+    "2022": [
+     "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2022.pdf",
+     92
+    ],
+    "2023": [
+     "https://raintbk.com/wp-content/uploads/2025/02/Sustainability-Report-Rain-Tbk-KKGI-2023.pdf",
+     84
+    ],
+    "2024": [
+     "https://raintbk.com/wp-content/uploads/2025/04/Sustainability-Report-Rain-Tbk-KKGI-2024.pdf",
+     106
+    ]
+   }
+  },
+  "MBAP": {
+   "name": "Mitrabara Adiperdana",
+   "pages": 190,
+   "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf",
+   "docs": {
+    "2023": [
+     "https://cms.mitrabaraadiperdana.co.id/storage/files/SR%202023%20MBAP.pdf",
+     122
+    ],
+    "2024": [
+     "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MBAP%20SR%202024%2029%20APRIL%202025%20OJK.pdf",
+     136
+    ]
+   }
+  },
+  "PTBA": {
+   "name": "Bukit Asam",
+   "pages": 532,
+   "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf",
+   "docs": {
+    "2022": [
+     null,
+     406
+    ],
+    "2023": [
+     null,
+     411
+    ],
+    "2024": [
+     null,
+     482
+    ]
+   }
+  },
+  "UNTR": {
+   "name": "United Tractors",
+   "pages": null,
+   "url": null,
+   "industry": "Mining contractor",
+   "docs": {
+    "2023": [
+     "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf",
+     292
+    ],
+    "2024": [
+     "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf",
+     290
+    ],
+    "2025": [
+     "https://www.unitedtractors.com/wp-content/uploads/2026/04/United-Tractors_2025SR.pdf",
+     298
+    ]
+   }
+  },
+  "DOID": {
+   "name": "BUMA Internasional Grup (Delta Dunia Makmur)",
+   "pages": null,
+   "url": null,
+   "industry": "Mining contractor",
+   "docs": {
+    "2022": [
+     "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf",
+     213
+    ],
+    "2023": [
+     "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf",
+     274
+    ],
+    "2024": [
+     "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf",
+     232
+    ]
+   }
+  }
  },
  "basis": {
-  "T01": {"BYAN": "per employee trained", "GEMS": "per employee trained", "KKGI": "per employee trained"},
-  "I01": {"PTBA": "permanent employees only"},
-  "I02": {"INDY": "senior management only"}
+  "T01": {
+   "BYAN": "per employee trained",
+   "GEMS": "per employee trained",
+   "KKGI": "per employee trained"
+  },
+  "I01": {
+   "PTBA": "permanent employees only"
+  },
+  "I02": {
+   "INDY": "senior management only"
+  }
  }
 }

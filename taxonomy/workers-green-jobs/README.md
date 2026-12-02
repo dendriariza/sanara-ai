@@ -12,8 +12,12 @@ company in a declining sector does print about its workers.
 - `readings/<TICKER>.json`: a longer reading of one company's reports over several years, with page references: multi-year
   series, the transition module, revisions between reports, figures printed two ways, and any of the 50 datapoints the first
   reading missed (`added`). One so far: Indika Energy, 2023 to 2025.
-- `python3 -I pipeline/wgj_analysis.py` combines the latest `qc_exports/QC_<TICKER>_run_*.xlsx` of each company with the readings
-  and writes `lib/wgj/analysis.json`, which the Analysis pages read.
+- `python3 -I pipeline/wgj_analysis.py` reads every `qc_exports/QC_<TICKER>_run_*.xlsx`, keeps the latest run's rows for each
+  company and reporting year, combines them with the readings, and writes `lib/wgj/analysis.json`, which the Analysis pages read.
+  The latest year is each company's main view; with two or more years a company also gets time series (contract mix,
+  outsourced share, women, training, turnover, fatalities, disclosure count) and a check of yearly totals and large moves.
+  Peer charts compare the coal mining companies on 2025. Mining contractors (United Tractors, BUMA) get their own pages
+  and series but are not in the peer charts.
 
 Rules specific to this analysis
 - A job is green only when the report says so. Roles matched to the national green occupation list are SANARA's match and are
@@ -28,5 +32,6 @@ Rules specific to this analysis
 Open
 - Every figure is unreviewed. Indika Energy's longer reading was done from the reports' text in one sitting.
 - The transition module has not been run through the extraction pipeline; `pipeline/ce_profile.py` is the model for doing so.
-- Multi-year reports are in `reports/` for Bukit Asam, Bumi Resources, Bayan Resources and Adaro Andalan; they have not been read
-  for trends or the transition module yet.
+- Public links for the 2022 to 2024 reports of Bukit Asam, Bayan Resources and Adaro Andalan were not recorded when they were
+  fetched; those years are cited without a link until they are added to `companies.json`.
+- Nothing is filled in between years, and no series is adjusted when a report changes its basis; large moves are listed instead.
