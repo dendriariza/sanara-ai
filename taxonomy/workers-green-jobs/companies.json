@@ -1,5 +1,5 @@
 {
- "_note": "One entry per company in the analysis. url and pages: the 2025 report (for the coal companies, the peer year). docs: other years as [public link or null, pages]; null where the report was fetched into reports/ without its link being recorded. Contractors (industry 'Mining contractor') are left out of the peer charts, which compare coal mining companies.",
+ "_note": "One entry per company in the analysis. url and pages: the 2025 report (for the coal companies, the peer year). docs: other years as [public link or null, pages]; null where the report was fetched into reports/ without its link being recorded. Contractors (industry 'Mining contractor') are left out of the peer charts, which compare coal mining companies. Group holdings (ADRO, CUAN, DSSA) and ADMR are left out of the peer charts as well: their figures consolidate subsidiaries that have their own entries (AADI until its 2024 spin-off, PTRO, GEMS) or sit inside a listed parent (ADMR in ADRO), so ranking them beside those companies would count the same workers twice.",
  "peers": [
   "AADI",
   "BYAN",
@@ -9,7 +9,8 @@
   "ITMG",
   "KKGI",
   "MBAP",
-  "PTBA"
+  "PTBA",
+  "SMMT"
  ],
  "heldOut": {
   "BUMI": "The 2025 reading took the parent company's tables (94 employees). The mining subsidiaries, where almost all of the group's workers are, are printed separately and need their own reading before Bumi Resources can be compared with the others."
@@ -193,6 +194,133 @@
      232
     ]
    }
+  },
+  "ADRO": {
+   "name": "Alamtri Resources Indonesia",
+   "industry": "Coal and minerals holding",
+   "pages": 286,
+   "url": "https://www.alamtri.com/files/news/berkas/2356/ADRO%20Sustainability%20Report%202025.pdf",
+   "docs": {
+    "2022": [
+     null,
+     207
+    ],
+    "2023": [
+     null,
+     324
+    ],
+    "2024": [
+     null,
+     413
+    ]
+   }
+  },
+  "ADMR": {
+   "name": "Alamtri Minerals Indonesia",
+   "industry": "Metallurgical coal",
+   "pages": 254,
+   "url": "https://alamtriminerals.id/uploads/documents/dfztb13KC8KxGdwilPdXgfNEnjliBH7bJ1W7q39U.pdf",
+   "docs": {
+    "2022": [
+     "https://alamtriminerals.id/uploads/documents/Oq2lhfuAZOdxwL2wRk8Ft6ydDmxWHfNn997lI3ON.pdf",
+     136
+    ],
+    "2023": [
+     "https://alamtriminerals.id/uploads/documents/eiN9P3a9ezN3VMMzuj29g5MaJHpZLtqWRnUh32kv.pdf",
+     213
+    ],
+    "2024": [
+     "https://alamtriminerals.id/uploads/documents/UWFapWmqC4f7DZ62DWu5cA9Hi51ZbhZpT9LP5FGj.pdf",
+     301
+    ]
+   }
+  },
+  "PTRO": {
+   "name": "Petrosea",
+   "industry": "Mining contractor",
+   "pages": 137,
+   "url": "https://petrosea.com/wp-content/uploads/2026/03/PTRO_Sustainability_Report-2025-.pdf",
+   "docs": {
+    "2022": [
+     "https://petrosea.com/wp-content/uploads/2023/04/PTRO_Sustainability-Report_2022-.pdf",
+     79
+    ],
+    "2023": [
+     "https://petrosea.com/wp-content/uploads/2025/01/PTRO_Sustainability_Report_2023_-_.pdf",
+     92
+    ],
+    "2024": [
+     "https://petrosea.com/wp-content/uploads/2025/03/PTRO_Sustainability-Report-2024_.pdf",
+     113
+    ]
+   }
+  },
+  "MYOH": {
+   "name": "Samindo Resources",
+   "industry": "Mining contractor",
+   "pages": 90,
+   "url": "https://www.samindoresources.com/res/fiona/drive/uploads/MYOH%20-%20Sustainability%20Report%202025.pdf",
+   "docs": {
+    "2022": [
+     "https://www.samindoresources.com/res/fiona/drive/uploads/SR%202022%20MYOH.pdf",
+     80
+    ],
+    "2023": [
+     "https://www.samindoresources.com/res/fiona/drive/uploads/SR%202023%20%23%20MYOH.pdf",
+     78
+    ],
+    "2024": [
+     "https://www.samindoresources.com/res/fiona/drive/uploads/SR%202024%20MYOH.pdf",
+     84
+    ]
+   }
+  },
+  "CUAN": {
+   "name": "Petrindo Jaya Kreasi",
+   "industry": "Coal and mining services holding",
+   "pages": 92,
+   "url": "https://petrindo.co.id/wp-content/uploads/2026/05/30April2026_CUAN_Sustainability-Report-2025.pdf",
+   "docs": {
+    "2022": [
+     "https://petrindo.co.id/wp-content/uploads/2026/01/Petrindo-ARSR-2022.pdf",
+     234
+    ],
+    "2023": [
+     "https://petrindo.co.id/wp-content/uploads/2026/01/Petrindo-SR-2023-240430-1.pdf",
+     56
+    ],
+    "2024": [
+     "https://petrindo.co.id/wp-content/uploads/2026/01/CUAN_Sustainability-Report-2024.pdf",
+     54
+    ]
+   }
+  },
+  "DSSA": {
+   "name": "Dian Swastatika Sentosa",
+   "industry": "Coal and energy holding",
+   "pages": 622,
+   "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2025.pdf",
+   "docs": {
+    "2022": [
+     "https://dssa.co.id/documents/Annual_Report_DSSA_2022.pdf",
+     513
+    ],
+    "2023": [
+     "https://dssa.co.id/documents/Annual_Report_DSSA_2023.pdf",
+     599
+    ],
+    "2024": [
+     "https://dssa.co.id/documents/Annual_Report_DSSA_2024.pdf",
+     590
+    ]
+   }
+  },
+  "SMMT": {
+   "name": "Golden Eagle Energy",
+   "industry": "Coal mining",
+   "pages": 299,
+   "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf",
+   "docs": {}
   }
  },
  "basis": {
