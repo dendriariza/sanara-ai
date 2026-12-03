@@ -696,6 +696,24 @@ def choose_pages(path, pages, defs, max_pages):
     return locate(pages, defs, max_pages)
 
 
+def submit_doc(path, spec, max_pages):
+    """First half of a multi-report run: build the page requests of one report and submit them as batches without waiting.
+    The requests are dropped once submitted, so memory holds one report's page images at a time. Returns the batch ids."""
+    import pymupdf as fitz
+    from llm import collecting, prefetch
+    pdf = fitz.open(ROOT / path); pages = clean_document(pdf); pmap = {p["page"]: p for p in pages}
+    chosen = choose_pages(path, pages, spec["datapoints"], max_pages); m = doc_meta(path)
+    def render(page_no, long_side=1568):
+        pg = pdf[page_no - 1]; z = long_side / max(pg.rect.width, pg.rect.height, 1)
+        return pg.get_pixmap(matrix=fitz.Matrix(z, z), alpha=False).tobytes("jpeg", jpg_quality=88)
+    system = SYSTEM + "\n" + catalogue(spec["datapoints"])
+    with collecting() as reqs:
+        for c in chosen:
+            read_page((c["page"], pmap[c["page"]]["clean"] or pmap[c["page"]]["raw"], pmap[c["page"]]["layout"], m["ticker"], m["fy"], system, render, None))
+    print(f"{path}: {len(pages)} pages; {len(chosen)} chosen; {len(reqs)} requests", flush=True)
+    return prefetch(reqs, f"{RUN_PREFIX} {path}", wait=False)
+
+
 def read_doc(path, spec, budget, max_pages, only_pages=None, replay=None):
     """Read one report with the model (or from stored readings). Returns the payload that is saved under runs/."""
     import pymupdf as fitz
@@ -928,7 +946,15 @@ def main():
     use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())
     new = []
-    for path in [x.strip() for x in a.doc.split(",") if x.strip()]:
+    paths = [x.strip() for x in a.doc.split(",") if x.strip()]
+    if len(paths) > 1 and not (a.locate_only or a.replay or a.pages):
+        # submit every report's pages first, then wait once: the batches run side by side instead of one report after another.
+        # read_doc below then finds the answers stored and only assembles them.
+        from llm import wait_for
+        ids = []
+        for path in paths: ids += submit_doc(path, spec, a.max_pages)
+        wait_for(ids, f"{RUN_PREFIX} {len(paths)} reports")
+    for path in paths:
         if a.locate_only:
             import pymupdf as fitz
             pages = clean_document(fitz.open(ROOT / path))

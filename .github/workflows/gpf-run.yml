@@ -16,7 +16,7 @@ concurrency: { group: gpf-run, cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 300   # batches usually finish within an hour; the API allows up to 24 h
+    timeout-minutes: 360   # the most a GitHub-hosted job may run; batches usually finish within an hour
     permissions:
       contents: write
     env:

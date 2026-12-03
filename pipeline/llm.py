@@ -162,16 +162,18 @@ def _wait(batch_ids, label):
     if c: c.close()
 
 
-def prefetch(requests, label="batch"):
+def prefetch(requests, label="batch", wait=True):
     """requests: list of (model, system_static, system_dynamic, user, tool_name, schema, max_tokens).
-    Sends the ones not already answered as Message Batches and waits for them. No-op when batch mode is off."""
-    if not BATCH or not requests: return
+    Sends the ones not already answered as Message Batches and waits for them. No-op when batch mode is off.
+    wait=False: submit and return the batch ids without waiting, so several documents' batches run side by side;
+    call wait_for(ids) once all are submitted."""
+    if not BATCH or not requests: return []
     todo = {}
     for r in requests:
         p = _params(*r); todo.setdefault(_key(p), p)
     _load_stored([k for k in todo if k not in _results])
     todo = {k: p for k, p in todo.items() if k not in _results}
-    if not todo: print(f"[llm] {label}: all {len(requests)} requests already answered", flush=True); return
+    if not todo: print(f"[llm] {label}: all {len(requests)} requests already answered", flush=True); return []
     c = _store(); waiting = []
     if c:   # a batch still running from an earlier attempt that holds these requests: wait for it instead of resending
         # no `with c:` here: leaving a psycopg connection block closes the connection, and it is used again below
@@ -189,7 +191,13 @@ def prefetch(requests, label="batch"):
         if c: c.execute("insert into llm_batches (batch_id, label, keys) values (%s,%s,%s)", (b.id, label, [k for k, _ in ch]))
         print(f"[llm] {label}: batch {b.id} submitted with {len(ch)} requests", flush=True)
     if c: c.close()
-    _wait(waiting, label)
+    if wait: _wait(waiting, label)
+    return waiting
+
+
+def wait_for(batch_ids, label="batches"):
+    """Wait for batches submitted with prefetch(..., wait=False) and keep their answers."""
+    if BATCH and batch_ids: _wait(list(dict.fromkeys(batch_ids)), label)
 
 
 @contextmanager
