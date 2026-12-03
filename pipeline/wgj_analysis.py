@@ -366,9 +366,10 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
             add({"id": "ts_workers", "title": "Employees by contract, and workers who are not employees", "kind": "stack", "unit": "People", "x": X,
                  "series": [{"key": "perm", "label": "Permanent employees", "slot": 1, "values": perm},
                             {"key": "fixed", "label": "Fixed-term employees", "slot": 2, "values": fixed},
-                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}],
-                 "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
-                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])}, "caveat": BASIS})
+                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}], "totalOf": ["perm", "fixed"],
+                 "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
+                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])},
+                 "caveat": " ".join(filter(None, [C.get("breaks", {}).get(t, {}).get("ts_workers"), BASIS]))})
             put("ts_workers", ["investor", "workforce"])
         emp = col("ts_outsourced", "G10")
         share = [round(o / (e + o) * 100, 1) if o is not None and e else None for e, o in zip(emp, outs)]

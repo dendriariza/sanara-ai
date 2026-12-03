@@ -10,7 +10,7 @@ export type Series = { key: string; label: string; slot: number; values: (number
 export type Chart = {
   id: string; title: string; kind: string; unit: string; x: string[]; series: Series[]; method: string; caveat?: string | null;
   sources: { label: string; url: string | null }[]; badge?: string; figUnit?: string; lenses: Record<string, Lens>;
-  stats?: { label: string; value: string; note: string }[];
+  stats?: { label: string; value: string; note: string }[]; totalOf?: string[];
   rows?: { id: string; name: string; answer: string; quote: string | null; ref: string | null }[];
   arith?: { name: string; year: number; result: string; detail: string }[];
   conflicts?: { name: string; year: number; detail: string }[];
@@ -137,7 +137,16 @@ function StackChart({ c, lens, share = false }: { c: Chart; lens: Lens; share?: 
         return (
           <g key={lab}>
             {segs}
-            {!share && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12.5} fill={INK}>{fmt(totals[i])}</text>}
+            {!share && !c.totalOf && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12.5} fill={INK}>{fmt(totals[i])}</text>}
+            {!share && c.totalOf && (() => {
+              // label only the series that make one total (employees), and show the rest (contractors) as their own "+n"
+              const inT = c.series.filter((s) => c.totalOf!.includes(s.key)), rest = c.series.filter((s) => !c.totalOf!.includes(s.key));
+              const sub = inT.reduce((a, s) => a + (s.values[i] ?? 0), 0), extra = rest.reduce((a, s) => a + (s.values[i] ?? 0), 0);
+              return <>
+                {sub > 0 && <text x={X(i) + (extra > 0 ? bw / 2 + 6 : 0)} y={extra > 0 ? Yv(sub) + 4 : Yv(sub) - 8} textAnchor={extra > 0 ? "start" : "middle"} fontSize={12.5} fill={INK}>{fmt(sub)}</text>}
+                {extra > 0 && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12} fill={INK3}>{`+${fmt(extra)}`}</text>}
+              </>;
+            })()}
             <text x={X(i)} y={h - 8} textAnchor="middle" fontSize={12} fill={INK3}>{lab}</text>
           </g>
         );

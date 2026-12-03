@@ -356,5 +356,11 @@
     "I02": "The report says nearly 20% of executives are 'assumed to be female' (p. 206): an estimate, not a count."
    }
   }
+ },
+ "breaks": {
+  "_about": "Changes in what a company counts from one year to the next, shown above the chart's general caveat. Keyed by ticker, then chart id.",
+  "HRUM": {
+   "ts_workers": "2023 and earlier exclude the nickel subsidiaries IMI, WMI and BSE (SR 2025 p. 20, note 3); from 2024 they are included, so the rise from 785 to 3,667 employees is a change in what is counted, not hiring."
+  }
  }
 }
