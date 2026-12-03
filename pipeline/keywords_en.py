@@ -27,7 +27,9 @@ KEYWORDS_EN = {
     "C03": ["gender pay", "ratio of basic salary", "remuneration of women to men", "equal pay", "pay gap", "salary ratio"],
     "J01": ["permanent employees", "permanent employee", "permanent staff"],
     "J02": ["contract employees", "non-permanent", "fixed-term", "temporary employees"],
-    "J03": ["outsourced", "outsourcing", "third-party workers", "workers who are not employees", "non-employee workers"],
+    # reports also write "Non-Employees Workers", "Subkontraktor / Subcontractor" or only the GRI 2-8 code beside the table
+    "J03": ["outsourced", "outsourcing", "third-party workers", "workers who are not employees", "non-employee workers", "non-employees workers",
+            "subcontractor workers", "subcontractor", "GRI 2-8", "tenaga kerja bukan karyawan", "pekerja yang bukan karyawan", "subkontraktor", "alih daya"],
     "J04a": ["fatalities", "fatality", "fatal accident", "zero fatality", "zero accident", "work-related death"],
     "J04b": ["contractor fatalities", "contractor fatality", "fatalities among contractors"],
     "J05": ["LTIFR", "lost time injury", "frequency rate", "safe man hours", "injury rate"],

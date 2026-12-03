@@ -25,6 +25,10 @@ on:
         description: "stop the run when the estimated spend reaches this (USD)"
         required: false
         default: "25"
+      only:
+        description: "datapoint ids to look for, comma-separated (targeted re-run, e.g. J03); empty = all"
+        required: false
+        default: ""
       export_qc:
         description: "export QC workbooks as a downloadable artifact"
         type: boolean
@@ -83,11 +87,14 @@ jobs:
       - name: Triage + extract
         if: steps.docs.outputs.docs != ''
         shell: bash
+        env:
+          ONLY: ${{ github.event.inputs.only }}
         run: |
           set -o pipefail
           args=""
           for d in ${{ steps.docs.outputs.docs }}; do args="$args --doc $d"; done
           [ -n "${{ github.event.inputs.limit }}" ] && args="$args --limit ${{ github.event.inputs.limit }}"
+          if [ -n "$ONLY" ]; then case "$ONLY" in *[!A-Za-z0-9,]*) echo "only: ids and commas only"; exit 1;; esac; args="$args --only $ONLY"; fi
           python3 -I pipeline/extract.py $args --min-conf "${{ github.event.inputs.min_conf || '0.5' }}" \
             --budget "${{ github.event.inputs.budget_usd || '25' }}" | tee extract.log
           rid=$(grep -o 'run_[0-9T_a-f]*' extract.log | tail -1)

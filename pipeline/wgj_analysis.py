@@ -52,6 +52,13 @@ def load_all():
                 "disclosed": str(d["Disclosure Status"] or "").startswith("Disclosed")}
         for (t, y), rows_ in byyear.items():
             out.setdefault(t, {})[y] = rows_; files.setdefault(t, {})[y] = pathlib.Path(f).name
+    # values a page check found to be misread: kept out of every chart, with the reason (companies.json "rejected")
+    C = json.loads((TAX / "companies.json").read_text())
+    for t, years in C.get("rejected", {}).items():
+        for y, ids in years.items():
+            for k, why in ids.items():
+                r = out.get(t, {}).get(int(y), {}).get(k)
+                if r: r.update(disclosed=False, status="Rejected on page check", note=why)
     return out, files
 
 
@@ -319,14 +326,14 @@ def build_company(t, qc, C, peers, reading, allyears):
         held.append({"item": "The transition module" if len(yrs) > 1 else "Trends over several years and the transition module", "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only." if len(yrs) > 1 else
                      f"Only the {Y} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
 
-    trends(t, series, yrs, bool(reading), add, used, lens_charts)
+    trends(t, series, yrs, bool(reading), add, used, lens_charts, C)
     ids = {c["id"] for c in charts}
     today = datetime.date.today()
     return {"company": {"ticker": t, "name": name, "industry": C["companies"][t].get("industry", "Coal mining")}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
             "lenses": [{"key": k, "name": n, "question": qn, "charts": [c for c in lens_charts[k] if c in ids]} for k, n, qn in LENSES],
             "headline": headline, "charts": charts, "heldBack": held, "documents": documents}
 
-def trends(t, series, yrs, has_reading, add, used, lens_charts):
+def trends(t, series, yrs, has_reading, add, used, lens_charts, C):
     """Time series from the 50-datapoint readings of each year's report. Nothing is filled in between years: a year whose report
     does not print a figure is left empty. A company with a longer reading keeps its own series and gets the disclosure count only."""
     if len(yrs) < 2: return
@@ -359,9 +366,10 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
             add({"id": "ts_workers", "title": "Employees by contract, and workers who are not employees", "kind": "stack", "unit": "People", "x": X,
                  "series": [{"key": "perm", "label": "Permanent employees", "slot": 1, "values": perm},
                             {"key": "fixed", "label": "Fixed-term employees", "slot": 2, "values": fixed},
-                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}],
-                 "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
-                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])}, "caveat": BASIS})
+                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}], "totalOf": ["perm", "fixed"],
+                 "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
+                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])},
+                 "caveat": " ".join(filter(None, [C.get("breaks", {}).get(t, {}).get("ts_workers"), BASIS]))})
             put("ts_workers", ["investor", "workforce"])
         emp = col("ts_outsourced", "G10")
         share = [round(o / (e + o) * 100, 1) if o is not None and e else None for e, o in zip(emp, outs)]

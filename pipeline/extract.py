@@ -316,6 +316,7 @@ def main():
     ap.add_argument("--budget", type=float, default=float(os.environ.get("RUN_BUDGET_USD") or 25), help="stop when estimated spend reaches this (USD)")
     ap.add_argument("--no-images", action="store_true", help="second pass reads the text again instead of the page image")
     ap.add_argument("--no-family", action="store_true", help="do not ask workforce datapoints together")
+    ap.add_argument("--only", help="comma-separated datapoint ids: look only for these (a targeted re-run after a keyword fix)")
     ap.add_argument("--fallback-pages", type=int, default=3, help="datapoints the triage model confirmed nowhere: send their top-N keyword pages anyway")
     a = ap.parse_args()
     with db() as conn, conn.cursor() as cur:
@@ -334,6 +335,11 @@ def main():
             if not r: sys.exit(f"unknown doc_id {doc_id}")
             ticker, fy, tier = r[0], a.fy or r[1], r[2]
             doc_tax = taxonomy
+            if a.only:
+                keep = {x.strip() for x in a.only.split(",") if x.strip()}
+                doc_tax = [i for i in taxonomy if i["indicator_id"] in keep]
+                if not doc_tax: sys.exit(f"--only {a.only}: no such datapoint")
+                print(f"{doc_id}: looking only for {', '.join(i['indicator_id'] for i in doc_tax)}", flush=True)
             if tier == 2:
                 # Tier 2 (official website) only fills gaps: datapoints with no current value for this issuer/year
                 cur.execute("""select indicator_id from observations where ticker=%s and period_fy=%s and superseded_by is null and is_sample=false
@@ -341,7 +347,7 @@ def main():
                                union select indicator_id from extractions where ticker=%s and period_fy=%s and qc_primary and qc_status='pending'
                                  and source_kind='page'""", (ticker, fy, ticker, fy))
                 have = {x[0] for x in cur.fetchall()}
-                doc_tax = [i for i in taxonomy if i["indicator_id"] not in have]
+                doc_tax = [i for i in doc_tax if i["indicator_id"] not in have]
                 print(f"{doc_id}: Tier 2 website — looking only for {len(doc_tax)} datapoints with no value yet: {', '.join(i['indicator_id'] for i in doc_tax)}", flush=True)
             if not a.skip_triage:
                 n, sent, usage = run_triage(cur, run_id, doc_id, doc_tax, a.min_conf)
