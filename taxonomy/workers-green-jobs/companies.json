@@ -333,7 +333,15 @@
    "PTBA": "permanent employees only"
   },
   "I02": {
-   "INDY": "senior management only"
+   "INDY": "senior management only",
+   "DOID": "2024: share of leadership positions; other years: management table"
+  },
+  "P01": {
+   "HRUM": "leavers divided by average headcount; 2024-25 include churn at the nickel operations (2,384 and 3,035 leavers)",
+   "KKGI": "printed table rate; the 2025 report's text says under 1%, its own table says 33.74%"
+  },
+  "J03": {
+   "PTBA": "the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351)"
   }
  },
  "rejected": {
@@ -341,6 +349,11 @@
    "2024": {
     "J01": "Read from a benefits table (p. 92) that counts the parent company's own staff only (15 + 14 permanent, 6 + 2 contract). The group's 2,013 employees are not split by contract on that page.",
     "J02": "Read from a benefits table (p. 92) that counts the parent company's own staff only (15 + 14 permanent, 6 + 2 contract). The group's 2,013 employees are not split by contract on that page."
+   }
+  },
+  "UNTR": {
+   "2023": {
+    "I02": "The report says nearly 20% of executives are 'assumed to be female' (p. 206): an estimate, not a count."
    }
   }
  }

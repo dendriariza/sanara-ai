@@ -151,7 +151,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -1296,7 +1296,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -2385,7 +2385,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -3583,7 +3583,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -4854,7 +4854,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -6334,7 +6334,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -7528,7 +7528,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -8711,7 +8711,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -9873,7 +9873,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -9901,7 +9901,7 @@
       "pins": [
        {
         "n": 1,
-        "x": "Bukit Asam",
+        "x": "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
         "series": null,
         "text": "Bukit Asam: 78.7%, the highest of the 6 companies that print the figure."
        }
@@ -11522,7 +11522,7 @@
       "label": "Women, % of management",
       "slot": 2,
       "values": [
-       20.0,
+       null,
        8.99,
        9.45
       ]
@@ -11531,7 +11531,7 @@
     "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
     "lenses": {
      "workforce": {
-      "reading": "Women: 3.6% in 2025, against 3.3% in 2024; in management: 9.4% in 2025, against 20.0% in 2023."
+      "reading": "Women: 3.6% in 2025, against 3.3% in 2024; in management: 9.4% in 2025, against 9.0% in 2024."
      }
     },
     "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
@@ -11543,10 +11543,6 @@
      {
       "label": "Sustainability Report 2024, p. 224",
       "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
-     },
-     {
-      "label": "Sustainability Report 2023, p. 206",
-      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
      }
     ]
    },
@@ -11717,11 +11713,6 @@
     "conflicts": [],
     "restated": [
      {
-      "name": "Women, % of management",
-      "year": 2024,
-      "detail": "8.99 in 2024 against 20 in 2023: a change of -55%. A change this large often means the report counted differently."
-     },
-     {
       "name": "Employee turnover",
       "year": 2025,
       "detail": "7.09 in 2025 against 2.2 in 2023: a change of 222%. A change this large often means the report counted differently."
@@ -11736,7 +11727,7 @@
     "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
     "lenses": {
      "disclosure": {
-      "reading": "2 of 2 yearly totals tie. 3 year-on-year moves of half or more."
+      "reading": "2 of 2 yearly totals tie. 2 year-on-year moves of half or more."
      }
     },
     "sources": [
@@ -11749,8 +11740,8 @@
       "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
      },
      {
-      "label": "Sustainability Report 2023, p. 206, 217",
-      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
+      "label": "Sustainability Report 2023, p. 217",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=217"
      }
     ],
     "caveat": null
@@ -11771,7 +11762,7 @@
       "label": "All datapoints",
       "slot": 1,
       "values": [
-       16,
+       15,
        16,
        19
       ]
@@ -11790,7 +11781,7 @@
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "19 in 2025 against 16 in 2023. Green-jobs datapoints: 0 in 2025."
+      "reading": "19 in 2025 against 15 in 2023. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -17444,7 +17435,7 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
