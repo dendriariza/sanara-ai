@@ -40,8 +40,11 @@ def main():
     spec = json.loads(TERMS.read_text()); cats = spec["categories"]
     C = json.loads(COMPANIES.read_text())["companies"]
     coal = [t for t, v in C.items() if v.get("industry", "Coal mining") != "Banking"]
-    # role words match whole words only ("analis" must not match "analisis"); stems ending in a hyphen-free prefix are listed in full
-    role = re.compile(r"(?i)\b(?:%s)\b" % "|".join(re.escape(w) + (r"\w*" if w in ("competenc", "certif") else "") for w in sorted(spec["role_words"], key=len, reverse=True))); cat_rx = {k: rx(v["terms"]) for k, v in cats.items()}
+    role = re.compile(r"(?i)\b(?:%s)s?\b" % "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in sorted(spec["role_words"], key=len, reverse=True)))
+    cred = re.compile(r"(?i)\b(?:%s)\w*" % "|".join(re.escape(w) for w in sorted(spec["credential_words"], key=len, reverse=True)))
+    outsider = re.compile(r"(?i)\b(?:%s)\b" % "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in sorted(spec["outsider_words"], key=len, reverse=True)))
+    topic_only = {t.lower() for t in spec["topic_only_terms"]}
+    cat_rx = {k: rx(v["terms"]) for k, v in cats.items()}
     out = {"categories": {k: {"name": v["name"], "tier": v["tier"], "terms": len(v["terms"])} for k, v in cats.items()}, "companies": {}}
     for t in sorted(coal):
         for pdf in sorted(glob.glob(f"{a.reports}/{t}_*_20??.pdf")):
@@ -55,22 +58,32 @@ def main():
             skip = {l for l, n in seen.items() if n >= 8 and l}
             res = {}
             for k, r in cat_rx.items():
-                pg, rolehits, topichits, found, lines = set(), 0, 0, defaultdict(int), []
+                pg, cnt, found, lines, roles = set(), {"role": 0, "credential": 0, "topic": 0}, defaultdict(int), [], {}
                 for i, text in enumerate(pp, 1):
                     for line in text.splitlines():
                         hs = list(r.finditer(line))
                         if not hs or re.sub(r"[\d\s]+", " ", line).strip().lower() in skip: continue
-                        pg.add(i); near = 0
+                        pg.add(i); out_line = bool(outsider.search(line)); kinds = set()
                         for h in hs:
-                            found[re.sub(r"\s+", " ", h.group(0).lower())] += 1
-                            # a role word inside the term or within 40 characters either side of it
-                            if role.search(line[max(0, h.start() - 40):h.end() + 40]): near += 1
-                        rolehits += near; topichits += len(hs) - near
-                        if near and len(lines) < MAX_LINES: lines.append({"page": i, "text": re.sub(r"\s+", " ", line).strip()[:220]})
-                res[k] = {"pages": len(pg), "roleHits": rolehits, "topicHits": topichits,
-                          "terms": dict(sorted(found.items(), key=lambda x: -x[1])[:15]), "lines": lines}
+                            term = re.sub(r"\s+", " ", h.group(0).lower()); found[term] += 1
+                            lo, hi = max(0, h.start() - 40), h.end() + 40
+                            rm = None if out_line else next((m for m in role.finditer(line, lo, hi)), None)
+                            if rm and (term not in topic_only or role.search(h.group(0))):
+                                kind = "role"
+                                # the role as written: from the term to the role word beside it
+                                phrase = re.sub(r"\s+", " ", line[min(h.start(), rm.start()):max(h.end(), rm.end())]).strip(" .,;:()-•").lower()
+                                e = roles.setdefault(phrase, {"role": phrase, "mentions": 0, "pages": set()}); e["mentions"] += 1; e["pages"].add(i)
+                            elif cred.search(line, lo, hi): kind = "credential"
+                            else: kind = "topic"
+                            cnt[kind] += 1; kinds.add(kind)
+                        k_ = "role" if "role" in kinds else "credential" if "credential" in kinds else None
+                        if k_ and sum(1 for l in lines if l["kind"] == k_) < MAX_LINES // 2:
+                            lines.append({"page": i, "kind": k_, "text": re.sub(r"\s+", " ", line).strip()[:220]})
+                rl = sorted(({"role": e["role"], "mentions": e["mentions"], "pages": sorted(e["pages"])[:8]} for e in roles.values()), key=lambda x: -x["mentions"])
+                res[k] = {"pages": len(pg), "distinctRoles": len(rl), "roleHits": cnt["role"], "credentialHits": cnt["credential"], "topicHits": cnt["topic"],
+                          "roles": rl[:40], "terms": dict(sorted(found.items(), key=lambda x: -x[1])[:15]), "lines": lines}
             out["companies"].setdefault(t, {})[year] = {"doc": f"{kind} {year}", "pages": len(pp), "categories": res}
-            print(f"{t} {year} ({len(pp)} pages): " + ", ".join(f"{k} {v['roleHits']}/{v['pages']}p" for k, v in res.items()))
+            print(f"{t} {year} ({len(pp)} pages): " + ", ".join(f"{k} {v['distinctRoles']}r/{v['credentialHits']}c/{v['pages']}p" for k, v in res.items()))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 
