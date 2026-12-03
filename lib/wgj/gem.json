@@ -185,7 +185,12 @@
    "workforceEquity": 3869,
    "workforceEstimated": 4,
    "workforceMissing": 1,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "ADRO": {
    "mines": [
@@ -275,7 +280,43 @@
    "workforceEquity": 896,
    "workforceEstimated": 2,
    "workforceMissing": 3,
-   "partialShare": 4
+   "partialShare": 4,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Central Java Power Project Unit 1",
+      "mw": 950.0,
+      "share": 0.34
+     },
+     {
+      "unit": "Central Java Power Project Unit 2",
+      "mw": 950.0,
+      "share": 0.34
+     },
+     {
+      "unit": "Tabalong Wisesa power station Unit 1",
+      "mw": 30.0,
+      "share": "unknown"
+     },
+     {
+      "unit": "Tabalong Wisesa power station Unit 2",
+      "mw": 30.0,
+      "share": "unknown"
+     },
+     {
+      "unit": "Tabalong power station Unit 1",
+      "mw": 100.0,
+      "share": 0.65
+     },
+     {
+      "unit": "Tabalong power station Unit 2",
+      "mw": 100.0,
+      "share": 0.65
+     }
+    ],
+    "mwGross": 2160,
+    "mwEquity": 776
+   }
   },
   "ADMR": {
    "mines": [
@@ -365,7 +406,12 @@
    "workforceEquity": 1069,
    "workforceEstimated": 2,
    "workforceMissing": 3,
-   "partialShare": 4
+   "partialShare": 4,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "BUMI": {
    "mines": [
@@ -471,7 +517,12 @@
    "workforceEquity": 13489,
    "workforceEstimated": 4,
    "workforceMissing": 0,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "BYAN": {
    "mines": [
@@ -721,7 +772,12 @@
    "workforceEquity": 5958,
    "workforceEstimated": 5,
    "workforceMissing": 6,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "DSSA": {
    "mines": [
@@ -827,7 +883,43 @@
    "workforceEquity": 1830,
    "workforceEstimated": 5,
    "workforceMissing": 1,
-   "partialShare": 2
+   "partialShare": 2,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Kalselteng-1 power station Unit 1",
+      "mw": 100.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Kalselteng-1 power station Unit 2",
+      "mw": 100.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Kendari-3 power station Unit 1",
+      "mw": 50.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Kendari-3 power station Unit 2",
+      "mw": 50.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Sumsel-5 power station Unit 1",
+      "mw": 150.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Sumsel-5 power station Unit 2",
+      "mw": 150.0,
+      "share": 0.25
+     }
+    ],
+    "mwGross": 600,
+    "mwEquity": 150
+   }
   },
   "GEMS": {
    "mines": [
@@ -901,7 +993,12 @@
    "workforceEquity": 2577,
    "workforceEstimated": 3,
    "workforceMissing": 1,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "HRUM": {
    "mines": [
@@ -975,7 +1072,18 @@
    "workforceEquity": 1338,
    "workforceEstimated": 4,
    "workforceMissing": 0,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Weda Bay power station Unit 7",
+      "mw": 380.0,
+      "share": 0.1055
+     }
+    ],
+    "mwGross": 380,
+    "mwEquity": 40
+   }
   },
   "INDY": {
    "mines": [
@@ -1017,7 +1125,23 @@
    "workforceEquity": 1468,
    "workforceEstimated": 1,
    "workforceMissing": 0,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Cirebon power station Unit 1",
+      "mw": 660.0,
+      "share": 0.2
+     },
+     {
+      "unit": "Cirebon power station Unit 2",
+      "mw": 924.0,
+      "share": 0.2
+     }
+    ],
+    "mwGross": 1584,
+    "mwEquity": 317
+   }
   },
   "ITMG": {
    "mines": [
@@ -1139,7 +1263,12 @@
    "workforceEquity": 3701,
    "workforceEstimated": 6,
    "workforceMissing": 0,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "KKGI": {
    "mines": [
@@ -1197,7 +1326,12 @@
    "workforceEquity": 1094,
    "workforceEstimated": 2,
    "workforceMissing": 1,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "MBAP": {
    "mines": [
@@ -1223,7 +1357,12 @@
    "workforceEquity": 739,
    "workforceEstimated": 1,
    "workforceMissing": 0,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "PTBA": {
    "mines": [
@@ -1265,7 +1404,33 @@
    "workforceEquity": 1958,
    "workforceEstimated": 2,
    "workforceMissing": 0,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Bangko Tengah power station Unit 1",
+      "mw": 660.0,
+      "share": 0.45
+     },
+     {
+      "unit": "Bangko Tengah power station Unit 2",
+      "mw": 660.0,
+      "share": 0.45
+     },
+     {
+      "unit": "Banjarsari power station Unit 1",
+      "mw": 110.0,
+      "share": 0.5975
+     },
+     {
+      "unit": "Banjarsari power station Unit 2",
+      "mw": 110.0,
+      "share": 0.5975
+     }
+    ],
+    "mwGross": 1540,
+    "mwEquity": 725
+   }
   },
   "UNTR": {
    "mines": [
@@ -1419,7 +1584,23 @@
    "workforceEquity": 2130,
    "workforceEstimated": 5,
    "workforceMissing": 3,
-   "partialShare": 8
+   "partialShare": 8,
+   "coalPower": {
+    "units": [
+     {
+      "unit": "Tanjung Jati B power station Unit 5",
+      "mw": 1000.0,
+      "share": 0.25
+     },
+     {
+      "unit": "Tanjung Jati B power station Unit 6",
+      "mw": 1000.0,
+      "share": 0.25
+     }
+    ],
+    "mwGross": 2000,
+    "mwEquity": 500
+   }
   },
   "DOID": {
    "mines": [],
@@ -1428,7 +1609,12 @@
    "workforceEquity": 0,
    "workforceEstimated": 0,
    "workforceMissing": 0,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "PTRO": {
    "mines": [
@@ -1454,7 +1640,12 @@
    "workforceEquity": 226,
    "workforceEstimated": 1,
    "workforceMissing": 0,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "MYOH": {
    "mines": [],
@@ -1463,7 +1654,12 @@
    "workforceEquity": 0,
    "workforceEstimated": 0,
    "workforceMissing": 0,
-   "partialShare": 0
+   "partialShare": 0,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "CUAN": {
    "mines": [
@@ -1505,7 +1701,12 @@
    "workforceEquity": 335,
    "workforceEstimated": 1,
    "workforceMissing": 1,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   },
   "SMMT": {
    "mines": [
@@ -1531,7 +1732,12 @@
    "workforceEquity": 201,
    "workforceEstimated": 1,
    "workforceMissing": 0,
-   "partialShare": 1
+   "partialShare": 1,
+   "coalPower": {
+    "units": [],
+    "mwGross": 0,
+    "mwEquity": 0
+   }
   }
  }
 }

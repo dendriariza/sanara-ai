@@ -137,6 +137,24 @@ def main():
         print(f"ADRO/AADI: {len(moved)} pre-demerger mines reassigned to AADI")
     for t in out: print(f"{t}: {out[t]['operating']} operating mines, GEM workforce {out[t]['workforceGross']:,} gross / {out[t]['workforceEquity']:,} equity")
 
+    # coal-fired power plants each company holds any share of (ownership tracker), operating units only: an outside figure for
+    # "coal-fired power capacity owned", which reports state in prose rather than in a year-by-year table
+    power = {t: {} for t in ENTITIES}
+    for r in rows(a.geot, "Coal Plant Ownership"):
+        path = str(r.get("Ownership Path"))
+        for t, names in ENTITIES.items():
+            b = below(path, {norm(n) for n in names})
+            if b is None or str(r.get("Status")).lower() != "operating": continue
+            u = power[t].setdefault(r["Project"], {"unit": r["Project"], "mw": num(r.get("Capacity (MW)")), "routes": set()}); u["routes"].add(b)
+    for t in ENTITIES:
+        units = []
+        for u in power[t].values():
+            sh = [share_of(x) for x in u["routes"]]; known = [x for x in sh if x != "unknown"]
+            units.append({"unit": u["unit"], "mw": u["mw"], "share": round(min(1.0, sum(known)), 4) if known else "unknown"})
+        out[t]["coalPower"] = {"units": sorted(units, key=lambda x: x["unit"]), "mwGross": round(sum(x["mw"] or 0 for x in units)),
+                               "mwEquity": round(sum((x["mw"] or 0) * x["share"] for x in units if x["share"] != "unknown"))}
+        if units: print(f"{t}: {len(units)} operating coal power units, {out[t]['coalPower']['mwGross']:,} MW gross / {out[t]['coalPower']['mwEquity']:,} MW equity")
+
     src = {"tracker": Path(a.gcmt).name, "ownership": Path(a.geot).name, "country": COUNTRY,
            "license": "CC BY 4.0", "attribution": "Global Energy Monitor, Global Coal Mine Tracker and Global Energy Ownership Tracker"}
     (OUT / "source.json").write_text(json.dumps(src, indent=1))
