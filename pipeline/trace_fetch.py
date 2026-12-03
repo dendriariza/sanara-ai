@@ -1,0 +1,76 @@
+"""Climate TRACE: download the latest inventory release from Zenodo and keep the Indonesian assets of the subsectors we trace.
+
+    python3 -I pipeline/trace_fetch.py [--country IDN]
+
+Climate TRACE publishes each monthly release on Zenodo as one ZIP per sector. From the sector packages named in SECTORS this
+script streams only the CSVs of the subsectors in SUBSECTORS (asset emissions, confidence, ownership), keeps the rows of
+the chosen country, and writes them to taxonomy/climate-emissions/trace/. The ZIPs are read straight from the download and
+never kept, so the job needs only the disk for one package. A small manifest records the release used.
+
+The API asks users to keep volume low, so the bulk release is used instead of per-asset calls.
+"""
+import argparse, csv, io, json, pathlib, re, sys, urllib.request, zipfile, datetime, tempfile, shutil
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "taxonomy" / "climate-emissions" / "trace"
+# any record of the Climate TRACE Emissions Inventory concept; /versions/latest resolves to the newest release
+RECORD = "https://zenodo.org/api/records/20414751/versions/latest"
+SECTORS = ("fossil_fuel_operations", "power")
+SUBSECTORS = ("coal-mining", "electricity-generation")
+UA = {"User-Agent": "sanara-ai research (climate trace bulk download)"}
+csv.field_size_limit(10**8)
+
+
+def get_json(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+        return json.loads(r.read())
+
+
+def download(url, dest):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600) as r, open(dest, "wb") as f:
+        shutil.copyfileobj(r, f, length=8 << 20)
+
+
+def wanted(name):
+    base = name.rsplit("/", 1)[-1]
+    return base.endswith(".csv") and any(base.startswith(s + "_") for s in SUBSECTORS) and "country_emissions" not in base
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--country", default="IDN"); a = ap.parse_args()
+    rec = get_json(RECORD)
+    files = {f["key"]: f["links"]["self"] for f in rec.get("files", [])}
+    print(f"release: {rec.get('metadata', {}).get('version')} ({rec.get('id')}), {len(files)} files")
+    OUT.mkdir(parents=True, exist_ok=True)
+    manifest = {"record": rec.get("id"), "version": rec.get("metadata", {}).get("version"), "published": rec.get("metadata", {}).get("publication_date"),
+                "country": a.country, "fetched": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "files": {}}
+    sources = set()
+    for sector in SECTORS:
+        key = next((k for k in files if k.startswith(sector) and k.endswith(".zip")), None)
+        if not key: print(f"!! {sector}: no package in this release", file=sys.stderr); continue
+        with tempfile.TemporaryDirectory() as tmp:
+            zp = pathlib.Path(tmp) / key
+            print(f"downloading {key} ..."); download(files[key], zp)
+            with zipfile.ZipFile(zp) as z:
+                names = sorted((n for n in z.namelist() if wanted(n)), key=lambda n: "ownership" in n)   # sources first, so ownership can be filtered by id
+                for n in names:
+                    base = n.rsplit("/", 1)[-1]; kept = 0
+                    with z.open(n) as raw, open(OUT / base, "w", newline="") as out:
+                        rd = csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8", newline=""))
+                        wr = csv.DictWriter(out, fieldnames=rd.fieldnames); wr.writeheader()
+                        own = "ownership" in base
+                        for row in rd:
+                            if own:
+                                if row.get("source_id") not in sources and row.get("iso3_country") != a.country: continue
+                            else:
+                                if row.get("iso3_country") != a.country: continue
+                                sources.add(row.get("source_id"))
+                            wr.writerow(row); kept += 1
+                    manifest["files"][base] = {"rows": kept, "columns": rd.fieldnames}
+                    print(f"  {base}: {kept} rows for {a.country}")
+    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    if not manifest["files"]: sys.exit("nothing written")
+
+
+if __name__ == "__main__":
+    main()
