@@ -52,6 +52,13 @@ def load_all():
                 "disclosed": str(d["Disclosure Status"] or "").startswith("Disclosed")}
         for (t, y), rows_ in byyear.items():
             out.setdefault(t, {})[y] = rows_; files.setdefault(t, {})[y] = pathlib.Path(f).name
+    # values a page check found to be misread: kept out of every chart, with the reason (companies.json "rejected")
+    C = json.loads((TAX / "companies.json").read_text())
+    for t, years in C.get("rejected", {}).items():
+        for y, ids in years.items():
+            for k, why in ids.items():
+                r = out.get(t, {}).get(int(y), {}).get(k)
+                if r: r.update(disclosed=False, status="Rejected on page check", note=why)
     return out, files
 
 
