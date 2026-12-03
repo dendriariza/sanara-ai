@@ -1,0 +1,849 @@
+{
+ "2025": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 125,
+    "label": "2025"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901250": 4.39,
+   "620238901250": 4.56,
+   "620338901250": 3.51,
+   "620438901250": 4.3,
+   "620538901250": 4.54,
+   "620638901250": 4.47,
+   "620738901250": 3.07,
+   "620838901250": 3.44,
+   "620938901250": 4.59,
+   "621038901250": 2.23,
+   "621138901250": 3.31,
+   "621238901250": 3.15,
+   "621338901250": 2.52,
+   "627138901250": 5.23,
+   "629938901250": 3.97
+  },
+  "related": null
+ },
+ "2024": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 124,
+    "label": "2024"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901240": 4.42,
+   "620238901240": 4.63,
+   "620338901240": 3.61,
+   "620438901240": 4.12,
+   "620538901240": 4.71,
+   "620638901240": 4.95,
+   "620738901240": 3.17,
+   "620838901240": 3.47,
+   "620938901240": 4.88,
+   "621038901240": 1.99,
+   "621138901240": 3.12,
+   "621238901240": 3.26,
+   "621338901240": 2.9,
+   "627138901240": 5.02,
+   "629938901240": 4.01
+  },
+  "related": null
+ },
+ "2023": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 123,
+    "label": "2023"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901230": 4.45,
+   "620238901230": 4.77,
+   "620338901230": 3.66,
+   "620438901230": 4.33,
+   "620538901230": 4.85,
+   "620638901230": 5.23,
+   "620738901230": 3.32,
+   "620838901230": 3.61,
+   "620938901230": 4.96,
+   "621038901230": 2.07,
+   "621138901230": 3.24,
+   "621238901230": 3.37,
+   "621338901230": 2.75,
+   "627138901230": 5.13,
+   "629938901230": 4.1
+  },
+  "related": null
+ },
+ "2022": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 122,
+    "label": "2022"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901220": 4.51,
+   "620238901220": 5,
+   "620338901220": 3.91,
+   "620438901220": 3.53,
+   "620538901220": 4.82,
+   "620638901220": 6.46,
+   "620738901220": 3.41,
+   "620838901220": 3.96,
+   "620938901220": 5.33,
+   "621038901220": 1.96,
+   "621138901220": 2.96,
+   "621238901220": 2.95,
+   "621338901220": 2.77,
+   "627138901220": 5.64,
+   "629938901220": 4.26
+  },
+  "related": null
+ },
+ "2021": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 121,
+    "label": "2021"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901210": 4.7,
+   "620238901210": 5.15,
+   "620338901210": 4.91,
+   "620438901210": 4.16,
+   "620538901210": 5.14,
+   "620638901210": 4.65,
+   "620738901210": 2.3,
+   "620838901210": 4.25,
+   "620938901210": 5.5,
+   "621038901210": 2.6,
+   "621138901210": 3.11,
+   "621238901210": 3.22,
+   "621338901210": 3.03,
+   "627138901210": 5.86,
+   "629938901210": 4.53
+  },
+  "related": null
+ },
+ "2020": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 120,
+    "label": "2020"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901200": 4.76,
+   "620238901200": 5.25,
+   "620338901200": 4.98,
+   "620438901200": 4.21,
+   "620538901200": 5.29,
+   "620638901200": 4.7,
+   "620738901200": 2.83,
+   "620838901200": 4.3,
+   "620938901200": 5.69,
+   "621038901200": 2.63,
+   "621138901200": 2.49,
+   "621238901200": 2.91,
+   "621338901200": 3.1,
+   "627138901200": 5.95,
+   "629938901200": 4.58
+  },
+  "related": null
+ },
+ "2019": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2025-11-05 04:44:40",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 389,
+    "label": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+    "unit": null,
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus "
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Kabupaten/Kota/Provinsi",
+  "vervar": [
+   {
+    "val": 6201,
+    "label": "Kotawaringin Barat"
+   },
+   {
+    "val": 6202,
+    "label": "Kotawaringin Timur"
+   },
+   {
+    "val": 6203,
+    "label": "Kapuas"
+   },
+   {
+    "val": 6204,
+    "label": "Barito Selatan"
+   },
+   {
+    "val": 6205,
+    "label": "Barito Utara"
+   },
+   {
+    "val": 6206,
+    "label": "Sukamara"
+   },
+   {
+    "val": 6207,
+    "label": "Lamandau"
+   },
+   {
+    "val": 6208,
+    "label": "Seruyan"
+   },
+   {
+    "val": 6209,
+    "label": "Katingan"
+   },
+   {
+    "val": 6210,
+    "label": "Pulang Pisau"
+   },
+   {
+    "val": 6211,
+    "label": "Gunung Mas"
+   },
+   {
+    "val": 6212,
+    "label": "Barito Timur"
+   },
+   {
+    "val": 6213,
+    "label": "Murung Raya"
+   },
+   {
+    "val": 6271,
+    "label": "Palangka Raya"
+   },
+   {
+    "val": 6299,
+    "label": "Kalimantan Tengah"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 119,
+    "label": "2019"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 0,
+    "label": "Tahun"
+   }
+  ],
+  "datacontent": {
+   "620138901190": 2.58,
+   "620238901190": 4.41,
+   "620338901190": 5.18,
+   "620438901190": 4.05,
+   "620538901190": 3.93,
+   "620638901190": 4.8,
+   "620738901190": 2.32,
+   "620838901190": 4.45,
+   "620938901190": 5.25,
+   "621038901190": 1.71,
+   "621138901190": 2.62,
+   "621238901190": 2.82,
+   "621338901190": 2.99,
+   "627138901190": 5.81,
+   "629938901190": 4.04
+  },
+  "related": null
+ }
+}

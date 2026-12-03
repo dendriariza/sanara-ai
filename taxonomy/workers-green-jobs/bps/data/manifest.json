@@ -1,0 +1,90 @@
+{
+ "fetched": "2026-12-03",
+ "files": [
+  {
+   "file": "employed_by_district_sector_0000.json",
+   "var_id": 2825,
+   "domain": "0000",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "file": "employed_by_province_sector_0000.json",
+   "var_id": 2333,
+   "domain": "0000",
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "file": "unemployment_rate_province_0000.json",
+   "var_id": 543,
+   "domain": "0000",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "file": "unemployment_rate_district_6400.json",
+   "var_id": 59,
+   "domain": "6400",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "file": "unemployment_rate_district_6200.json",
+   "var_id": 389,
+   "domain": "6200",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "file": "unemployment_rate_district_6500.json",
+   "var_id": 115,
+   "domain": "6500",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  }
+ ]
+}

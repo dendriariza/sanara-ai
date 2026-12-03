@@ -1,0 +1,2266 @@
+{
+ "2026": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 126,
+    "label": "2026"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430126189": 5.88,
+   "11005430126190": 5.7,
+   "12005430126189": 5.01,
+   "12005430126190": 5.22,
+   "13005430126189": 5.51,
+   "13005430126190": 5.57,
+   "14005430126189": 4.09,
+   "14005430126190": 4.12,
+   "15005430126189": 3.99,
+   "15005430126190": 4.26,
+   "16005430126189": 3.59,
+   "16005430126190": 3.45,
+   "17005430126189": 3.23,
+   "17005430126190": 3.4,
+   "18005430126189": 3.95,
+   "18005430126190": 4.01,
+   "19005430126189": 4.15,
+   "19005430126190": 4.4,
+   "21005430126189": 6.87,
+   "21005430126190": 6.37,
+   "31005430126189": 6.03,
+   "31005430126190": 5.75,
+   "32005430126189": 6.64,
+   "32005430126190": 6.67,
+   "33005430126189": 4.24,
+   "33005430126190": 4.65,
+   "34005430126189": 3.05,
+   "34005430126190": 3.33,
+   "35005430126189": 3.55,
+   "35005430126190": 3.6,
+   "36005430126189": 6.59,
+   "36005430126190": 6.61,
+   "51005430126189": 1.59,
+   "51005430126190": 1.42,
+   "52005430126189": 2.99,
+   "52005430126190": 3.03,
+   "53005430126189": 3.16,
+   "53005430126190": 3.42,
+   "61005430126189": 4.57,
+   "61005430126190": 4.87,
+   "62005430126189": 3.44,
+   "62005430126190": 4.01,
+   "63005430126189": 3.8,
+   "63005430126190": 4.04,
+   "64005430126189": 5.27,
+   "64005430126190": 5.23,
+   "65005430126189": 3.9,
+   "65005430126190": 3.79,
+   "71005430126189": 5.75,
+   "71005430126190": 5.9,
+   "72005430126189": 2.95,
+   "72005430126190": 2.94,
+   "73005430126189": 4.95,
+   "73005430126190": 4.23,
+   "74005430126189": 3.25,
+   "74005430126190": 3.52,
+   "75005430126189": 3.17,
+   "75005430126190": 3.61,
+   "76005430126189": 2.93,
+   "76005430126190": 2.93,
+   "81005430126189": 5.8,
+   "81005430126190": 6.23,
+   "82005430126189": 4.46,
+   "82005430126190": 4.57,
+   "91005430126189": 4.1,
+   "91005430126190": 4.29,
+   "92005430126189": 6.41,
+   "92005430126190": 6.56,
+   "94005430126189": 7.02,
+   "94005430126190": 7.12,
+   "95005430126189": 5.25,
+   "95005430126190": 5.17,
+   "96005430126189": 3.83,
+   "96005430126190": 3.87,
+   "97005430126189": 1.7,
+   "97005430126190": 1.83,
+   "99995430126189": 4.68,
+   "99995430126190": 4.75
+  },
+  "related": null
+ },
+ "2025": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 125,
+    "label": "2025"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430125189": 5.5,
+   "11005430125190": 5.64,
+   "12005430125189": 5.05,
+   "12005430125190": 5.32,
+   "13005430125189": 5.69,
+   "13005430125190": 5.62,
+   "14005430125189": 4.12,
+   "14005430125190": 4.16,
+   "15005430125189": 4.48,
+   "15005430125190": 4.26,
+   "16005430125189": 3.89,
+   "16005430125190": 3.69,
+   "17005430125189": 3.24,
+   "17005430125190": 3.41,
+   "18005430125189": 4.07,
+   "18005430125190": 4.21,
+   "19005430125189": 4.17,
+   "19005430125190": 4.45,
+   "21005430125189": 6.89,
+   "21005430125190": 6.45,
+   "31005430125189": 6.18,
+   "31005430125190": 6.05,
+   "32005430125189": 6.74,
+   "32005430125190": 6.77,
+   "33005430125189": 4.33,
+   "33005430125190": 4.66,
+   "34005430125189": 3.18,
+   "34005430125190": 3.46,
+   "35005430125189": 3.61,
+   "35005430125190": 3.88,
+   "36005430125189": 6.64,
+   "36005430125190": 6.69,
+   "51005430125189": 1.58,
+   "51005430125190": 1.49,
+   "52005430125189": 3.22,
+   "52005430125190": 3.06,
+   "53005430125189": 3.23,
+   "53005430125190": 3.31,
+   "61005430125189": 4.23,
+   "61005430125190": 4.82,
+   "62005430125189": 3.47,
+   "62005430125190": 3.97,
+   "63005430125189": 3.94,
+   "63005430125190": 4.16,
+   "64005430125189": 5.33,
+   "64005430125190": 5.18,
+   "65005430125189": 3.9,
+   "65005430125190": 3.85,
+   "71005430125189": 6.03,
+   "71005430125190": 5.99,
+   "72005430125189": 3.02,
+   "72005430125190": 2.92,
+   "73005430125189": 4.96,
+   "73005430125190": 4.21,
+   "74005430125189": 3.27,
+   "74005430125190": 3.31,
+   "75005430125189": 3.12,
+   "75005430125190": 3.42,
+   "76005430125189": 3.17,
+   "76005430125190": 2.86,
+   "81005430125189": 5.95,
+   "81005430125190": 6.27,
+   "82005430125189": 4.26,
+   "82005430125190": 4.55,
+   "91005430125189": 4.21,
+   "91005430125190": 4.55,
+   "92005430125189": 6.61,
+   "92005430125190": 6.85,
+   "94005430125189": 6.92,
+   "94005430125190": 6.96,
+   "95005430125189": 4.9,
+   "95005430125190": 4.04,
+   "96005430125189": 3.55,
+   "96005430125190": 3.62,
+   "97005430125189": 1.68,
+   "97005430125190": 1.68,
+   "99995430125189": 4.76,
+   "99995430125190": 4.85
+  },
+  "related": null
+ },
+ "2024": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 124,
+    "label": "2024"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430124189": 5.56,
+   "11005430124190": 5.75,
+   "12005430124189": 5.1,
+   "12005430124190": 5.6,
+   "13005430124189": 5.79,
+   "13005430124190": 5.75,
+   "14005430124189": 3.85,
+   "14005430124190": 3.7,
+   "15005430124189": 4.45,
+   "15005430124190": 4.48,
+   "16005430124189": 3.97,
+   "16005430124190": 3.86,
+   "17005430124189": 3.17,
+   "17005430124190": 3.11,
+   "18005430124189": 4.12,
+   "18005430124190": 4.19,
+   "19005430124189": 3.85,
+   "19005430124190": 4.63,
+   "21005430124189": 6.94,
+   "21005430124190": 6.39,
+   "31005430124189": 6.03,
+   "31005430124190": 6.21,
+   "32005430124189": 6.91,
+   "32005430124190": 6.75,
+   "33005430124189": 4.39,
+   "33005430124190": 4.78,
+   "34005430124189": 3.24,
+   "34005430124190": 3.48,
+   "35005430124189": 3.74,
+   "35005430124190": 4.19,
+   "36005430124189": 7.02,
+   "36005430124190": 6.68,
+   "51005430124189": 1.87,
+   "51005430124190": 1.79,
+   "52005430124189": 3.3,
+   "52005430124190": 2.73,
+   "53005430124189": 3.17,
+   "53005430124190": 3.02,
+   "61005430124189": 4.2,
+   "61005430124190": 4.86,
+   "62005430124189": 3.67,
+   "62005430124190": 4.01,
+   "63005430124189": 3.89,
+   "63005430124190": 4.2,
+   "64005430124189": 5.75,
+   "64005430124190": 5.14,
+   "65005430124189": 4.01,
+   "65005430124190": 3.9,
+   "71005430124189": 5.98,
+   "71005430124190": 5.85,
+   "72005430124189": 3.15,
+   "72005430124190": 2.94,
+   "73005430124189": 4.9,
+   "73005430124190": 4.19,
+   "74005430124189": 3.22,
+   "74005430124190": 3.09,
+   "75005430124189": 3.05,
+   "75005430124190": 3.13,
+   "76005430124189": 3.02,
+   "76005430124190": 2.68,
+   "81005430124189": 5.96,
+   "81005430124190": 6.11,
+   "82005430124189": 4.16,
+   "82005430124190": 4.03,
+   "91005430124189": 4.31,
+   "91005430124190": 4.13,
+   "92005430124189": 6.02,
+   "92005430124190": 6.48,
+   "94005430124189": 5.81,
+   "94005430124190": 6.48,
+   "95005430124189": 4.75,
+   "95005430124190": 4.05,
+   "96005430124189": 2.49,
+   "96005430124190": 2.75,
+   "97005430124189": 1.18,
+   "97005430124190": 1.32,
+   "99995430124189": 4.82,
+   "99995430124190": 4.91
+  },
+  "related": null
+ },
+ "2023": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 123,
+    "label": "2023"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430123189": 5.75,
+   "11005430123190": 6.03,
+   "12005430123189": 5.24,
+   "12005430123190": 5.89,
+   "13005430123189": 5.9,
+   "13005430123190": 5.94,
+   "14005430123189": 4.25,
+   "14005430123190": 4.23,
+   "15005430123189": 4.5,
+   "15005430123190": 4.53,
+   "16005430123189": 4.53,
+   "16005430123190": 4.11,
+   "17005430123189": 3.21,
+   "17005430123190": 3.42,
+   "18005430123189": 4.18,
+   "18005430123190": 4.23,
+   "19005430123189": 3.89,
+   "19005430123190": 4.56,
+   "21005430123189": 7.61,
+   "21005430123190": 6.8,
+   "31005430123189": 7.57,
+   "31005430123190": 6.53,
+   "32005430123189": 7.89,
+   "32005430123190": 7.44,
+   "33005430123189": 5.24,
+   "33005430123190": 5.13,
+   "34005430123189": 3.58,
+   "34005430123190": 3.69,
+   "35005430123189": 4.33,
+   "35005430123190": 4.88,
+   "36005430123189": 7.97,
+   "36005430123190": 7.52,
+   "51005430123189": 3.73,
+   "51005430123190": 2.69,
+   "52005430123189": 3.73,
+   "52005430123190": 2.8,
+   "53005430123189": 3.1,
+   "53005430123190": 3.14,
+   "61005430123189": 4.52,
+   "61005430123190": 5.05,
+   "62005430123189": 3.84,
+   "62005430123190": 4.1,
+   "63005430123189": 3.95,
+   "63005430123190": 4.31,
+   "64005430123189": 6.37,
+   "64005430123190": 5.31,
+   "65005430123189": 4.1,
+   "65005430123190": 4.01,
+   "71005430123189": 6.19,
+   "71005430123190": 6.1,
+   "72005430123189": 3.49,
+   "72005430123190": 2.95,
+   "73005430123189": 5.26,
+   "73005430123190": 4.33,
+   "74005430123189": 3.66,
+   "74005430123190": 3.15,
+   "75005430123189": 3.07,
+   "75005430123190": 3.06,
+   "76005430123189": 3.04,
+   "76005430123190": 2.27,
+   "81005430123189": 6.08,
+   "81005430123190": 6.31,
+   "82005430123189": 4.6,
+   "82005430123190": 4.31,
+   "91005430123189": 5.53,
+   "91005430123190": 5.38,
+   "94005430123189": 3.49,
+   "94005430123190": 2.67,
+   "99995430123189": 5.45,
+   "99995430123190": 5.32
+  },
+  "related": null
+ },
+ "2022": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 122,
+    "label": "2022"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430122189": 5.97,
+   "11005430122190": 6.17,
+   "12005430122189": 5.47,
+   "12005430122190": 6.16,
+   "13005430122189": 6.17,
+   "13005430122190": 6.28,
+   "14005430122189": 4.4,
+   "14005430122190": 4.37,
+   "15005430122189": 4.7,
+   "15005430122190": 4.59,
+   "16005430122189": 4.74,
+   "16005430122190": 4.63,
+   "17005430122189": 3.39,
+   "17005430122190": 3.59,
+   "18005430122189": 4.31,
+   "18005430122190": 4.52,
+   "19005430122189": 4.18,
+   "19005430122190": 4.77,
+   "21005430122189": 8.02,
+   "21005430122190": 8.23,
+   "31005430122189": 8,
+   "31005430122190": 7.18,
+   "32005430122189": 8.35,
+   "32005430122190": 8.31,
+   "33005430122189": 5.75,
+   "33005430122190": 5.57,
+   "34005430122189": 3.73,
+   "34005430122190": 4.06,
+   "35005430122189": 4.81,
+   "35005430122190": 5.49,
+   "36005430122189": 8.53,
+   "36005430122190": 8.09,
+   "51005430122189": 4.84,
+   "51005430122190": 4.8,
+   "52005430122189": 3.92,
+   "52005430122190": 2.89,
+   "53005430122189": 3.3,
+   "53005430122190": 3.54,
+   "61005430122189": 4.86,
+   "61005430122190": 5.11,
+   "62005430122189": 4.2,
+   "62005430122190": 4.26,
+   "63005430122189": 4.2,
+   "63005430122190": 4.74,
+   "64005430122189": 6.77,
+   "64005430122190": 5.71,
+   "65005430122189": 4.62,
+   "65005430122190": 4.33,
+   "71005430122189": 6.51,
+   "71005430122190": 6.61,
+   "72005430122189": 3.67,
+   "72005430122190": 3,
+   "73005430122189": 5.75,
+   "73005430122190": 4.51,
+   "74005430122189": 3.86,
+   "74005430122190": 3.36,
+   "75005430122189": 3.25,
+   "75005430122190": 2.58,
+   "76005430122189": 3.11,
+   "76005430122190": 2.34,
+   "81005430122189": 6.44,
+   "81005430122190": 6.88,
+   "82005430122189": 4.98,
+   "82005430122190": 3.98,
+   "91005430122189": 5.78,
+   "91005430122190": 5.37,
+   "94005430122189": 3.6,
+   "94005430122190": 2.83,
+   "99995430122189": 5.83,
+   "99995430122190": 5.86
+  },
+  "related": null
+ },
+ "2021": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 121,
+    "label": "2021"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430121189": 6.3,
+   "11005430121190": 6.3,
+   "12005430121189": 6.01,
+   "12005430121190": 6.33,
+   "13005430121189": 6.67,
+   "13005430121190": 6.52,
+   "14005430121189": 4.96,
+   "14005430121190": 4.42,
+   "15005430121189": 4.76,
+   "15005430121190": 5.09,
+   "16005430121189": 5.17,
+   "16005430121190": 4.98,
+   "17005430121189": 3.72,
+   "17005430121190": 3.65,
+   "18005430121189": 4.54,
+   "18005430121190": 4.69,
+   "19005430121189": 5.04,
+   "19005430121190": 5.03,
+   "21005430121189": 10.12,
+   "21005430121190": 9.91,
+   "31005430121189": 8.51,
+   "31005430121190": 8.5,
+   "32005430121189": 8.92,
+   "32005430121190": 9.82,
+   "33005430121189": 5.96,
+   "33005430121190": 5.95,
+   "34005430121189": 4.28,
+   "34005430121190": 4.56,
+   "35005430121189": 5.17,
+   "35005430121190": 5.74,
+   "36005430121189": 9.01,
+   "36005430121190": 8.98,
+   "51005430121189": 5.42,
+   "51005430121190": 5.37,
+   "52005430121189": 3.97,
+   "52005430121190": 3.01,
+   "53005430121189": 3.38,
+   "53005430121190": 3.77,
+   "61005430121189": 5.73,
+   "61005430121190": 5.82,
+   "62005430121189": 4.25,
+   "62005430121190": 4.53,
+   "63005430121189": 4.33,
+   "63005430121190": 4.95,
+   "64005430121189": 6.81,
+   "64005430121190": 6.83,
+   "65005430121189": 4.67,
+   "65005430121190": 4.58,
+   "71005430121189": 7.28,
+   "71005430121190": 7.06,
+   "72005430121189": 3.73,
+   "72005430121190": 3.75,
+   "73005430121189": 5.79,
+   "73005430121190": 5.72,
+   "74005430121189": 4.22,
+   "74005430121190": 3.92,
+   "75005430121189": 3.41,
+   "75005430121190": 3.01,
+   "76005430121189": 3.28,
+   "76005430121190": 3.13,
+   "81005430121189": 6.73,
+   "81005430121190": 6.93,
+   "82005430121189": 5.06,
+   "82005430121190": 4.71,
+   "91005430121189": 6.18,
+   "91005430121190": 5.84,
+   "94005430121189": 3.77,
+   "94005430121190": 3.33,
+   "99995430121189": 6.26,
+   "99995430121190": 6.49
+  },
+  "related": null
+ },
+ "2020": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 120,
+    "label": "2020"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430120189": 5.4,
+   "11005430120190": 6.59,
+   "12005430120189": 4.71,
+   "12005430120190": 6.91,
+   "13005430120189": 5.25,
+   "13005430120190": 6.88,
+   "14005430120189": 4.92,
+   "14005430120190": 6.32,
+   "15005430120189": 4.26,
+   "15005430120190": 5.13,
+   "16005430120189": 3.9,
+   "16005430120190": 5.51,
+   "17005430120189": 3.08,
+   "17005430120190": 4.07,
+   "18005430120189": 4.26,
+   "18005430120190": 4.67,
+   "19005430120189": 3.35,
+   "19005430120190": 5.25,
+   "21005430120189": 5.98,
+   "21005430120190": 10.34,
+   "31005430120189": 5.15,
+   "31005430120190": 10.95,
+   "32005430120189": 7.71,
+   "32005430120190": 10.46,
+   "33005430120189": 4.2,
+   "33005430120190": 6.48,
+   "34005430120189": 3.38,
+   "34005430120190": 4.57,
+   "35005430120189": 3.6,
+   "35005430120190": 5.84,
+   "36005430120189": 7.99,
+   "36005430120190": 10.64,
+   "51005430120189": 1.25,
+   "51005430120190": 5.63,
+   "52005430120189": 3.04,
+   "52005430120190": 4.22,
+   "53005430120189": 2.64,
+   "53005430120190": 4.28,
+   "61005430120189": 4.47,
+   "61005430120190": 5.81,
+   "62005430120189": 3.33,
+   "62005430120190": 4.58,
+   "63005430120189": 3.67,
+   "63005430120190": 4.74,
+   "64005430120189": 6.72,
+   "64005430120190": 6.87,
+   "65005430120189": 5.71,
+   "65005430120190": 4.97,
+   "71005430120189": 5.34,
+   "71005430120190": 7.37,
+   "72005430120189": 2.93,
+   "72005430120190": 3.77,
+   "73005430120189": 5.7,
+   "73005430120190": 6.31,
+   "74005430120189": 3.1,
+   "74005430120190": 4.58,
+   "75005430120189": 3.29,
+   "75005430120190": 4.28,
+   "76005430120189": 2.39,
+   "76005430120190": 3.32,
+   "81005430120189": 6.71,
+   "81005430120190": 7.57,
+   "82005430120189": 4.09,
+   "82005430120190": 5.15,
+   "91005430120189": 6.78,
+   "91005430120190": 6.8,
+   "94005430120189": 3.42,
+   "94005430120190": 4.28,
+   "99995430120189": 4.94,
+   "99995430120190": 7.07
+  },
+  "related": null
+ },
+ "2019": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-11-06 10:40:17",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 543,
+    "label": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "unit": "Persen",
+    "subj": "Tenaga Kerja",
+    "def": "",
+    "decimal": 2,
+    "note": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>"
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+   {
+    "val": 1100,
+    "label": "ACEH"
+   },
+   {
+    "val": 1200,
+    "label": "SUMATERA UTARA"
+   },
+   {
+    "val": 1300,
+    "label": "SUMATERA BARAT"
+   },
+   {
+    "val": 1400,
+    "label": "RIAU"
+   },
+   {
+    "val": 1500,
+    "label": "JAMBI"
+   },
+   {
+    "val": 1600,
+    "label": "SUMATERA SELATAN"
+   },
+   {
+    "val": 1700,
+    "label": "BENGKULU"
+   },
+   {
+    "val": 1800,
+    "label": "LAMPUNG"
+   },
+   {
+    "val": 1900,
+    "label": "KEP. BANGKA BELITUNG"
+   },
+   {
+    "val": 2100,
+    "label": "KEP. RIAU"
+   },
+   {
+    "val": 3100,
+    "label": "DKI JAKARTA"
+   },
+   {
+    "val": 3200,
+    "label": "JAWA BARAT"
+   },
+   {
+    "val": 3300,
+    "label": "JAWA TENGAH"
+   },
+   {
+    "val": 3400,
+    "label": "DI YOGYAKARTA"
+   },
+   {
+    "val": 3500,
+    "label": "JAWA TIMUR"
+   },
+   {
+    "val": 3600,
+    "label": "BANTEN"
+   },
+   {
+    "val": 5100,
+    "label": "BALI"
+   },
+   {
+    "val": 5200,
+    "label": "NUSA TENGGARA BARAT"
+   },
+   {
+    "val": 5300,
+    "label": "NUSA TENGGARA TIMUR"
+   },
+   {
+    "val": 6100,
+    "label": "KALIMANTAN BARAT"
+   },
+   {
+    "val": 6200,
+    "label": "KALIMANTAN TENGAH"
+   },
+   {
+    "val": 6300,
+    "label": "KALIMANTAN SELATAN"
+   },
+   {
+    "val": 6400,
+    "label": "KALIMANTAN TIMUR"
+   },
+   {
+    "val": 6500,
+    "label": "KALIMANTAN UTARA"
+   },
+   {
+    "val": 7100,
+    "label": "SULAWESI UTARA"
+   },
+   {
+    "val": 7200,
+    "label": "SULAWESI TENGAH"
+   },
+   {
+    "val": 7300,
+    "label": "SULAWESI SELATAN"
+   },
+   {
+    "val": 7400,
+    "label": "SULAWESI TENGGARA"
+   },
+   {
+    "val": 7500,
+    "label": "GORONTALO"
+   },
+   {
+    "val": 7600,
+    "label": "SULAWESI BARAT"
+   },
+   {
+    "val": 8100,
+    "label": "MALUKU"
+   },
+   {
+    "val": 8200,
+    "label": "MALUKU UTARA"
+   },
+   {
+    "val": 9100,
+    "label": "PAPUA BARAT"
+   },
+   {
+    "val": 9200,
+    "label": "PAPUA BARAT DAYA"
+   },
+   {
+    "val": 9400,
+    "label": "PAPUA"
+   },
+   {
+    "val": 9500,
+    "label": "PAPUA SELATAN"
+   },
+   {
+    "val": 9600,
+    "label": "PAPUA TENGAH"
+   },
+   {
+    "val": 9700,
+    "label": "PAPUA PEGUNUNGAN"
+   },
+   {
+    "val": 9999,
+    "label": "INDONESIA"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 119,
+    "label": "2019"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 189,
+    "label": "Februari"
+   },
+   {
+    "val": 190,
+    "label": "Agustus"
+   },
+   {
+    "val": 191,
+    "label": "Tahunan"
+   }
+  ],
+  "datacontent": {
+   "11005430119189": 5.48,
+   "11005430119190": 6.17,
+   "12005430119189": 5.57,
+   "12005430119190": 5.39,
+   "13005430119189": 5.38,
+   "13005430119190": 5.38,
+   "14005430119189": 5.36,
+   "14005430119190": 5.76,
+   "15005430119189": 3.52,
+   "15005430119190": 4.06,
+   "16005430119189": 4.02,
+   "16005430119190": 4.53,
+   "17005430119189": 2.41,
+   "17005430119190": 3.26,
+   "18005430119189": 3.95,
+   "18005430119190": 4.03,
+   "19005430119189": 3.32,
+   "19005430119190": 3.58,
+   "21005430119189": 7.02,
+   "21005430119190": 7.5,
+   "31005430119189": 5.5,
+   "31005430119190": 6.54,
+   "32005430119189": 7.78,
+   "32005430119190": 8.04,
+   "33005430119189": 4.19,
+   "33005430119190": 4.44,
+   "34005430119189": 2.89,
+   "34005430119190": 3.18,
+   "35005430119189": 3.77,
+   "35005430119190": 3.82,
+   "36005430119189": 7.55,
+   "36005430119190": 8.11,
+   "51005430119189": 1.22,
+   "51005430119190": 1.57,
+   "52005430119189": 3.15,
+   "52005430119190": 3.28,
+   "53005430119189": 2.98,
+   "53005430119190": 3.14,
+   "61005430119189": 4.06,
+   "61005430119190": 4.35,
+   "62005430119189": 3.21,
+   "62005430119190": 4.04,
+   "63005430119189": 3.41,
+   "63005430119190": 4.18,
+   "64005430119189": 6.65,
+   "64005430119190": 5.94,
+   "65005430119189": 5.84,
+   "65005430119190": 4.49,
+   "71005430119189": 5.17,
+   "71005430119190": 6.01,
+   "72005430119189": 3.46,
+   "72005430119190": 3.11,
+   "73005430119189": 5.1,
+   "73005430119190": 4.62,
+   "74005430119189": 2.88,
+   "74005430119190": 3.52,
+   "75005430119189": 3.25,
+   "75005430119190": 3.76,
+   "76005430119189": 1.29,
+   "76005430119190": 2.98,
+   "81005430119189": 6.61,
+   "81005430119190": 6.69,
+   "82005430119189": 4.96,
+   "82005430119190": 4.81,
+   "91005430119189": 5.81,
+   "91005430119190": 6.43,
+   "94005430119189": 3.22,
+   "94005430119190": 3.51,
+   "99995430119189": 4.98,
+   "99995430119190": 5.23
+  },
+  "related": null
+ }
+}
