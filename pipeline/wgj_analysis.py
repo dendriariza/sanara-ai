@@ -326,14 +326,14 @@ def build_company(t, qc, C, peers, reading, allyears):
         held.append({"item": "The transition module" if len(yrs) > 1 else "Trends over several years and the transition module", "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only." if len(yrs) > 1 else
                      f"Only the {Y} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
 
-    trends(t, series, yrs, bool(reading), add, used, lens_charts)
+    trends(t, series, yrs, bool(reading), add, used, lens_charts, C)
     ids = {c["id"] for c in charts}
     today = datetime.date.today()
     return {"company": {"ticker": t, "name": name, "industry": C["companies"][t].get("industry", "Coal mining")}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
             "lenses": [{"key": k, "name": n, "question": qn, "charts": [c for c in lens_charts[k] if c in ids]} for k, n, qn in LENSES],
             "headline": headline, "charts": charts, "heldBack": held, "documents": documents}
 
-def trends(t, series, yrs, has_reading, add, used, lens_charts):
+def trends(t, series, yrs, has_reading, add, used, lens_charts, C):
     """Time series from the 50-datapoint readings of each year's report. Nothing is filled in between years: a year whose report
     does not print a figure is left empty. A company with a longer reading keeps its own series and gets the disclosure count only."""
     if len(yrs) < 2: return
