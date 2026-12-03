@@ -9,7 +9,7 @@
    2020,
    2025
   ],
-  "updated": "18 November 2026",
+  "updated": "3 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -78,7 +78,7 @@
    {
     "label": "Arithmetic checks that do not tie",
     "value": "0 of 7",
-    "note": "5 figures printed two ways",
+    "note": "8 figures printed two ways",
     "lens": "disclosure"
    }
   ],
@@ -186,7 +186,7 @@
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 163, 169, 170, 171, 176",
+      "label": "Sustainability Report 2025, p. 163, 169, 170, 171, 174, 176",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=163"
      },
      {
@@ -253,7 +253,7 @@
     "caveat": "SANARA estimate, not a figure printed by Bukit Asam. It uses a default factor for a coal rank, not the measured energy content of the company's coal, and should be read as an order of magnitude.",
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 169, 170, 171, 176, 372",
+      "label": "Sustainability Report 2025, p. 169, 170, 171, 174, 372",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=169"
      },
      {
@@ -329,6 +329,10 @@
      {
       "label": "Sustainability Report 2025, p. 13, 176, 371",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 353",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=353"
      }
     ]
    },
@@ -387,8 +391,8 @@
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
      },
      {
-      "label": "Sustainability Report 2024, p. 172",
-      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=172"
+      "label": "Sustainability Report 2024, p. 13",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=13"
      }
     ]
    },
@@ -411,7 +415,7 @@
       "values": [
        182.8,
        323.3,
-       305.5,
+       37.6,
        424.1
       ]
      }
@@ -437,18 +441,18 @@
        "red"
       ],
       "pins": [],
-      "reading": "Stated target: Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e"
+      "reading": "Stated target: BAU emission reduction targets through 2030: 2.70% (2025), 4.60% (2026), 7.50% (2027), 11.20% (2028), 12.50% (2029), >12.5-15.5% (2030)"
      }
     },
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 13, 173, 177",
+      "label": "Sustainability Report 2025, p. 13, 162, 173, 177",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
      },
      {
-      "label": "Sustainability Report 2024, p. 177",
-      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=177"
+      "label": "Sustainability Report 2024, p. 13",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=13"
      }
     ]
    },
@@ -475,11 +479,11 @@
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 110, 162, 173, 177, 185",
+      "label": "Sustainability Report 2025, p. 110, 162, 173, 185",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=110"
      },
      {
-      "label": "Sustainability Report 2024, p. 132, 162",
+      "label": "Sustainability Report 2024, p. 132",
       "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=132"
      }
     ],
@@ -487,23 +491,23 @@
      {
       "id": "TR01",
       "name": "Net-zero target year",
-      "answer": "2060 (national target). Also stated: 2060 (SR 2024 p. 132); 2050 (national target) (SR 2024 p. 162)",
+      "answer": "2060 (national target). Also stated: 2060 (SR 2024 p. 132)",
       "quote": "These measures further support broader sustainability goals, aligning with Indonesia’s Net Zero Emission (NZE) target by 2060.",
       "ref": "SR 2025 p. 110"
      },
      {
       "id": "TR02",
       "name": "Net-zero target coverage",
-      "answer": "Read once only; held until confirmed",
-      "quote": null,
-      "ref": null
+      "answer": "Not stated",
+      "quote": "to support the achievement of the Net Zero Emission target by 2060.",
+      "ref": "SR 2024 p. 132"
      },
      {
       "id": "TR03",
       "name": "Interim emission reduction target",
-      "answer": "Emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e",
-      "quote": "the Company targets an emission reduction of 37,741 tCO2e or 2.70% compared to Business as Usual (BAU) in 2025 at 1,397,817 tCO2e.",
-      "ref": "SR 2025 p. 177"
+      "answer": "BAU emission reduction targets through 2030: 2.70% (2025), 4.60% (2026), 7.50% (2027), 11.20% (2028), 12.50% (2029), >12.5-15.5% (2030)",
+      "quote": "the Company has also established Business as Usual (BAU) emission reduction targets through 2030 as follows:",
+      "ref": "SR 2025 p. 162"
      },
      {
       "id": "TR04",
@@ -546,17 +550,21 @@
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 76, 371, 372",
-      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=76"
+      "label": "Sustainability Report 2025, p. 371, 372",
+      "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=371"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 84",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=84"
      }
     ],
     "rows": [
      {
       "id": "OP05",
       "name": "Coal reserves",
-      "answer": "2.9 to 3 billion tons (2025)",
-      "quote": "The Company currently holds coal reserves of approximately 2.9 to 3 billion tons",
-      "ref": "SR 2025 p. 76"
+      "answer": "2,930 million tonnes (2024)",
+      "quote": "resource base of 5.77 billion tons and reserves reaching 2.93 billion tons",
+      "ref": "SR 2024 p. 84"
      },
      {
       "id": "OP01",
@@ -627,7 +635,7 @@
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 110, 183, 185, 192",
+      "label": "Sustainability Report 2025, p. 110, 184, 185, 192",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=110"
      }
     ],
@@ -636,8 +644,8 @@
       "id": "CR01",
       "name": "Board-level oversight of climate",
       "answer": "Y",
-      "quote": "The Board of Commissioners, supported by the Risk Monitoring and Integrated Governance Committee, performs oversight functions for decarbonization strategy implementation and climate change management at PTBA.",
-      "ref": "SR 2025 p. 183"
+      "quote": "Discussions regarding climate change risks and opportunities occur periodically through Board of Directors meetings and joint meetings between the Board of Directors and the Board of Commissioners.",
+      "ref": "SR 2025 p. 184"
      },
      {
       "id": "CR02",
@@ -708,7 +716,7 @@
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 16, 24, 163, 171, 180, 485",
+      "label": "Sustainability Report 2025, p. 16, 24, 163, 169, 174, 485",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=16"
      }
     ],
@@ -716,28 +724,28 @@
      {
       "id": "EM13",
       "name": "Emissions boundary",
-      "answer": "Operational activities material to the Company, including production, operational support, logistics, and distribution",
-      "quote": "climate-related disclosures cover operational activities that are material to the Company, including production, operational support, logistics, and distribution.",
-      "ref": "SR 2025 p. 180"
+      "answer": "Scope 1: direct gross GHG emissions from operations owned or controlled by the organization (including mining, energy consumption, waste treatment, and chemical processes) of Bukit Asam Business Units within this report boundary.",
+      "quote": "Scope 1: direct gross GHG emissions from operations owned or controlled by the organization (including mining, energy consumption, waste treatment, and chemical",
+      "ref": "SR 2025 p. 169"
      },
      {
       "id": "EM14",
       "name": "Calculation standard",
-      "answer": "Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based Climate Change Mitigation Actions",
-      "quote": "Based on the Regulation of the Director General of Climate Change Control regarding Guidelines for Calculating Greenhouse Gas Emissions for Community-Based",
-      "ref": "SR 2025 p. 171"
+      "answer": "ICAO (International Civil Aviation Organization) carbon calculator/standards (business travel emissions)",
+      "quote": "Calculation of GHG emissions from business travel is carried out in accordance with ICAO (International Civil Aviation Organization) standards.",
+      "ref": "SR 2025 p. 174"
      },
      {
       "id": "EM15",
       "name": "Emissions data independently assured",
       "answer": "Y",
-      "quote": "2) Assessment of the accuracy and quality of the specified sustainability performance information contained within the Report, in relation to the agreed scope, which comprised: 1. Environmental management: • Energy • Emission",
+      "quote": "Assessment of the accuracy and quality of the specified sustainability performance information contained within the Report, in relation to the agreed scope, which comprised: 1. Environmental management: • Energy • Emission",
       "ref": "SR 2025 p. 485"
      },
      {
       "id": "EM16",
       "name": "Assurance provider",
-      "answer": "PT Moores Rowland Indonesia (AA1000AS v3; limited assurance procedures in accordance with ISAE 3000)",
+      "answer": "PT Moores Rowland Indonesia (limited assurance, ISAE 3000)",
       "quote": "PTBA has appointed PT Moores Rowland Indonesia as an independent third party to conduct the assurance process.",
       "ref": "SR 2025 p. 24"
      },
@@ -769,18 +777,18 @@
      "disclosure": {
       "emph": [],
       "pins": [],
-      "reading": "0 of 7 arithmetic checks do not tie; 5 figures are printed two ways; 0 figures were restated between reports."
+      "reading": "0 of 7 arithmetic checks do not tie; 8 figures are printed two ways; 1 figure was restated between reports."
      }
     },
     "caveat": null,
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 13, 164, 169, 170, 172, 371",
+      "label": "Sustainability Report 2025, p. 13, 164, 169, 170, 172, 177, 178, 371",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=13"
      },
      {
-      "label": "Sustainability Report 2024, p. 170",
-      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=170"
+      "label": "Sustainability Report 2024, p. 13, 99, 170, 177",
+      "url": "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf#page=13"
      }
     ],
     "arith": [
@@ -870,9 +878,30 @@
       "name": "Revenue",
       "year": 2024,
       "detail": "primary 42.764.968 Million Rupiah (SR 2025 p. 371); also 40.980.807 Million Rp (SR 2025 p. 172)"
+     },
+     {
+      "name": "Emission reduction claimed",
+      "year": 2023,
+      "detail": "primary 323.296 tCO2e (SR 2025 p. 13); also 51.619 tCO2e (SR 2025 p. 177)"
+     },
+     {
+      "name": "Emission reduction claimed",
+      "year": 2024,
+      "detail": "primary 37.639* tCO2e (SR 2025 p. 177); also 321.567* tCO2e (SR 2025 p. 178)"
+     },
+     {
+      "name": "Emission reduction claimed",
+      "year": 2025,
+      "detail": "primary 424.082 tCO2e (SR 2025 p. 13); also 62.691 tCO2e (SR 2025 p. 177)"
      }
     ],
-    "restated": [],
+    "restated": [
+     {
+      "name": "Emission reduction claimed",
+      "year": 2024,
+      "detail": "37.639* tCO2e (SR 2025 p. 177); earlier 305.523 ton CO2e (SR 2024 p. 13, SR 2024 p. 177, SR 2024 p. 99)"
+     }
+    ],
     "figUnit": "tCO2e",
     "notes": [
      {
@@ -889,7 +918,7 @@
    {
     "label": "Sustainability Report 2025",
     "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf",
-    "pages": 75
+    "pages": 70
    },
    {
     "label": "Sustainability Report 2024",
