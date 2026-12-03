@@ -327,11 +327,56 @@ def build_company(t, qc, C, peers, reading, allyears):
                      f"Only the {Y} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
 
     trends(t, series, yrs, bool(reading), add, used, lens_charts, C)
+    regional(t, name, emp, outs, YEAR, add, charts, lens_charts)
     ids = {c["id"] for c in charts}
     today = datetime.date.today()
     return {"company": {"ticker": t, "name": name, "industry": C["companies"][t].get("industry", "Coal mining")}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
             "lenses": [{"key": k, "name": n, "question": qn, "charts": [c for c in lens_charts[k] if c in ids]} for k, n, qn in LENSES],
             "headline": headline, "charts": charts, "heldBack": held, "documents": documents}
+
+REGIONAL = pathlib.Path("lib/wgj/regional.json")
+GEM_SRC = {"label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+           "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"}
+BPS_SRC = {"label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)", "url": "https://webapi.bps.go.id/developer/"}
+
+
+def regional(t, name, emp, outs, YEAR, add, charts, lens_charts):
+    """Two charts from outside the report: GEM's estimate of the workforce at the company's mines, and how much of the
+    work in each district those mines account for (GEM workforce over BPS employment)."""
+    if not REGIONAL.exists(): return
+    R = json.loads(REGIONAL.read_text()); c = R["companies"].get(t)
+    if not c or not c["operatingMines"]:
+        return
+    gross, eq = c["workforceGross"], c["workforceEquity"]
+    x, vals = [], []
+    if emp: x.append(f"Employees, {YEAR} report"); vals.append(emp)
+    if outs: x.append(f"Contractor workers, {YEAR} report"); vals.append(outs)
+    x.append("Workers at its mines, GEM estimate"); vals.append(gross)
+    est = f"{c['estimatedMines']} of {c['operatingMines']} operating mines carry a GEM model estimate rather than a reported figure" if c["estimatedMines"] else "every mine's figure is reported, not modelled"
+    miss = f"; {c['missingWorkforce']} mine{'s' if c['missingWorkforce'] > 1 else ''} with no figure" if c["missingWorkforce"] else ""
+    reported = (emp or 0) + (outs or 0)
+    txt = (f"GEM puts {n0(gross)} people at the {c['operatingMines']} operating mines {name} has a stake in ({n0(eq)} at its equity share); "
+           f"the report counts {n0(reported)} employees and contractor workers.") if reported else f"GEM puts {n0(gross)} people at the {c['operatingMines']} operating mines {name} has a stake in ({n0(eq)} at its equity share)."
+    add({"id": "gem_workforce", "title": "The report's workforce against an outside estimate of the workforce at its mines", "kind": "hbars", "unit": "People",
+         "x": x, "series": [{"key": "x", "label": "People", "slot": 1, "values": vals}], "badge": "Outside estimate",
+         "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+         "lenses": {"investor": {"reading": txt}, "workforce": {"reading": txt}},
+         "caveat": f"Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures {est}{miss}."})
+    charts[-1]["sources"] = [GEM_SRC]
+    ds = sorted([d for d in c["districts"] if d["share"] is not None], key=lambda d: -d["share"])[:8]
+    if ds:
+        top = ds[0]
+        txt2 = f"Coal mines in {top['name']} employ about {pc(top['share'], 1)} of everyone working in the district; {name}'s mines there account for {n0(top['workforce'])} of those workers."
+        add({"id": "district_exposure", "title": "How much of the work in each district comes from coal mines", "kind": "hbars", "unit": "% of district employment",
+             "x": [f"{d['name']} ({d['province'].title()})" for d in ds], "series": [{"key": "x", "label": "% of district employment", "slot": 1, "values": [d["share"] for d in ds]}],
+             "badge": "Calculated",
+             "method": f"For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas ({R['source']['bps']['employedYear']}). A mine listed in several districts is split evenly between them.",
+             "lenses": {"investor": {"reading": txt2}, "workforce": {"reading": txt2}},
+             "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs."})
+        charts[-1]["sources"] = [GEM_SRC, BPS_SRC]
+    for k in ("investor", "workforce"):
+        lens_charts[k] += [i for i in ("gem_workforce", "district_exposure") if i not in lens_charts[k]]
+
 
 def trends(t, series, yrs, has_reading, add, used, lens_charts, C):
     """Time series from the 50-datapoint readings of each year's report. Nothing is filled in between years: a year whose report
