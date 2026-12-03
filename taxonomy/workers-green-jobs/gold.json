@@ -1,0 +1,17 @@
+{
+ "_note": "Values checked by a person against the report page. Every extraction run must reproduce them; a run that does not is investigated before its output is used. 'expect' is the value the analysis should carry; null means the datapoint is held out for that year.",
+ "checked": "2026-12-02",
+ "items": [
+  {"ticker": "DSSA", "year": 2024, "id": "J01", "expect": null, "doc": "reports/DSSA_AR_2024.pdf", "page": 92, "why": "Benefits table for the parent company's own staff (15 + 14 permanent); the group's 2,013 employees are not split by contract on that page."},
+  {"ticker": "DSSA", "year": 2024, "id": "J02", "expect": null, "doc": "reports/DSSA_AR_2024.pdf", "page": 92, "why": "As J01: 6 + 2 contract staff are the parent company only."},
+  {"ticker": "DSSA", "year": 2024, "id": "G10", "expect": 2013, "doc": "reports/DSSA_AR_2024.pdf", "page": 471, "why": "Group employees at 31 December 2024 (2,368 in 2023)."},
+  {"ticker": "MYOH", "year": 2022, "id": "G10", "expect": 670, "doc": "reports/MYOH_SR_2022.pdf", "page": 65, "why": "Company employees by age, 2022 column (688 in 2020, 704 in 2021)."},
+  {"ticker": "HRUM", "year": 2024, "id": "P01", "expect": 107.1, "doc": "reports/HRUM_SR_2024.pdf", "page": 66, "why": "Printed rate: 2,384 leavers over average headcount (785 and 3,667). Percentage of employees leaving is printed separately as 65.0."},
+  {"ticker": "HRUM", "year": 2025, "id": "P01", "expect": 81.9, "doc": "reports/HRUM_SR_2025.pdf", "page": 95, "why": "Printed rate; 3,035 leavers, 3,007 of them at the mining and nickel processing sites."},
+  {"ticker": "KKGI", "year": 2025, "id": "P01", "expect": 33.74, "doc": "reports/KKGI_SR_2025.pdf", "page": 23, "why": "247 leavers over 732 employees; the report's text claims under 1%."},
+  {"ticker": "PTBA", "year": 2025, "id": "J03", "expect": 6498, "doc": "reports/PTBA_SR_2025.pdf", "page": 279, "why": "Outsourced (Alih Daya) total; the same table restates 2024 as 5,333."},
+  {"ticker": "PTBA", "year": 2024, "id": "J03", "expect": 15351, "doc": "reports/PTBA_SR_2024.pdf", "page": 255, "why": "As printed in the 2024 report; restated to 5,333 in the 2025 report."},
+  {"ticker": "PTBA", "year": 2025, "id": "J01", "expect": 1679, "doc": "reports/PTBA_SR_2025.pdf", "page": 279, "why": "Permanent (PKWTT) total."},
+  {"ticker": "UNTR", "year": 2023, "id": "I02", "expect": null, "doc": "reports/UNTR_SR_2023.pdf", "page": 206, "why": "'Nearly 20% of executives are assumed to be female': an estimate."}
+ ]
+}
