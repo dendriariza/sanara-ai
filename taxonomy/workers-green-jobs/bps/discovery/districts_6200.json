@@ -1,0 +1,72 @@
+[
+ {
+  "domain_id": "6201",
+  "domain_name": "Kotawaringin Barat",
+  "domain_url": "https://kobarkab.bps.go.id"
+ },
+ {
+  "domain_id": "6202",
+  "domain_name": "Kotawaringin Timur",
+  "domain_url": "https://kotimkab.bps.go.id"
+ },
+ {
+  "domain_id": "6203",
+  "domain_name": "Kapuas",
+  "domain_url": "https://kapuaskab.bps.go.id"
+ },
+ {
+  "domain_id": "6204",
+  "domain_name": "Barito Selatan",
+  "domain_url": "https://barselkab.bps.go.id"
+ },
+ {
+  "domain_id": "6205",
+  "domain_name": "Barito Utara",
+  "domain_url": "https://barutkab.bps.go.id"
+ },
+ {
+  "domain_id": "6206",
+  "domain_name": "Sukamara",
+  "domain_url": "https://sukamarakab.bps.go.id"
+ },
+ {
+  "domain_id": "6207",
+  "domain_name": "Lamandau",
+  "domain_url": "https://lamandaukab.bps.go.id"
+ },
+ {
+  "domain_id": "6208",
+  "domain_name": "Seruyan",
+  "domain_url": "https://seruyankab.bps.go.id"
+ },
+ {
+  "domain_id": "6209",
+  "domain_name": "Katingan",
+  "domain_url": "https://katingankab.bps.go.id"
+ },
+ {
+  "domain_id": "6210",
+  "domain_name": "Pulang Pisau",
+  "domain_url": "https://pulpiskab.bps.go.id"
+ },
+ {
+  "domain_id": "6211",
+  "domain_name": "Gunung Mas",
+  "domain_url": "https://gumaskab.bps.go.id"
+ },
+ {
+  "domain_id": "6212",
+  "domain_name": "Barito Timur",
+  "domain_url": "https://bartimkab.bps.go.id"
+ },
+ {
+  "domain_id": "6213",
+  "domain_name": "Murung Raya",
+  "domain_url": "https://murakab.bps.go.id"
+ },
+ {
+  "domain_id": "6271",
+  "domain_name": "Palangka Raya",
+  "domain_url": "https://palangkakota.bps.go.id"
+ }
+]

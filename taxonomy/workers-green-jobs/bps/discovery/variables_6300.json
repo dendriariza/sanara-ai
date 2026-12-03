@@ -1,0 +1,92 @@
+[
+ {
+  "var_id": 39,
+  "title": "Jumlah Penduduk Angkatan Kerja di Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ },
+ {
+  "var_id": 40,
+  "title": "Jumlah Penduduk Bekerja di Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ },
+ {
+  "var_id": 42,
+  "title": "Jumlah Penduduk Bukan Angkatan Kerja di Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ },
+ {
+  "var_id": 41,
+  "title": "Jumlah Penduduk Pengangguran/Mencari Kerja di Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ },
+ {
+  "var_id": 413,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Menurut Klasifikasi Daerah",
+  "sub_id": null,
+  "sub_name": null,
+  "unit": "Persen",
+  "def": "",
+  "notes": "",
+  "vertical": 95
+ },
+ {
+  "var_id": 38,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ },
+ {
+  "var_id": 350,
+  "title": "Tingkat Partisipasi Angkatan Kerja Menurut Jenis Kelamin",
+  "sub_id": 40,
+  "sub_name": "Gender",
+  "unit": null,
+  "def": "",
+  "notes": "",
+  "vertical": 2
+ },
+ {
+  "var_id": 412,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Menurut Klasifikasi Daerah",
+  "sub_id": null,
+  "sub_name": null,
+  "unit": "Persen",
+  "def": "",
+  "notes": "",
+  "vertical": 95
+ },
+ {
+  "var_id": 37,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Provinsi Kalimantan Selatan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
+  "vertical": 2
+ }
+]

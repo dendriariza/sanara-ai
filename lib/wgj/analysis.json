@@ -23,7 +23,9 @@
      "peer_disclosure",
      "ts_workers",
      "ts_outsourced",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -41,7 +43,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -1138,6 +1142,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       3534.0,
+       1705.0,
+       4574
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 4,574 people at the 6 operating mines Adaro Andalan Indonesia has a stake in (3,869 at its equity share); the report counts 5,239 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 4,574 people at the 6 operating mines Adaro Andalan Indonesia has a stake in (3,869 at its equity share); the report counts 5,239 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 4 of 6 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tabalong (Kalimantan Selatan)",
+     "Balangan (Kalimantan Selatan)",
+     "Muara Enim (Sumatera Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       3.26,
+       1.95,
+       1.59
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tabalong employ about 3.3% of everyone working in the district; Adaro Andalan Indonesia's mines there account for 3,248 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tabalong employ about 3.3% of everyone working in the district; Adaro Andalan Indonesia's mines there account for 3,248 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -1189,7 +1277,9 @@
      "peer_outsourced",
      "safety",
      "peer_disclosure",
-     "ts_workers"
+     "ts_workers",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -1206,7 +1296,9 @@
      "greenjobs",
      "ts_workers",
      "ts_women",
-     "ts_training"
+     "ts_training",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -2228,6 +2320,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       4302.0,
+       6525
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 6,525 people at the 11 operating mines Bayan Resources has a stake in (5,958 at its equity share); the report counts 4,302 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 6,525 people at the 11 operating mines Bayan Resources has a stake in (5,958 at its equity share); the report counts 4,302 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 11 operating mines carry a GEM model estimate rather than a reported figure; 6 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Kutai Barat (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       8.21,
+       7.11,
+       5.26
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Bayan Resources's mines there account for 5,316 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Bayan Resources's mines there account for 5,316 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -2287,7 +2461,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -2306,7 +2482,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -3472,6 +3650,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       674.0,
+       2614
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,614 people at the 4 operating mines Golden Energy Mines has a stake in (2,577 at its equity share); the report counts 674 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,614 people at the 4 operating mines Golden Energy Mines has a stake in (2,577 at its equity share); the report counts 674 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 3 of 4 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Musi Banyuasin (Sumatera Selatan)",
+     "Bungo (Jambi)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.11,
+       6.9,
+       0.7,
+       0.54
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Golden Energy Mines's mines there account for 1,957 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Golden Energy Mines's mines there account for 1,957 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -3531,7 +3793,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -3550,7 +3814,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -4801,6 +5067,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       3742.0,
+       2927.0,
+       1690
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,690 people at the 4 operating mines Harum Energy has a stake in (1,338 at its equity share); the report counts 6,669 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,690 people at the 4 operating mines Harum Energy has a stake in (1,338 at its equity share); the report counts 6,669 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 4 of 4 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Barito Utara (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       8.21,
+       6.9
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Harum Energy's mines there account for 1,470 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Harum Energy's mines there account for 1,470 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -4864,7 +5212,9 @@
      "trend_turnover",
      "solar",
      "fatalities",
-     "peer_disclosure"
+     "peer_disclosure",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -4881,7 +5231,9 @@
      "peer_training",
      "fatalities",
      "transition",
-     "greenjobs"
+     "greenjobs",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -6294,6 +6646,86 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       4306.0,
+       2668.0,
+       1627
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,627 people at the 1 operating mines Indika Energy has a stake in (1,468 at its equity share); the report counts 6,974 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,627 people at the 1 operating mines Indika Energy has a stake in (1,468 at its equity share); the report counts 6,974 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Paser (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       3.63
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Paser employ about 3.6% of everyone working in the district; Indika Energy's mines there account for 1,627 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Paser employ about 3.6% of everyone working in the district; Indika Energy's mines there account for 1,627 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -6349,7 +6781,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -6368,7 +6802,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -7512,6 +7948,94 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1661.0,
+       671.0,
+       3816
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 3,816 people at the 6 operating mines Indo Tambangraya Megah has a stake in (3,701 at its equity share); the report counts 2,332 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 3,816 people at the 6 operating mines Indo Tambangraya Megah has a stake in (3,701 at its equity share); the report counts 2,332 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 6 of 6 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Timur (Kalimantan Timur)",
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Kutai Barat (Kalimantan Timur)",
+     "Tanah Laut (Kalimantan Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       11.55,
+       8.21,
+       6.9,
+       5.26,
+       2.53
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Indo Tambangraya Megah's mines there account for 452 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Indo Tambangraya Megah's mines there account for 452 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -7564,7 +8088,9 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -7582,7 +8108,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -8693,6 +9221,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       732.0,
+       1190
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,190 people at the 3 operating mines Resource Alam Indonesia has a stake in (1,094 at its equity share); the report counts 732 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,190 people at the 3 operating mines Resource Alam Indonesia has a stake in (1,094 at its equity share); the report counts 732 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 3 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Timur (Kalimantan Timur)",
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Murung Raya (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       11.55,
+       8.21,
+       3.47
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Resource Alam Indonesia's mines there account for 0 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Resource Alam Indonesia's mines there account for 0 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -8755,7 +9365,9 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -8773,7 +9385,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -9859,6 +10473,84 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1217.0,
+       739
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 739 people at the 1 operating mines Mitrabara Adiperdana has a stake in (739 at its equity share); the report counts 1,217 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 739 people at the 1 operating mines Mitrabara Adiperdana has a stake in (739 at its equity share); the report counts 1,217 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Malinau (Kalimantan Utara)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       2.31
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Malinau employ about 2.3% of everyone working in the district; Mitrabara Adiperdana's mines there account for 739 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Malinau employ about 2.3% of everyone working in the district; Mitrabara Adiperdana's mines there account for 739 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -9918,7 +10610,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -9937,7 +10631,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -11195,6 +11891,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1759.0,
+       6498.0,
+       2184
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,184 people at the 2 operating mines Bukit Asam has a stake in (1,958 at its equity share); the report counts 8,257 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,184 people at the 2 operating mines Bukit Asam has a stake in (1,958 at its equity share); the report counts 8,257 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 2 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Muara Enim (Sumatera Selatan)",
+     "Kota Samarinda (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       1.59,
+       0.92
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Muara Enim employ about 1.6% of everyone working in the district; Bukit Asam's mines there account for 1,722 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Muara Enim employ about 1.6% of everyone working in the district; Bukit Asam's mines there account for 1,722 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -11256,7 +12034,9 @@
      "safety",
      "ts_workers",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -11272,7 +12052,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -11974,6 +12756,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       38775.0,
+       2468
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,468 people at the 8 operating mines United Tractors has a stake in (2,130 at its equity share); the report counts 38,775 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,468 people at the 8 operating mines United Tractors has a stake in (2,130 at its equity share); the report counts 38,775 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 8 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Kapuas (Kalimantan Tengah)",
+     "Banjar (Kalimantan Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       0.81,
+       0.7
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; United Tractors's mines there account for 563 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; United Tractors's mines there account for 563 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -12840,7 +13704,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -12856,7 +13722,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -13690,6 +14558,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       12721.0,
+       2299.0,
+       1069
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Resources Indonesia has a stake in (896 at its equity share); the report counts 15,020 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Resources Indonesia has a stake in (896 at its equity share); the report counts 15,020 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 5 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Mahakam Ulu (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       3.47,
+       0.52
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Resources Indonesia's mines there account for 104 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Resources Indonesia's mines there account for 104 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -13751,7 +14703,9 @@
      "safety",
      "ts_workers",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -13767,7 +14721,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -14548,6 +15504,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1743.0,
+       808.0,
+       1069
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Minerals Indonesia has a stake in (1,069 at its equity share); the report counts 2,551 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Minerals Indonesia has a stake in (1,069 at its equity share); the report counts 2,551 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 5 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Mahakam Ulu (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       3.47,
+       0.52
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Minerals Indonesia's mines there account for 104 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Minerals Indonesia's mines there account for 104 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -14610,7 +15650,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -14626,7 +15668,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -15452,6 +16496,84 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       11271.0,
+       226
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 226 people at the 1 operating mines Petrosea has a stake in (226 at its equity share); the report counts 11,271 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 226 people at the 1 operating mines Petrosea has a stake in (226 at its equity share); the report counts 11,271 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Barat (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       5.26
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Barat employ about 5.3% of everyone working in the district; Petrosea's mines there account for 226 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Barat employ about 5.3% of everyone working in the district; Petrosea's mines there account for 226 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -16178,7 +17300,9 @@
     "question": "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?",
     "charts": [
      "safety",
-     "ts_workers"
+     "ts_workers",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -16191,7 +17315,9 @@
      "greenjobs",
      "ts_workers",
      "ts_women",
-     "ts_training"
+     "ts_training",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -16796,6 +17922,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       11641.0,
+       335
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 335 people at the 2 operating mines Petrindo Jaya Kreasi has a stake in (335 at its equity share); the report counts 11,641 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 335 people at the 2 operating mines Petrindo Jaya Kreasi has a stake in (335 at its equity share); the report counts 11,641 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 2 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Timur (Kalimantan Tengah)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Barito Selatan (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.51,
+       6.9,
+       3.47,
+       2.84
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Timur employ about 7.5% of everyone working in the district; Petrindo Jaya Kreasi's mines there account for 112 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Timur employ about 7.5% of everyone working in the district; Petrindo Jaya Kreasi's mines there account for 112 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -16856,7 +18066,9 @@
      "structure",
      "safety",
      "ts_workers",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -16871,7 +18083,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -17580,6 +18794,94 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       2016.0,
+       2491.0,
+       2994
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,994 people at the 6 operating mines Dian Swastatika Sentosa has a stake in (1,830 at its equity share); the report counts 4,507 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,994 people at the 6 operating mines Dian Swastatika Sentosa has a stake in (1,830 at its equity share); the report counts 4,507 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 6 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Gunung Mas (Kalimantan Tengah)",
+     "Musi Banyuasin (Sumatera Selatan)",
+     "Bungo (Jambi)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.11,
+       6.9,
+       2.43,
+       0.7,
+       0.54
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Dian Swastatika Sentosa's mines there account for 1,957 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Dian Swastatika Sentosa's mines there account for 1,957 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -17640,7 +18942,9 @@
      "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -17654,7 +18958,9 @@
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -18403,6 +19709,86 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       153.0,
+       390.0,
+       239
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 239 people at the 1 operating mines Golden Eagle Energy has a stake in (201 at its equity share); the report counts 543 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 239 people at the 1 operating mines Golden Eagle Energy has a stake in (201 at its equity share); the report counts 543 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Musi Rawas (Sumatera Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       0.58
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Musi Rawas employ about 0.6% of everyone working in the district; Golden Eagle Energy's mines there account for 239 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Musi Rawas employ about 0.6% of everyone working in the district; Golden Eagle Energy's mines there account for 239 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
