@@ -1,0 +1,422 @@
+[
+ {
+  "var_id": 116,
+  "title": "Angkatan Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "Catatan: Pengangguran yang dimaksud adalah Mencari pekerjaan, Mempersiapkan usaha, Merasa tidak mungkin mendapatkan pekerjaan, Sudah punya pekerjaan tapi belum mulai bekerja",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 8
+ },
+ {
+  "var_id": 200,
+  "title": "Angkatan Kerja Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 215,
+  "title": "Angkatan Kerja menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 203,
+  "title": "Bukan Angkatan Kerja Menurut Jenis Kegiatan Selama Seminggu yang Lalu",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 29
+ },
+ {
+  "var_id": 217,
+  "title": "Bukan Angkatan Kerja Menurut Jenis Kegiatan Selama Seminggu yang Lalu dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 209,
+  "title": "Bukan Angkatan Kerja Menurut Kabupaten/Kota dan Jenis Kegiatan Selama Seminggu yang Lalu",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 8
+ },
+ {
+  "var_id": 460,
+  "title": "Jumlah Angkatan Kerja Perempuan",
+  "sub_id": 40,
+  "sub_name": "Gender",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 620,
+  "title": "Jumlah Penduduk Berumur 15 Tahun ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (SAKERNAS)",
+  "vertical": 101
+ },
+ {
+  "var_id": 213,
+  "title": "Jumlah Penduduk yang Bekerja Menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 424,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Jumlah Jam Kerja Seluruhnya dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 66
+ },
+ {
+  "var_id": 423,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Jumlah Jam Kerja Pada Pekerjaan Utama dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 66
+ },
+ {
+  "var_id": 430,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Lapangan Pekerjaan Utama dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 65
+ },
+ {
+  "var_id": 198,
+  "title": "Penduduk Berumur 15 Tahun ke Atas (Pengangguran yang Pernah Bekerja) Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "Catatan: Pengangguran yang dimaksud adalah mencari pekerjaan, mempersiapkan usaha, merasa tidak mungkin mendapatkan pekerjaan, atau sudah punya pekerjaan tapi belum mulai bekerja",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 29
+ },
+ {
+  "var_id": 197,
+  "title": "Penduduk Berumur 15 Tahun ke Atas (Pengangguran)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "Catatan: pengangguran yang dimaksud termasuk mencari pekerjaan, mempersiapkan usaha, merasa tidak mungkin mendapatkan pekerjaan, dan sudah punya pekerjaan tapi belum mulai bekerja",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 29
+ },
+ {
+  "var_id": 199,
+  "title": "Penduduk Berumur 15 Tahun ke Atas Menurut Kelompok Umur (Pengangguran yang tidak pernah bekerja)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "Catatan: Pengangguran yang dimaksud termasuk mencari pekerjaan, mempersiapkan usaha, merasa tidak mungkin mendapatkan pekerjaan, atau sudah punya pekerjaan tapi belum mulai bekerja",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 222,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu Lalu Menurut Status Pekerjaan Utama dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 28
+ },
+ {
+  "var_id": 221,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu Lalu Menurut Status Pekerjaan Utama dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 28
+ },
+ {
+  "var_id": 419,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Jumlah Jam Kerja pada Pekerjaan Utama dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 64
+ },
+ {
+  "var_id": 429,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Kabupaten/Kota dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 132,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Kelompok Umur dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 426,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Kelompok Umur dan Jumlah Jam Kerja Seluruhnya",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 422,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Lapangan Pekerjaan Utama dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 65
+ },
+ {
+  "var_id": 428,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Status Pekerjaan Utama dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 67
+ },
+ {
+  "var_id": 131,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Status Pekerjaan dan Jenis Kelamin",
+  "sub_id": 40,
+  "sub_name": "Gender",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber: BPS. Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 28
+ },
+ {
+  "var_id": 196,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Seminggu yang Lalu",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 206,
+  "title": "Pengangguran",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "Catatan: Pengangguran yang dimaksud adalah Mencari pekerjaan, Mempersiapkan usaha, Merasa tidak mungkin mendapatkan pekerjaan, Sudah punya pekerjaan tapi belum mulai bekerja",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\nBPS-Statistics Indonesia, August National Labor Force Survey",
+  "vertical": 8
+ },
+ {
+  "var_id": 214,
+  "title": "Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "Catatan: Pengangguran yang dimaksud adalah Mencari pekerjaan, Mempersiapkan usaha, Merasa tidak mungkin mendapatkan pekerjaan, Sudah punya pekerjaan tapi belum mulai bekerja\n",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 201,
+  "title": "Persentase Bekerja Terhadap Angkatan Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 29
+ },
+ {
+  "var_id": 208,
+  "title": "Persentase Bekerja Terhadap Angkatan Kerja menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 216,
+  "title": "Persentase Bekerja Terhadap Angkatan Kerja menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 205,
+  "title": "Persentase Jumlah Angkatan Kerja Terhadap Penduduk Usia Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Catatan: Penduduk Usia Kerja adalah penduduk berumur 15 tahun ke atas",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 29
+ },
+ {
+  "var_id": 211,
+  "title": "Persentase Jumlah Angkatan Kerja Terhadap Penduduk Usia Kerja menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Catatan: Penduduk Usia Kerja adalah Penduduk berumur 15 tahun ke atas",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 8
+ },
+ {
+  "var_id": 219,
+  "title": "Persentase Jumlah Angkatan Kerja Terhadap Penduduk Usia Kerja menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Catatan: Penduduk Usia Kerja adalah Penduduk berumur 15 Tahun ke Atas",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus\n",
+  "vertical": 40
+ },
+ {
+  "var_id": 619,
+  "title": "Persentase Penduduk Berumur 15 Tahun ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (SAKERNAS)",
+  "vertical": 101
+ },
+ {
+  "var_id": 434,
+  "title": "Rata-rata Pendapatan Bersih Sebulan Pekerja Informal Menurut Kabupaten/Kota dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 432,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Pekerja Formal Menurut Kabupaten/Kota dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 433,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Pekerja Formal Menurut Kelompok Umur dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 29
+ },
+ {
+  "var_id": 431,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Agustus menurut Kabupaten/Kota di Provinsi Kalimantan Utara",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 487,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Semesteran",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas)",
+  "vertical": 14
+ },
+ {
+  "var_id": 115,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Agustus menurut Kabupaten/Kota di Provinsi Kalimantan Utara",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Catatan: pada tahun 2016, Tingkat Pengangguran Terbuka hanya dihitung pada level provinsi",
+  "notes": "Sumber: BPS-Survei Angkatan Kerja Nasional Agustus",
+  "vertical": 8
+ },
+ {
+  "var_id": 225,
+  "title": "Tingkat Pengangguran Terbuka (TPT), Semester Provinsi Kalimantan Utara",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas)",
+  "vertical": 41
+ },
+ {
+  "var_id": 245,
+  "title": "Tingkat Pengangguran Terbuka Semesteran menurut Provinsi di Pulau Kalimantan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas)",
+  "vertical": 14
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "var_id": 336,
+  "title": "Jumlah Penduduk 15 Tahun Keatas Angkatan Kerja Menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "Sumber:Survei Angkatan Kerja Nasional Agustus",
+  "notes": "",
+  "vertical": 119
+ },
+ {
+  "var_id": 317,
+  "title": "Jumlah Penduduk 15 Tahun Keatas Termasuk Angkatan Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "Sumber: Survei Angkatan Kerja Nasional Agustus",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p>Sumber : Survei Angkatan Kerja Nasional (Sakernas) Agustus<br /><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 5
+ },
+ {
+  "var_id": 757,
+  "title": "Jumlah Penduduk Berumur 15 Tahun Keatas Menurut Lapangan Pekerjaan Utama.",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "Sumber :  BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus/",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber : Survei Angkatan Kerja Nasional (Sakernas)<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 122
+ },
+ {
+  "var_id": 677,
+  "title": "Jumlah Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu yang Lalu Menurut Kelompok Umur dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "Sumber: Survei Angkatan Kerja Nasional Agustus",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber : Survei Angkatan Kerja Nasional (Sakernas)<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 112
+ },
+ {
+  "var_id": 333,
+  "title": "Tingkat Partisipasi Angkatan Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Sumber:Survei Angkatan Kerja Nasional Agustus",
+  "notes": "",
+  "vertical": 72
+ },
+ {
+  "var_id": 956,
+  "title": "Tingkat Partisipasi Angkatan Kerja Menurut Jenis Kelamin dan Kabupaten/Kota",
+  "sub_id": 40,
+  "sub_name": "Gender",
+  "unit": null,
+  "def": "",
+  "notes": "<p>Sumber : Hasil Olah SAKERNAS</p>",
+  "vertical": 5
+ },
+ {
+  "var_id": 334,
+  "title": "Tingkat Pengangguran",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "Sumber:Survei Angkatan Kerja Nasional Agustus",
+  "notes": "",
+  "vertical": 72
+ }
+]

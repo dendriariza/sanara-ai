@@ -1,0 +1,492 @@
+[
+ {
+  "var_id": 2652,
+  "title": "8.5.2* Tingkat Pengangguran Terbuka Menurut Status Disabilitas",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": null,
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 623
+ },
+ {
+  "var_id": 2653,
+  "title": "8.5.2.(a) Tingkat Setengah Pengangguran Menurut Status Disabilitas",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": null,
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 623
+ },
+ {
+  "var_id": 2654,
+  "title": "8.6.1* Persentase Usia Muda (15-24 Tahun) Yang Sedang Tidak Sekolah, Bekerja Atau Mengikuti Pelatihan Menurut Daerah Tempat Tinggal",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 310
+ },
+ {
+  "var_id": 2655,
+  "title": "8.6.1* Persentase Usia Muda (15-24 Tahun) Yang Sedang Tidak Sekolah, Bekerja Atau Mengikuti Pelatihan Menurut Jenis Kelamin",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p><br /></p><p>Sumber: Badan Pusat Statistik<br /></p><p><br /></p>",
+  "vertical": 313
+ },
+ {
+  "var_id": 2656,
+  "title": "8.6.1* Persentase Usia Muda (15-24 Tahun) Yang Sedang Tidak Sekolah, Bekerja Atau Mengikuti Pelatihan Menurut Status Disabilitas",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 623
+ },
+ {
+  "var_id": 2657,
+  "title": "8.6.1* Persentase Usia Muda (15-24 Tahun) Yang Sedang Tidak Sekolah, Bekerja Atau Mengikuti Pelatihan Menurut Tingkat Pendidikan",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 515
+ },
+ {
+  "var_id": 698,
+  "title": "Angkatan Kerja (AK) Menurut Golongan Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen\n1986-1998, penghitungan tanpa data Provinsi Timor Timor\nPada tahun 1995, Sakernas tidak dilaksanakan\nPada tahun 2000, tanpa Maluku\nSumber: Survei Angkatan Kerja Nasional (Sakernas)\n<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 184
+ },
+ {
+  "var_id": 2516,
+  "title": "Angkatan Kerja (AK) Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Catatan:\nBeberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 613
+ },
+ {
+  "var_id": 2394,
+  "title": "Angkatan Kerja (AK) menurut Provinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "1.⁠ ⁠Mencari Pekerjaan \n2. Mempersiapkan Usaha \n3. Merasa Tidak Mungkin Mendapat Pekerjaan \n4. Sudah Punya Pekerjaan Tetapi Belum Mulai Bekerja",
+  "notes": "Catatan:\nBeberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025\n",
+  "vertical": 1
+ },
+ {
+  "var_id": 704,
+  "title": "Bukan Angkatan Kerja (BAK) Menurut Golongan Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Catatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n2. Data yang kosong menandakan bahwa nilai RSE &gt; 50%, sehingga data tidak ditampilkan.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 184
+ },
+ {
+  "var_id": 2517,
+  "title": "Bukan Angkatan Kerja (BAK) Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Catatan:\nBeberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 613
+ },
+ {
+  "var_id": 2395,
+  "title": "Bukan Angkatan Kerja (BAK) menurut Provinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Catatan:\nBeberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 1
+ },
+ {
+  "var_id": 2304,
+  "title": "Indeks Harga Perdagangan Besar (IHPB) Sektor Pertambangan dan Penggalian (2018=100)",
+  "sub_id": 20,
+  "sub_name": "Harga Perdagangan Besar",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p>Angka dalam tanda kurung ( ) pada kolom subsektor menunjukkan banyaknya jenis barang yang mewakili di dalamnya.<br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 538
+ },
+ {
+  "var_id": 1953,
+  "title": "Jumlah dan Persentase Penduduk Bekerja dan Pengangguran",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p>\nTahun 2011-2013 merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2010-2035\nSejak 2014 perkiraan itu ditimbang dengan proyeksi penduduk 2010-2035\nTahun 2018-2019 merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\nTahun 2020 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n</p>\n\n<br /><br /><a href=\"https://www.bps.go.id/id/statistics-table/2/MjU2MCMy/jumlah-dan-persentase-penduduk-bekerja-dan-pengangguran--triwulanan---.html\">\n   Lihat Kelanjutan Tabel\n</a>",
+  "vertical": 487
+ },
+ {
+  "var_id": 2560,
+  "title": "Jumlah dan Persentase Penduduk Bekerja dan Pengangguran (Triwulanan)\r\n",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber:\nSurvei Angkatan Kerja Nasional (Sakernas)\n\nCatatan:\n1. 2011–2013: Tahun 2011-2013 perkiraan merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2010-2035\n2. 2014–2017: Tahun 2014-2017 perkiraan dibobot dengan proyeksi penduduk 2010-2035 (SP2010)\n3. 2018–2019: Tahun 2018-2019 merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n4. Februari 2020 – August 2021: Februari 2020 - Agustus 2021 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015) \n5. Februari 2022: Februari 2022 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n6. Agustus 2022: Agustus 2022 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n7. Februari 2023: Februari 2023 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n8. Agustus 2023 dst: Agustus 2023 dst perkiraan dibobot dengan proyeksi penduduk (SP 2020)",
+  "vertical": 487
+ },
+ {
+  "var_id": 1161,
+  "title": "Laju Pertumbuhan PDB Per Tenaga Kerja/Tingkat Pertumbuhan PDB Riil Per Orang Bekerja Per Tahun",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": null,
+  "def": "",
+  "notes": "<p>Sumber : Badan Pusat Statistik (diolah)</p><p>2024: Menggunakan angka sementara PDB/PDRB</p><p>2025: Menggunakan angka sangat sementara PDB/PDRB</p><p>Catatan: Data laju pertumbuhan PDB/TK 2024 dihitung berdasarkan data pada provinsi induk (Provinsi Papua dan Papua Barat) karena Data tenaga kerja untuk DOB tersedia di 2024, sehingga data laju pertumbuhan untuk DOB tersedia di 2025</p>",
+  "vertical": 1
+ },
+ {
+  "var_id": 2479,
+  "title": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+  "notes": "",
+  "vertical": 496
+ },
+ {
+  "var_id": 1006,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Golongan Umur dan Jumlah Jam Kerja Seluruhnya",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen 1986-1998, penghitungan tanpa data Provinsi Timor Timor\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\nPada tahun 1995, Sakernas tidak dilaksanakan Pada tahun 2000, tanpa Maluku\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\nSumber: Survei Angkatan Kerja Nasional (Sakernas)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n0*) Punya pekerjaan, tapi sementara tak bekerja</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 184
+ },
+ {
+  "var_id": 1971,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Lapangan Usaha(17 Sektor) dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015 1986-1998, penghitungan tanpa data Provinsi Timor Timor Pada tahun 1995, Sakernas tidak dilaksanakan Pada tahun 2000, tanpa Maluku Sumber: Survei Angkatan Kerja Nasional (Sakernas) Kode Lapangan Pekerjaan Utama (9 sektor): 1 Pertanian, Perkebunan, Kehutanan, Perburuan, dan Perikanan 2 Pertambangan dan Penggalian 3 Industri 4 Listrik, Gas, dan Air Minum 5 Konstruksi 6 Perdagangan, Rumah Makan dan Jasa Akomodasi 7 Transportasi, Pergudangan dan Komunikasi 8 Lembaga Keuangan, Real Estate, Usaha Persewaan, dan Jasa Perusahaan 9 Jasa Kemasyarakatan, Sosial, dan Perorangan 10 Belum Jelas Batasannya 98 Lainnya 99 Tak Terjawab Kode Lapangan Pekerjaan Utama (17 sektor): A Pertanian, Kehutanan dan Perikanan B Pertambangan dan Penggalian C Industri Pengolahan D Pengadaan Listrik dan Gas E Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang F Konstruksi G Perdagangan Besar dan Eceran; Reparasi dan Perawatan Mobil H Transportasi dan Pergudangan I Penyediaan Akomodasi dan Makan Minum J Informasi dan Komunikasi K Jasa Keuangan dan Asuransi L Real Estat M,N Jasa Perusahaan O Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial W P Jasa Pendidikan Q Jasa Kesehatan dan Kegiatan Sosial R,S,T,U Jasa Lainnya Total</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 496
+ },
+ {
+  "var_id": 1126,
+  "title": "Penduduk Berumur 15 Tahun Ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Status Pekerjaan Utama dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen\nData 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015\n1986-1998, penghitungan tanpa data Provinsi Timor Timor\nPada tahun 1995, Sakernas tidak dilaksanakan\nPada tahun 2000, tanpa Maluku\nSumber: Survei Angkatan Kerja Nasional (Sakernas)</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 300
+ },
+ {
+  "var_id": 2339,
+  "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Jenis Pekerjaan Utama dan Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 549
+ },
+ {
+  "var_id": 2337,
+  "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Jumlah Jam Kerja pada Pekerjaan Utama dan Lapangan Usaha",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "* Sementara Tidak Bekerja",
+  "notes": "Catatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% &lt; RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n2. Data yang kosong menandakan bahwa nilai RSE &gt; 50%, sehingga data tidak ditampilkan.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 612
+ },
+ {
+  "var_id": 2825,
+  "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Kabupaten/Kota dan Lapangan Usaha",
+  "sub_id": null,
+  "sub_name": null,
+  "unit": "Orang",
+  "def": "",
+  "notes": "<p><br /></p><p>\n    <b>Catatan:</b><br />\n    1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% ≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada Publikasi Statistik Pendapatan Februari dan Agustus 2026.<br />\n    2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan.<br />\n    3. Lapangan usaha adalah bidang kegiatan dari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja. Lapangan usaha pada publikasi ini didasarkan pada KBLI 2025.<br /><br />\n    <b>Sumber:</b> Survei Angkatan Kerja Nasional (Sakernas) Agustus\n</p><p><br /></p>",
+  "vertical": 431
+ },
+ {
+  "var_id": 2333,
+  "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Provinsi dan Lapangan Usaha",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Catatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada Publikasi Statistik Pendapatan Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\n3. Lapangan usaha adalah bidang kegiatan dari pekerjaan/usaha/ perusahaan/kantor tempat seseorang bekerja. Lapangan usaha pada publikasi ini didasarkan pada KBLI 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 1
+ },
+ {
+  "var_id": 2335,
+  "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Provinsi dan Status Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "Catatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada Publikasi Statistik Pendapatan Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\n3. Lapangan usaha adalah bidang kegiatan dari pekerjaan/usaha/ perusahaan/kantor tempat seseorang bekerja. Lapangan usaha pada publikasi ini didasarkan pada KBLI 2025.\n\nSumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 1
+ },
+ {
+  "var_id": 2401,
+  "title": "Pengangguran Menurut Golongan Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "1. Mencari Pekerjaan\n2. Mempersiapkan Usaha\n3. Merasa Tidak Mungkin Mendapat Pekerjaan\n4. Sudah Punya Pekerjaan Tetapi Belum Mulai Bekerja",
+  "notes": "<p>Sumber: Sakernas, BPS</p><p>Pengangguran mencakup:</p><ol><li>Mencari pekerjaan; </li><li>Mempersiapkan usaha; </li><li>Merasa tidak mungkin mendapat pekerjaan; </li><li>Sudah punya pekerjaan tetapi belum mulai bekerja<br /></li></ol><p><br /></p>",
+  "vertical": 184
+ },
+ {
+  "var_id": 674,
+  "title": "Pengangguran Terbuka Menurut Pendidikan Tertinggi yang Ditamatkan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Orang",
+  "def": "",
+  "notes": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen\t\n1986-1998, penghitungan tanpa data Provinsi Timor Timor\t\nPada tahun 1995, Sakernas tidak dilaksanakan\t\nPada tahun 2000, tanpa Maluku\t\nSumber: Survei Angkatan Kerja Nasional (Sakernas)</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 182
+ },
+ {
+  "var_id": 714,
+  "title": "Persentase Angkatan Kerja Terhadap Penduduk Usia Kerja (TPAK) Menurut Golongan Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen\t\t\t\nData 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015\t\t\t\n1986-1998, penghitungan tanpa data Provinsi Timor Timor\t\t\t\nPada tahun 1995, Sakernas tidak dilaksanakan\t\t\t\nPada tahun 2000, tanpa Maluku\t\t\t\nSumber: Survei Angkatan Kerja Nasional (Sakernas)\t\t\t\n<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 184
+ },
+ {
+  "var_id": 2518,
+  "title": "Persentase Angkatan Kerja Terhadap Penduduk Usia Kerja (TPAK) Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 613
+ },
+ {
+  "var_id": 2396,
+  "title": "Persentase Angkatan Kerja Terhadap Penduduk Usia Kerja (TPAK) menurut Provinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas) Februari dan Agustus 2025",
+  "vertical": 1
+ },
+ {
+  "var_id": 1244,
+  "title": "Persentase Rumah Tangga dengan Angkutan Utama yang Biasa Digunakan Menuju ke Tempat Bekerja dan Sekolah",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber : Indikator perilaku peduli lingkungan hidup 2014, BPS\n",
+  "vertical": 335
+ },
+ {
+  "var_id": 1186,
+  "title": "Persentase Usia Muda (15-24 Tahun) Yang Sedang Tidak Sekolah, Bekerja Atau Mengikuti Pelatihan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Sakernas, BPS</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 1
+ },
+ {
+  "var_id": 566,
+  "title": "Rata-rata Pendapatan Bersih Sebulan Pekerja Berusaha Sendiri menurut Lapangan Pekerjaan Utama",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Ribu Rupiah",
+  "def": "",
+  "notes": "Catatan: \t\t\t\t\n*)Pekerja berusaha sendiri adalah bekerja atau berusaha dengan menanggung resiko secara ekonomis\n\n**)Pertanian: Pertanian, Perkebunan, Kehutanan, Perburuan, dan Perikanan\n\t\nIndustri: Pertambangan dan Penggalian, Industri, Listrik, Gas, dan Air Minum, Konstruksi\n\t\nJasa: Perdagangan, Rumah Makan, dan Jasa Akomodasi, Transportasi, Pergudangan dan Komunikasi, Lembaga Keuangan, Real Estate, Usaha Persewaan dan Jasa Perusahaan, Jasa Kemasyarakatan, Sosial dan Perorangan",
+  "vertical": 1
+ },
+ {
+  "var_id": 585,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Kelompok Umur dan Lapangan Pekerjaan Utama di 9 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Data: Sakernas",
+  "vertical": 154
+ },
+ {
+  "var_id": 2200,
+  "title": "Tingkat Partisipasi Angkatan Kerja Menurut Jenis Kelamin",
+  "sub_id": 40,
+  "sub_name": "Gender",
+  "unit": null,
+  "def": "-",
+  "notes": "-<p>\r\n  <strong>Definisi</strong> : bagian dari penduduk berusia 15 tahun ke atas yang bekerja, memiliki pekerjaan tetapi sementara tidak bekerja, dan sedang mencari pekerjaan/menganggur\r\n</p>",
+  "vertical": 431
+ },
+ {
+  "var_id": 1178,
+  "title": "Tingkat Pengangguran Terbuka Berdasarkan Daerah Tempat Tinggal",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 310
+ },
+ {
+  "var_id": 1177,
+  "title": "Tingkat Pengangguran Terbuka Berdasarkan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p>\r\n  <strong>Sumber</strong>: Badan Pusat Statistik<br><br>\r\n  <strong>Definisi</strong>: bagian dari penduduk dalam angkatan kerja yang tidak terserap ke pasar kerja\r\n</p>",
+  "vertical": 217
+ },
+ {
+  "var_id": 1180,
+  "title": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 154
+ },
+ {
+  "var_id": 1179,
+  "title": "Tingkat Pengangguran Terbuka Berdasarkan Tingkat Pendidikan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 512
+ },
+ {
+  "var_id": 543,
+  "title": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Data 2011-2013 menggunakan Backcast dari Penimbang Proyeksi Komponen                    <br />Data 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015                    <br />1986-1998, penghitungan tanpa data Provinsi Timor Timor                    <br />Pada tahun 1995, Sakernas tidak dilaksanakan                    <br />Pada tahun 2000, tanpa Maluku                    <br />Sumber: Survei Angkatan Kerja Nasional (Sakernas)                    <br /><br /><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 1
+ },
+ {
+  "var_id": 520,
+  "title": "Tingkat Pengangguran Terbuka Penduduk Berumur 15 Tahun Ke Atas",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber : BPS-RI, Sakernas Agustus 2009, Sakernas Agustus 2010, Sakernas Agustus 2011, dan Sakernas Agustus 2012",
+  "vertical": 149
+ },
+ {
+  "var_id": 2824,
+  "title": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota ",
+  "sub_id": null,
+  "sub_name": null,
+  "unit": null,
+  "def": "",
+  "notes": "<p>\n    <b>Definisi:</b> <b>Tingkat pengangguran terbuka</b> adalah persentase jumlah pengangguran terhadap jumlah angkatan kerja. <b>Angkatan Kerja</b> adalah penduduk usia kerja (15 tahun ke atas) yang bekerja atau punya pekerjaan namun sementara tidak bekerja, dan pengangguran. <b>Pengangguran</b> yaitu penduduk yang aktif mencari pekerjaan, penduduk yang sedang mempersiapkan usaha/pekerjaan baru, penduduk yang tidak mencari pekerjaan karena merasa tidak mungkin mendapat pekerjaan, atau kelompok penduduk yang tidak aktif mencari pekerjaan dengan alasan sudah mempunyai pekerjaan tetapi belum mulai bekerja. <br>\n    <b>Sumber:</b> Survei Angkatan Kerja Nasional, Agustus/National Labour Force Survey, August\n</p>",
+  "vertical": 431
+ },
+ {
+  "var_id": 2562,
+  "title": "Tingkat Pengangguran Terbuka menurut Provinsi (Triwulanan)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "<p> Definisi : Persentase jumlah pengangguran terhadap jumlah angkatan kerja. </p>",
+  "notes": "Sumber:\nSurvei Angkatan Kerja Nasional (Sakernas)\n\nCatatan:\n1. 1986-1998: Tahun 1986-1998 penghitungan tanpa data Provinsi Timor Timor\n2. 1995 : Sakernas tidak dilaksanakan\n3. 2000 : Tanpa Maluku\n4. 2011–2013: Tahun 2011-2013 perkiraan merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2010-2035\n5. 2014–2017: Tahun 2014-2017 perkiraan dibobot dengan proyeksi penduduk 2010-2035 (SP2010)\n6. 2018–2019: Tahun 2018-2019 merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n7. Februari 2020 – August 2021: Februari 2020 - Agustus 2021 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015) \n8. Februari 2022: Februari 2022 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n9. Agustus 2022: Agustus 2022 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n10. Februari 2023: Februari 2023 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n11. Agustus 2023 dst: Agustus 2023 dst perkiraan dibobot dengan proyeksi penduduk (SP 2020)",
+  "vertical": 1
+ },
+ {
+  "var_id": 1182,
+  "title": "Tingkat Setengah Pengangguran Menurut Daerah Tempat Tinggal",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber: Sakernas, BPS\n<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 310
+ },
+ {
+  "var_id": 1183,
+  "title": "Tingkat Setengah Pengangguran Menurut Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber: Sakernas, BPS\n<br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 217
+ },
+ {
+  "var_id": 1185,
+  "title": "Tingkat Setengah Pengangguran Menurut Kelompok Umur",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Sakernas, BPS</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 154
+ },
+ {
+  "var_id": 1181,
+  "title": "Tingkat Setengah Pengangguran Menurut Provinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Sakernas, BPS</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 1
+ },
+ {
+  "var_id": 1184,
+  "title": "Tingkat Setengah Pengangguran Menurut Tingkat Pendidikan",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "<p>Sumber: Sakernas, BPS</p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 512
+ },
+ {
+  "var_id": 510,
+  "title": "Volume Produksi Pertambangan Bahan Galian",
+  "sub_id": 10,
+  "sub_name": "Pertambangan",
+  "unit": "M3",
+  "def": "",
+  "notes": "<p>Tahun 2024 angka sementara</p><ul><li>Batu, Andesit dan Batu Lain digabung menjadi Batu dan Andesit</li>\n<li>Batu Apung dan Zeolit masuk Lainnya</li></ul>",
+  "vertical": 146
+ }
+]

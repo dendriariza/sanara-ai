@@ -1,0 +1,27 @@
+[
+ {
+  "domain_id": "6501",
+  "domain_name": "Malinau",
+  "domain_url": "https://malinaukab.bps.go.id"
+ },
+ {
+  "domain_id": "6502",
+  "domain_name": "Bulungan",
+  "domain_url": "https://bulungankab.bps.go.id"
+ },
+ {
+  "domain_id": "6503",
+  "domain_name": "Tana Tidung",
+  "domain_url": "https://tanatidungkab.bps.go.id"
+ },
+ {
+  "domain_id": "6504",
+  "domain_name": "Nunukan",
+  "domain_url": "https://nunukankab.bps.go.id"
+ },
+ {
+  "domain_id": "6571",
+  "domain_name": "Tarakan",
+  "domain_url": "https://tarakankota.bps.go.id"
+ }
+]
