@@ -1,11 +1,54 @@
 {
  "_about": "BPS WebAPI variables for the regional baseline, chosen from bps/discovery. Each is fetched for the domains listed.",
  "variables": [
-  {"name": "employed_by_district_sector", "var_id": 2825, "domains": ["0000"], "title": "Penduduk 15+ yang bekerja menurut kabupaten/kota dan lapangan usaha"},
-  {"name": "employed_by_province_sector", "var_id": 2333, "domains": ["0000"], "title": "Penduduk 15+ yang bekerja menurut provinsi dan lapangan usaha"},
-  {"name": "unemployment_rate_province", "var_id": 543, "domains": ["0000"], "title": "Tingkat pengangguran terbuka menurut provinsi"},
-  {"name": "unemployment_rate_district", "var_id": 59, "domains": ["6400"], "title": "TPT menurut kabupaten/kota, Kalimantan Timur"},
-  {"name": "unemployment_rate_district", "var_id": 389, "domains": ["6200"], "title": "TPT menurut kabupaten/kota, Kalimantan Tengah"},
-  {"name": "unemployment_rate_district", "var_id": 115, "domains": ["6500"], "title": "TPT Agustus menurut kabupaten/kota, Kalimantan Utara"}
- ]
+  {
+   "name": "employed_by_district_sector",
+   "var_id": 2825,
+   "domains": [
+    "0000"
+   ],
+   "title": "Penduduk 15+ yang bekerja menurut kabupaten/kota dan lapangan usaha"
+  },
+  {
+   "name": "employed_by_province_sector",
+   "var_id": 2333,
+   "domains": [
+    "0000"
+   ],
+   "title": "Penduduk 15+ yang bekerja menurut provinsi dan lapangan usaha"
+  },
+  {
+   "name": "unemployment_rate_province",
+   "var_id": 543,
+   "domains": [
+    "0000"
+   ],
+   "title": "Tingkat pengangguran terbuka menurut provinsi"
+  },
+  {
+   "name": "unemployment_rate_district",
+   "var_id": 59,
+   "domains": [
+    "6400"
+   ],
+   "title": "TPT menurut kabupaten/kota, Kalimantan Timur"
+  },
+  {
+   "name": "unemployment_rate_district",
+   "var_id": 389,
+   "domains": [
+    "6200"
+   ],
+   "title": "TPT menurut kabupaten/kota, Kalimantan Tengah"
+  },
+  {
+   "name": "unemployment_rate_district",
+   "var_id": 115,
+   "domains": [
+    "6500"
+   ],
+   "title": "TPT Agustus menurut kabupaten/kota, Kalimantan Utara"
+  }
+ ],
+ "from_year": 2019
 }

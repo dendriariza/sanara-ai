@@ -8,7 +8,7 @@ Modes
 The key comes from the BPS_API_KEY environment variable. BPS puts the key in the URL path, so this script never prints
 or stores a request URL: logs show only the endpoint name, the domain and the variable id.
 """
-import argparse, json, os, sys, time, urllib.parse, urllib.request
+import argparse, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 BASE = "https://webapi.bps.go.id/v1/api"
@@ -36,7 +36,12 @@ def get(path, label, **query):
             if d.get("status") not in (None, "OK") and d.get("data-availability") != "available":
                 print(f"   {label}: {d.get('status')} {d.get('data-availability', '')}".rstrip())
             return d
-        except Exception as e:  # never echo the URL
+        except urllib.error.HTTPError as e:  # never echo the URL; mask the key in any body text
+            body = e.read()[:200].decode("utf-8", "replace").replace(key(), "***")
+            print(f"   {label}: HTTP {e.code} {body}")
+            if 400 <= e.code < 500: return None
+            time.sleep(3 * (attempt + 1))
+        except Exception as e:
             print(f"   {label}: attempt {attempt + 1} failed ({type(e).__name__})")
             time.sleep(3 * (attempt + 1))
     return None
@@ -82,13 +87,20 @@ def fetch():
     manifest = {"fetched": time.strftime("%Y-%m-%d"), "files": []}
     for item in spec["variables"]:
         for d in item.get("domains", spec.get("domains", list(DOMAINS))):
-            r = get(["list", "model", "data", "domain", d, "var", item["var_id"]], f"data {d} var {item['var_id']}")
-            if not r or r.get("data-availability") != "available":
-                print(f"   {d} var {item['var_id']}: not available"); continue
+            v = item["var_id"]
+            # the data endpoint needs a period (th); list the periods this variable has and take the recent ones
+            ths = pages(["list", "model", "th", "domain", d, "var", v], f"periods {d} var {v}")
+            recent = [t for t in ths if str(t.get("th", "")).isdigit() and int(t["th"]) >= spec.get("from_year", 2019)]
+            if not recent: print(f"   {d} var {v}: no periods from {spec.get('from_year', 2019)} ({len(ths)} in all)"); continue
+            got = {}
+            for t in recent:
+                r = get(["list", "model", "data", "domain", d, "var", v, "th", t["th_id"]], f"data {d} var {v} th {t['th']}")
+                if r and r.get("data-availability") == "available": got[t["th"]] = r
+            if not got: print(f"   {d} var {v}: no data returned"); continue
             f = data / f"{item['name']}_{d}.json"
-            f.write_text(json.dumps(r, ensure_ascii=False, indent=1))
-            manifest["files"].append({"file": f.name, "var_id": item["var_id"], "domain": d})
-            print(f"{d} var {item['var_id']} {item['name']}: saved")
+            f.write_text(json.dumps(got, ensure_ascii=False, indent=1))
+            manifest["files"].append({"file": f.name, "var_id": v, "domain": d, "years": sorted(got)})
+            print(f"{d} var {v} {item['name']}: saved {', '.join(sorted(got))}")
     (data / "manifest.json").write_text(json.dumps(manifest, indent=1))
     if not manifest["files"]: sys.exit("nothing fetched")
 
