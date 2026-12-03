@@ -48,6 +48,24 @@ export default async function Methodology() {
           coverage page. Restated figures are preserved as superseded rows, never overwritten.
         </p>
 
+        <h2 id="checks">Evidence labels and outside checks</h2>
+        <p>
+          Every figure on a company page carries one label. <b>Reported</b>: printed in the company’s own report, linked to its page.
+          <b> Checked</b> or <b>Differs</b>: compared with a source that does not come from the company, for the same thing and the same
+          calendar year. <b>Outside estimate</b>: an independent figure that is not like for like, shown beside the report without a
+          verdict. <b>Context</b>: outside data that describes a place or a sector, not the company.
+        </p>
+        <p>
+          Coal production is compared with Global Energy Monitor’s annual output of the mines the company holds 50% or more of, and
+          counts as checked within 5%; a year is compared only when mines without a GEM figure make up at most 10% of the company’s GEM
+          output. GEM compiles output from company filings and government data, so agreement shows consistency rather than independent
+          proof. Fugitive methane is compared with GEM’s emission-factor estimate and counts as checked within 25%. The workforce a report
+          counts is set beside GEM’s mine workforce, which covers mine sites only and is partly modelled; it is flagged only when one is
+          more than twice the other. A difference carries its cause where one is known (a change of boundary, a demerger, contractor
+          volumes); a difference with no known cause is marked for review. Mining contractors are not compared on production, since
+          the volume they report is moved for clients.
+        </p>
+
         <h2>Tiers and the NR state</h2>
         <p>
           Tiers A–D are assigned per layer only once the evidence threshold for that layer is met (minimum document set

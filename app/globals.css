@@ -876,3 +876,10 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
 .ax-list .cd-row { grid-template-columns: 62px minmax(0, 1.3fr) minmax(0, 1.1fr) minmax(190px, 1.2fr) 116px 20px; } .ax-list .nm small { display: block; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
 .ax-list .cd-row .ds { white-space: normal; }
 @media (max-width: 760px) { .ax-list .cd-row { grid-template-columns: minmax(0, 1fr) auto; } }
+
+/* Evidence labels on checks (same shape as the chart badge) */
+.an-label { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; background: #eef1eb; color: var(--ink-2); }
+.an-label-checked { background: #dcefe3; color: var(--tier-a); }
+.an-label-differs { background: #fbe7d0; color: #8a4a00; }
+.an-label-outside_estimate { background: #e6e9f5; color: #2f3f7a; }
+.an-label-pending { background: #eef1eb; color: var(--ink-3); }

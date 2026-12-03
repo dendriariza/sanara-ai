@@ -3,5 +3,7 @@ import { SETS } from "@/lib/analysisData";
 
 export function generateStaticParams() { return SETS.map((s) => ({ dataset: s.slug })); }
 
-/** A dataset's analyses are listed on the Analysis page. */
-export default function DatasetAnalyses() { redirect("/analysis/"); }
+/** A dataset's analyses are now its topic page. */
+export default async function DatasetAnalyses({ params }: { params: Promise<{ dataset: string }> }) {
+  const { dataset } = await params; redirect(`/topics/${dataset}/`);
+}

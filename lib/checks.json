@@ -1,0 +1,2034 @@
+{
+ "AADI": [
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1400000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 5239,
+   "outside": 4574,
+   "outsideBasis": "GEM, 6 operating mines, 4 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 68.73,
+   "reportRef": "SR 2025 p. 21",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 65.82,
+   "reportRef": "SR 2024 p. 20",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 56.6,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 51.1,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
+   "outside": 6
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "ADRO": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 5.11,
+   "reportRef": "SR 2024 p. 18",
+   "outside": 5.39,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": -5.2,
+   "reason": "ADRO's own report counts the group before the 2024 demerger in 2022; GEM's mines for ADRO are the Adaro Minerals mines it holds now."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 62.88,
+   "reportRef": "SR 2024 p. 18",
+   "outside": 3.37,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": 1765.9,
+   "reason": "ADRO's own report counts the group before the 2024 demerger in 2022; GEM's mines for ADRO are the Adaro Minerals mines it holds now."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 15020,
+   "outside": 1069,
+   "outsideBasis": "GEM, 5 operating mines, 2 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 540000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 7.41,
+   "reportRef": "SR 2025 p. 26",
+   "outside": null,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 6.63,
+   "reportRef": "SR 2024 p. 18",
+   "outside": null,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 5 operating mines; the report's own list of mines is not read yet.",
+   "outside": 5
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "ADMR": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 5.11,
+   "reportRef": "SR 2023 p. 52",
+   "outside": 5.39,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": -5.2,
+   "reason": null
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 2551,
+   "outside": 1069,
+   "outsideBasis": "GEM, 5 operating mines, 2 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 3.37,
+   "reportRef": "SR 2023 p. 52",
+   "outside": 3.37,
+   "outsideBasis": "GEM, 5 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.0,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 540000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 5 operating mines; the report's own list of mines is not read yet.",
+   "outside": 5
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "BUMI": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 53.45,
+   "reportRef": "SR 2025 p. 152",
+   "outside": 66.7,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": -19.9,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 71.9,
+   "reportRef": "SR 2023 p. 131",
+   "outside": 62.9,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": 14.3,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 6200000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 53.5,
+   "reportRef": "SR 2025 p. 152",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 55.0,
+   "reportRef": "SR 2025 p. 152",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
+   "outside": 6
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "BYAN": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 49.7,
+   "reportRef": "SR 2025 p. 78",
+   "outside": 57.73,
+   "outsideBasis": "GEM, 11 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": -13.9,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1880000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 4302,
+   "outside": 6525,
+   "outsideBasis": "GEM, 11 operating mines, 5 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 68.0,
+   "reportRef": "SR 2025 p. 78",
+   "outside": null,
+   "outsideBasis": "GEM, 11 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 56.9,
+   "reportRef": "SR 2025 p. 78",
+   "outside": null,
+   "outsideBasis": "GEM, 11 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 38.9,
+   "reportRef": "SR 2024 p. 76",
+   "outside": null,
+   "outsideBasis": "GEM, 11 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 11 operating mines; the report's own list of mines is not read yet.",
+   "outside": 11
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "DSSA": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 56.3,
+   "reportRef": "AR 2025 p. 345",
+   "outside": 45.84,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": 22.8,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 50.3,
+   "reportRef": "AR 2025 p. 345",
+   "outside": 36.76,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": 36.8,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1150000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 4507,
+   "outside": 2994,
+   "outsideBasis": "GEM, 6 operating mines, 5 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 57.2,
+   "reportRef": "AR 2025 p. 345",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 53.1,
+   "reportRef": "AR 2025 p. 345",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
+   "outside": 6
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "GEMS": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 674,
+   "outside": 2614,
+   "outsideBasis": "GEM, 4 operating mines, 3 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 46.12,
+   "reportRef": "SR 2025 p. 46",
+   "outside": 44.59,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 3.4,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 38.4,
+   "reportRef": "SR 2023 p. 32",
+   "outside": 36.76,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 4.5,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 379757,
+   "reportRef": "SR 2025 p. 118",
+   "outside": 1110000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "gap": -65.8,
+   "reason": "GEM's figure is an emission-factor estimate; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 54.95,
+   "reportRef": "SR 2025 p. 46",
+   "outside": null,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 50.69,
+   "reportRef": "SR 2025 p. 46",
+   "outside": null,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 4 operating mines; the report's own list of mines is not read yet.",
+   "outside": 4
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "HRUM": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 6669,
+   "outside": 1690,
+   "outsideBasis": "GEM, 4 operating mines, 4 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "HRUM's employee count includes its nickel subsidiaries; GEM counts coal-mine sites only."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 6.96,
+   "reportRef": "SR 2025 p. 22",
+   "outside": 6.96,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.0,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 5.4,
+   "reportRef": "SR 2024 p. 27",
+   "outside": 5.41,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": -0.1,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 670000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 4.61,
+   "reportRef": "SR 2025 p. 22",
+   "outside": null,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 6.13,
+   "reportRef": "SR 2025 p. 22",
+   "outside": null,
+   "outsideBasis": "GEM, 4 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 4 operating mines; the report's own list of mines is not read yet.",
+   "outside": 4
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "INDY": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 6974,
+   "outside": 1627,
+   "outsideBasis": "GEM, 1 operating mines, 1 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1260000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 30.51,
+   "reportRef": "SR 2025 p. 18",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 30.1,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 34.8,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
+   "outside": 1
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "ITMG": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 16.6,
+   "reportRef": "SR 2023 p. 17",
+   "outside": 15.77,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "gap": 5.3,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 20.2,
+   "reportRef": "SR 2025 p. 18",
+   "outside": 20.23,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": -0.1,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 16.9,
+   "reportRef": "SR 2025 p. 18",
+   "outside": 16.88,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.1,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 974878,
+   "reportRef": "SR 2025 p. 51",
+   "outside": 480000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "gap": 103.1,
+   "reason": "GEM's figure is an emission-factor estimate; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 2332,
+   "outside": 3816,
+   "outsideBasis": "GEM, 6 operating mines, 6 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 21.2,
+   "reportRef": "SR 2025 p. 18",
+   "outside": null,
+   "outsideBasis": "GEM, 6 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
+   "outside": 6
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "KKGI": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 5.95,
+   "reportRef": "SR 2025 p. 10",
+   "outside": 5.92,
+   "outsideBasis": "GEM, 3 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.5,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 5.34,
+   "reportRef": "SR 2025 p. 10",
+   "outside": 5.34,
+   "outsideBasis": "GEM, 3 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": -0.0,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 3.61,
+   "reportRef": "SR 2024 p. 8",
+   "outside": 3.6,
+   "outsideBasis": "GEM, 3 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.1,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 140000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 732,
+   "outside": 1190,
+   "outsideBasis": "GEM, 3 operating mines, 2 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 3.63,
+   "reportRef": "SR 2025 p. 10",
+   "outside": null,
+   "outsideBasis": "GEM, 3 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 3 operating mines; the report's own list of mines is not read yet.",
+   "outside": 3
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "MBAP": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 2.09,
+   "reportRef": "SR 2025 p. 88",
+   "outside": 2.09,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.0,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 3.19,
+   "reportRef": "SR 2023 p. 74",
+   "outside": 3.19,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": 0.0,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 80000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 1217,
+   "outside": 739,
+   "outsideBasis": "GEM, 1 operating mines, 1 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Within a factor of two; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 1.95,
+   "reportRef": "SR 2025 p. 88",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 2.3,
+   "reportRef": "SR 2025 p. 88",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
+   "outside": 1
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "PTBA": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 8257,
+   "outside": 2184,
+   "outsideBasis": "GEM, 2 operating mines, 2 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 41.94,
+   "reportRef": "SR 2024 p. 353",
+   "outside": 42.65,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": -1.7,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 37.14,
+   "reportRef": "SR 2023 p. 87",
+   "outside": 38.01,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "gap": -2.3,
+   "reason": null
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 4690000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 47.19,
+   "reportRef": "SR 2025 p. 371",
+   "outside": null,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 43.28,
+   "reportRef": "SR 2025 p. 371",
+   "outside": null,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 2 operating mines; the report's own list of mines is not read yet.",
+   "outside": 2
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "UNTR": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 38775,
+   "outside": 2468,
+   "outsideBasis": "GEM, 8 operating mines, 5 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1170000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 11.74,
+   "outsideBasis": "GEM, 8 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 7.87,
+   "outsideBasis": "GEM, 8 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 8 operating mines; the report's own list of mines is not read yet.",
+   "outside": 8
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "DOID": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 85.0,
+   "reportRef": "SR 2023 p. 16",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 86.7,
+   "reportRef": "SR 2023 p. 16",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 0 operating mines; the report's own list of mines is not read yet.",
+   "outside": 0
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "PTRO": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 11271,
+   "outside": 226,
+   "outsideBasis": "GEM, 1 operating mines, 1 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 10000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 19.18,
+   "reportRef": "SR 2025 p. 25",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 17.99,
+   "reportRef": "SR 2025 p. 25",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 17.07,
+   "reportRef": "SR 2025 p. 25",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 19.23,
+   "reportRef": "SR 2024 p. 20",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
+   "outside": 1
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "MYOH": [
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 5.41,
+   "reportRef": "SR 2025 p. 10",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 5.91,
+   "reportRef": "SR 2025 p. 10",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": 7.02,
+   "reportRef": "SR 2025 p. 10",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": 9.52,
+   "reportRef": "SR 2024 p. 12",
+   "outside": null,
+   "outsideBasis": "GEM, 0 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "Contractor: the volume reported is moved for clients, so GEM's mine output is not comparable."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 0 operating mines; the report's own list of mines is not read yet.",
+   "outside": 0
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "CUAN": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 11641,
+   "outside": 335,
+   "outsideBasis": "GEM, 2 operating mines, 1 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 160000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 1.5,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 1.8,
+   "outsideBasis": "GEM, 2 mines held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 2 operating mines; the report's own list of mines is not read yet.",
+   "outside": 2
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ],
+ "SMMT": [
+  {
+   "topic": "workers-green-jobs",
+   "check": "workforce",
+   "item": "Workers (employees and contractor workers)",
+   "year": 2025,
+   "unit": "people",
+   "report": 543,
+   "outside": 239,
+   "outsideBasis": "GEM, 1 operating mines, 1 modelled",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane",
+   "item": "Fugitive methane",
+   "year": null,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 40000,
+   "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2025,
+   "unit": "Mt",
+   "report": 3.17,
+   "reportRef": "AR 2025 p. 81",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2024,
+   "unit": "Mt",
+   "report": 2.28,
+   "reportRef": "AR 2025 p. 81",
+   "outside": null,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "GEM has no output for this year for mines making more than 10% of the company's coal."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2023,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 1.75,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "production",
+   "item": "Coal production",
+   "year": 2022,
+   "unit": "Mt",
+   "report": null,
+   "reportRef": null,
+   "outside": 2.34,
+   "outsideBasis": "GEM, 1 mine held 50% or more",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "pending",
+   "reason": "The report's figure for this year is not read."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
+   "label": "pending",
+   "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
+   "outside": 1
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "label": "pending",
+   "reason": "Climate TRACE download not run yet."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "about": "Page-checked values for the Climate and Emissions dataset. Each item was read from the cited page of the report itself. 'run' is what the 2026-12-03 run produced; 'verdict' is hit (run matches the page), wrong (run took another number), or break (number is right but not comparable across years).",
+  "checked": "2026-12-03",
+  "items": [
+    {"ticker": "PTBA", "id": "TR05", "fy": 2024, "value": 305523, "unit": "tCO2e", "ref": "SR 2024 p. 13", "run": "37,639 (SR 2025 p. 177)", "verdict": "wrong", "note": "Headline absolute emission reduction. The run took a sub-table figure."},
+    {"ticker": "PTBA", "id": "TR05", "fy": 2023, "value": 323296, "unit": "tCO2e", "ref": "SR 2024 p. 13", "run": "323,296", "verdict": "hit"},
+    {"ticker": "PTBA", "id": "TR05", "fy": 2022, "value": 182792, "unit": "tCO2e", "ref": "SR 2024 p. 13", "run": "182,792", "verdict": "hit"},
+
+    {"ticker": "ITMG", "id": "EM01", "fy": 2025, "value": 1144263, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "1,144,263", "verdict": "hit", "note": "ITM operational boundary (own operations)."},
+    {"ticker": "ITMG", "id": "EM01", "fy": 2024, "value": 1091155, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "1,091,155", "verdict": "hit"},
+    {"ticker": "ITMG", "id": "EM01", "fy": 2023, "value": 856550, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "1,022,235 (SR 2025 p. 52)", "verdict": "wrong", "note": "Restated value on the own-operations boundary. The run took p. 52, which covers ITM plus business partners (1,226,943 / 1,163,139 / 1,022,235), mixing boundaries within the series."},
+    {"ticker": "ITMG", "id": "EM10", "fy": 2025, "value": 974878, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "974,878", "verdict": "hit", "note": "Fugitive GHG emission line."},
+    {"ticker": "ITMG", "id": "EM10", "fy": 2024, "value": 835161, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "835,161", "verdict": "hit"},
+    {"ticker": "ITMG", "id": "EM10", "fy": 2023, "value": 696534, "unit": "tCO2e", "ref": "SR 2025 p. 51", "run": "696,534", "verdict": "hit"},
+
+    {"ticker": "ADRO", "id": "EM01", "fy": 2025, "value": 1065921.07, "unit": "tCO2e", "ref": "SR 2025 p. 131", "run": "1,065,921.07", "verdict": "hit"},
+    {"ticker": "ADRO", "id": "EM01", "fy": 2024, "value": 1066180.79, "unit": "tCO2e", "ref": "SR 2025 p. 131", "run": "1,066,180.79", "verdict": "hit", "note": "Restated for the change in entity scope after the separation (SR 2024 p. 149 had 1,246,441.51)."},
+    {"ticker": "ADRO", "id": "EM01", "fy": 2023, "value": 985913.10, "unit": "tCO2e", "ref": "SR 2025 p. 131", "run": "985,913.10", "verdict": "hit", "note": "Restated (SR 2024 p. 149 had 1,150,099.57)."},
+    {"ticker": "ADRO", "id": "EM01", "fy": 2022, "value": 1060461.26, "unit": "tCO2e", "ref": "SR 2024 p. 149", "run": "1,060,461.26", "verdict": "break", "note": "Correct on the page, but never restated to the post-separation scope; not comparable with 2023 onward."},
+    {"ticker": "ADRO", "id": "OP01", "fy": 2025, "value": 7.41, "unit": "Mt", "ref": "SR 2025 p. 26", "run": "7.41", "verdict": "hit", "note": "Metallurgical coal only."},
+    {"ticker": "ADRO", "id": "OP01", "fy": 2024, "value": 6.63, "unit": "Mt", "ref": "SR 2024 p. 18", "run": "6.63", "verdict": "hit"},
+    {"ticker": "ADRO", "id": "OP01", "fy": 2023, "value": 5.11, "unit": "Mt", "ref": "SR 2024 p. 18", "run": "5.11", "verdict": "hit", "note": "Re-presented for discontinued operations."},
+    {"ticker": "ADRO", "id": "OP01", "fy": 2022, "value": 62.88, "unit": "Mt", "ref": "SR 2024 p. 18", "run": "62.88", "verdict": "break", "note": "Pre-separation group production including thermal coal; not comparable with 2023 onward."},
+
+    {"ticker": "HRUM", "id": "EM01", "fy": 2025, "value": 4090620, "unit": "tCO2e", "ref": "SR 2025 p. 133 (printed p. 131)", "run": "4,090,620", "verdict": "hit", "note": "Growth from nickel processing (stationary combustion), not coal."},
+    {"ticker": "HRUM", "id": "EM01", "fy": 2024, "value": 2605219, "unit": "tCO2e", "ref": "SR 2025 p. 133", "run": "2,605,219", "verdict": "hit"},
+    {"ticker": "HRUM", "id": "EM01", "fy": 2023, "value": 58687, "unit": "tCO2e", "ref": "SR 2025 p. 133", "run": "58,687", "verdict": "hit"},
+    {"ticker": "HRUM", "id": "EM10", "fy": 2025, "value": null, "ref": "SR 2025 p. 133", "run": "none", "verdict": "hit", "note": "No fugitive methane line in the emissions table."},
+    {"ticker": "HRUM", "id": "OP01", "fy": 2025, "value": 4610836, "unit": "t", "ref": "SR 2025 p. 22 (printed p. 20)", "run": "4,610,836", "verdict": "hit"},
+    {"ticker": "HRUM", "id": "OP01", "fy": 2024, "value": 6128681, "unit": "t", "ref": "SR 2025 p. 22", "run": "6,128,681", "verdict": "hit"},
+    {"ticker": "HRUM", "id": "OP01", "fy": 2023, "value": 6955140, "unit": "t", "ref": "SR 2025 p. 22", "run": "6,955,140", "verdict": "hit"},
+
+    {"ticker": "DSSA", "id": "EM01", "fy": 2024, "value": 1237.91, "unit": "ktCO2e", "ref": "AR 2024 p. 318", "run": "1,237.91", "verdict": "hit"},
+    {"ticker": "DSSA", "id": "EM01", "fy": 2023, "value": 1070.04, "unit": "ktCO2e", "ref": "AR 2024 p. 318", "run": "1,070.04", "verdict": "hit", "note": "Adjusted."},
+    {"ticker": "DSSA", "id": "EM01", "fy": 2022, "value": 778.96, "unit": "ktCO2e", "ref": "AR 2024 p. 318", "run": "778.96", "verdict": "hit"},
+    {"ticker": "DSSA", "id": "EM10", "fy": 2024, "value": null, "ref": "AR 2024 p. 318", "run": "held", "verdict": "hit", "note": "Only scope totals disclosed; no methane line."},
+    {"ticker": "DSSA", "id": "OP01", "fy": 2025, "value": 57.2, "unit": "Mt", "ref": "AR 2025 p. 345", "run": "57.2", "verdict": "hit"},
+    {"ticker": "DSSA", "id": "OP01", "fy": 2024, "value": 53.1, "unit": "Mt", "ref": "AR 2025 p. 345", "run": "53.1", "verdict": "hit"},
+    {"ticker": "DSSA", "id": "OP01", "fy": 2023, "value": 56.3, "unit": "Mt", "ref": "AR 2025 p. 345", "run": "56.3", "verdict": "hit"},
+    {"ticker": "DSSA", "id": "OP01", "fy": 2022, "value": 50.3, "unit": "Mt", "ref": "AR 2025 p. 345", "run": "50.3", "verdict": "hit"}
+  ]
+}
