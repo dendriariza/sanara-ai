@@ -1,0 +1,38 @@
+name: bps-fetch
+
+# BPS WebAPI: labour-force statistics for the coal provinces and districts (Workers and Green Jobs regional baseline).
+# discover = list domains and search the variable catalogue; fetch = download the variables in bps/variables.json.
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "discover or fetch", required: true, default: "discover" }
+  push:   # lets the branch run discover before this workflow is on main; remove at merge
+    branches: [green-jobs-sources]
+    paths: [pipeline/bps_fetch.py, .github/workflows/bps-fetch.yml, taxonomy/workers-green-jobs/bps/variables.json]
+
+concurrency: { group: bps-fetch, cancel-in-progress: false }
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      MODE: ${{ inputs.mode || (hashFiles('taxonomy/workers-green-jobs/bps/variables.json') != '' && 'fetch' || 'discover') }}
+      BPS_API_KEY: ${{ secrets.BPS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch
+        run: |
+          case "$MODE" in discover|fetch) ;; *) echo "mode must be discover or fetch"; exit 1;; esac
+          python3 -I pipeline/bps_fetch.py "$MODE"
+      - name: Commit
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add taxonomy/workers-green-jobs/bps
+          git diff --cached --quiet && exit 0
+          git commit -m "bps: $MODE"
+          git pull --rebase && git push
