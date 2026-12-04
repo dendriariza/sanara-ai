@@ -41,6 +41,7 @@ RUN_PREFIX = "gpf"              # stored run files are <prefix>_<time>_<id>.json
 TARGET_DPS = {"SF02"}           # datapoints that are themselves a target: the only ones a "target" column is read into
 STRONG = []                     # patterns that make a page worth reading on their own (none for this dataset)
 SKIP_PAGE = None                # function(raw page text) -> True for pages never read (none for this dataset)
+TAKE = None                     # function(datapoints hit, hit counts, has table) -> True to read the page; None = the default rule
 ROUTE = None                    # function(datapoint id, printed unit) -> datapoint id, for datapoints told apart by their unit
 WIDEST = set()                  # datapoints printed in nested tables (a narrower group, then a wider one): the largest on a page is the datapoint
 ANALYSIS = "gpf_analysis"       # module whose build() turns the combined figures into the public analysis
@@ -81,7 +82,7 @@ def locate(pages, defs, max_pages):
         bond = sum(w in t for w in BOND_WORDS)
         policy = sum(w in t for w in POLICY_WORDS) if any(w in t for w in FOSSIL) else 0
         score = len(dps) + sum(min(n, 3) for n in hit.values()) * 0.5 + (3 if p["layout"] else 0) + bond * 1.5 + (6 if policy >= 2 else 0)
-        take = len(dps) >= 5 or (p["layout"] and len(dps) >= 3) or bond >= 3 or (p["layout"] and bond >= 2) or policy >= 2
+        take = TAKE(dps, hit, bool(p["layout"])) if TAKE else (len(dps) >= 5 or (p["layout"] and len(dps) >= 3) or bond >= 3 or (p["layout"] and bond >= 2) or policy >= 2)
         if not take and STRONG and any(rx.search(p["raw"] or "") for rx in STRONG): take = True; score += 2
         info[p["page"]] = {"page": p["page"], "score": round(score, 1), "datapoints": dps, "bond": bond, "policy": policy, "table": bool(p["layout"]), "take": take}
     for n in sorted(info):
@@ -925,6 +926,16 @@ def use_dataset(name):
     The reader, the two-reading comparison, the gates and the choice of a primary figure are shared."""
     if name == "gpf": return
     import ce_profile as P
+    if name == "tx":   # transition module: the climate reader's page handling, its own definitions, runs and results file
+        me = sys.modules[__name__]; base = ROOT / "taxonomy/transition"
+        globals().update(DATASET="tx", RUN_PREFIX="tx", PROMPT_VERSION="t0.1", ANALYSIS="tx_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/tx/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
+                         GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS + ["closure", "penutupan tambang", "reskilling", "non-coal", "non-batubara", "diversif", "pltu", "pkb", "serikat pekerja", "local hire", "tenaga kerja lokal"],
+                         to_unit=P.to_unit, ukind=P.ukind, STRONG=P.STRONG, SKIP_PAGE=P.skip_page, ROUTE=lambda dp, unit: dp, WIDEST=set(),
+                         run_checks=lambda rows, snaps, years: [],
+                         # few datapoints, often one sentence each: a page with two of them, or two keywords of one, is read
+                         TAKE=lambda dps, hit, table: len(dps) >= 2 or max(hit.values(), default=0) >= 2)
+        return
     me = sys.modules[__name__]
     base = ROOT / "taxonomy/climate-emissions"
     globals().update(DATASET="ce", RUN_PREFIX="ce", PROMPT_VERSION="c1.0", ANALYSIS="ce_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
@@ -941,7 +952,7 @@ def main():
     ap.add_argument("--pages", default=""); ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default="")
     ap.add_argument("--combine-only", action="store_true", help="no model calls: combine the latest stored run of every document")
     ap.add_argument("--no-db", action="store_true")
-    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce"], help="gpf = Green Project Financing; ce = Climate and Emissions")
+    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
     a = ap.parse_args()
     use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())
