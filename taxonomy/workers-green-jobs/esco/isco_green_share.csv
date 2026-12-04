@@ -1,0 +1,552 @@
+level,code,label,green_share
+ISCO level 3,011,Commissioned armed forces officers,0.00575396825396825
+ISCO level 4,0110,Commissioned armed forces officers,0.00575396825396825
+ISCO level 3,021,Non-commissioned armed forces officers,0.0
+ISCO level 4,0210,Non-commissioned armed forces officers,0.0
+ISCO level 3,031,"Armed forces occupations, other ranks",0.001666666666666666
+ISCO level 4,0310,"Armed forces occupations, other ranks",0.001666666666666666
+ISCO level 3,111,Legislators and senior officials,0.004201680672268906
+ISCO level 4,1111,Legislators,0.0
+ISCO level 4,1112,Senior government officials,0.007936507936507933
+ISCO level 4,1114,Senior officials of special-interest organisations,0.0
+ISCO level 3,112,Managing directors and chief executives,0.0500265816055289
+ISCO level 4,1120,Managing directors and chief executives,0.0500265816055289
+ISCO level 3,121,Business services and administration managers,0.0823875829937813
+ISCO level 4,1211,Finance managers,0.0177765044778861
+ISCO level 4,1212,Human resource managers,0.03795201711868375
+ISCO level 4,1213,Policy and planning managers,0.1120622986377387
+ISCO level 4,1219,Business services and administration managers not elsewhere classified,0.09695168902653951
+ISCO level 3,122,"Sales, marketing and development managers",0.0296640356338618
+ISCO level 4,1221,Sales and marketing managers,0.02960993271722678
+ISCO level 4,1222,Advertising and public relations managers,0.01993942031661453
+ISCO level 4,1223,Research and development managers,0.03216732668535365
+ISCO level 3,131,"Production managers in agriculture, forestry and fisheries",0.15848987962194622
+ISCO level 4,1311,Agricultural and forestry production managers,0.372093023255813
+ISCO level 4,1312,Aquaculture and fisheries production managers,0.08728883174399064
+ISCO level 3,132,"Manufacturing, mining, construction, and distribution managers",0.0458292831389648
+ISCO level 4,1321,Manufacturing managers,0.1035121973569099
+ISCO level 4,1322,Mining managers,0.061455204388141525
+ISCO level 4,1323,Construction managers,0.1485154411983677
+ISCO level 4,1324,"Supply, distribution and related managers",0.028252579163945222
+ISCO level 3,133,Information and communications technology service managers,0.02973484848484849
+ISCO level 4,1330,Information and communications technology service managers,0.02973484848484849
+ISCO level 3,134,Professional services managers,0.028409075471542325
+ISCO level 4,1341,Child care services managers,0.0074074074074074
+ISCO level 4,1342,Health services managers,0.0
+ISCO level 4,1343,Aged care services managers,0.0
+ISCO level 4,1344,Social welfare managers,0.0131785352656393
+ISCO level 4,1345,Education managers,0.0021141649048625724
+ISCO level 4,1346,Financial and insurance services branch managers,0.01677846275255347
+ISCO level 4,1349,Professional services managers not elsewhere classified,0.05208332897062792
+ISCO level 3,141,Hotel and restaurant managers,0.1104797979797975
+ISCO level 4,1411,Hotel managers,0.09175084175084132
+ISCO level 4,1412,Restaurant managers,0.166666666666666
+ISCO level 3,142,Retail and wholesale trade managers,0.007605588505296287
+ISCO level 4,1420,Retail and wholesale trade managers,0.007605588505296287
+ISCO level 3,143,Other services managers,0.036908998006956
+ISCO level 4,1431,"Sports, recreation and cultural centre managers",0.017991715734673716
+ISCO level 4,1439,Services managers not elsewhere classified,0.06292026113134412
+ISCO level 3,211,Physical and earth science professionals,0.09957203274837712
+ISCO level 4,2111,Physicists and astronomers,0.003546099290780133
+ISCO level 4,2112,Meteorologists,0.11807530477937207
+ISCO level 4,2113,Chemists,0.02949050754094495
+ISCO level 4,2114,Geologists and geophysicists,0.15774231289278276
+ISCO level 3,212,"Mathematicians, actuaries and statisticians",0.004189090019569471
+ISCO level 4,2120,"Mathematicians, actuaries and statisticians",0.004189090019569471
+ISCO level 3,213,Life science professionals,0.25118104817894576
+ISCO level 4,2131,"Biologists, botanists, zoologists and related professionals",0.08459992760178808
+ISCO level 4,2132,"Farming, forestry and fisheries advisers",0.274717040157347
+ISCO level 4,2133,Environmental protection professionals,0.45276940411865174
+ISCO level 3,214,Engineering professionals (excluding electrotechnology),0.11661932326479588
+ISCO level 4,2141,Industrial and production engineers,0.059059255562785636
+ISCO level 4,2142,Civil engineers,0.21542845322286078
+ISCO level 4,2143,Environmental engineers,0.4947381342143682
+ISCO level 4,2144,Mechanical engineers,0.06375193240787556
+ISCO level 4,2145,Chemical engineers,0.07131851890729216
+ISCO level 4,2146,"Mining engineers, metallurgists and related professionals",0.07698990014779471
+ISCO level 4,2149,Engineering professionals not elsewhere classified,0.11518351924979574
+ISCO level 3,215,Electrotechnology engineers,0.05421888631058128
+ISCO level 4,2151,Electrical engineers,0.09291230265997823
+ISCO level 4,2152,Electronics engineers,0.0378367456710044
+ISCO level 4,2153,Telecommunications engineers,0.0
+ISCO level 3,216,"Architects, planners, surveyors and designers",0.05944735918809828
+ISCO level 4,2161,Building architects,0.264389697648376
+ISCO level 4,2162,Landscape architects,0.3271575984990615
+ISCO level 4,2163,Product and garment designers,0.030020802773948783
+ISCO level 4,2164,Town and traffic planners,0.204914655033855
+ISCO level 4,2165,Cartographers and surveyors,0.028251108572991582
+ISCO level 4,2166,Graphic and multimedia designers,0.003284953624184125
+ISCO level 3,221,Medical doctors,0.0
+ISCO level 4,2211,Generalist medical practitioners,0.0
+ISCO level 4,2212,Specialist medical practitioners,0.0
+ISCO level 3,222,Nursing and midwifery professionals,0.00776405391339631
+ISCO level 4,2221,Nursing professionals,0.010352071884528413
+ISCO level 4,2222,Midwifery professionals,0.0
+ISCO level 3,223,Traditional and complementary medicine professionals,0.0
+ISCO level 4,2230,Traditional and complementary medicine professionals,0.0
+ISCO level 3,225,Veterinarians,0.06376434281572617
+ISCO level 4,2250,Veterinarians,0.06376434281572617
+ISCO level 3,226,Other health professionals,0.023941689575319537
+ISCO level 4,2261,Dentists,0.0
+ISCO level 4,2262,Pharmacists,0.010961107938838567
+ISCO level 4,2263,Environmental and occupational health and hygiene professionals,0.15381578947368418
+ISCO level 4,2264,Physiotherapists,0.0
+ISCO level 4,2265,Dieticians and nutritionists,0.00485436893203883
+ISCO level 4,2266,Audiologists and speech therapists,0.0
+ISCO level 4,2267,Optometrists and ophthalmic opticians,0.0
+ISCO level 4,2269,Health professionals not elsewhere classified,0.011163625547789935
+ISCO level 3,231,University and higher education teachers,0.003860340675313827
+ISCO level 4,2310,University and higher education teachers,0.003860340675313827
+ISCO level 3,232,Vocational education teachers,0.01894009296681494
+ISCO level 4,2320,Vocational education teachers,0.01894009296681494
+ISCO level 3,233,Secondary education teachers,0.006020823821798379
+ISCO level 4,2330,Secondary education teachers,0.006020823821798379
+ISCO level 3,234,Primary school and early childhood teachers,0.0
+ISCO level 4,2341,Primary school teachers,0.0
+ISCO level 4,2342,Early childhood educators,0.0
+ISCO level 3,235,Other teaching professionals,0.0015127426892132731
+ISCO level 4,2351,Education methods specialists,0.0
+ISCO level 4,2352,Special needs teachers,0.0
+ISCO level 4,2353,Other language teachers,0.0
+ISCO level 4,2354,Other music teachers,0.0
+ISCO level 4,2355,Other arts teachers,0.003030303030303017
+ISCO level 4,2356,Information technology trainers,0.0
+ISCO level 4,2359,Teaching professionals not elsewhere classified,0.002699261522790929
+ISCO level 3,241,Finance professionals,0.017831341066476443
+ISCO level 4,2411,Accountants,0.006798641414026024
+ISCO level 4,2412,Financial and investment advisers,0.023555146105470905
+ISCO level 4,2413,Financial analysts,0.026472043542800455
+ISCO level 3,242,Administration professionals,0.04321980198863492
+ISCO level 4,2421,Management and organisation analysts,0.07894676536913339
+ISCO level 4,2422,Policy administration professionals,0.04424957664027675
+ISCO level 4,2423,Personnel and careers professionals,0.004926108374384229
+ISCO level 4,2424,Training and staff development professionals,0.0
+ISCO level 3,243,"Sales, marketing and public relations professionals",0.025082451844668053
+ISCO level 4,2431,Advertising and marketing professionals,0.011348724686753029
+ISCO level 4,2432,Public relations professionals,0.010491024127387746
+ISCO level 4,2433,Technical and medical sales professionals (excluding ICT),0.06492812742812737
+ISCO level 4,2434,Information and communications technology sales professionals,0.0078125
+ISCO level 3,251,Software and applications developers and analysts,0.00883754767255653
+ISCO level 4,2511,Systems analysts,0.022352307396378217
+ISCO level 4,2512,Software developers,0.00166666666666666
+ISCO level 4,2513,Web and multimedia developers,0.0
+ISCO level 4,2514,Applications programmers,0.0
+ISCO level 4,2519,Software and applications developers and analysts not elsewhere classified,0.0
+ISCO level 3,252,Database and network professionals,0.0023319523865095093
+ISCO level 4,2521,Database designers and administrators,0.0018181818181818182
+ISCO level 4,2522,Systems administrators,0.0
+ISCO level 4,2523,Computer network professionals,0.0
+ISCO level 4,2529,Database and network professionals not elsewhere classified,0.004172015404364567
+ISCO level 3,261,Legal professionals,0.010146108929455283
+ISCO level 4,2611,Lawyers,0.03367003367003366
+ISCO level 4,2612,Judges,0.0
+ISCO level 4,2619,Legal professionals not elsewhere classified,0.0059561458992199
+ISCO level 3,262,"Librarians, archivists and curators",0.008539944903581264
+ISCO level 4,2621,Archivists and curators,0.006734006734006734
+ISCO level 4,2622,Librarians and related information professionals,0.01666666666666665
+ISCO level 3,263,Social and religious professionals,0.00393871515819744
+ISCO level 4,2631,Economists,0.014036694967313967
+ISCO level 4,2632,"Sociologists, anthropologists and related professionals",0.013301181026730802
+ISCO level 4,2633,"Philosophers, historians and political scientists",0.003378378378378375
+ISCO level 4,2634,Psychologists,0.0016181229773462767
+ISCO level 4,2635,Social work and counselling professionals,0.0005416935831180017
+ISCO level 4,2636,Religious professionals,0.0
+ISCO level 3,264,"Authors, journalists and linguists",0.0
+ISCO level 4,2641,Authors and related writers,0.0
+ISCO level 4,2642,Journalists,0.0
+ISCO level 4,2643,"Translators, interpreters and other linguists",0.0
+ISCO level 3,265,Creative and performing artists,0.01098834160085735
+ISCO level 4,2651,Visual artists,0.024470365322431534
+ISCO level 4,2652,"Musicians, singers and composers",0.00277777777777777
+ISCO level 4,2653,Dancers and choreographers,0.0
+ISCO level 4,2654,"Film, stage and related directors and producers",0.006484227846456941
+ISCO level 4,2655,Actors,0.0
+ISCO level 4,2656,"Announcers on radio, television and other media",0.0
+ISCO level 4,2659,Creative and performing artists not elsewhere classified,0.023129273325968775
+ISCO level 3,311,Physical and engineering science technicians,0.08060998764207936
+ISCO level 4,3111,Chemical and physical science technicians,0.0870945024946034
+ISCO level 4,3112,Civil engineering technicians,0.20983828017529674
+ISCO level 4,3113,Electrical engineering technicians,0.05863083972999803
+ISCO level 4,3114,Electronics engineering technicians,0.009013209013209
+ISCO level 4,3115,Mechanical engineering technicians,0.02858693591652843
+ISCO level 4,3116,Chemical engineering technicians,0.16755148199931752
+ISCO level 4,3117,Mining and metallurgical technicians,0.07959001782531186
+ISCO level 4,3118,Draughtspersons,0.0361171126749954
+ISCO level 4,3119,Physical and engineering science technicians not elsewhere classified,0.05578401720109305
+ISCO level 3,312,"Mining, manufacturing and construction supervisors",0.05474839654070304
+ISCO level 4,3121,Mining supervisors,0.03846153846153845
+ISCO level 4,3122,Manufacturing supervisors,0.04557844234900579
+ISCO level 4,3123,Construction supervisors,0.0654091961020441
+ISCO level 3,313,Process control technicians,0.16631771262619352
+ISCO level 4,3131,Power production plant operators,0.18456058069899142
+ISCO level 4,3132,Incinerator and water treatment plant operators,0.4079737466834238
+ISCO level 4,3133,Chemical processing plant controllers,0.08761178861788617
+ISCO level 4,3134,Petroleum and natural gas refining plant operators,0.01142857142857142
+ISCO level 4,3135,Metal production process controllers,0.0
+ISCO level 4,3139,Process control technicians not elsewhere classified,0.041940789473684
+ISCO level 3,314,Life science technicians and related associate professionals,0.15224417708719104
+ISCO level 4,3141,Life science technicians (excluding medical),0.11483071423178151
+ISCO level 4,3142,Agricultural technicians,0.18998930767174493
+ISCO level 4,3143,Forestry technicians,0.263157894736842
+ISCO level 3,315,Ship and aircraft controllers and technicians,0.022063144524418547
+ISCO level 4,3151,Ships’ engineers,0.05610060229625442
+ISCO level 4,3152,Ships' deck officers and pilots,0.030833333333333313
+ISCO level 4,3153,Aircraft pilots and related associate professionals,0.012816133646412226
+ISCO level 4,3154,Air traffic controllers,0.008201058201058183
+ISCO level 4,3155,Air traffic safety electronics technicians,0.0181818181818181
+ISCO level 3,321,Medical and pharmaceutical technicians,0.0023041474654377854
+ISCO level 4,3211,Medical imaging and therapeutic equipment technicians,0.00806451612903225
+ISCO level 4,3212,Medical and pathology laboratory technicians,0.0
+ISCO level 4,3213,Pharmaceutical technicians and assistants,0.0
+ISCO level 4,3214,Medical and dental prosthetic technicians,0.0
+ISCO level 3,322,Nursing and midwifery associate professionals,0.0
+ISCO level 4,3222,Midwifery associate professionals,0.0
+ISCO level 3,323,Traditional and complementary medicine associate professionals,0.0
+ISCO level 4,3230,Traditional and complementary medicine associate professionals,0.0
+ISCO level 3,324,Veterinary technicians and assistants,0.029923452295166898
+ISCO level 4,3240,Veterinary technicians and assistants,0.029923452295166898
+ISCO level 3,325,Other health associate professionals,0.07007834005666401
+ISCO level 4,3251,Dental assistants and therapists,0.0
+ISCO level 4,3252,Medical records and health information technicians,0.0
+ISCO level 4,3253,Community health workers,0.0
+ISCO level 4,3254,Dispensing opticians,0.0
+ISCO level 4,3255,Physiotherapy technicians and assistants,0.0
+ISCO level 4,3256,Medical assistants,0.0
+ISCO level 4,3257,Environmental and occupational health inspectors and associates,0.23654221826162317
+ISCO level 4,3258,Ambulance workers,0.0
+ISCO level 4,3259,Health associate professionals not elsewhere classified,0.0024630541871921144
+ISCO level 3,331,Financial and mathematical associate professionals,0.007859207133015482
+ISCO level 4,3311,Securities and finance dealers and brokers,0.004404466501240692
+ISCO level 4,3312,Credit and loans officers,0.007718059643084955
+ISCO level 4,3313,Accounting associate professionals,0.0
+ISCO level 4,3314,"Statistical, mathematical and related associate professionals",0.0
+ISCO level 4,3315,Valuers and loss assessors,0.018543956043956037
+ISCO level 3,332,Sales and purchasing agents and brokers,0.027159335455734318
+ISCO level 4,3321,Insurance representatives,0.0
+ISCO level 4,3322,Commercial sales representatives,0.15512411565043102
+ISCO level 4,3323,Buyers,0.03463831797165126
+ISCO level 4,3324,Trade brokers,0.01880402225074882
+ISCO level 3,333,Business services agents,0.028668166602578128
+ISCO level 4,3331,Clearing and forwarding agents,0.03213735893022357
+ISCO level 4,3332,Conference and event planners,0.04055555555555554
+ISCO level 4,3333,Employment agents and contractors,0.0
+ISCO level 4,3334,Real estate agents and property managers,0.03614427429664046
+ISCO level 4,3339,Business services agents not elsewhere classified,0.0
+ISCO level 3,334,Administrative and specialised secretaries,0.0036764705882352915
+ISCO level 4,3341,Office supervisors,0.0
+ISCO level 4,3342,Legal secretaries,0.0
+ISCO level 4,3343,Administrative and executive secretaries,0.007352941176470583
+ISCO level 4,3344,Medical secretaries,0.0
+ISCO level 3,335,Regulatory government associate professionals,0.03833186290082837
+ISCO level 4,3351,Customs and border inspectors,0.0
+ISCO level 4,3352,Government tax and excise officials,0.0
+ISCO level 4,3353,Government social benefits officials,0.011904761904761899
+ISCO level 4,3354,Government licensing officials,0.0
+ISCO level 4,3355,Police inspectors and detectives,0.012820512820512801
+ISCO level 4,3359,Regulatory government associate professionals not elsewhere classified,0.0961406449553
+ISCO level 3,341,"Legal, social and religious associate professionals",0.0019070010449320767
+ISCO level 4,3411,Legal and related associate professionals,0.0
+ISCO level 4,3412,Social work associate professionals,0.0019157088122605333
+ISCO level 4,3413,Religious associate professionals,0.01136363636363635
+ISCO level 3,342,Sports and fitness workers,0.030883535093826776
+ISCO level 4,3421,Athletes and sports players,0.0
+ISCO level 4,3422,"Sports coaches, instructors and officials",0.0
+ISCO level 4,3423,Fitness and recreation instructors and program leaders,0.06176707018765355
+ISCO level 3,343,"Artistic, cultural and culinary associate professionals",0.015561412919630981
+ISCO level 4,3431,Photographers,0.01886792452830185
+ISCO level 4,3432,Interior designers and decorators,0.021130952380952337
+ISCO level 4,3433,"Gallery, museum and library technicians",0.0
+ISCO level 4,3434,Chefs,0.08949122139748647
+ISCO level 4,3435,Other artistic and cultural associate professionals,0.0038697209653091973
+ISCO level 3,351,Information and communications technology operations and user support technicians,0.0
+ISCO level 4,3511,Information and communications technology operations technicians,0.0
+ISCO level 4,3512,Information and communications technology user support technicians,0.0
+ISCO level 4,3513,Computer network and systems technicians,0.0
+ISCO level 4,3514,Web technicians,0.0
+ISCO level 3,352,Telecommunications and broadcasting technicians,0.0
+ISCO level 4,3521,Broadcasting and audiovisual technicians,0.0
+ISCO level 4,3522,Telecommunications engineering technicians,0.0
+ISCO level 3,411,General office clerks,0.0
+ISCO level 4,4110,General office clerks,0.0
+ISCO level 3,412,Secretaries (general),0.0
+ISCO level 4,4120,Secretaries (general),0.0
+ISCO level 3,413,Keyboard operators,0.0
+ISCO level 4,4131,Typists and word processing operators,0.0
+ISCO level 4,4132,Data entry clerks,0.0
+ISCO level 3,421,"Tellers, money collectors and related clerks",0.0
+ISCO level 4,4211,Bank tellers and related clerks,0.0
+ISCO level 4,4212,"Bookmakers, croupiers and related gaming workers",0.0
+ISCO level 4,4213,Pawnbrokers and money-lenders,0.0
+ISCO level 4,4214,Debt-collectors and related workers,0.0
+ISCO level 3,422,Client information workers,0.03365175022963136
+ISCO level 4,4221,Travel consultants and clerks,0.0833534146079997
+ISCO level 4,4222,Contact centre information clerks,0.0
+ISCO level 4,4223,Telephone switchboard operators,0.0
+ISCO level 4,4224,Hotel receptionists,0.0
+ISCO level 4,4225,Enquiry clerks,0.0
+ISCO level 4,4226,Receptionists (general),0.007936507936507934
+ISCO level 4,4227,Survey and market research interviewers,0.0
+ISCO level 4,4229,Client information workers not elsewhere classified,0.0
+ISCO level 3,431,Numerical clerks,0.0
+ISCO level 4,4311,Accounting and bookkeeping clerks,0.0
+ISCO level 4,4312,"Statistical, finance and insurance clerks",0.0
+ISCO level 4,4313,Payroll clerks,0.0
+ISCO level 3,432,Material-recording and transport clerks,0.041432326076897216
+ISCO level 4,4321,Stock clerks,0.06862149114965127
+ISCO level 4,4322,Production clerks,0.03125
+ISCO level 4,4323,Transport clerks,0.03414886586929592
+ISCO level 3,441,Other clerical support workers,0.0108695652173913
+ISCO level 4,4411,Library clerks,0.0
+ISCO level 4,4412,Mail carriers and sorting clerks,0.0434782608695652
+ISCO level 4,4413,"Coding, proof-reading and related clerks",0.0
+ISCO level 4,4415,Filing and copying clerks,0.0
+ISCO level 4,4416,Personnel clerks,0.0
+ISCO level 4,4419,Clerical support workers not elsewhere classified,0.0
+ISCO level 3,511,"Travel attendants, conductors and guides",0.08005250203665552
+ISCO level 4,5111,Travel attendants and travel stewards,0.02006444934214918
+ISCO level 4,5112,Transport conductors,0.0
+ISCO level 4,5113,Travel guides,0.235090069941444
+ISCO level 3,512,Cooks,0.0201290322580645
+ISCO level 4,5120,Cooks,0.0201290322580645
+ISCO level 3,513,Waiters and bartenders,0.00444444444444444
+ISCO level 4,5131,Waiters,0.006349206349206342
+ISCO level 4,5132,Bartenders,0.0
+ISCO level 3,514,"Hairdressers, beauticians and related workers",0.002178649237472765
+ISCO level 4,5141,Hairdressers,0.0
+ISCO level 4,5142,Beauticians and related workers,0.0030864197530864165
+ISCO level 3,515,Building and housekeeping supervisors,0.03300551398955653
+ISCO level 4,5151,"Cleaning and housekeeping supervisors in offices, hotels and other establishments",0.02857142857142855
+ISCO level 4,5152,Domestic housekeepers,0.028368794326241134
+ISCO level 4,5153,Building caretakers,0.040598290598290565
+ISCO level 3,516,Other personal services workers,0.023412157569576774
+ISCO level 4,5161,"Astrologers, fortune-tellers and related workers",0.0
+ISCO level 4,5162,Companions and valets,0.0
+ISCO level 4,5163,Undertakers and embalmers,0.019230769230769225
+ISCO level 4,5164,Pet groomers and animal care workers,0.04637854152486378
+ISCO level 4,5165,Driving instructors,0.0
+ISCO level 4,5169,Personal services workers not elsewhere classified,0.0
+ISCO level 3,521,Street and market salespersons,0.0259136212624584
+ISCO level 4,5211,Stall and market salespersons,0.0232558139534883
+ISCO level 4,5212,Street food salespersons,0.0285714285714285
+ISCO level 3,522,Shop salespersons,0.001932347658199659
+ISCO level 4,5221,Shop keepers,0.0
+ISCO level 4,5222,Shop supervisors,0.0
+ISCO level 4,5223,Shop sales assistants,0.00206409863489509
+ISCO level 3,523,Cashiers and ticket clerks,0.0
+ISCO level 4,5230,Cashiers and ticket clerks,0.0
+ISCO level 3,524,Other sales workers,0.0015673981191222546
+ISCO level 4,5241,Fashion and other models,0.0
+ISCO level 4,5242,Sales demonstrators,0.0
+ISCO level 4,5243,Door to door salespersons,0.0344827586206896
+ISCO level 4,5244,Contact centre salespersons,0.0
+ISCO level 4,5245,Service station attendants,0.0
+ISCO level 4,5246,Food service counter attendants,0.0
+ISCO level 4,5249,Sales workers not elsewhere classified,0.0
+ISCO level 3,531,Child care workers and teachers’ aides,0.0
+ISCO level 4,5311,Child care workers,0.0
+ISCO level 4,5312,Teachers’ aides,0.0
+ISCO level 3,532,Personal care workers in health services,0.0027777777777777666
+ISCO level 4,5321,Health care assistants,0.0083333333333333
+ISCO level 4,5322,Home-based personal care workers,0.0
+ISCO level 4,5329,Personal care workers in health services not elsewhere classified,0.0
+ISCO level 3,541,Protective services workers,0.036053289637848415
+ISCO level 4,5411,Fire-fighters,0.07665849673202593
+ISCO level 4,5412,Police officers,0.0
+ISCO level 4,5413,Prison guards,0.0
+ISCO level 4,5414,Security guards,0.0
+ISCO level 4,5419,Protective services workers not elsewhere classified,0.06261996261996258
+ISCO level 3,611,Market gardeners and crop growers,0.22778924553140897
+ISCO level 4,6111,Field crop and vegetable growers,0.303571428571428
+ISCO level 4,6112,Tree and shrub crop growers,0.1994629256149901
+ISCO level 4,6113,"Gardeners, horticultural and nursery growers",0.233393351404685
+ISCO level 4,6114,Mixed crop growers,0.316666666666666
+ISCO level 3,612,Animal producers,0.01883830035487628
+ISCO level 4,6121,Livestock and dairy producers,0.014913650774610666
+ISCO level 4,6122,Poultry producers,0.0119047619047619
+ISCO level 4,6123,Apiarists and sericulturists,0.0512820512820512
+ISCO level 4,6129,Animal producers not elsewhere classified,0.0238095238095238
+ISCO level 3,613,Mixed crop and animal producers,0.26986076986076946
+ISCO level 4,6130,Mixed crop and animal producers,0.26986076986076946
+ISCO level 3,621,Forestry and related workers,0.512195121951219
+ISCO level 4,6210,Forestry and related workers,0.512195121951219
+ISCO level 3,622,"Fishery workers, hunters and trappers",0.08570595233870197
+ISCO level 4,6221,Aquaculture workers,0.09224375746197876
+ISCO level 4,6222,Inland and coastal waters fishery workers,0.0422535211267605
+ISCO level 4,6223,Deep-sea fishery workers,0.049231239181346066
+ISCO level 4,6224,Hunters and trappers,0.16666666666666666
+ISCO level 3,711,Building frame and related trades workers,0.06856303087856466
+ISCO level 4,7111,House builders,0.0833333333333333
+ISCO level 4,7112,Bricklayers and related workers,0.0816326530612244
+ISCO level 4,7113,"Stonemasons, stone cutters, splitters and carvers",0.0408163265306122
+ISCO level 4,7114,"Concrete placers, concrete finishers and related workers",0.04785362420830395
+ISCO level 4,7115,Carpenters and joiners,0.0750864956372159
+ISCO level 4,7119,Building frame and related trades workers not elsewhere classified,0.07324463969625254
+ISCO level 3,712,Building finishers and related trades workers,0.11520213049441053
+ISCO level 4,7121,Roofers,0.188679245283018
+ISCO level 4,7122,Floor layers and tile setters,0.0271676367331855
+ISCO level 4,7123,Plasterers,0.027820121951219502
+ISCO level 4,7124,Insulation workers,0.204545454545454
+ISCO level 4,7125,Glaziers,0.0408163265306122
+ISCO level 4,7126,Plumbers and pipe fitters,0.15084663289791925
+ISCO level 4,7127,Air conditioning and refrigeration mechanics,0.129032258064516
+ISCO level 3,713,"Painters, building structure cleaners and related trades workers",0.14748897100146108
+ISCO level 4,7131,Painters and related workers,0.06617211794237753
+ISCO level 4,7132,Spray painters and varnishers,0.0183035714285714
+ISCO level 4,7133,Building structure cleaners,0.273790322580645
+ISCO level 3,721,"Sheet and structural metal workers, moulders and welders, and related workers",0.01130206012488514
+ISCO level 4,7211,Metal moulders and coremakers,0.0
+ISCO level 4,7212,Welders and flamecutters,0.0014534883720930124
+ISCO level 4,7213,Sheet-metal workers,0.014098360655737701
+ISCO level 4,7214,Structural-metal preparers and erectors,0.050662878787878576
+ISCO level 4,7215,Riggers and cable splicers,0.004926108374384229
+ISCO level 3,722,"Blacksmiths, toolmakers and related trades workers",0.015455130663389088
+ISCO level 4,7221,"Blacksmiths, hammersmiths and forging press workers",0.0
+ISCO level 4,7222,Toolmakers and related workers,0.0054054054054054005
+ISCO level 4,7223,Metal working machine tool setters and operators,0.019223704505465906
+ISCO level 4,7224,"Metal polishers, wheel grinders and tool sharpeners",0.01515151515151515
+ISCO level 3,723,Machinery mechanics and repairers,0.01611311173153204
+ISCO level 4,7231,Motor vehicle mechanics and repairers,0.00303030303030303
+ISCO level 4,7232,Aircraft engine mechanics and repairers,0.008
+ISCO level 4,7233,Agricultural and industrial machinery mechanics and repairers,0.027142920990442767
+ISCO level 4,7234,Bicycle and related repairers,0.0
+ISCO level 3,731,Handicraft workers,0.012710972594549327
+ISCO level 4,7311,Precision-instrument makers and repairers,0.0
+ISCO level 4,7312,Musical instrument makers and tuners,0.023203300666312883
+ISCO level 4,7313,Jewellery and precious-metal workers,0.0
+ISCO level 4,7314,Potters and related workers,0.010416666666666666
+ISCO level 4,7315,"Glass makers, cutters, grinders and finishers",0.02325581395348835
+ISCO level 4,7316,"Sign writers, decorative painters, engravers and etchers",0.0066678520625888995
+ISCO level 4,7317,"Handicraft workers in wood, basketry and related materials",0.017005012531328318
+ISCO level 4,7318,"Handicraft workers in textile, leather and related materials",0.029506172839506167
+ISCO level 4,7319,Handicraft workers not elsewhere classified,0.0
+ISCO level 3,732,Printing trades workers,0.0030356228512910524
+ISCO level 4,7321,Pre-press technicians,0.0
+ISCO level 4,7322,Printers,0.0
+ISCO level 4,7323,Print finishing and binding workers,0.015937019969278026
+ISCO level 3,741,Electrical equipment installers and repairers,0.06502773427562798
+ISCO level 4,7411,Building and related electricians,0.096376390139259
+ISCO level 4,7412,Electrical mechanics and fitters,0.051547227564001645
+ISCO level 4,7413,Electrical line installers and repairers,0.053979233327059374
+ISCO level 3,742,Electronics and telecommunications installers and repairers,0.01465056716826975
+ISCO level 4,7421,Electronics mechanics and servicers,0.025089605734766998
+ISCO level 4,7422,Information and communications technology installers and servicers,0.004211528601772501
+ISCO level 3,751,Food processing and related trades workers,0.04821580473725603
+ISCO level 4,7511,"Butchers, fishmongers and related food preparers",0.06427170027480918
+ISCO level 4,7512,"Bakers, pastry-cooks and confectionery makers",0.03221317494791074
+ISCO level 4,7513,Dairy-products makers,0.0479094076655052
+ISCO level 4,7514,"Fruit, vegetable and related preservers",0.0835913312693498
+ISCO level 4,7515,Food and beverage tasters and graders,0.0366430260047281
+ISCO level 4,7516,Tobacco preparers and tobacco products makers,0.0172757475083056
+ISCO level 3,752,"Wood treaters, cabinet-makers and related trades workers",0.02627546711371912
+ISCO level 4,7521,Wood treaters,0.025062656641604
+ISCO level 4,7522,Cabinet-makers and related workers,0.020002650235208332
+ISCO level 4,7523,Woodworking-machine tool setters and operators,0.03295255414960162
+ISCO level 3,753,Garment and related trades workers,0.03390955403762691
+ISCO level 4,7531,"Tailors, dressmakers, furriers and hatters",0.009803921568627449
+ISCO level 4,7532,Garment and related pattern-makers and cutters,0.02995277058191697
+ISCO level 4,7533,"Sewing, embroidery and related workers",0.01428571428571428
+ISCO level 4,7534,Upholsterers and related workers,0.0
+ISCO level 4,7535,"Pelt dressers, tanners and fellmongers",0.047149122807017496
+ISCO level 4,7536,Shoemakers and related workers,0.07093557084440666
+ISCO level 3,754,Other craft and related workers,0.027375514534578566
+ISCO level 4,7541,Underwater divers,0.013333333333333334
+ISCO level 4,7542,Shotfirers and blasters,0.05
+ISCO level 4,7543,Product graders and testers (excluding foods and beverages),0.021167414895126295
+ISCO level 4,7544,Fumigators and other pest and weed controllers,0.12403993855606751
+ISCO level 3,811,Mining and mineral processing plant operators,0.027023165783120605
+ISCO level 4,8111,Miners and quarriers,0.061388766032728706
+ISCO level 4,8112,Mineral and stone processing plant operators,0.035865874363327645
+ISCO level 4,8113,Well drillers and borers and related workers,0.013072676116154366
+ISCO level 4,8114,"Cement, stone and other mineral products machine operators",0.01681761221234905
+ISCO level 3,812,Metal processing and finishing plant operators,0.01545588405239368
+ISCO level 4,8121,Metal processing plant operators,0.011647585863613728
+ISCO level 4,8122,"Metal finishing, plating and coating machine operators",0.017677391329181984
+ISCO level 3,813,Chemical and photographic products plant and machine operators,0.06593899038113922
+ISCO level 4,8131,Chemical products plant and machine operators,0.07033492307321516
+ISCO level 4,8132,Photographic products machine operators,0.0
+ISCO level 3,814,"Rubber, plastic and paper products machine operators",0.020137988761187452
+ISCO level 4,8141,Rubber products machine operators,0.022952279202279185
+ISCO level 4,8142,Plastic products machine operators,0.01564643489003888
+ISCO level 4,8143,Paper products machine operators,0.024338216607953427
+ISCO level 3,815,"Textile, fur and leather products machine operators",0.024896945776548246
+ISCO level 4,8151,"Fibre preparing, spinning and winding machine operators",0.004608294930875571
+ISCO level 4,8152,Weaving and knitting machine operators,0.0
+ISCO level 4,8153,Sewing machine operators,0.020261437908496716
+ISCO level 4,8154,"Bleaching, dyeing and fabric cleaning machine operators",0.0464087809036658
+ISCO level 4,8155,Fur and leather preparing machine operators,0.04621647509578539
+ISCO level 4,8156,Shoemaking and related machine operators,0.06491858809190137
+ISCO level 4,8157,Laundry machine operators,0.0
+ISCO level 4,8159,"Textile, fur and leather products machine operators not elsewhere classified",0.00657894736842105
+ISCO level 3,816,Food and related products machine operators,0.050914086912225674
+ISCO level 4,8160,Food and related products machine operators,0.050914086912225674
+ISCO level 3,817,Wood processing and papermaking plant operators,0.04680097235478809
+ISCO level 4,8171,Pulp and papermaking plant operators,0.08481206390213727
+ISCO level 4,8172,Wood processing plant operators,0.019156542138534138
+ISCO level 3,818,Other stationary plant and machine operators,0.05775032185448479
+ISCO level 4,8181,Glass and ceramics plant operators,0.05668463173799985
+ISCO level 4,8182,Steam engine and boiler operators,0.06133540372670805
+ISCO level 4,8183,"Packing, bottling and labelling machine operators",0.06551859874384534
+ISCO level 4,8189,Stationary plant and machine operators not elsewhere classified,0.033370411568409294
+ISCO level 3,821,Assemblers,0.018199382936112576
+ISCO level 4,8211,Mechanical machinery assemblers,0.019486725661511963
+ISCO level 4,8212,Electrical and electronic equipment assemblers,0.027572785615615457
+ISCO level 4,8219,Assemblers not elsewhere classified,0.004982254982254973
+ISCO level 3,831,Locomotive engine drivers and related workers,0.0
+ISCO level 4,8311,Locomotive engine drivers,0.0
+ISCO level 4,8312,"Railway brake, signal and switch operators",0.0
+ISCO level 3,832,"Car, van and motorcycle drivers",0.011354880705669788
+ISCO level 4,8321,Motorcycle drivers,0.037037037037037
+ISCO level 4,8322,"Car, taxi and van drivers",0.007686001229760186
+ISCO level 3,833,Heavy truck and bus drivers,0.05384530095698256
+ISCO level 4,8331,Bus and tram drivers,0.009259259259259233
+ISCO level 4,8332,Heavy truck and lorry drivers,0.06870731485622367
+ISCO level 3,834,Mobile plant operators,0.05317763757088714
+ISCO level 4,8341,Mobile farm and forestry plant operators,0.14567413263065399
+ISCO level 4,8342,Earthmoving and related plant operators,0.04848984079883907
+ISCO level 4,8343,"Crane, hoist and related plant operators",0.012812812812812801
+ISCO level 4,8344,Lifting truck operators,0.024390243902439
+ISCO level 3,835,Ships’ deck crews and related workers,0.03167317083573239
+ISCO level 4,8350,Ships’ deck crews and related workers,0.03167317083573239
+ISCO level 3,911,"Domestic, hotel and office cleaners and helpers",0.051351244868055736
+ISCO level 4,9111,Domestic cleaners and helpers,0.0285714285714285
+ISCO level 4,9112,"Cleaners and helpers in offices, hotels and other establishments",0.0551478809174936
+ISCO level 3,912,"Vehicle, window, laundry and other hand cleaning workers",0.044225737436944274
+ISCO level 4,9121,Hand launderers and pressers,0.0
+ISCO level 4,9122,Vehicle cleaners,0.0416666666666666
+ISCO level 4,9123,Window cleaners,0.0571428571428571
+ISCO level 4,9129,Other cleaning workers,0.06374909392150763
+ISCO level 3,921,"Agricultural, forestry and fishery labourers",0.11374943663873563
+ISCO level 4,9211,Crop farm labourers,0.1041666666666665
+ISCO level 4,9212,Livestock farm labourers,0.00980392156862745
+ISCO level 4,9213,Mixed crop and livestock farm labourers,0.382978723404255
+ISCO level 4,9214,Garden and horticultural labourers,0.239032258064516
+ISCO level 4,9215,Forestry labourers,0.305555555555555
+ISCO level 4,9216,Fishery and aquaculture labourers,0.044586074561403496
+ISCO level 3,931,Mining and construction labourers,0.06154909317443304
+ISCO level 4,9311,Mining and quarrying labourers,0.115384615384615
+ISCO level 4,9312,Civil engineering labourers,0.056820128093524304
+ISCO level 4,9313,Building construction labourers,0.0408163265306122
+ISCO level 3,932,Manufacturing labourers,0.01136363636363635
+ISCO level 4,9321,Hand packers,0.0
+ISCO level 4,9329,Manufacturing labourers not elsewhere classified,0.0227272727272727
+ISCO level 3,933,Transport and storage labourers,0.03497142687534712
+ISCO level 4,9331,Hand and pedal vehicle drivers,0.0454545454545454
+ISCO level 4,9332,Drivers of animal-drawn vehicles and machinery,0.0
+ISCO level 4,9333,Freight handlers,0.04157806411662446
+ISCO level 4,9334,Shelf fillers,0.0
+ISCO level 3,941,Food preparation assistants,0.0161290322580645
+ISCO level 4,9411,Fast food preparers,0.0
+ISCO level 4,9412,Kitchen helpers,0.032258064516129
+ISCO level 3,951,Street and related service workers,0.0
+ISCO level 4,9510,Street and related service workers,0.0
+ISCO level 3,952,Street vendors (excluding food),0.0178571428571428
+ISCO level 4,9520,Street vendors (excluding food),0.0178571428571428
+ISCO level 3,961,Refuse workers,0.514503017964927
+ISCO level 4,9611,Garbage and recycling collectors,0.72
+ISCO level 4,9612,Refuse sorters,0.6198257080610015
+ISCO level 4,9613,Sweepers and related labourers,0.09836065573770492
+ISCO level 3,962,Other elementary workers,0.020913437838903617
+ISCO level 4,9621,"Messengers, package deliverers and luggage porters",0.0
+ISCO level 4,9622,Odd job persons,0.0408163265306122
+ISCO level 4,9623,Meter readers and vending-machine collectors,0.083333333333333
+ISCO level 4,9629,Elementary workers not elsewhere classified,0.0062111801242236
