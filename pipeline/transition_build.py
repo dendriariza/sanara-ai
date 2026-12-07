@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import wgj_analysis as W
 
-TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
+RC = Path("lib/rc/run.json"); TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
 REG = Path("lib/wgj/regional.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT = Path("lib/transition.json")
 
 STAGES = [
@@ -35,7 +35,7 @@ STAGES = [
     ("where", "Where", "Where are its workers, and how much do those places depend on coal?",
      [("tx", "X12"), ("tx", "X09"), ("tx", "X10"), ("reg", "exposure"), ("gem", "licence"), ("gem", "reserves")]),
     ("results", "Results", "Is coal output and the footprint actually falling?",
-     [("ce", "OP01"), ("ce", "EM01"), ("ce", "EM10"), ("ce", "EM15")]),
+     [("ce", "OP01"), ("ce", "EM01"), ("ce", "EM10"), ("ce", "EM15"), ("rc", "RC01"), ("rc", "RC02"), ("rc", "RC03")]),
 ]
 SAME = {"EN05": "X06", "TR08": "X04a"}   # climate module item -> transition module item asking the same thing
 
@@ -104,6 +104,7 @@ def gem_mines(t, what, gem, reg):
 
 
 def main():
+    rc = json.loads(RC.read_text()) if RC.exists() else None   # mine land: added to Results once the reading has run
     tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
     reg = json.loads(REG.read_text()); esco = json.loads(ESCO.read_text())
     wg = W.load_all(); wg = wg[0] if isinstance(wg, tuple) else wg
@@ -114,8 +115,9 @@ def main():
         for key, name, q, items in STAGES:
             rows = []
             for src, i in items:
-                if src in ("tx", "ce"):
-                    it = run_item(tx if src == "tx" else ce, t, i)
+                if src == "rc" and rc is None: continue
+                if src in ("tx", "ce", "rc"):
+                    it = run_item({"tx": tx, "ce": ce, "rc": rc}[src], t, i)
                     if it and (t, i) in HOLD: it = {"name": it["name"], "disclosed": False, "held": HOLD[(t, i)]}
                     if it: rows.append(dict(it, id=i, source="report"))
                 elif src == "wgj":
@@ -150,7 +152,7 @@ def main():
             # count questions, not items: a climate item and the transition item asking the same thing are one question
             groups = {}
             for src, i in items:
-                if src in ("tx", "ce", "wgj"): groups.setdefault(SAME.get(i, i), False)
+                if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None): groups.setdefault(SAME.get(i, i), False)
             for r in rows:
                 if r["source"] == "report" and r["disclosed"]: groups[SAME.get(r["id"], r["id"])] = True
             n, of = sum(groups.values()), len(groups)
