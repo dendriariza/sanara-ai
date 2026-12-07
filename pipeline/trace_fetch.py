@@ -33,7 +33,8 @@ def download(url, dest):
 
 def wanted(name):
     base = name.rsplit("/", 1)[-1]
-    return base.endswith(".csv") and any(base.startswith(s + "_") for s in SUBSECTORS) and "country_emissions" not in base
+    # file names vary by release (coal-mining_emissions_sources.csv, fossil_fuel_operations_coal-mining_emissions_sources_v5.csv, ...)
+    return base.lower().endswith(".csv") and any(s in base for s in SUBSECTORS) and "country" not in base.lower()
 
 
 def main():
@@ -59,6 +60,7 @@ def main():
             print(f"downloading {key} ..."); download(files[key], zp)
             with zipfile.ZipFile(zp) as z:
                 names = sorted((n for n in z.namelist() if wanted(n)), key=lambda n: "ownership" in n)   # sources first, so ownership can be filtered by id
+                if not names: print(f"!! {key}: no matching CSV; contents: {z.namelist()[:40]}", file=sys.stderr)
                 for n in names:
                     base = n.rsplit("/", 1)[-1]; kept = 0
                     with z.open(n) as raw, open(OUT / base, "w", newline="") as out:
