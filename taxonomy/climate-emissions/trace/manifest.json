@@ -1,0 +1,111 @@
+{
+ "record": 24505895,
+ "version": "V5.13.0",
+ "published": "2026-11-24",
+ "country": "IDN",
+ "fetched": "2026-12-07T17:01:34Z",
+ "files": {
+  "coal-mining_emissions_sources_confidence_v5_13_0.csv": {
+   "rows": 40794,
+   "columns": [
+    "source_id",
+    "source_name",
+    "iso3_country",
+    "subsector",
+    "year",
+    "gas"
+   ]
+  },
+  "coal-mining_emissions_sources_v5_13_0.csv": {
+   "rows": 40794,
+   "columns": [
+    "source_id",
+    "source_name",
+    "iso3_country",
+    "subsector",
+    "year",
+    "gas",
+    "emissions_quantity_sum",
+    "activity_sum",
+    "capacity_max"
+   ]
+  },
+  "coal-mining_emissions_sources_ownership_v5_13_0.csv": {
+   "rows": 1158,
+   "columns": [
+    "id",
+    "parent_name",
+    "parent_entity_id",
+    "parent_entity_type",
+    "parent_lei",
+    "parent_permid",
+    "parent_registration_country",
+    "parent_headquarter_country",
+    "overall_share_percent",
+    "ownership_path",
+    "ownership_path_datasource_ids",
+    "immediate_source_owner",
+    "immediate_source_owner_entity_id",
+    "source_operator",
+    "source_operator_id",
+    "source_id",
+    "source_name",
+    "source_sector",
+    "subsector",
+    "release",
+    "recency_date"
+   ]
+  },
+  "electricity-generation_emissions_sources_confidence_v5_13_0.csv": {
+   "rows": 14196,
+   "columns": [
+    "source_id",
+    "source_name",
+    "iso3_country",
+    "subsector",
+    "year",
+    "gas"
+   ]
+  },
+  "electricity-generation_emissions_sources_v5_13_0.csv": {
+   "rows": 14196,
+   "columns": [
+    "source_id",
+    "source_name",
+    "iso3_country",
+    "subsector",
+    "year",
+    "gas",
+    "emissions_quantity_sum",
+    "activity_sum",
+    "capacity_max"
+   ]
+  },
+  "electricity-generation_emissions_sources_ownership_v5_13_0.csv": {
+   "rows": 720,
+   "columns": [
+    "id",
+    "parent_name",
+    "parent_entity_id",
+    "parent_entity_type",
+    "parent_lei",
+    "parent_permid",
+    "parent_registration_country",
+    "parent_headquarter_country",
+    "overall_share_percent",
+    "ownership_path",
+    "ownership_path_datasource_ids",
+    "immediate_source_owner",
+    "immediate_source_owner_entity_id",
+    "source_operator",
+    "source_operator_id",
+    "source_id",
+    "source_name",
+    "source_sector",
+    "subsector",
+    "release",
+    "recency_date"
+   ]
+  }
+ }
+}
