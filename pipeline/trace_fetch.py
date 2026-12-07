@@ -74,6 +74,23 @@ def main():
                             m = ids if m is None else pc.or_kleene(pc.fill_null(m, False), ids)
                         tb = tb.filter(m) if m is not None else tb.slice(0, 0)
                         if not own and "source_id" in tb.column_names: sources.update(str(x) for x in tb["source_id"].to_pylist())
+                        import pyarrow as pa
+                        # list columns (e.g. ownership chains) are written as "a;b;c" text: CSV has no list type
+                        for i, f in enumerate(tb.schema):
+                            if pa.types.is_list(f.type) or pa.types.is_large_list(f.type):
+                                tb = tb.set_column(i, f.name, pa.array([None if v is None else ";".join(map(str, v)) for v in tb.column(i).to_pylist()], pa.string()))
+                        # monthly rows are summed to one row per asset, gas and year: the checks compare annual figures
+                        if not own and {"source_id", "start_time", "gas", "emissions_quantity"} <= set(tb.column_names):
+                            yr = pc.utf8_slice_codeunits(pc.cast(tb["start_time"], pa.string()), 0, 4)
+                            tb = tb.append_column("year", yr)
+                            keys = [c for c in ("source_id", "source_name", "iso3_country", "subsector", "year", "gas") if c in tb.column_names]
+                            nums = [c for c in ("emissions_quantity", "activity", "capacity") if c in tb.column_names and pa.types.is_floating(tb.schema.field(c).type) or c in tb.column_names and pa.types.is_integer(tb.schema.field(c).type)]
+                            tb = tb.group_by(keys).aggregate([(c, "sum") for c in nums if c != "capacity"] + ([("capacity", "max")] if "capacity" in nums else []))
+                        elif not own and {"source_id", "start_time"} <= set(tb.column_names):   # confidence: one row per asset, gas and year
+                            tb = tb.append_column("year", pc.utf8_slice_codeunits(pc.cast(tb["start_time"], pa.string()), 0, 4))
+                            keys = [c for c in ("source_id", "year", "gas") if c in tb.column_names]
+                            rest = [c for c in tb.column_names if c not in keys + ["start_time", "end_time"]]
+                            tb = tb.group_by(keys, use_threads=False).aggregate([(c, "first") for c in rest])
                         base = base[:-8] + ".csv"; pcsv.write_csv(tb, OUT / base); kept = tb.num_rows
                         manifest["files"][base] = {"rows": kept, "columns": tb.column_names}
                         print(f"  {base}: {kept} rows for {a.country}"); (pathlib.Path(tmp) / n).unlink()
