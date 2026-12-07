@@ -45,9 +45,15 @@ def main():
     manifest = {"record": rec.get("id"), "version": rec.get("metadata", {}).get("version"), "published": rec.get("metadata", {}).get("publication_date"),
                 "country": a.country, "fetched": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "files": {}}
     sources = set()
+    zips = sorted(k for k in files if k.endswith(".zip"))
+    print("packages:", ", ".join(zips))
+    packages = []
     for sector in SECTORS:
-        key = next((k for k in files if k.startswith(sector) and k.endswith(".zip")), None)
-        if not key: print(f"!! {sector}: no package in this release", file=sys.stderr); continue
+        # newer releases ship one ZIP per subsector (power_electricity-generation.zip); older ones one per sector
+        own = [k for k in zips if k.startswith(sector) and any(s in k for s in SUBSECTORS)]
+        packages += own or [k for k in zips if k == f"{sector}.zip"]
+        if not own and f"{sector}.zip" not in zips: print(f"!! {sector}: no package for {SUBSECTORS} in this release", file=sys.stderr)
+    for key in packages:
         with tempfile.TemporaryDirectory() as tmp:
             zp = pathlib.Path(tmp) / key
             print(f"downloading {key} ..."); download(files[key], zp)
@@ -69,6 +75,7 @@ def main():
                     manifest["files"][base] = {"rows": kept, "columns": rd.fieldnames}
                     print(f"  {base}: {kept} rows for {a.country}")
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    sys.stdout.flush()
     if not manifest["files"]: sys.exit("nothing written")
 
 
