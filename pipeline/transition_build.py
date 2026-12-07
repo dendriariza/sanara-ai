@@ -41,6 +41,20 @@ SAME = {"EN05": "X06", "TR08": "X04a"}   # climate module item -> transition mod
 
 # values read but not yet confirmed: shown as held back, not counted
 HOLD = {("ITMG", "X07"): "Read as USD 5.7 million, but the page may describe planned rather than actual spending; held back until checked."}
+# mine land readings corrected after a page check (value as printed on the page named); None = the reading is withdrawn
+FIX = {
+    ("PTBA", "RC01"): None,   # p.89/p.155: 1,711.68 ha is reclamation to date (of 2,598.80 ha revegetated), not the year's
+    ("BUMI", "RC02"): None,   # p.10 "as of December 2025 ... had rehabilitated": does not say whether to date or in the year
+    ("BUMI", "RC01"): {"value": "KPC 1,277.29 ha; Arutmin 328.97 ha", "year": 2025, "ref": "SR 2025 p. 174"},
+    ("BUMI", "RC03"): {"value": "KPC 39,422.39 ha cleared to date (1,310.30 ha cleared in 2025); Arutmin 202.96 ha cleared in 2025", "year": 2025, "ref": "SR 2025 p. 174"},
+    ("ITMG", "RC02"): {"value": "16,915 ha", "year": 2025, "ref": "SR 2025 p. 64"},   # the 6,259 ha on p.56 carries no label
+    ("GEMS", "RC02"): {"value": "1,455.07 ha", "year": 2025, "ref": "SR 2025 p. 154"},   # 218.93 ha on p.155 is reclaimed since a reference date
+    ("AADI", "RC01"): {"value": "622.15 ha", "year": 2025, "ref": "SR 2025 p. 12", "series": [{"year": 2023, "value": "475.24 ha"}, {"year": 2024, "value": "533.98 ha"}, {"year": 2025, "value": "622.15 ha"}]},
+    ("ITMG", "RC03"): {"value": "Opened in the year: 691.07 ha (2023), 863.75 ha (2024), 1,283.31 ha (2025); no total to date printed", "year": 2025, "ref": "SR 2025 p. 64"},
+    ("SMMT", "RC03"): {"value": "372 ha (2024: 328; 2023: 130); the table title does not say whether yearly or to date", "year": 2025, "ref": "AR 2025 p. 190"},
+    ("DOID", "RC02"): {"value": "189 ha, Commodore and Meandu mines, Australia", "year": 2024, "ref": "SR 2024 p. 113"},
+}
+
 SRC = {"gem": "Global Energy Monitor (CC BY 4.0)", "reg": "GEM and BPS Sakernas", "esco": "SANARA match of roles named in the report to ESCO occupations"}
 
 
@@ -118,6 +132,9 @@ def main():
                 if src == "rc" and rc is None: continue
                 if src in ("tx", "ce", "rc"):
                     it = run_item({"tx": tx, "ce": ce, "rc": rc}[src], t, i)
+                    if src == "rc" and (t, i) in FIX:
+                        f = FIX[(t, i)]
+                        it = {"name": (it or {}).get("name") or i, "disclosed": False} if f is None else {"name": (it or {}).get("name") or i, "disclosed": True, "checked": True, "series": None, **f}
                     if it and (t, i) in HOLD: it = {"name": it["name"], "disclosed": False, "held": HOLD[(t, i)]}
                     if it: rows.append(dict(it, id=i, source="report"))
                 elif src == "wgj":

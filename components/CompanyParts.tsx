@@ -105,7 +105,7 @@ export function TransitionLadder({ ticker }: { ticker: string }) {
                   <div>{it.name}{it.source === "outside" && <div><span className={`an-label ${it.id === "EXPOSURE" ? "an-label-pending" : "an-label-outside_estimate"}`}>{it.id === "EXPOSURE" ? "Context" : "Outside estimate"}</span></div>}</div>
                   <div>{it.disclosed ? <>
                     {it.series ? it.series.map((p) => `${p.year}: ${p.value}`).join(" · ") : it.value}{it.year && !it.series ? <span className="dim"> ({it.year})</span> : null}
-                    {it.ref && <div className="dim">{it.ref}</div>}
+                    {it.ref && <div className="dim">{it.ref}{it.checked ? " · checked against the page" : ""}</div>}
                   </> : <span className="dim">{it.held ?? "Not disclosed in the reports read"}</span>}</div>
                 </li>
               ))}

@@ -1,0 +1,3110 @@
+{
+ "AADI": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.07,
+   "pagesRead": 6,
+   "pagesChosen": 6,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202931_280e52",
+    "doc": "reports/AADI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:33Z",
+    "pagesChosen": 6,
+    "pagesRead": 6,
+    "pagesFailed": [],
+    "cost": 0.07,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 2,
+   "held": 1,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "quote not found on the page"
+        ],
+        "tried": [
+         "622.15 ha (SR 2025 p. 12)"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "533.98",
+        "unit": "ha",
+        "ref": "SR 2025 p. 12",
+        "kind": "figure",
+        "label": "2024: 533.98",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 12"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "475.24",
+        "unit": "ha",
+        "ref": "SR 2025 p. 12",
+        "kind": "figure",
+        "label": "2023: 475.24",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 12"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Land Preparation - Land surface setting",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   },
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Land Preparation - Topsoil spreading",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   },
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Erosion control and water management - Drainage Maintenance",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   },
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Erosion control and water management - Drop structure construction",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   },
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Revegetation - Nursery and Seedling Production",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   },
+   {
+    "page": 94,
+    "table": "Actual Reclamation Activities of AI, BCC and MIP in 2025",
+    "label": "Planting - Manual planting",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202931_280e52",
+    "ref": "SR 2025 p. 94"
+   }
+  ]
+ },
+ "ADMR": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.07,
+   "pagesRead": 7,
+   "pagesChosen": 7,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202934_749c65",
+    "doc": "reports/ADMR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:35Z",
+    "pagesChosen": 7,
+    "pagesRead": 7,
+    "pagesFailed": [],
+    "cost": 0.07,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "47.99",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 136",
+        "kind": "figure",
+        "label": "During the reporting year, reclamation efforts in the Murung Raya region covered 47.99 hectares currently undergoing restoration",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 136"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "ADRO": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.09,
+   "pagesRead": 9,
+   "pagesChosen": 9,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202937_ce3ca5",
+    "doc": "reports/ADRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:38Z",
+    "pagesChosen": 9,
+    "pagesRead": 9,
+    "pagesFailed": [],
+    "cost": 0.09,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "47.985",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 157",
+        "kind": "figure",
+        "label": "During the reporting year, reclamation efforts in the Murung Raya region covered 47.985 hectares currently undergoing restoration",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 157"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "BUMI": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.07,
+   "pagesRead": 5,
+   "pagesChosen": 5,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202939_aba336",
+    "doc": "reports/BUMI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:40Z",
+    "pagesChosen": 5,
+    "pagesRead": 5,
+    "pagesFailed": [],
+    "cost": 0.07,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 7,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,277.29",
+        "unit": "ha",
+        "ref": "SR 2025 p. 174",
+        "kind": "figure",
+        "label": "1,277.29 ha",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "328.97 ha (SR 2025 p. 174)"
+        ],
+        "refs": [
+         "SR 2025 p. 174"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,277.29",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 10",
+        "kind": "figure",
+        "label": "As of December 2025, KPC had rehabilitated 1,277.29 hectares of land, while Arutmin had reclaimed 328.97 hectares.",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: hectares"
+        ],
+        "others": [
+         "328.97 hectares (SR 2025 p. 10)"
+        ],
+        "refs": [
+         "SR 2025 p. 10"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,310.30",
+        "unit": "ha",
+        "ref": "SR 2025 p. 174",
+        "kind": "figure",
+        "label": "1,310.30 ha",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "202.96 ha (SR 2025 p. 174)",
+         "39,422.39 ha (SR 2025 p. 174)"
+        ],
+        "refs": [
+         "SR 2025 p. 174"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "BYAN": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.11,
+   "pagesRead": 10,
+   "pagesChosen": 10,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202942_79a5ac",
+    "doc": "reports/BYAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:43Z",
+    "pagesChosen": 10,
+    "pagesRead": 10,
+    "pagesFailed": [],
+    "cost": 0.11,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 5,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 4,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "486.19",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 21",
+        "kind": "figure",
+        "label": "Reclamation Luasan Lahan (Ha) / Land Area (Ha) 2025 486.19",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 21",
+         "SR 2025 p. 89"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "597.64",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 21",
+        "kind": "figure",
+        "label": "2024 597.64",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 21"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "528.50",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 21",
+        "kind": "figure",
+        "label": "2023 528.50",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 21"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,308.40",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 87",
+        "kind": "figure",
+        "label": "In 2025, we recorded a total disturbed area due to BAYAN Group’s operational activities of 1,308.40 hectares.",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 87"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "CUAN": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.05,
+   "pagesRead": 4,
+   "pagesChosen": 4,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202944_1fca05",
+    "doc": "reports/CUAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:45Z",
+    "pagesChosen": 4,
+    "pagesRead": 4,
+    "pagesFailed": [],
+    "cost": 0.05,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 4,
+   "agree": 2,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 2,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "104.65 hectares (SR 2025 p. 45)"
+        ]
+       },
+       "2023": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "173.61 hectares (SR 2025 p. 45)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "911.97",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 12",
+        "kind": "figure",
+        "label": "The reclamation activities cover a total area of 911.97 hectares, starting with land preparation including recontouring, topsoil placement a",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 12",
+         "SR 2025 p. 69"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "DOID": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.05,
+   "pagesRead": 3,
+   "pagesChosen": 3,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202947_506553",
+    "doc": "reports/DOID_SR_2024.pdf",
+    "label": "SR 2024",
+    "fy": 2024,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:48Z",
+    "pagesChosen": 3,
+    "pagesRead": 3,
+    "pagesFailed": [],
+    "cost": 0.05,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2024": {
+        "state": "ok",
+        "value": "189",
+        "unit": "hectares",
+        "ref": "SR 2024 p. 113",
+        "kind": "figure",
+        "label": "land rehabilitation activities at the Commodore and Meandu mines are part of the Company’s key environmental efforts, with 189 hectares of l",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 113"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 115,
+    "table": "Land use and rehabilitation in BUMA International Group in Australia",
+    "label": "Land owned, leased or managed",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "rc_20261207T202947_506553",
+    "ref": "SR 2024 p. 115"
+   },
+   {
+    "page": 115,
+    "table": "Land use and rehabilitation in BUMA International Group in Australia",
+    "label": "Land Disturbed",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "rc_20261207T202947_506553",
+    "ref": "SR 2024 p. 115"
+   },
+   {
+    "page": 115,
+    "table": "Land use and rehabilitation in BUMA International Group in Australia",
+    "label": "Land Rehabilitated",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "rc_20261207T202947_506553",
+    "ref": "SR 2024 p. 115"
+   }
+  ]
+ },
+ "DSSA": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.23,
+   "pagesRead": 18,
+   "pagesChosen": 18,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T202954_0afe30",
+    "doc": "reports/DSSA_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:29:57Z",
+    "pagesChosen": 18,
+    "pagesRead": 18,
+    "pagesFailed": [],
+    "cost": 0.23,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 16,
+   "agree": 16,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 9,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023",
+   "2022",
+   "2021"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "177.72 ha",
+        "unit": "ha",
+        "ref": "AR 2025 p. 348",
+        "kind": "table",
+        "label": "Restored Areas - current year reclamation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 348",
+         "AR 2025 p. 407",
+         "AR 2025 p. 408"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "218.93",
+        "unit": "ha",
+        "ref": "AR 2025 p. 407",
+        "kind": "table",
+        "label": "Area reclaimed during the reporting year (ha)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 348",
+         "AR 2025 p. 407"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "183.2 ha",
+        "unit": "ha",
+        "ref": "AR 2025 p. 348",
+        "kind": "table",
+        "label": "Restored Areas - current year reclamation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 348",
+         "AR 2025 p. 407"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "169.4 ha",
+        "unit": "ha",
+        "ref": "AR 2025 p. 348",
+        "kind": "table",
+        "label": "Restored Areas - current year reclamation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 348"
+        ]
+       },
+       "2021": {
+        "state": "ok",
+        "value": "35.8 ha",
+        "unit": "ha",
+        "ref": "AR 2025 p. 348",
+        "kind": "table",
+        "label": "Restored Areas - current year reclamation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 348"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,455.07",
+        "unit": "ha",
+        "ref": "AR 2025 p. 407",
+        "kind": "table",
+        "label": "Total reclaimed area (ha)",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "1,574.57 hectares (AR 2025 p. 413)"
+        ],
+        "refs": [
+         "AR 2025 p. 407",
+         "AR 2025 p. 408",
+         "AR 2025 p. 413"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "1,277.35",
+        "unit": "ha",
+        "ref": "AR 2025 p. 407",
+        "kind": "table",
+        "label": "Total reclaimed area (ha)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 407"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "1,058.42",
+        "unit": "ha",
+        "ref": "AR 2025 p. 407",
+        "kind": "table",
+        "label": "Total reclaimed area (ha)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 407"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "8,148.13",
+        "unit": "hectares",
+        "ref": "AR 2025 p. 408",
+        "kind": "figure",
+        "label": "with a cumulative operational footprint of 8,148.13 hectares",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: hectares"
+        ],
+        "others": [
+         "1,030.62 hectares (AR 2025 p. 408)"
+        ],
+        "refs": [
+         "AR 2025 p. 408"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 348,
+    "table": "Land and Biodiversity - Restored Areas",
+    "label": "Restored Areas - cumulative rehabilitation outside the concession area",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 348"
+   },
+   {
+    "page": 407,
+    "table": "Land Reclamation Area",
+    "label": "Total disturbed area at the beginning of the year that has not yet been reclaimed (ha)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 407"
+   },
+   {
+    "page": 407,
+    "table": "Land Reclamation Area",
+    "label": "Area disturbed during the reporting year (ha)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 407"
+   },
+   {
+    "page": 407,
+    "table": "Land Reclamation Area",
+    "label": "Area not yet reclaimed (ha)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 407"
+   },
+   {
+    "page": 407,
+    "table": "Land Reclamation Area",
+    "label": "Total area with significant impacts on biodiversity in relation to affected habitats and ecosystems",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 407"
+   },
+   {
+    "page": 407,
+    "table": "Land Reclamation Area",
+    "label": "Total Footprint (ha)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T202954_0afe30",
+    "ref": "AR 2025 p. 407"
+   }
+  ]
+ },
+ "GEMS": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.16,
+   "pagesRead": 15,
+   "pagesChosen": 15,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203000_a8cad2",
+    "doc": "reports/GEMS_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:02Z",
+    "pagesChosen": 15,
+    "pagesRead": 15,
+    "pagesFailed": [],
+    "cost": 0.16,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 12,
+   "agree": 12,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 9,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "177,72",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Area reclaimed during the reporting year",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154",
+         "SR 2025 p. 158"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "218,93",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Area reclaimed during the reporting year",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "183,2",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Area reclaimed during the reporting year",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "218.93",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 155",
+        "kind": "figure",
+        "label": "Since the reference date, 218.93 hectares have been reclaimed and handed back to the relevant authorities.",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: hectares"
+        ],
+        "others": [
+         "1,455.07 ha (SR 2025 p. 158)"
+        ],
+        "refs": [
+         "SR 2025 p. 155",
+         "SR 2025 p. 158"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "1.277,35",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Total land area reclaimed",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "1.058,42",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Total land area reclaimed",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "9.169,06",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Total Footprint",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "1,030.62 ha (SR 2025 p. 158)"
+        ],
+        "refs": [
+         "SR 2025 p. 154",
+         "SR 2025 p. 158"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "8.138,44",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Total Footprint",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "7.069,44",
+        "unit": "ha",
+        "ref": "SR 2025 p. 154",
+        "kind": "table",
+        "label": "Total Footprint",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 154"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 154,
+    "table": "Land Reclamation BIB",
+    "label": "Total disturbed area at the beginning of the year yet to be reclaimed",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203000_a8cad2",
+    "ref": "SR 2025 p. 154"
+   },
+   {
+    "page": 154,
+    "table": "Land Reclamation BIB",
+    "label": "Area disturbed during the reporting year",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203000_a8cad2",
+    "ref": "SR 2025 p. 154"
+   },
+   {
+    "page": 154,
+    "table": "Land Reclamation BIB",
+    "label": "Total land area yet to be reclaimed",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203000_a8cad2",
+    "ref": "SR 2025 p. 154"
+   },
+   {
+    "page": 154,
+    "table": "Land Reclamation BIB",
+    "label": "Total area with a significant impact on biodiversity related to affected habitats and ecosystems",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203000_a8cad2",
+    "ref": "SR 2025 p. 154"
+   }
+  ]
+ },
+ "HRUM": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.12,
+   "pagesRead": 11,
+   "pagesChosen": 11,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203004_749ca0",
+    "doc": "reports/HRUM_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:06Z",
+    "pagesChosen": 11,
+    "pagesRead": 11,
+    "pagesFailed": [],
+    "cost": 0.12,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 11,
+   "agree": 6,
+   "differ": 0,
+   "one": 5,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 4,
+   "held": 1,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "295.9",
+        "unit": "ha",
+        "ref": "SR 2025 p. 23",
+        "kind": "table",
+        "label": "Land Rehabilitation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 13",
+         "SR 2025 p. 23",
+         "SR 2025 p. 57"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "240.0",
+        "unit": "ha",
+        "ref": "SR 2025 p. 23",
+        "kind": "table",
+        "label": "Land Rehabilitation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 23"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "232.3",
+        "unit": "ha",
+        "ref": "SR 2025 p. 23",
+        "kind": "table",
+        "label": "Land Rehabilitation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 23"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "202.3 ha (SR 2025 p. 121)",
+         "3,713.5 ha (SR 2025 p. 122)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "6,895.6",
+        "unit": "ha",
+        "ref": "SR 2025 p. 121",
+        "kind": "figure",
+        "label": "Until the end of 2025, the total cumulative disturbed area reached 6,895.6 ha.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 121"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 23,
+    "table": "Environmental Aspect [POJK B.2]",
+    "label": "Energy Use",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Environmental Aspect [POJK B.2]",
+    "label": "Total Water Withdrawal",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Environmental Aspect [POJK B.2]",
+    "label": "Reduction of Direct Emissions Generated (Scope 1 & 2)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Environmental Aspect [POJK B.2]",
+    "label": "Total B3 Waste Reduction",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "MSJ",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "SBB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "KUP",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "BKP",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "POS",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   },
+   {
+    "page": 122,
+    "table": "Total area, disturbed area and rehabilitated area by entity (ha)",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203004_749ca0",
+    "ref": "SR 2025 p. 122"
+   }
+  ]
+ },
+ "INDY": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.06,
+   "pagesRead": 4,
+   "pagesChosen": 4,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203007_c61990",
+    "doc": "reports/INDY_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:08Z",
+    "pagesChosen": 4,
+    "pagesRead": 4,
+    "pagesFailed": [],
+    "cost": 0.06,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 4,
+   "agree": 4,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "5,384.24",
+        "unit": "Hectare",
+        "ref": "SR 2025 p. 17",
+        "kind": "figure",
+        "label": "In 2025, land reclamation reached 5,384.24",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Hectare"
+        ],
+        "others": [
+         "117.87 hectares (SR 2025 p. 76)"
+        ],
+        "refs": [
+         "SR 2025 p. 17",
+         "SR 2025 p. 76"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "5,234.98",
+        "unit": "Hectare",
+        "ref": "SR 2025 p. 17",
+        "kind": "figure",
+        "label": "5,234.98",
+        "dash": false,
+        "flags": [
+         "unit as printed: Hectare"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 17"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "5,879.42",
+        "unit": "Hectare",
+        "ref": "SR 2025 p. 17",
+        "kind": "figure",
+        "label": "5,879.42",
+        "dash": false,
+        "flags": [
+         "unit as printed: Hectare"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 17"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "ITMG": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.2,
+   "pagesRead": 17,
+   "pagesChosen": 17,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203010_8099d1",
+    "doc": "reports/ITMG_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:13Z",
+    "pagesChosen": 17,
+    "pagesRead": 17,
+    "pagesFailed": [],
+    "cost": 0.2,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 11,
+   "agree": 9,
+   "differ": 1,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 7,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "475.82",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Reclamation Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "551.28",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Reclamation Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "630.40",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Reclamation Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "6,259",
+        "unit": "ha",
+        "ref": "SR 2025 p. 56",
+        "kind": "figure",
+        "label": "Area of Accumulated Planting on Reclamation Land",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "16,915 hectares (SR 2025 p. 64)",
+         "9,503 hectares (SR 2025 p. 149)"
+        ],
+        "refs": [
+         "SR 2025 p. 149",
+         "SR 2025 p. 56",
+         "SR 2025 p. 64"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,283.31",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Disturbed Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "863.75",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Disturbed Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "691.07",
+        "unit": "ha",
+        "ref": "SR 2025 p. 64",
+        "kind": "table",
+        "label": "Disturbed Area",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 64"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 64,
+    "table": "Realization of Reclamation and Revegetation at Mine Sites",
+    "label": "Revegetation Area",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203010_8099d1",
+    "ref": "SR 2025 p. 64"
+   },
+   {
+    "page": 64,
+    "table": "Realization of Reclamation and Revegetation at Mine Sites",
+    "label": "Number of Trees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203010_8099d1",
+    "ref": "SR 2025 p. 64"
+   }
+  ]
+ },
+ "KKGI": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.07,
+   "pagesRead": 6,
+   "pagesChosen": 6,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203014_d27028",
+    "doc": "reports/KKGI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:15Z",
+    "pagesChosen": 6,
+    "pagesRead": 6,
+    "pagesFailed": [],
+    "cost": 0.07,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 1,
+   "differ": 0,
+   "one": 4,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 4,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "72,34 Ha (SR 2025 p. 101)"
+        ]
+       },
+       "2024": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "30,62 Ha (SR 2025 p. 101)"
+        ]
+       },
+       "2023": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "104,37 Ha (SR 2025 p. 101)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "72.34",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 34",
+        "kind": "figure",
+        "label": "achieving a total reclaimed area of 72.34 hectares by the end of 2025",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 34"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 101,
+    "table": "Realization of Post-Mining Reclamation",
+    "label": "Disturbed Land",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203014_d27028",
+    "ref": "SR 2025 p. 101"
+   },
+   {
+    "page": 101,
+    "table": "Realization of Post-Mining Reclamation",
+    "label": "Number of Trees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203014_d27028",
+    "ref": "SR 2025 p. 101"
+   }
+  ]
+ },
+ "MBAP": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.11,
+   "pagesRead": 10,
+   "pagesChosen": 10,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203018_9658a4",
+    "doc": "reports/MBAP_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:21Z",
+    "pagesChosen": 10,
+    "pagesRead": 10,
+    "pagesFailed": [],
+    "cost": 0.11,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 4,
+   "differ": 0,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 4,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "90,28",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 110",
+        "kind": "table",
+        "label": "Total Rehabilitated Land",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 110"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "43,87",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 110",
+        "kind": "table",
+        "label": "Total Rehabilitated Land",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 110"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "43,50",
+        "unit": "Ha",
+        "ref": "SR 2025 p. 110",
+        "kind": "table",
+        "label": "Total Rehabilitated Land",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 110"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "90.28",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 38",
+        "kind": "figure",
+        "label": "By the end of 2025, the cumulative reclamation area reached 90.28 hectares, achieving 98.14%.",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 38"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 110,
+    "table": "Land Rehabilitation and Affected Status (Ha)",
+    "label": "Total Affected Land Area at the Beginning of the Year yet to be Rehabilitated",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203018_9658a4",
+    "ref": "SR 2025 p. 110"
+   },
+   {
+    "page": 110,
+    "table": "Land Rehabilitation and Affected Status (Ha)",
+    "label": "Total Affected Land Area at the End of the Year",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203018_9658a4",
+    "ref": "SR 2025 p. 110"
+   },
+   {
+    "page": 110,
+    "table": "Land Rehabilitation and Affected Status (Ha)",
+    "label": "Total Affected Land Area at the End of the Year yet to be Rehabilitated",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203018_9658a4",
+    "ref": "SR 2025 p. 110"
+   }
+  ]
+ },
+ "PTBA": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.28,
+   "pagesRead": 21,
+   "pagesChosen": 21,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203026_a2d691",
+    "doc": "reports/PTBA_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:30Z",
+    "pagesChosen": 21,
+    "pagesRead": 21,
+    "pagesFailed": [],
+    "cost": 0.28,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 9,
+   "agree": 5,
+   "differ": 0,
+   "one": 4,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 5,
+   "held": 2,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,711.68",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 89",
+        "kind": "figure",
+        "label": "the Company conducted mine land reclamation covering 1,711.68 hectares and revegetation across 2,598.80 hectares.",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 89"
+        ]
+       },
+       "2024": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "209,36 Ha (SR 2025 p. 156)"
+        ]
+       },
+       "2023": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "70,24 Ha (SR 2025 p. 156)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,711.68",
+        "unit": "ha",
+        "ref": "SR 2025 p. 155",
+        "kind": "figure",
+        "label": "As of December 31, 2025, PTBA recorded 2,598.80 ha of completed revegetation. Of this total, 1,711.68 ha constitutes reclamation",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 155"
+        ]
+       }
+      }
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "6.671,21",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 124",
+        "kind": "table",
+        "label": "Mine Opening Area (cumulative)",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 124"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "6.251,26",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 124",
+        "kind": "table",
+        "label": "Mine Opening Area (cumulative)",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 124"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "5.492,31",
+        "unit": "hectares",
+        "ref": "SR 2025 p. 124",
+        "kind": "table",
+        "label": "Mine Opening Area (cumulative)",
+        "dash": false,
+        "flags": [
+         "unit as printed: hectares"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 124"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - TAL",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - MTB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - Banko Barat",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - Banko Tengah A",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - Banko Tengah B",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 120,
+    "table": "Environmental Target Evaluation Table Based on Objectives, Targets, and Deadlines",
+    "label": "Land Revegetation in Tanjung Enim - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 120"
+   },
+   {
+    "page": 124,
+    "table": "Area and Work of PTBA Mining Area",
+    "label": "Mining Area",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Area and Work of PTBA Mining Area",
+    "label": "Unlabelled row (note: includes revegetation activities in reclamation areas and other greening initiatives)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Area and Work of PTBA Mining Area",
+    "label": "Area on Temporary Use from the production Forest",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 124"
+   },
+   {
+    "page": 154,
+    "table": "Table of Mandatory Restoration – Tanjung Enim Mining Site",
+    "label": "Post Mining Area Revegetation - Tanjung Enim Mining Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 154"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Land Arrangement",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Revegetation",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Grafting",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Plant Cultivation (Fertilization)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Topsoil Extraction",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   },
+   {
+    "page": 156,
+    "table": "Table of Revegetation Activity Details",
+    "label": "Topsoil Spreading",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203026_a2d691",
+    "ref": "SR 2025 p. 156"
+   }
+  ]
+ },
+ "PTRO": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.02,
+   "pagesRead": 2,
+   "pagesChosen": 2,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203031_801d21",
+    "doc": "reports/PTRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:32Z",
+    "pagesChosen": 2,
+    "pagesRead": 2,
+    "pagesFailed": [],
+    "cost": 0.02,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "SMMT": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.06,
+   "pagesRead": 6,
+   "pagesChosen": 6,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203034_a79847",
+    "doc": "reports/SMMT_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:35Z",
+    "pagesChosen": 6,
+    "pagesRead": 6,
+    "pagesFailed": [],
+    "cost": 0.06,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "372",
+        "unit": "",
+        "ref": "AR 2025 p. 190",
+        "kind": "table",
+        "label": "Number of Disturbed Land per Year and Accumulation per Year End",
+        "dash": false,
+        "flags": [
+         "no unit printed"
+        ],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 190"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "328",
+        "unit": "",
+        "ref": "AR 2025 p. 190",
+        "kind": "table",
+        "label": "Number of Disturbed Land per Year and Accumulation per Year End",
+        "dash": false,
+        "flags": [
+         "no unit printed"
+        ],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 190"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "130",
+        "unit": "",
+        "ref": "AR 2025 p. 190",
+        "kind": "table",
+        "label": "Number of Disturbed Land per Year and Accumulation per Year End",
+        "dash": false,
+        "flags": [
+         "no unit printed"
+        ],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 190"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 190,
+    "table": "Land disturbed and rehabilitated",
+    "label": "Amount of Land Rehabilitated per Year and Accumulated per Year End - Revegetation",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203034_a79847",
+    "ref": "AR 2025 p. 190"
+   },
+   {
+    "page": 190,
+    "table": "Land disturbed and rehabilitated",
+    "label": "Amount of Land Rehabilitated per Year and Accumulated per Year End - Reclamation",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203034_a79847",
+    "ref": "AR 2025 p. 190"
+   },
+   {
+    "page": 190,
+    "table": "Land disturbed and rehabilitated",
+    "label": "Total Rehabilitated Watershed Area",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "rc_20261207T203034_a79847",
+    "ref": "AR 2025 p. 190"
+   }
+  ]
+ },
+ "UNTR": {
+  "run": {
+   "combined": "2026-12-07T20:30:38Z",
+   "docs": 1,
+   "cost": 0.04,
+   "pagesRead": 4,
+   "pagesChosen": 4,
+   "model": "claude-sonnet-5-5",
+   "prompt": "r0.1",
+   "definitions": "r0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "rc_20261207T203037_ef9ebe",
+    "doc": "reports/UNTR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T20:30:38Z",
+    "pagesChosen": 4,
+    "pagesRead": 4,
+    "pagesFailed": [],
+    "cost": 0.04,
+    "budget": 1.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "RC",
+    "name": "Mine land",
+    "rows": [
+     {
+      "id": "RC01",
+      "name": "Mine land reclaimed in the year",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC02",
+      "name": "Mine land reclaimed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "RC03",
+      "name": "Mine land disturbed to date (cumulative)",
+      "unit": "ha",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ }
+}
