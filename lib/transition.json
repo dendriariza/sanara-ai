@@ -86,6 +86,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "3 proposed: Bhakti Energi Persada Coal Mine (East Kutai); Pari Coal Mine (Mahakam Ulu); Ratah Coal Mine (Murung Raya, West Kutai)",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -278,6 +287,22 @@
        "disclosed": true,
        "value": "Tabalong: coal mines are 3.26% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "4,574 of 4,574 workers at its operating mines; end years 2029, 2032, 2034. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "740 Mt at its share; about 12 years at current output (the 4 of 6 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -400,6 +425,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -563,6 +597,22 @@
        "disclosed": true,
        "value": "Barito Utara: coal mines are 6.9% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 of 1,069 workers at its operating mines. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "174 Mt at its share; about 18 years at current output (the 2 of 5 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -693,6 +743,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -897,6 +956,22 @@
        "disclosed": true,
        "value": "Barito Utara: coal mines are 6.9% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 of 1,069 workers at its operating mines. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "146 Mt at its share; about 18 years at current output (the 2 of 5 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -1043,6 +1118,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -1202,6 +1286,22 @@
        "disclosed": true,
        "value": "Kutai Timur: coal mines are 11.55% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "22,163 of 24,139 workers at its operating mines; end years 2030, 2031. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,764 Mt at its share; about 12 years at current output (the 5 of 6 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -1311,6 +1411,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "4 proposed: Bara Sejati Coal Mine (Kutai Kartanegara); Dermaga Energi Mine (Kutai Kartanegara); Orkida Makmur Mine (Kutai Kartanegara); Sumber Api Coal Mine (Kutai Kartanegara)",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -1499,6 +1608,22 @@
        "disclosed": true,
        "value": "Kutai Kartanegara: coal mines are 8.21% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "5,316 of 6,525 workers at its operating mines; end years 2028, 2035. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,197 Mt at its share; about 7 years at current output (the 5 of 11 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -1637,6 +1762,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -1817,6 +1951,22 @@
        "disclosed": true,
        "value": "Barito Timur: coal mines are 7.51% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 of 335 workers at its operating mines. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "42 Mt at its share; about 27 years at current output (the 1 of 2 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -2102,6 +2252,14 @@
        "series": null,
        "id": "X10",
        "source": "report"
+      },
+      {
+       "id": "GEM-MINES",
+       "name": "Coal mines it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no coal mines owned by the company (a contractor or a company without its own mines)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -2240,6 +2398,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -2459,6 +2626,22 @@
        "disclosed": true,
        "value": "Tanah Bumbu: coal mines are 7.11% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,037 of 2,994 workers at its operating mines; end years 2027, 2031, 2033. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "425 Mt at its share; about 15 years at current output (the 2 of 4 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -2599,6 +2782,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -2772,6 +2964,22 @@
        "disclosed": true,
        "value": "Tanah Bumbu: coal mines are 7.11% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "657 of 2,614 workers at its operating mines; end years 2027. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "753 Mt at its share; about 15 years at current output (the 2 of 4 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -2897,6 +3105,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -3102,6 +3319,22 @@
        "disclosed": true,
        "value": "Kutai Kartanegara: coal mines are 8.21% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,414 of 1,690 workers at its operating mines; end years 2026, 2027, 2034. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "57 Mt at its share; about 11 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -3246,6 +3479,15 @@
        "year": 2025,
        "value": "Yes",
        "ref": "Report 2025 p. 97"
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -3464,6 +3706,22 @@
        "disclosed": true,
        "value": "Paser: coal mines are 3.63% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,627 of 1,627 workers at its operating mines; end years 2033. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "479 Mt at its share; about 18 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -3587,6 +3845,15 @@
        "year": 2025,
        "value": "Yes",
        "ref": "Report 2025 p. 8"
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 proposed: NPR Coal Mine (North Barito)",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -3816,6 +4083,22 @@
        "disclosed": true,
        "value": "Kutai Timur: coal mines are 11.55% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2,633 of 3,816 workers at its operating mines; end years 2029, 2030, 2035. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "236 Mt at its share; about 12 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -3979,6 +4262,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -4140,6 +4432,22 @@
        "disclosed": true,
        "value": "Kutai Timur: coal mines are 11.55% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "239 of 1,190 workers at its operating mines; end years 2033. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "207 Mt at its share; about 25 years at current output (the 1 of 3 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -4286,6 +4594,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -4487,6 +4804,22 @@
        "disclosed": true,
        "value": "Malinau: coal mines are 2.31% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "739 of 739 workers at its operating mines; end years 2027. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "41 Mt at its share; about 13 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -4789,6 +5122,14 @@
        "disclosed": false,
        "id": "X10",
        "source": "report"
+      },
+      {
+       "id": "GEM-MINES",
+       "name": "Coal mines it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no coal mines owned by the company (a contractor or a company without its own mines)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -4929,6 +5270,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -5134,6 +5484,22 @@
        "disclosed": true,
        "value": "Muara Enim: coal mines are 1.59% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2,184 of 2,184 workers at its operating mines; end years 2026, 2027. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2,934 Mt at its share; about 70 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -5278,6 +5644,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -5443,6 +5818,14 @@
        "disclosed": true,
        "value": "Kutai Barat: coal mines are 5.26% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 of 226 workers at its operating mines. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -5587,6 +5970,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -5750,6 +6142,22 @@
        "disclosed": true,
        "value": "Musi Rawas: coal mines are 0.58% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "239 of 239 workers at its operating mines; end years 2031. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "231 Mt at its share; about 157 years at current output",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },
@@ -5859,6 +6267,15 @@
        "year": 2025,
        "value": null,
        "ref": null
+      },
+      {
+       "id": "GEM-PROPOSED",
+       "name": "New coal mines still proposed (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -6093,6 +6510,22 @@
        "disclosed": true,
        "value": "Barito Utara: coal mines are 6.9% of district employment",
        "ref": "GEM and BPS Sakernas"
+      },
+      {
+       "id": "GEM-LICENCE",
+       "name": "Workers at its mines whose licence ends by 2035 (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "638 of 2,468 workers at its operating mines; end years 2027, 2029. GEM's closing year is usually the licence or contract end; licences are often extended.",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-RESERVES",
+       "name": "Coal reserves left at its mines (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "168 Mt at its share; about 15 years at current output (the 4 of 7 mines with an output figure)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
       }
      ]
     },

@@ -13,9 +13,10 @@ export type Check = {
 };
 export const CHECKS = checksFile as unknown as Record<string, Check[]>;
 export const REGIONAL = regionalFile as unknown as {
-  districts: { code: number; name: string; province: string; employed: number | null; gemWorkforce: number; share: number | null; unemploymentRate?: number; unemploymentYear?: string; mines: { name: string; companies: string[] }[] }[];
+  districts: { code: number; name: string; province: string; employed: number | null; gemWorkforce: number; share: number | null; workforceLicenceEnding: number; shareLicenceEnding: number | null; unemploymentRate?: number; unemploymentYear?: string; mines: { name: string; companies: string[] }[] }[];
   companies: Record<string, unknown>;
   source: { bps: { employedYear: string } };
+  horizon: number;
 };
 
 export const LABEL: Record<string, string> = { reported: "Reported", checked: "Checked", differs: "Differs", outside_estimate: "Outside estimate", context: "Context", pending: "Not yet compared" };

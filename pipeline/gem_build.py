@@ -33,7 +33,8 @@ MINE_COLS = ["GEM Mine ID", "Mine Name", "Status", "Owners", "Parent Company", "
              "Year of Production", "Mine Type", "Mining Method", "Workforce Size", "Workforce Accuracy", "Coal Type",
              "Opening Year", "Closing Year", "Prefecture, District", "State, Province", "Latitude", "Longitude",
              "Location Accuracy", "GEM Coal Mine Methane Emissions Estimate (M tonnes/yr)", "CMM Emissions (CO2e 100 years)",
-             "GEM Wiki Page (ENG)"]
+             "GEM Wiki Page (ENG)", "Project Type", "Total Reserves (Proven and Probable, Mt)", "Year of Total Reserves Recorded",
+             "Reserve to Production Ratio (R/P)", "Reported Life of Mine"]
 NODE = re.compile(r"^(.*?)\s*\[(unknown|[\d.]+)\s*%\]$")
 
 
@@ -122,7 +123,11 @@ def main():
                         "workforce": round(wf) if wf is not None else None, "workforceAccuracy": m["Workforce Accuracy"],
                         "production": num(m["Production (Mtpa)"]), "productionYear": m["Year of Production"],
                         "district": m["Prefecture, District"], "province": m["State, Province"],
-                        "lat": num(m["Latitude"]), "lon": num(m["Longitude"]), "wiki": m["GEM Wiki Page (ENG)"]})
+                        "lat": num(m["Latitude"]), "lon": num(m["Longitude"]), "wiki": m["GEM Wiki Page (ENG)"],
+                        # closing year in GEM is usually the licence or contract end, not a planned closure; licences are often extended
+                        "closingYear": int(num(m["Closing Year"])) if num(m["Closing Year"]) else None, "projectType": m["Project Type"] or None,
+                        "reservesMt": num(m["Total Reserves (Proven and Probable, Mt)"]), "reservesYear": m["Year of Total Reserves Recorded"] or None,
+                        "rp": num(m["Reserve to Production Ratio (R/P)"])})
         out[t] = {"mines": lst, **summary(lst)}
 
     # GEM still files the thermal-coal companies under Alamtri (ADRO), as before the 2024 demerger that moved them to

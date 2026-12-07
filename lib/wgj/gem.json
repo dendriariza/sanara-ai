@@ -24,6 +24,11 @@
      "lat": -3.800844,
      "lon": 103.40783,
      "wiki": "https://www.gem.wiki/Mustika_Indah_Permai_coal_mine",
+     "closingYear": null,
+     "projectType": "Expansion",
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -41,6 +46,11 @@
      "lat": -6.175735,
      "lon": 106.884179,
      "wiki": "https://www.gem.wiki/PCS_coal_mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 22.0,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -58,6 +68,11 @@
      "lat": -2.204484,
      "lon": 115.527798,
      "wiki": "https://www.gem.wiki/Tutupan_coal_mine",
+     "closingYear": 2032,
+     "projectType": null,
+     "reservesMt": 373.0,
+     "reservesYear": 2024.0,
+     "rp": 9.0,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -75,6 +90,11 @@
      "lat": -2.204484,
      "lon": 115.527798,
      "wiki": "https://www.gem.wiki/Wara_coal_mine",
+     "closingYear": 2032,
+     "projectType": null,
+     "reservesMt": 244.0,
+     "reservesYear": 2024.0,
+     "rp": 35.0,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -92,6 +112,11 @@
      "lat": -2.354545,
      "lon": 115.604525,
      "wiki": "https://www.gem.wiki/LSA_Coal_Mine",
+     "closingYear": 2034,
+     "projectType": null,
+     "reservesMt": 59.0,
+     "reservesYear": 2022.0,
+     "rp": 15.0,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -109,6 +134,11 @@
      "lat": -2.354545,
      "lon": 115.604525,
      "wiki": "https://www.gem.wiki/SCM_Coal_Mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 33.0,
+     "reservesYear": 2023.0,
+     "rp": 8.0,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -126,6 +156,11 @@
      "lat": 1.0071689,
      "lon": 116.8744905,
      "wiki": "https://www.gem.wiki/Bhakti_Energi_Persada_Coal_Mine",
+     "closingYear": null,
+     "projectType": "New",
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -143,6 +178,11 @@
      "lat": -3.6584998,
      "lon": 103.7817287,
      "wiki": "https://www.gem.wiki/Bukit_Enim_Energi_Coal_Mine",
+     "closingYear": 2031,
+     "projectType": null,
+     "reservesMt": 177.0,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -160,6 +200,11 @@
      "lat": 0.7613896,
      "lon": 114.6293889,
      "wiki": "https://www.gem.wiki/Parin_Coal_Mine",
+     "closingYear": 2054,
+     "projectType": "New",
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     },
     {
@@ -177,6 +222,11 @@
      "lat": -0.0332531,
      "lon": 114.0973627,
      "wiki": "https://www.gem.wiki/Ratah_Coal_Mine",
+     "closingYear": null,
+     "projectType": "New",
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null,
      "note": "GEM lists it under Alamtri (pre-2024 structure); reassigned to Adaro Andalan after the demerger"
     }
    ],
@@ -208,7 +258,12 @@
      "province": "Central Kalimantan",
      "lat": 0.224239,
      "lon": 113.550687,
-     "wiki": "https://www.gem.wiki/AMC_coal_mines"
+     "wiki": "https://www.gem.wiki/AMC_coal_mines",
+     "closingYear": 2047,
+     "projectType": null,
+     "reservesMt": 92.0,
+     "reservesYear": 2023.0,
+     "rp": 19.0
     },
     {
      "id": "M3997",
@@ -224,7 +279,12 @@
      "province": "Central Kalimantan",
      "lat": 0.224239,
      "lon": 113.550687,
-     "wiki": "https://www.gem.wiki/Bumbun_coal_project"
+     "wiki": "https://www.gem.wiki/Bumbun_coal_project",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 56.0,
+     "reservesYear": 2023.0,
+     "rp": null
     },
     {
      "id": "M4103",
@@ -240,7 +300,12 @@
      "province": "Central Kalimantan",
      "lat": -0.281591,
      "lon": 114.740058,
-     "wiki": "https://www.gem.wiki/Luon_coal_project"
+     "wiki": "https://www.gem.wiki/Luon_coal_project",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 18.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4494",
@@ -256,7 +321,12 @@
      "province": "Central Kalimantan",
      "lat": -0.7875133,
      "lon": 115.0998452,
-     "wiki": "https://www.gem.wiki/Lahai_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Lahai_Coal_Mine",
+     "closingYear": 2044,
+     "projectType": null,
+     "reservesMt": 2.0,
+     "reservesYear": 2022.0,
+     "rp": 8.0
     },
     {
      "id": "M6754",
@@ -272,7 +342,12 @@
      "province": "Central Kalimantan",
      "lat": -0.0222668,
      "lon": 113.9435541,
-     "wiki": "https://www.gem.wiki/Sumber_Barito_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Sumber_Barito_Coal_Mine",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 6.0,
+     "reservesYear": 2023.0,
+     "rp": null
     }
    ],
    "operating": 5,
@@ -334,7 +409,12 @@
      "province": "Central Kalimantan",
      "lat": 0.224239,
      "lon": 113.550687,
-     "wiki": "https://www.gem.wiki/AMC_coal_mines"
+     "wiki": "https://www.gem.wiki/AMC_coal_mines",
+     "closingYear": 2047,
+     "projectType": null,
+     "reservesMt": 92.0,
+     "reservesYear": 2023.0,
+     "rp": 19.0
     },
     {
      "id": "M3997",
@@ -350,7 +430,12 @@
      "province": "Central Kalimantan",
      "lat": 0.224239,
      "lon": 113.550687,
-     "wiki": "https://www.gem.wiki/Bumbun_coal_project"
+     "wiki": "https://www.gem.wiki/Bumbun_coal_project",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 56.0,
+     "reservesYear": 2023.0,
+     "rp": null
     },
     {
      "id": "M4103",
@@ -366,7 +451,12 @@
      "province": "Central Kalimantan",
      "lat": -0.281591,
      "lon": 114.740058,
-     "wiki": "https://www.gem.wiki/Luon_coal_project"
+     "wiki": "https://www.gem.wiki/Luon_coal_project",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 18.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4494",
@@ -382,7 +472,12 @@
      "province": "Central Kalimantan",
      "lat": -0.7875133,
      "lon": 115.0998452,
-     "wiki": "https://www.gem.wiki/Lahai_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Lahai_Coal_Mine",
+     "closingYear": 2044,
+     "projectType": null,
+     "reservesMt": 2.0,
+     "reservesYear": 2022.0,
+     "rp": 8.0
     },
     {
      "id": "M6754",
@@ -398,7 +493,12 @@
      "province": "Central Kalimantan",
      "lat": -0.0222668,
      "lon": 113.9435541,
-     "wiki": "https://www.gem.wiki/Sumber_Barito_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Sumber_Barito_Coal_Mine",
+     "closingYear": 2049,
+     "projectType": null,
+     "reservesMt": 6.0,
+     "reservesYear": 2023.0,
+     "rp": null
     }
    ],
    "operating": 5,
@@ -429,7 +529,12 @@
      "province": "South Kalimantan",
      "lat": -3.877627,
      "lon": 115.110224,
-     "wiki": "https://www.gem.wiki/Asam_Asam_coal_mine"
+     "wiki": "https://www.gem.wiki/Asam_Asam_coal_mine",
+     "closingYear": 2030,
+     "projectType": null,
+     "reservesMt": 39.0,
+     "reservesYear": 2024.0,
+     "rp": 7.0
     },
     {
      "id": "M0659",
@@ -445,7 +550,12 @@
      "province": "South Kalimantan",
      "lat": -3.390450127,
      "lon": 116.012668651323,
-     "wiki": "https://www.gem.wiki/Batulicin_coal_mine"
+     "wiki": "https://www.gem.wiki/Batulicin_coal_mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 13.19,
+     "reservesYear": 2024.0,
+     "rp": 2.0
     },
     {
      "id": "M0678",
@@ -461,7 +571,12 @@
      "province": "East Kalimantan",
      "lat": 0.823979,
      "lon": 117.599032,
-     "wiki": "https://www.gem.wiki/KPC_Operation"
+     "wiki": "https://www.gem.wiki/KPC_Operation",
+     "closingYear": 2031,
+     "projectType": null,
+     "reservesMt": 793.0,
+     "reservesYear": 2022.0,
+     "rp": 15.0
     },
     {
      "id": "M0714",
@@ -477,7 +592,12 @@
      "province": "South Kalimantan",
      "lat": -3.766755,
      "lon": 115.336046,
-     "wiki": "https://www.gem.wiki/Satui_coal_mine"
+     "wiki": "https://www.gem.wiki/Satui_coal_mine",
+     "closingYear": 2030,
+     "projectType": null,
+     "reservesMt": 21.0,
+     "reservesYear": 2024.0,
+     "rp": 17.0
     },
     {
      "id": "M4181",
@@ -493,7 +613,12 @@
      "province": "South Kalimantan",
      "lat": -3.821315,
      "lon": 115.273485,
-     "wiki": "https://www.gem.wiki/Senakin_coal_mine"
+     "wiki": "https://www.gem.wiki/Senakin_coal_mine",
+     "closingYear": 2030,
+     "projectType": null,
+     "reservesMt": 4.0,
+     "reservesYear": 2024.0,
+     "rp": 8.0
     },
     {
      "id": "M6739",
@@ -509,7 +634,12 @@
      "province": "South Sumatra",
      "lat": -4.045008,
      "lon": 103.6070815,
-     "wiki": "https://www.gem.wiki/PEB_Coal_Mine"
+     "wiki": "https://www.gem.wiki/PEB_Coal_Mine",
+     "closingYear": 2039,
+     "projectType": null,
+     "reservesMt": 1306.0,
+     "reservesYear": 2012.0,
+     "rp": null
     }
    ],
    "operating": 6,
@@ -540,7 +670,12 @@
      "province": "South Kalimantan",
      "lat": -3.737844,
      "lon": 115.297344,
-     "wiki": "https://www.gem.wiki/WBM_coal_mine"
+     "wiki": "https://www.gem.wiki/WBM_coal_mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 11.0,
+     "reservesYear": 2021.0,
+     "rp": 5.0
     },
     {
      "id": "M1489",
@@ -556,7 +691,12 @@
      "province": "East Kalimantan",
      "lat": -0.577729,
      "lon": 116.027835,
-     "wiki": "https://www.gem.wiki/GBP_Coal_Mine"
+     "wiki": "https://www.gem.wiki/GBP_Coal_Mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 5.0,
+     "reservesYear": null,
+     "rp": 17.0
     },
     {
      "id": "M3245",
@@ -572,7 +712,12 @@
      "province": "East Kalimantan",
      "lat": -0.292828,
      "lon": 115.887316,
-     "wiki": "https://www.gem.wiki/FKP_Coal_Mine"
+     "wiki": "https://www.gem.wiki/FKP_Coal_Mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 6.0,
+     "reservesYear": 2021.0,
+     "rp": 3.0
     },
     {
      "id": "M4472",
@@ -588,7 +733,12 @@
      "province": "East Kalimantan",
      "lat": 0.311082,
      "lon": 116.1082087,
-     "wiki": "https://www.gem.wiki/Apira_Utama_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Apira_Utama_Coal_Mine",
+     "closingYear": 2028,
+     "projectType": null,
+     "reservesMt": 12.0,
+     "reservesYear": 2010.0,
+     "rp": null
     },
     {
      "id": "M4473",
@@ -604,7 +754,12 @@
      "province": "East Kalimantan",
      "lat": 0.311082,
      "lon": 116.1082087,
-     "wiki": "https://www.gem.wiki/Bara_Sejati_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Bara_Sejati_Coal_Mine",
+     "closingYear": null,
+     "projectType": "New",
+     "reservesMt": 146.0,
+     "reservesYear": 2022.0,
+     "rp": null
     },
     {
      "id": "M4478",
@@ -620,7 +775,12 @@
      "province": "East Kalimantan",
      "lat": 0.5760994965,
      "lon": 116.0146047522,
-     "wiki": "https://www.gem.wiki/Brian_Anjat_Sentosa_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Brian_Anjat_Sentosa_Coal_Mine",
+     "closingYear": 2038,
+     "projectType": null,
+     "reservesMt": 7.0,
+     "reservesYear": 2012.0,
+     "rp": null
     },
     {
      "id": "M6722",
@@ -636,7 +796,12 @@
      "province": "East Kalimantan",
      "lat": 0.2836612,
      "lon": 116.0969144,
-     "wiki": "https://www.gem.wiki/Cahaya_Alam_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Cahaya_Alam_Coal_Mine",
+     "closingYear": 2028,
+     "projectType": null,
+     "reservesMt": 147.0,
+     "reservesYear": 2022.0,
+     "rp": null
     },
     {
      "id": "M6727",
@@ -652,7 +817,12 @@
      "province": "East Kalimantan",
      "lat": 0.2544862,
      "lon": 116.0811521,
-     "wiki": "https://www.gem.wiki/Dermaga_Energi_Mine"
+     "wiki": "https://www.gem.wiki/Dermaga_Energi_Mine",
+     "closingYear": 2026,
+     "projectType": "New",
+     "reservesMt": 122.0,
+     "reservesYear": 2012.0,
+     "rp": null
     },
     {
      "id": "M6730",
@@ -668,7 +838,12 @@
      "province": "East Kalimantan",
      "lat": 0.4385802,
      "lon": 116.1332567,
-     "wiki": "https://www.gem.wiki/FSP_Coal_Mine"
+     "wiki": "https://www.gem.wiki/FSP_Coal_Mine",
+     "closingYear": 2035,
+     "projectType": null,
+     "reservesMt": 199.0,
+     "reservesYear": 2012.0,
+     "rp": 20.0
     },
     {
      "id": "M6735",
@@ -684,7 +859,12 @@
      "province": "East Kalimantan",
      "lat": 0.2486427,
      "lon": 116.0303098,
-     "wiki": "https://www.gem.wiki/Orkida_Makmur_Mine"
+     "wiki": "https://www.gem.wiki/Orkida_Makmur_Mine",
+     "closingYear": null,
+     "projectType": "New",
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M6749",
@@ -700,7 +880,12 @@
      "province": "East Kalimantan",
      "lat": 0.2761082,
      "lon": 116.0543424,
-     "wiki": "https://www.gem.wiki/Silau_Kencana_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Silau_Kencana_Coal_Mine",
+     "closingYear": 2041,
+     "projectType": null,
+     "reservesMt": 1.0,
+     "reservesYear": 2010.0,
+     "rp": null
     },
     {
      "id": "M6753",
@@ -716,7 +901,12 @@
      "province": "East Kalimantan",
      "lat": 0.2908312,
      "lon": 116.4050169,
-     "wiki": "https://www.gem.wiki/Sumber_Api_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Sumber_Api_Coal_Mine",
+     "closingYear": null,
+     "projectType": "New",
+     "reservesMt": 5.0,
+     "reservesYear": 2016.0,
+     "rp": null
     },
     {
      "id": "M6757",
@@ -732,7 +922,12 @@
      "province": "East Kalimantan",
      "lat": 0.2747349,
      "lon": 116.1387998,
-     "wiki": "https://www.gem.wiki/Tanur_Jaya_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Tanur_Jaya_Coal_Mine",
+     "closingYear": 2040,
+     "projectType": null,
+     "reservesMt": 409.0,
+     "reservesYear": 2012.0,
+     "rp": null
     },
     {
      "id": "M6759",
@@ -748,7 +943,12 @@
      "province": "East Kalimantan",
      "lat": 0.2690562,
      "lon": 116.0860494,
-     "wiki": "https://www.gem.wiki/Tiwa_Abadi_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Tiwa_Abadi_Coal_Mine",
+     "closingYear": 2038,
+     "projectType": null,
+     "reservesMt": 194.0,
+     "reservesYear": 2012.0,
+     "rp": null
     },
     {
      "id": "M7209",
@@ -764,7 +964,12 @@
      "province": "East Kalimantan",
      "lat": 0.550906,
      "lon": 116.126335,
-     "wiki": "https://www.gem.wiki/Tabang_Project_Coal_Mines"
+     "wiki": "https://www.gem.wiki/Tabang_Project_Coal_Mines",
+     "closingYear": 2028,
+     "projectType": null,
+     "reservesMt": 256.0,
+     "reservesYear": 2012.0,
+     "rp": 5.0
     }
    ],
    "operating": 11,
@@ -795,7 +1000,12 @@
      "province": "South Kalimantan",
      "lat": -3.700239,
      "lon": 115.559833,
-     "wiki": "https://www.gem.wiki/Borneo_Indobara_coal_mine"
+     "wiki": "https://www.gem.wiki/Borneo_Indobara_coal_mine",
+     "closingYear": 2036,
+     "projectType": null,
+     "reservesMt": 625.0,
+     "reservesYear": 2025.0,
+     "rp": 15.0
     },
     {
      "id": "M4089",
@@ -811,7 +1021,12 @@
      "province": "Jambi",
      "lat": -1.401951,
      "lon": 101.760224,
-     "wiki": "https://www.gem.wiki/KIM_coal_mine"
+     "wiki": "https://www.gem.wiki/KIM_coal_mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 52.0,
+     "reservesYear": 2022.0,
+     "rp": 21.0
     },
     {
      "id": "M4111",
@@ -827,7 +1042,12 @@
      "province": "South Sumatra",
      "lat": -2.209626,
      "lon": 103.757125,
-     "wiki": "https://www.gem.wiki/Manggala_Alam_Lestari_coal_mine"
+     "wiki": "https://www.gem.wiki/Manggala_Alam_Lestari_coal_mine",
+     "closingYear": 2031,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4185",
@@ -843,7 +1063,12 @@
      "province": "Central Kalimantan",
      "lat": -1.372443,
      "lon": 113.543369,
-     "wiki": "https://www.gem.wiki/SKS_coal_mine"
+     "wiki": "https://www.gem.wiki/SKS_coal_mine",
+     "closingYear": 2033,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4207",
@@ -859,7 +1084,12 @@
      "province": "Central Kalimantan",
      "lat": -1.864455,
      "lon": 115.235346,
-     "wiki": "https://www.gem.wiki/TKS_coal_mine"
+     "wiki": "https://www.gem.wiki/TKS_coal_mine",
+     "closingYear": 2026,
+     "projectType": null,
+     "reservesMt": 1.0,
+     "reservesYear": 2024.0,
+     "rp": null
     },
     {
      "id": "M4336",
@@ -875,7 +1105,12 @@
      "province": "South Sumatra",
      "lat": -2.5047,
      "lon": 103.601211,
-     "wiki": "https://www.gem.wiki/Wahana_Rimba_Lestari_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Wahana_Rimba_Lestari_Coal_Mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 87.0,
+     "reservesYear": 2016.0,
+     "rp": null
     }
    ],
    "operating": 6,
@@ -937,7 +1172,12 @@
      "province": "South Kalimantan",
      "lat": -3.700239,
      "lon": 115.559833,
-     "wiki": "https://www.gem.wiki/Borneo_Indobara_coal_mine"
+     "wiki": "https://www.gem.wiki/Borneo_Indobara_coal_mine",
+     "closingYear": 2036,
+     "projectType": null,
+     "reservesMt": 625.0,
+     "reservesYear": 2025.0,
+     "rp": 15.0
     },
     {
      "id": "M4089",
@@ -953,7 +1193,12 @@
      "province": "Jambi",
      "lat": -1.401951,
      "lon": 101.760224,
-     "wiki": "https://www.gem.wiki/KIM_coal_mine"
+     "wiki": "https://www.gem.wiki/KIM_coal_mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 52.0,
+     "reservesYear": 2022.0,
+     "rp": 21.0
     },
     {
      "id": "M4207",
@@ -969,7 +1214,12 @@
      "province": "Central Kalimantan",
      "lat": -1.864455,
      "lon": 115.235346,
-     "wiki": "https://www.gem.wiki/TKS_coal_mine"
+     "wiki": "https://www.gem.wiki/TKS_coal_mine",
+     "closingYear": 2026,
+     "projectType": null,
+     "reservesMt": 1.0,
+     "reservesYear": 2024.0,
+     "rp": null
     },
     {
      "id": "M4336",
@@ -985,7 +1235,12 @@
      "province": "South Sumatra",
      "lat": -2.5047,
      "lon": 103.601211,
-     "wiki": "https://www.gem.wiki/Wahana_Rimba_Lestari_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Wahana_Rimba_Lestari_Coal_Mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 87.0,
+     "reservesYear": 2016.0,
+     "rp": null
     }
    ],
    "operating": 4,
@@ -1016,7 +1271,12 @@
      "province": "East Kalimantan",
      "lat": -0.496832,
      "lon": 117.229117,
-     "wiki": "https://www.gem.wiki/Mahakam_Sumber_Jaya_coal_mine"
+     "wiki": "https://www.gem.wiki/Mahakam_Sumber_Jaya_coal_mine",
+     "closingYear": 2034,
+     "projectType": null,
+     "reservesMt": 48.0,
+     "reservesYear": 2022.0,
+     "rp": 8.0
     },
     {
      "id": "M3969",
@@ -1032,7 +1292,12 @@
      "province": "Central Kalimantan",
      "lat": -1.122451,
      "lon": 115.196754,
-     "wiki": "https://www.gem.wiki/BKP_coal_mine"
+     "wiki": "https://www.gem.wiki/BKP_coal_mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4098",
@@ -1048,7 +1313,12 @@
      "province": "East Kalimantan",
      "lat": -0.065957,
      "lon": 117.198212,
-     "wiki": "https://www.gem.wiki/KUP_coal_mine"
+     "wiki": "https://www.gem.wiki/KUP_coal_mine",
+     "closingYear": 2026,
+     "projectType": null,
+     "reservesMt": 3.0,
+     "reservesYear": 2022.0,
+     "rp": 12.0
     },
     {
      "id": "M4171",
@@ -1064,7 +1334,12 @@
      "province": "East Kalimantan",
      "lat": -0.008383,
      "lon": 117.251141,
-     "wiki": "https://www.gem.wiki/SB_coal_mine"
+     "wiki": "https://www.gem.wiki/SB_coal_mine",
+     "closingYear": 2038,
+     "projectType": null,
+     "reservesMt": 17.0,
+     "reservesYear": 2012.0,
+     "rp": 35.0
     }
    ],
    "operating": 4,
@@ -1101,7 +1376,12 @@
      "province": "East Kalimantan",
      "lat": -1.890937,
      "lon": 115.871586,
-     "wiki": "https://www.gem.wiki/Pasir_coal_mine"
+     "wiki": "https://www.gem.wiki/Pasir_coal_mine",
+     "closingYear": 2033,
+     "projectType": null,
+     "reservesMt": 531.0,
+     "reservesYear": 2019.0,
+     "rp": 18.0
     },
     {
      "id": "M4123",
@@ -1117,7 +1397,12 @@
      "province": "East Kalimantan",
      "lat": 0.579799,
      "lon": 116.52244,
-     "wiki": "https://www.gem.wiki/Mitra_Energi_Agung_coal_mine"
+     "wiki": "https://www.gem.wiki/Mitra_Energi_Agung_coal_mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     }
    ],
    "operating": 1,
@@ -1159,7 +1444,12 @@
      "province": "East Kalimantan",
      "lat": -0.581028,
      "lon": 115.706,
-     "wiki": "https://www.gem.wiki/Bharinto_Ekatama_coal_mine"
+     "wiki": "https://www.gem.wiki/Bharinto_Ekatama_coal_mine",
+     "closingYear": 2041,
+     "projectType": null,
+     "reservesMt": 99.0,
+     "reservesYear": 2024.0,
+     "rp": 12.0
     },
     {
      "id": "M0673",
@@ -1175,7 +1465,12 @@
      "province": "East Kalimantan",
      "lat": 0.145964,
      "lon": 117.291968,
-     "wiki": "https://www.gem.wiki/Indominco_Mandiri_coal_mine"
+     "wiki": "https://www.gem.wiki/Indominco_Mandiri_coal_mine",
+     "closingYear": 2030,
+     "projectType": null,
+     "reservesMt": 35.0,
+     "reservesYear": 2024.0,
+     "rp": 5.0
     },
     {
      "id": "M0716",
@@ -1191,7 +1486,12 @@
      "province": "East Kalimantan",
      "lat": -0.317194,
      "lon": 115.85404,
-     "wiki": "https://www.gem.wiki/Trubaindo_coal_mine"
+     "wiki": "https://www.gem.wiki/Trubaindo_coal_mine",
+     "closingYear": 2035,
+     "projectType": null,
+     "reservesMt": 55.0,
+     "reservesYear": 2024.0,
+     "rp": 19.0
     },
     {
      "id": "M1368",
@@ -1207,7 +1507,12 @@
      "province": "South Kalimantan",
      "lat": -3.978889,
      "lon": 114.967228,
-     "wiki": "https://www.gem.wiki/Jorong_Barutuma_Gretson_(JBG)_coal_mine"
+     "wiki": "https://www.gem.wiki/Jorong_Barutuma_Gretson_(JBG)_coal_mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 2.2,
+     "reservesYear": 2024.0,
+     "rp": 12.0
     },
     {
      "id": "M2451",
@@ -1223,7 +1528,12 @@
      "province": "East Kalimantan",
      "lat": -0.150391,
      "lon": 115.901018,
-     "wiki": "https://www.gem.wiki/GPK_Coal_Mine"
+     "wiki": "https://www.gem.wiki/GPK_Coal_Mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 63.4,
+     "reservesYear": 2024.0,
+     "rp": 58.0
     },
     {
      "id": "M7212",
@@ -1239,7 +1549,12 @@
      "province": "East Kalimantan",
      "lat": -0.581028,
      "lon": 115.706,
-     "wiki": "https://www.gem.wiki/TIS_Coal_Mine"
+     "wiki": "https://www.gem.wiki/TIS_Coal_Mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 3.0,
+     "reservesYear": 2024.0,
+     "rp": 17.0
     },
     {
      "id": "M7257",
@@ -1255,7 +1570,12 @@
      "province": "Central Kalimantan",
      "lat": -0.581028,
      "lon": 115.706,
-     "wiki": "https://www.gem.wiki/NPR_Coal_Mine"
+     "wiki": "https://www.gem.wiki/NPR_Coal_Mine",
+     "closingYear": 2033,
+     "projectType": "New",
+     "reservesMt": 77.0,
+     "reservesYear": 2024.0,
+     "rp": null
     }
    ],
    "operating": 6,
@@ -1286,7 +1606,12 @@
      "province": "East Kalimantan",
      "lat": -0.320587,
      "lon": 117.084636,
-     "wiki": "https://www.gem.wiki/Insani_Baraperkasa_coal_mine"
+     "wiki": "https://www.gem.wiki/Insani_Baraperkasa_coal_mine",
+     "closingYear": 2036,
+     "projectType": null,
+     "reservesMt": 146.0,
+     "reservesYear": 2018.0,
+     "rp": 25.0
     },
     {
      "id": "M4495",
@@ -1302,7 +1627,12 @@
      "province": "Central Kalimantan",
      "lat": -0.0366864,
      "lon": 113.8412436,
-     "wiki": "https://www.gem.wiki/Loa_Haur_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Loa_Haur_Coal_Mine",
+     "closingYear": 2033,
+     "projectType": null,
+     "reservesMt": 60.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M6732",
@@ -1318,7 +1648,12 @@
      "province": "East Kalimantan",
      "lat": 1.4160853,
      "lon": 116.382851,
-     "wiki": "https://www.gem.wiki/Kaltim_Mineral_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Kaltim_Mineral_Coal_Mine",
+     "closingYear": 2034,
+     "projectType": null,
+     "reservesMt": 34.0,
+     "reservesYear": 2023.0,
+     "rp": null
     }
    ],
    "operating": 3,
@@ -1349,7 +1684,12 @@
      "province": "North Kalimantan",
      "lat": 3.146529,
      "lon": 116.486364,
-     "wiki": "https://www.gem.wiki/BDMD_coal_mine"
+     "wiki": "https://www.gem.wiki/BDMD_coal_mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 41.0,
+     "reservesYear": 2023.0,
+     "rp": 13.0
     }
    ],
    "operating": 1,
@@ -1380,7 +1720,12 @@
      "province": "South Sumatra",
      "lat": -3.739981,
      "lon": 103.768323,
-     "wiki": "https://www.gem.wiki/Bukit_Asam_(Persero)_coal_mines"
+     "wiki": "https://www.gem.wiki/Bukit_Asam_(Persero)_coal_mines",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 2930.0,
+     "reservesYear": 2025.0,
+     "rp": 70.0
     },
     {
      "id": "M4066",
@@ -1396,7 +1741,12 @@
      "province": "East Kalimantan",
      "lat": -0.678265,
      "lon": 117.140294,
-     "wiki": "https://www.gem.wiki/IPC_coal_mine"
+     "wiki": "https://www.gem.wiki/IPC_coal_mine",
+     "closingYear": 2026,
+     "projectType": null,
+     "reservesMt": 7.0,
+     "reservesYear": 2022.0,
+     "rp": 8.0
     }
    ],
    "operating": 2,
@@ -1448,7 +1798,12 @@
      "province": "Central Kalimantan",
      "lat": -0.989742,
      "lon": 114.416514,
-     "wiki": "https://www.gem.wiki/Asmin_Bara_Bronang_coal_mine"
+     "wiki": "https://www.gem.wiki/Asmin_Bara_Bronang_coal_mine",
+     "closingYear": 2042,
+     "projectType": null,
+     "reservesMt": 65.0,
+     "reservesYear": null,
+     "rp": 9.0
     },
     {
      "id": "M0655",
@@ -1464,7 +1819,12 @@
      "province": "Central Kalimantan",
      "lat": -1.120132,
      "lon": 114.474622,
-     "wiki": "https://www.gem.wiki/Agung_Bara_Prima_coal_mine"
+     "wiki": "https://www.gem.wiki/Agung_Bara_Prima_coal_mine",
+     "closingYear": 2029,
+     "projectType": null,
+     "reservesMt": 9.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M0703",
@@ -1480,7 +1840,12 @@
      "province": "Central Kalimantan",
      "lat": -2.103653,
      "lon": 114.869889,
-     "wiki": "https://www.gem.wiki/TOP_Coal_Mine"
+     "wiki": "https://www.gem.wiki/TOP_Coal_Mine",
+     "closingYear": 2027,
+     "projectType": null,
+     "reservesMt": 27.0,
+     "reservesYear": 2018.0,
+     "rp": 37.0
     },
     {
      "id": "M1502",
@@ -1496,7 +1861,12 @@
      "province": "Central Kalimantan",
      "lat": -1.114128,
      "lon": 114.486164,
-     "wiki": "https://www.gem.wiki/SMM_Coal_Mine"
+     "wiki": "https://www.gem.wiki/SMM_Coal_Mine",
+     "closingYear": 2044,
+     "projectType": null,
+     "reservesMt": 69.0,
+     "reservesYear": 2017.0,
+     "rp": 18.0
     },
     {
      "id": "M1511",
@@ -1512,7 +1882,12 @@
      "province": "South Kalimantan",
      "lat": -3.311336,
      "lon": 114.56699,
-     "wiki": "https://www.gem.wiki/KCM_Coal_Mine"
+     "wiki": "https://www.gem.wiki/KCM_Coal_Mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 4.0,
+     "reservesYear": null,
+     "rp": 34.0
     },
     {
      "id": "M3912",
@@ -1528,7 +1903,12 @@
      "province": "Central Kalimantan",
      "lat": -0.990809,
      "lon": 114.410053,
-     "wiki": "https://www.gem.wiki/ABJ_coal_mine"
+     "wiki": "https://www.gem.wiki/ABJ_coal_mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 7.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M4154",
@@ -1544,7 +1924,12 @@
      "province": "Central Kalimantan",
      "lat": -0.958849,
      "lon": 115.093892,
-     "wiki": "https://www.gem.wiki/PTDN_coal_mine"
+     "wiki": "https://www.gem.wiki/PTDN_coal_mine",
+     "closingYear": 2026,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M6728",
@@ -1560,7 +1945,12 @@
      "province": "Central Kalimantan",
      "lat": -0.4623897,
      "lon": 114.9026585,
-     "wiki": "https://www.gem.wiki/Duta_Sejahtera_Mine"
+     "wiki": "https://www.gem.wiki/Duta_Sejahtera_Mine",
+     "closingYear": 2028,
+     "projectType": null,
+     "reservesMt": 3.0,
+     "reservesYear": null,
+     "rp": null
     },
     {
      "id": "M6740",
@@ -1576,7 +1966,12 @@
      "province": "Central Kalimantan",
      "lat": -1.1609978,
      "lon": 114.2198596,
-     "wiki": "https://www.gem.wiki/PJU_Coal_Mine"
+     "wiki": "https://www.gem.wiki/PJU_Coal_Mine",
+     "closingYear": 2032,
+     "projectType": null,
+     "reservesMt": 37.0,
+     "reservesYear": 2024.0,
+     "rp": null
     }
    ],
    "operating": 8,
@@ -1632,7 +2027,12 @@
      "province": "East Kalimantan",
      "lat": -0.022482,
      "lon": 115.6240883,
-     "wiki": "https://www.gem.wiki/CEP_Coal_Mine"
+     "wiki": "https://www.gem.wiki/CEP_Coal_Mine",
+     "closingYear": 2038,
+     "projectType": null,
+     "reservesMt": null,
+     "reservesYear": null,
+     "rp": 0.0
     }
    ],
    "operating": 1,
@@ -1677,7 +2077,12 @@
      "province": "Central Kalimantan",
      "lat": -1.637721,
      "lon": 115.213094,
-     "wiki": "https://www.gem.wiki/MTU_Coal_Mine"
+     "wiki": "https://www.gem.wiki/MTU_Coal_Mine",
+     "closingYear": 2039,
+     "projectType": null,
+     "reservesMt": 41.0,
+     "reservesYear": 2021.0,
+     "rp": 27.0
     },
     {
      "id": "M4017",
@@ -1693,7 +2098,12 @@
      "province": "Central Kalimantan",
      "lat": -0.27008,
      "lon": 114.498966,
-     "wiki": "https://www.gem.wiki/DBK_coal_mine"
+     "wiki": "https://www.gem.wiki/DBK_coal_mine",
+     "closingYear": null,
+     "projectType": null,
+     "reservesMt": 1.0,
+     "reservesYear": 2024.0,
+     "rp": null
     }
    ],
    "operating": 2,
@@ -1724,7 +2134,12 @@
      "province": "South Sumatra",
      "lat": -3.237308,
      "lon": 102.874071,
-     "wiki": "https://www.gem.wiki/Triaryani_Coal_Mine"
+     "wiki": "https://www.gem.wiki/Triaryani_Coal_Mine",
+     "closingYear": 2031,
+     "projectType": null,
+     "reservesMt": 274.0,
+     "reservesYear": 2023.0,
+     "rp": 157.0
     }
    ],
    "operating": 1,

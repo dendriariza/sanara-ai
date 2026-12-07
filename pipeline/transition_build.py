@@ -21,7 +21,7 @@ REG = Path("lib/wgj/regional.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT
 
 STAGES = [
     ("says", "Says", "Has it committed to move away from coal?",
-     [("ce", "TR01"), ("ce", "TR03"), ("tx", "X04b"), ("tx", "X01"), ("ce", "CR01"), ("wgj", "G15")]),
+     [("ce", "TR01"), ("ce", "TR03"), ("tx", "X04b"), ("tx", "X01"), ("ce", "CR01"), ("wgj", "G15"), ("gem", "proposed")]),
     ("funds", "Funds", "Is money going to business outside coal?",
      [("tx", "X04a"), ("ce", "TR08"), ("tx", "X07"), ("tx", "TR10")]),
     ("builds", "Builds", "Do non-coal and low-carbon assets exist, and how much coal power does it still own?",
@@ -33,7 +33,7 @@ STAGES = [
     ("trains", "Trains", "Is it preparing its workforce?",
      [("tx", "X03"), ("wgj", "T01"), ("wgj", "T03"), ("wgj", "R01")]),
     ("where", "Where", "Where are its workers, and how much do those places depend on coal?",
-     [("tx", "X12"), ("tx", "X09"), ("tx", "X10"), ("reg", "exposure")]),
+     [("tx", "X12"), ("tx", "X09"), ("tx", "X10"), ("reg", "exposure"), ("gem", "licence"), ("gem", "reserves")]),
     ("results", "Results", "Is coal output and the footprint actually falling?",
      [("ce", "OP01"), ("ce", "EM01"), ("ce", "EM10"), ("ce", "EM15")]),
 ]
@@ -70,6 +70,39 @@ def run_item(run, t, i):
     return None
 
 
+def gem_mines(t, what, gem, reg):
+    """Outside rows from GEM's Global Coal Mine Tracker: new mines still proposed, licences ending, reserves left."""
+    ms = gem.get(t, {}).get("mines") or []
+    if not ms:
+        return [{"id": "GEM-MINES", "name": "Coal mines it holds a share in (GEM)", "source": "outside", "disclosed": True,
+                 "value": "GEM lists no coal mines owned by the company (a contractor or a company without its own mines)", "ref": SRC["gem"]}] if what == "licence" else []
+    op = [m for m in ms if m["status"] == "Operating"]
+    if what == "proposed":
+        pr = [m for m in ms if m["status"] == "Proposed" or (m.get("projectType") == "Expansion" and m["status"] == "Operating")]
+        v = (f"{len(pr)} proposed: " + "; ".join(f"{m['name']} ({m['district']})" for m in pr)) if pr else "None listed"
+        return [{"id": "GEM-PROPOSED", "name": "New coal mines still proposed (GEM)", "source": "outside", "disclosed": True, "value": v, "ref": SRC["gem"], "flag": bool(pr)}]
+    if what == "licence":
+        h = reg.get("horizon", 2035)
+        known = [m for m in op if m.get("workforce") is not None]
+        end = [m for m in known if m.get("closingYear") and m["closingYear"] <= h]
+        tot, e = sum(m["workforce"] for m in known), sum(m["workforce"] for m in end)
+        if not tot: return []
+        yrs = sorted({m["closingYear"] for m in end})
+        return [{"id": "GEM-LICENCE", "name": f"Workers at its mines whose licence ends by {h} (GEM)", "source": "outside", "disclosed": True,
+                 "value": f"{e:,} of {tot:,} workers at its operating mines" + (f"; end years {', '.join(map(str, yrs))}" if yrs else "")
+                          + ". GEM's closing year is usually the licence or contract end; licences are often extended.", "ref": SRC["gem"]}]
+    if what == "reserves":
+        sh = lambda m: m["share"] if isinstance(m["share"], (int, float)) else 0
+        rs = [m for m in op if m.get("reservesMt")]
+        if not rs: return []
+        mt = sum(m["reservesMt"] * sh(m) for m in rs)
+        both = [m for m in rs if m.get("production")]   # years left = reserves over output, both at its share, mines with both figures
+        prod = sum(m["production"] * sh(m) for m in both); yrs = sum(m["reservesMt"] * sh(m) for m in both) / prod if prod else None
+        return [{"id": "GEM-RESERVES", "name": "Coal reserves left at its mines (GEM)", "source": "outside", "disclosed": True,
+                 "value": f"{mt:,.0f} Mt at its share" + (f"; about {yrs:.0f} years at current output" + ("" if len(both) == len(rs) else f" (the {len(both)} of {len(rs)} mines with an output figure)") if yrs else ""), "ref": SRC["gem"]}]
+    return []
+
+
 def main():
     tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
     reg = json.loads(REG.read_text()); esco = json.loads(ESCO.read_text())
@@ -91,6 +124,8 @@ def main():
                     rows.append({"id": i, "name": r["name"], "source": "report", "disclosed": bool(r["disclosed"]), "year": int(y),
                                  "value": fmt(r) if r["disclosed"] else None,
                                  "ref": f"Report {y} p. {r['page']}" if r["disclosed"] and r.get("page") else None})
+                elif src == "gem" and i != "coalPower":
+                    rows += gem_mines(t, i, gem, reg)
                 elif src == "gem":
                     cp = gem.get(t, {}).get("coalPower") or {}
                     if cp.get("units"):
