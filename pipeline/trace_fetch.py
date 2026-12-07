@@ -34,7 +34,8 @@ def download(url, dest):
 def wanted(name):
     base = name.rsplit("/", 1)[-1]
     # file names vary by release (coal-mining_emissions_sources.csv, fossil_fuel_operations_coal-mining_emissions_sources_v5.csv, ...)
-    return base.lower().endswith(".csv") and any(s in base for s in SUBSECTORS) and "country" not in base.lower()
+    # v5.13+ ships Parquet; earlier releases CSV. Uncertainty files are not needed.
+    return base.lower().endswith((".csv", ".parquet")) and any(s in base for s in SUBSECTORS) and "country" not in base.lower() and "uncertainty" not in base
 
 
 def main():
@@ -63,6 +64,20 @@ def main():
                 if not names: print(f"!! {key}: no matching CSV; contents: {z.namelist()[:40]}", file=sys.stderr)
                 for n in names:
                     base = n.rsplit("/", 1)[-1]; kept = 0
+                    if base.endswith(".parquet"):   # filter in Arrow, write the same CSV the rest of the pipeline reads
+                        import pyarrow.parquet as pq, pyarrow.compute as pc, pyarrow.csv as pcsv
+                        z.extract(n, tmp); tb = pq.read_table(pathlib.Path(tmp) / n)
+                        own = "ownership" in base
+                        m = pc.equal(tb["iso3_country"], a.country) if "iso3_country" in tb.column_names else None
+                        if own and "source_id" in tb.column_names:
+                            ids = pc.is_in(pc.cast(tb["source_id"], "string"), value_set=__import__("pyarrow").array(sorted(sources), "string"))
+                            m = ids if m is None else pc.or_kleene(pc.fill_null(m, False), ids)
+                        tb = tb.filter(m) if m is not None else tb.slice(0, 0)
+                        if not own and "source_id" in tb.column_names: sources.update(str(x) for x in tb["source_id"].to_pylist())
+                        base = base[:-8] + ".csv"; pcsv.write_csv(tb, OUT / base); kept = tb.num_rows
+                        manifest["files"][base] = {"rows": kept, "columns": tb.column_names}
+                        print(f"  {base}: {kept} rows for {a.country}"); (pathlib.Path(tmp) / n).unlink()
+                        continue
                     with z.open(n) as raw, open(OUT / base, "w", newline="") as out:
                         rd = csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8", newline=""))
                         wr = csv.DictWriter(out, fieldnames=rd.fieldnames); wr.writeheader()

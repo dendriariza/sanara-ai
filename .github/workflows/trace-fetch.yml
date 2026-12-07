@@ -25,6 +25,7 @@ jobs:
         with: { python-version: "3.12" }
       - name: Fetch
         run: |
+          pip install -q pyarrow
           case "$COUNTRY" in [A-Z][A-Z][A-Z]) ;; *) echo "country must be an ISO3 code"; exit 1;; esac
           python3 -I pipeline/trace_fetch.py --country "$COUNTRY"
       - name: Commit
