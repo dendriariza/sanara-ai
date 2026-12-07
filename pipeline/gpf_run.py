@@ -926,6 +926,14 @@ def use_dataset(name):
     The reader, the two-reading comparison, the gates and the choice of a primary figure are shared."""
     if name == "gpf": return
     import ce_profile as P
+    if name == "rc":   # mine land: reclaimed and disturbed hectares. Its own three definitions, so a re-read prompts for these alone
+        use_dataset("tx"); base = ROOT / "taxonomy/reclamation"
+        globals().update(DATASET="rc", RUN_PREFIX="rc", PROMPT_VERSION="r0.1", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/rc/run.json",
+                         STRONG=[re.compile(r"(?i)(reklamasi|reclam|revegeta|area terganggu|disturbed area|bukaan lahan)[^\n]{0,160}\d[\d.,]*\s*(ha\b|hektar|hectare)"),
+                                 re.compile(r"(?i)\d[\d.,]*\s*(ha\b|hektar|hectare)[^\n]{0,160}(reklamasi|reclam|revegeta|terganggu|disturbed|bukaan)")],
+                         TAKE=lambda dps, hit, table: max(hit.values(), default=0) >= 2)
+        return
     if name == "tx":   # transition module: the climate reader's page handling, its own definitions, runs and results file
         me = sys.modules[__name__]; base = ROOT / "taxonomy/transition"
         globals().update(DATASET="tx", RUN_PREFIX="tx", PROMPT_VERSION="t0.1", ANALYSIS="tx_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
@@ -954,7 +962,7 @@ def main():
     ap.add_argument("--pages", default=""); ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default="")
     ap.add_argument("--combine-only", action="store_true", help="no model calls: combine the latest stored run of every document")
     ap.add_argument("--no-db", action="store_true")
-    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
+    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx", "rc"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
     a = ap.parse_args()
     use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())

@@ -1,0 +1,28 @@
+{
+ "PTBA": {
+  "name": "Bukit Asam",
+  "industry": "Coal mining",
+  "documents": {
+   "SR 2025": [
+    "Sustainability Report 2025",
+    "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf"
+   ],
+   "SR 2024": [
+    "Sustainability Report 2024",
+    "https://www.ptba.co.id/api/storage//reports/20250526113849-2025-05-26ptba_laporan_berkelanjutan113845.pdf"
+   ]
+  },
+  "notes": [
+   {
+    "text": "The independent assurance statement in the 2025 report lists energy and emission under environmental management within its scope, at a limited level of assurance.",
+    "ref": "Sustainability Report 2025, p. 485",
+    "doc": "SR 2025",
+    "page": 485
+   }
+  ],
+  "heldBack": [],
+  "caveats": {
+   "intensity": "The intensity the report prints as its headline (0.0246 tCO2e per tonne in 2025) is the figure its own table gives for the Tanjung Enim Mining Site: 1,138,231 tCO2e over 46,261,672 tonnes (Sustainability Report 2025, p. 172). The second line divides company-wide Scope 1 and 2 by company-wide production."
+  }
+ }
+}
