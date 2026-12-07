@@ -2,12 +2,13 @@ import { Link } from "next-view-transitions";
 import type { ReactNode } from "react";
 import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
+import { STATUS, TX, txFor } from "@/lib/transition";
 import { LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
 
 /** The shell every company tab shares: the existing page head, with the company's tabs in the existing switch style. */
 export function CompanyShell({ ticker, tab, children }: { ticker: string; tab: string; children: ReactNode }) {
   const t = ticker.toLowerCase(); const topics = topicsOf(ticker); const an = topics[0]?.an;
-  const tabs = [{ key: "", name: "Overview" }, ...topics.map((x) => ({ key: x.set.slug, name: x.set.name })), { key: "checks", name: "Checks" }, { key: "data", name: "Documents and data" }];
+  const tabs = [{ key: "", name: "Overview" }, ...(txFor(ticker) ? [{ key: "transition", name: "Transition" }] : []), ...topics.map((x) => ({ key: x.set.slug, name: x.set.name })), { key: "checks", name: "Checks" }, { key: "data", name: "Documents and data" }];
   return (
     <BrandPage active="Companies" wide kicker={<><Link href="/companies/">Companies</Link> / {an?.company.industry ?? topics[0]?.set.industry ?? ""}</>}
       title={<>{nameOf(ticker)} <span className="b-em" style={{ color: "var(--lime)" }}>{ticker.toUpperCase()}</span></>}
@@ -68,6 +69,51 @@ export function TopicSections({ topic, checks }: { topic: Topic; checks: Check[]
       {block("outside", "2. Does outside data agree?", "Each disclosure set against a source that does not come from the company. Thresholds are on the Method page.",
         <>{part("outside").length > 0 && grid(part("outside"))}<div style={{ marginTop: 18 }}><CheckTable rows={checks} /></div></>)}
       {part("local").length > 0 && block("local", "3. What it means locally", "Where the company’s mines are and how much of each district’s work coal accounts for. Context, not a measure of the company.", grid(part("local")))}
+    </>
+  );
+}
+
+/** Seven boxes, one per stage: how much of it the company's own report shows. Each links to its stage below (or on the Transition tab). */
+export function TransitionScore({ ticker, here }: { ticker: string; here?: boolean }) {
+  const c = txFor(ticker); if (!c) return null;
+  return (
+    <div className="tx-score">
+      {c.stages.map((s, i) => (
+        <Link key={s.key} href={here ? `#${s.key}` : `/companies/${ticker.toLowerCase()}/transition/#${s.key}`} className={`tx-${s.status}`} scroll={!here ? undefined : false}>
+          <b>{TX.stages[i].name}</b>{s.disclosed} of {s.of}
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+/** The Transition tab: each stage asks one question; the company's own figures answer it, outside sources sit beside them. */
+export function TransitionLadder({ ticker }: { ticker: string }) {
+  const c = txFor(ticker); if (!c) return null;
+  return (
+    <>
+      <h3 className="ds-h">Is it moving away from coal? Seven stages</h3>
+      <p className="ds-note" style={{ marginTop: -6 }}>A company that is transitioning would say so, fund it, build it, hire for it, train for it and change where its people work, and the results would show. Each box counts what the company’s own report gives for that stage; <span className="an-label an-label-outside_estimate">Outside estimate</span> and <span className="an-label an-label-pending">Context</span> rows come from other sources and are never counted. Not disclosed means the report does not print it, not that it does not happen.</p>
+      <TransitionScore ticker={ticker} here />
+      {c.stages.map((s, i) => (
+        <section key={s.key} id={s.key}>
+          <h3 className="ds-h">{i + 1}. {TX.stages[i].name}: {TX.stages[i].question.replace(/\?$/, "")}? <span className={`an-label tx-${s.status}`} style={{ verticalAlign: "middle" }}>{STATUS[s.status]}</span></h3>
+          <div className="b-card">
+            <ul className="tx-items">
+              {s.items.map((it) => (
+                <li key={it.id}>
+                  <div>{it.name}{it.source === "outside" && <div><span className={`an-label ${it.id === "EXPOSURE" ? "an-label-pending" : "an-label-outside_estimate"}`}>{it.id === "EXPOSURE" ? "Context" : "Outside estimate"}</span></div>}</div>
+                  <div>{it.disclosed ? <>
+                    {it.series ? it.series.map((p) => `${p.year}: ${p.value}`).join(" · ") : it.value}{it.year && !it.series ? <span className="dim"> ({it.year})</span> : null}
+                    {it.ref && <div className="dim">{it.ref}</div>}
+                  </> : <span className="dim">{it.held ?? "Not disclosed in the reports read"}</span>}</div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ))}
+      <p className="ds-note">How the stages are built and what each datapoint means: <Link href="/topics/transition/">Transition across companies</Link> and <Link href="/methodology/">Method</Link>.</p>
     </>
   );
 }

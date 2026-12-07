@@ -1,6 +1,7 @@
 import { Link } from "next-view-transitions";
 import { notFound } from "next/navigation";
-import { CompanyShell } from "@/components/CompanyParts";
+import { CompanyShell, TransitionScore } from "@/components/CompanyParts";
+import { txFor } from "@/lib/transition";
 import { allTickers, checksFor, nameOf, topicsOf, LABEL } from "@/lib/companyPages";
 
 type P = { params: Promise<{ ticker: string }> };
@@ -15,6 +16,11 @@ export default async function CompanyOverview({ params }: P) {
   const count = (k: string) => checks.filter((c) => c.label === k).length;
   return (
     <CompanyShell ticker={ticker} tab="">
+      {txFor(ticker) && <section>
+        <h3 className="ds-h">Is it moving away from coal?</h3>
+        <p className="ds-note" style={{ marginTop: -6 }}>How many of each stage’s datapoints the company’s own report gives. Open a stage for the figures and pages.</p>
+        <TransitionScore ticker={ticker} />
+      </section>}
       {topics.map(({ set, an }) => (
         <section key={set.slug}>
           <h3 className="ds-h">{set.name}</h3>

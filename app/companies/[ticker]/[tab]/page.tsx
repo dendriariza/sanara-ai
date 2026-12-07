@@ -1,15 +1,16 @@
 import { Link } from "next-view-transitions";
 import { notFound } from "next/navigation";
-import { CheckTable, CompanyShell, TopicSections } from "@/components/CompanyParts";
+import { CheckTable, CompanyShell, TopicSections, TransitionLadder } from "@/components/CompanyParts";
 import { allTickers, checksFor, nameOf, topicsOf } from "@/lib/companyPages";
+import { txFor } from "@/lib/transition";
 
 type P = { params: Promise<{ ticker: string; tab: string }> };
 export function generateStaticParams() {
-  return allTickers().flatMap((t) => [...topicsOf(t).map((x) => x.set.slug), "checks", "data"].map((tab) => ({ ticker: t.toLowerCase(), tab })));
+  return allTickers().flatMap((t) => [...(txFor(t) ? ["transition"] : []), ...topicsOf(t).map((x) => x.set.slug), "checks", "data"].map((tab) => ({ ticker: t.toLowerCase(), tab })));
 }
 export async function generateMetadata({ params }: P) {
   const { ticker, tab } = await params; const x = topicsOf(ticker).find((y) => y.set.slug === tab);
-  return { title: `${x?.set.name ?? (tab === "checks" ? "Checks" : "Documents and data")}: ${nameOf(ticker)} — Sanara Intelligence` };
+  return { title: `${x?.set.name ?? (tab === "checks" ? "Checks" : tab === "transition" ? "Transition" : "Documents and data")}: ${nameOf(ticker)} — Sanara Intelligence` };
 }
 
 /** A company tab: one topic, the checks, or the documents and data behind them. */
@@ -18,6 +19,7 @@ export default async function CompanyTab({ params }: P) {
   if (!topics.length) notFound();
   const topic = topics.find((x) => x.set.slug === tab);
   if (topic) return <CompanyShell ticker={ticker} tab={tab}><TopicSections topic={topic} checks={checksFor(ticker, tab)} /></CompanyShell>;
+  if (tab === "transition" && txFor(ticker)) return <CompanyShell ticker={ticker} tab={tab}><TransitionLadder ticker={ticker} /></CompanyShell>;
   if (tab === "checks") {
     return (
       <CompanyShell ticker={ticker} tab={tab}>

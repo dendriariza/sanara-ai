@@ -1,0 +1,128 @@
+"""The transition ladder: every company's evidence, stage by stage. Writes lib/transition.json for the company Transition tab
+and the Topics transition grid.
+
+Stages (what a transitioning company would show, in order): Says, Funds, Builds, Hires, Trains, Where, plus Results.
+Each item is one datapoint, with its latest value as printed, the year, the page, and where it comes from:
+  report   read from the company's own report (Workers and Green Jobs, Climate and Emissions, transition module)
+  outside  an outside source (GEM, BPS, ESCO scoring of the roles the report names)
+A stage's status counts only report items: disclosed = the report gives it. Outside items are shown beside them, never counted.
+
+Inputs: lib/tx/run.json, lib/ce/run_full.json, lib/wgj/gem.json, lib/wgj/regional.json, lib/wgj/esco_roles.json and the
+Workers and Green Jobs readings (pipeline/wgj_analysis.load_all).
+"""
+import json, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import wgj_analysis as W
+
+TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
+REG = Path("lib/wgj/regional.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT = Path("lib/transition.json")
+
+STAGES = [
+    ("says", "Says", "Has it committed to move away from coal?",
+     [("ce", "TR01"), ("ce", "TR03"), ("tx", "X04b"), ("tx", "X01"), ("ce", "CR01"), ("wgj", "G15")]),
+    ("funds", "Funds", "Is money going to business outside coal?",
+     [("tx", "X04a"), ("ce", "TR08"), ("tx", "X07"), ("tx", "TR10")]),
+    ("builds", "Builds", "Do non-coal and low-carbon assets exist, and how much coal power does it still own?",
+     [("tx", "X06"), ("ce", "EN05"), ("ce", "EN06"), ("tx", "TR07"), ("gem", "coalPower")]),
+    ("hires", "Hires", "Are green roles created, and are they counted?",
+     [("wgj", "G08"), ("wgj", "G12"), ("tx", "X05"), ("esco", "roles")]),
+    ("trains", "Trains", "Is it preparing its workforce?",
+     [("tx", "X03"), ("wgj", "T01"), ("wgj", "T03"), ("wgj", "R01")]),
+    ("where", "Where", "Where are its workers, and how much do those places depend on coal?",
+     [("tx", "X12"), ("tx", "X09"), ("tx", "X10"), ("reg", "exposure")]),
+    ("results", "Results", "Is coal output and the footprint actually falling?",
+     [("ce", "OP01"), ("ce", "EM01"), ("ce", "EM10"), ("ce", "EM15")]),
+]
+SAME = {"EN05": "X06", "TR08": "X04a"}   # climate module item -> transition module item asking the same thing
+
+# values read but not yet confirmed: shown as held back, not counted
+HOLD = {("ITMG", "X07"): "Read as USD 5.7 million, but the page may describe planned rather than actual spending; held back until checked."}
+SRC = {"gem": "Global Energy Monitor (CC BY 4.0)", "reg": "GEM and BPS Sakernas", "esco": "SANARA match of roles named in the report to ESCO occupations"}
+
+
+def fmt(c):
+    v, u = str(c.get("value")), (c.get("unit") or "").strip()
+    if u.upper() in ("Y/N", "YES/NO"): return {"Y": "Yes", "N": "No"}.get(v.strip().upper(), v)
+    return v if not u or u in v or any(w in v for w in u.replace("/", " ").split() if len(w) > 2) else f"{v} {u}"
+
+
+def run_item(run, t, i):
+    for b in run.get(t, {}).get("blocks", []):
+        for r in b["rows"]:
+            if r["id"] != i: continue
+            if "years" in r:
+                ok = {y: c for y, c in r["years"].items() if c.get("state") == "ok"}
+                if not ok: return {"name": r.get("name"), "disclosed": False}
+                ys = sorted(ok)
+                series = [{"year": int(y), "value": fmt(ok[y])} for y in ys]
+                c = ok[ys[-1]]
+                return {"name": r.get("name"), "disclosed": True, "value": fmt(c), "year": int(ys[-1]),
+                        "ref": c.get("ref"), "series": series if len(series) > 1 else None}
+            s = r.get("statement") or {}
+            if s.get("state") == "ok" and str(s.get("answer", "")).strip() not in ("", "N", "Not stated", "None"):
+                a = str(s.get("answer")).strip(); a = {"Y": "Yes"}.get(a.upper(), a)
+                return {"name": r.get("name"), "disclosed": True, "value": a[:220], "ref": s.get("ref")}
+            return {"name": r.get("name"), "disclosed": False}
+    return None
+
+
+def main():
+    tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
+    reg = json.loads(REG.read_text()); esco = json.loads(ESCO.read_text())
+    wg = W.load_all(); wg = wg[0] if isinstance(wg, tuple) else wg
+    tickers = sorted(set(tx) & set(wg))
+    out = {"stages": [{"key": k, "name": n, "question": q} for k, n, q, _ in STAGES], "companies": {}}
+    for t in tickers:
+        stages = []
+        for key, name, q, items in STAGES:
+            rows = []
+            for src, i in items:
+                if src in ("tx", "ce"):
+                    it = run_item(tx if src == "tx" else ce, t, i)
+                    if it and (t, i) in HOLD: it = {"name": it["name"], "disclosed": False, "held": HOLD[(t, i)]}
+                    if it: rows.append(dict(it, id=i, source="report"))
+                elif src == "wgj":
+                    y = max(wg[t]); r = wg[t][y].get(i)
+                    if not r: continue
+                    rows.append({"id": i, "name": r["name"], "source": "report", "disclosed": bool(r["disclosed"]), "year": int(y),
+                                 "value": fmt(r) if r["disclosed"] else None,
+                                 "ref": f"Report {y} p. {r['page']}" if r["disclosed"] and r.get("page") else None})
+                elif src == "gem":
+                    cp = gem.get(t, {}).get("coalPower") or {}
+                    if cp.get("units"):
+                        rows.append({"id": "GEM-POWER", "name": "Operating coal power it holds a share in (GEM)", "source": "outside", "disclosed": True,
+                                     "value": f"{cp['mwGross']:,} MW gross, {cp['mwEquity']:,} MW at its share ({len(cp['units'])} units)", "ref": SRC["gem"]})
+                elif src == "esco":
+                    rs = [r for r in esco.get(t, {}).get("roles", []) if r["tier"]]
+                    if rs:
+                        core = sum(r["tier"] == "Core green" for r in rs); gr = sum(r["tier"] == "Greening" for r in rs)
+                        rows.append({"id": "ESCO", "name": "Green roles named in the report, scored with ESCO", "source": "outside", "disclosed": True,
+                                     "value": f"{core} core green, {gr} greening roles named; no headcount", "ref": SRC["esco"]})
+                elif src == "reg":
+                    ds = (reg["companies"].get(t) or {}).get("districts") or []
+                    ds = sorted([d for d in ds if d.get("share") is not None], key=lambda d: -d["share"])
+                    if ds:
+                        top = ds[0]
+                        rows.append({"id": "EXPOSURE", "name": "Most coal-dependent district where it mines", "source": "outside", "disclosed": True,
+                                     "value": f"{top['name']}: coal mines are {top['share']}% of district employment", "ref": SRC["reg"]})
+            # the same fact read by two modules (renewable capacity, non-coal revenue) counts once
+            by = {r["id"]: r for r in rows}
+            rows = [r for r in rows if not (r["id"] in SAME and (not r["disclosed"] or r.get("held")) and SAME[r["id"]] in by) and not (r["id"] in SAME and r["disclosed"] and by.get(SAME[r["id"]], {}).get("value") == r.get("value"))]
+            # count questions, not items: a climate item and the transition item asking the same thing are one question
+            groups = {}
+            for src, i in items:
+                if src in ("tx", "ce", "wgj"): groups.setdefault(SAME.get(i, i), False)
+            for r in rows:
+                if r["source"] == "report" and r["disclosed"]: groups[SAME.get(r["id"], r["id"])] = True
+            n, of = sum(groups.values()), len(groups)
+            status = "none" if n == 0 else "partial" if n < max(2, of // 2) else "evidence"
+            stages.append({"key": key, "disclosed": n, "of": of, "status": status, "items": rows})
+        out["companies"][t] = {"name": t, "stages": stages}
+        print(t, " ".join(f"{s['key']} {s['disclosed']}/{s['of']}" for s in stages))
+    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()

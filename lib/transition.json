@@ -1,0 +1,6277 @@
+{
+ "stages": [
+  {
+   "key": "says",
+   "name": "Says",
+   "question": "Has it committed to move away from coal?"
+  },
+  {
+   "key": "funds",
+   "name": "Funds",
+   "question": "Is money going to business outside coal?"
+  },
+  {
+   "key": "builds",
+   "name": "Builds",
+   "question": "Do non-coal and low-carbon assets exist, and how much coal power does it still own?"
+  },
+  {
+   "key": "hires",
+   "name": "Hires",
+   "question": "Are green roles created, and are they counted?"
+  },
+  {
+   "key": "trains",
+   "name": "Trains",
+   "question": "Is it preparing its workforce?"
+  },
+  {
+   "key": "where",
+   "name": "Where",
+   "question": "Where are its workers, and how much do those places depend on coal?"
+  },
+  {
+   "key": "results",
+   "name": "Results",
+   "question": "Is coal output and the footprint actually falling?"
+  }
+ ],
+ "companies": {
+  "AADI": {
+   "name": "AADI",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 22",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable power capacity installed",
+       "disclosed": true,
+       "value": "598 kWp",
+       "year": 2024,
+       "ref": "SR 2024 p. 78",
+       "series": null,
+       "id": "EN05",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "1,195.69 TJ",
+       "year": 2025,
+       "ref": "SR 2025 p. 63",
+       "series": [
+        {
+         "year": 2022,
+         "value": "695.25 TJ"
+        },
+        {
+         "year": 2023,
+         "value": "834.12 TJ"
+        },
+        {
+         "year": 2024,
+         "value": "997.22 TJ"
+        },
+        {
+         "year": 2025,
+         "value": "1,195.69 TJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "4 core green, 6 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "9.59 Hours / employee / year",
+       "ref": "Report 2025 p. 105"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 106"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Tabalong: coal mines are 3.26% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "68.73 million tonnes (Mt)",
+       "year": 2025,
+       "ref": "SR 2025 p. 21",
+       "series": [
+        {
+         "year": 2024,
+         "value": "65.82 million tonnes"
+        },
+        {
+         "year": 2025,
+         "value": "68.73 million tonnes (Mt)"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "173,119.39 tCO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 68",
+       "series": [
+        {
+         "year": 2022,
+         "value": "153,144.94 tCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "158,429.18 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "176,187.47 tCO2e"
+        },
+        {
+         "year": 2025,
+         "value": "173,119.39 tCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "ADMR": {
+   "name": "ADMR",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 20",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2024 p. 230",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "4 core green, 6 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "8 Hours / employee / year",
+       "ref": "Report 2025 p. 154"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "Central Kalimantan, East Kalimantan",
+       "ref": "SR 2025 p. 42",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Barito Utara: coal mines are 6.9% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "5.11 Million Tons",
+       "year": 2023,
+       "ref": "SR 2023 p. 52",
+       "series": [
+        {
+         "year": 2020,
+         "value": "1.88 Million Tons"
+        },
+        {
+         "year": 2021,
+         "value": "2.30 Million Tons"
+        },
+        {
+         "year": 2022,
+         "value": "3.37 Million Tons"
+        },
+        {
+         "year": 2023,
+         "value": "5.11 Million Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "13,917.17 ton CO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 116",
+       "series": [
+        {
+         "year": 2022,
+         "value": "11,091.22 TonCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "11,424.99 ton CO2e"
+        },
+        {
+         "year": 2024,
+         "value": "13,436.77 ton CO2e"
+        },
+        {
+         "year": 2025,
+         "value": "13,917.17 ton CO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "ADRO": {
+   "name": "ADRO",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 56",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 90",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 3,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "200 kWp",
+       "year": 2025,
+       "ref": "SR 2025 p. 56",
+       "series": null,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "6,059.45 TJ",
+       "year": 2025,
+       "ref": "SR 2025 p. 124",
+       "series": [
+        {
+         "year": 2020,
+         "value": "418.89 GJ"
+        },
+        {
+         "year": 2021,
+         "value": "382.58 GJ"
+        },
+        {
+         "year": 2022,
+         "value": "9.54 TJ"
+        },
+        {
+         "year": 2023,
+         "value": "5,221.86 TJ"
+        },
+        {
+         "year": 2024,
+         "value": "5,964.62 TJ"
+        },
+        {
+         "year": 2025,
+         "value": "6,059.45 TJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": true,
+       "value": "2x30 MW",
+       "year": 2025,
+       "ref": "SR 2025 p. 55",
+       "series": null,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2,160 MW gross, 776 MW at its share (6 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 core green, 2 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "57.2 Hours / employee / year",
+       "ref": "Report 2025 p. 190"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 123"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "Central Kalimantan, East Kalimantan (AMI metallurgical coal concessions)",
+       "ref": "SR 2025 p. 49",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Barito Utara: coal mines are 6.9% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "7.41 million tonnes",
+       "year": 2025,
+       "ref": "SR 2025 p. 26",
+       "series": [
+        {
+         "year": 2020,
+         "value": "54.53 ton)*"
+        },
+        {
+         "year": 2021,
+         "value": "52.70 Million Ton"
+        },
+        {
+         "year": 2022,
+         "value": "62.88 Million Ton"
+        },
+        {
+         "year": 2023,
+         "value": "5.11 Million Ton"
+        },
+        {
+         "year": 2024,
+         "value": "6.63 Million Ton"
+        },
+        {
+         "year": 2025,
+         "value": "7.41 million tonnes"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1,065,921.07 tCO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 131",
+       "series": [
+        {
+         "year": 2020,
+         "value": "1,161,913.65 tCO2e"
+        },
+        {
+         "year": 2021,
+         "value": "1,155,767.63 tCO2e"
+        },
+        {
+         "year": 2022,
+         "value": "1,060,461.26 tCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "985,913.10 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "1,066,180.79 tCO2e"
+        },
+        {
+         "year": 2025,
+         "value": "1,065,921.07 tCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "BUMI": {
+   "name": "BUMI",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": false,
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Reduction of Scope 1 and 2 Emissions by 13% in 2024",
+       "ref": "SR 2024 p. 163",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 57",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 0,
+     "of": 4,
+     "status": "none",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "East Kalimantan; South Kalimantan",
+       "ref": "SR 2025 p. 45",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "100 %",
+       "year": 2025,
+       "ref": "SR 2025 p. 113",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Timur: coal mines are 11.55% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "53,500,000 Ton",
+       "year": 2025,
+       "ref": "SR 2025 p. 152",
+       "series": [
+        {
+         "year": 2022,
+         "value": "71.9 million tons"
+        },
+        {
+         "year": 2023,
+         "value": "53,454,837** Ton"
+        },
+        {
+         "year": 2024,
+         "value": "54,999,872 Ton"
+        },
+        {
+         "year": 2025,
+         "value": "53,500,000 Ton"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": false,
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2024 p. 264",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "BYAN": {
+   "name": "BYAN",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": false,
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 89",
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": true,
+       "value": "± Rp3 miliar/billion",
+       "year": 2025,
+       "ref": "SR 2025 p. 80",
+       "series": [
+        {
+         "year": 2023,
+         "value": "± Rp4.4 miliar/billion"
+        },
+        {
+         "year": 2024,
+         "value": "± Rp1.9 miliar/billion"
+        },
+        {
+         "year": 2025,
+         "value": "± Rp3 miliar/billion"
+        }
+       ],
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "1.5 mWp",
+       "year": 2025,
+       "ref": "SR 2025 p. 49",
+       "series": null,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 core green, 4 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "22 Hours / employee / year",
+       "ref": "Report 2025 p. 105"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 61"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "East Kalimantan, South Kalimantan",
+       "ref": "SR 2025 p. 29",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": true,
+       "value": "73 % of total employees",
+       "year": 2025,
+       "ref": "SR 2025 p. 103",
+       "series": null,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Kartanegara: coal mines are 8.21% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 3,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "68.0 juta/million MT",
+       "year": 2025,
+       "ref": "SR 2025 p. 78",
+       "series": [
+        {
+         "year": 2022,
+         "value": "38.9 juta/million MT"
+        },
+        {
+         "year": 2023,
+         "value": "49.7 juta/million MT"
+        },
+        {
+         "year": 2024,
+         "value": "56.9 juta/million MT"
+        },
+        {
+         "year": 2025,
+         "value": "68.0 juta/million MT"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1,223,989 TonCO2eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 93",
+       "series": [
+        {
+         "year": 2020,
+         "value": "51,291.13 TonCO2eq"
+        },
+        {
+         "year": 2021,
+         "value": "55,593.52 TonCO2eq"
+        },
+        {
+         "year": 2022,
+         "value": "551,101 TonCo2eq"
+        },
+        {
+         "year": 2023,
+         "value": "949.230 TonCO2eq"
+        },
+        {
+         "year": 2024,
+         "value": "1,170,016 TonCO2eq"
+        },
+        {
+         "year": 2025,
+         "value": "1,223,989 TonCO2eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 145",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "CUAN": {
+   "name": "CUAN",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 10",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "51,40 Gigajoules",
+       "year": 2025,
+       "ref": "SR 2025 p. 42",
+       "series": [
+        {
+         "year": 2023,
+         "value": "53,65 Gigajoules"
+        },
+        {
+         "year": 2024,
+         "value": "53,97 Gigajoules"
+        },
+        {
+         "year": 2025,
+         "value": "51,40 Gigajoules"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 core green, 1 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "31.93 Hours / employee / year",
+       "ref": "Report 2025 p. 21"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "Central Kalimantan",
+       "ref": "SR 2025 p. 25",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Barito Timur: coal mines are 7.51% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": false,
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "597.219,89 Ton Co2-eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 47",
+       "series": [
+        {
+         "year": 2021,
+         "value": "1.148,55 Ton Co2-eq"
+        },
+        {
+         "year": 2022,
+         "value": "37.907,34 Ton Co2-eq"
+        },
+        {
+         "year": 2023,
+         "value": "50.064,18 Ton Co2-eq"
+        },
+        {
+         "year": 2024,
+         "value": "458.058,31 Ton Co2-eq"
+        },
+        {
+         "year": 2025,
+         "value": "597.219,89 Ton Co2-eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "DOID": {
+   "name": "DOID",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2050",
+       "ref": "SR 2024 p. 7",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": true,
+       "value": "Less than 50% of revenue from thermal coal by 2028",
+       "ref": "SR 2024 p. 23",
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2024 p. 66",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": true,
+       "year": 2024,
+       "value": "Yes",
+       "ref": "Report 2024 p. 126"
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Revenue from outside coal",
+       "disclosed": true,
+       "value": "26% % of revenue",
+       "year": 2024,
+       "ref": "SR 2024 p. 7",
+       "series": [
+        {
+         "year": 2023,
+         "value": "19% % of revenue"
+        },
+        {
+         "year": 2024,
+         "value": "26% % of revenue"
+        }
+       ],
+       "id": "TR08",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2024,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2024,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2024,
+       "value": "51.3 Hours / employee / year",
+       "ref": "Report 2024 p. 134"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2024,
+       "value": "Yes",
+       "ref": "Report 2024 p. 195"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2024,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "South Kalimantan, East Kalimantan, Central Kalimantan (Indonesia); Central Queensland, South Burnett Queensland (Australia)",
+       "ref": "SR 2024 p. 34",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "90% % of workforce",
+       "year": 2024,
+       "ref": "SR 2024 p. 140",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "85,0 Million tons",
+       "year": 2023,
+       "ref": "SR 2023 p. 16",
+       "series": [
+        {
+         "year": 2020,
+         "value": "45,3 million tons"
+        },
+        {
+         "year": 2021,
+         "value": "53,7 Million tons"
+        },
+        {
+         "year": 2022,
+         "value": "86,7 Million tons"
+        },
+        {
+         "year": 2023,
+         "value": "85,0 Million tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1.818.777 tCO2e",
+       "year": 2024,
+       "ref": "SR 2024 p. 13",
+       "series": [
+        {
+         "year": 2020,
+         "value": "662.053 Ton CO2eq"
+        },
+        {
+         "year": 2021,
+         "value": "815.079 Ton CO2eq"
+        },
+        {
+         "year": 2022,
+         "value": "1.611.995 tCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "1.910.474 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "1.818.777 tCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "DSSA": {
+   "name": "DSSA",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "AR 2022 p. 98",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Reduce Scope 1 and 2 CO2 emission intensity at BIB (tonCO2eq/ton coal production) from the 2020 baseline of 0.020 tonCO2eq/ton to 0.0105 tonCO2eq/ton by 2030 and 0.010 tonCO2eq/ton by 2040",
+       "ref": "AR 2023 p. 396",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "AR 2025 p. 413",
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "AR 2025 p. 14",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": true,
+       "value": "390.1 million USD",
+       "year": 2025,
+       "ref": "AR 2025 p. 157",
+       "series": [
+        {
+         "year": 2024,
+         "value": "335.0 million USD"
+        },
+        {
+         "year": 2025,
+         "value": "390.1 million USD"
+        }
+       ],
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "1.6 MWp",
+       "year": 2025,
+       "ref": "AR 2025 p. 115",
+       "series": null,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable power capacity installed",
+       "disclosed": true,
+       "value": "2.63 MWh",
+       "year": 2025,
+       "ref": "AR 2025 p. 345",
+       "series": [
+        {
+         "year": 2021,
+         "value": "- MWh"
+        },
+        {
+         "year": 2022,
+         "value": "- MWh"
+        },
+        {
+         "year": 2023,
+         "value": "- MWh"
+        },
+        {
+         "year": 2024,
+         "value": "1.25 MWh"
+        },
+        {
+         "year": 2025,
+         "value": "2.63 MWh"
+        }
+       ],
+       "id": "EN05",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "600 MW gross, 150 MW at its share (6 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 core green, 2 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "15 Hours / employee / year",
+       "ref": "Report 2025 p. 92"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 335"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "Jambi, South Sumatra, Central Kalimantan, South Kalimantan",
+       "ref": "AR 2025 p. 37",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Tanah Bumbu: coal mines are 7.11% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "57.2 million tons",
+       "year": 2025,
+       "ref": "AR 2025 p. 345",
+       "series": [
+        {
+         "year": 2020,
+         "value": "36.5 million tons"
+        },
+        {
+         "year": 2021,
+         "value": "33.9 million tons"
+        },
+        {
+         "year": 2022,
+         "value": "50.3 million tons"
+        },
+        {
+         "year": 2023,
+         "value": "56.3 million tons"
+        },
+        {
+         "year": 2024,
+         "value": "53.1 million tons"
+        },
+        {
+         "year": 2025,
+         "value": "57.2 million tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1,237.91 ktCO2e",
+       "year": 2024,
+       "ref": "AR 2024 p. 318",
+       "series": [
+        {
+         "year": 2021,
+         "value": "513.83 ktCO2e"
+        },
+        {
+         "year": 2022,
+         "value": "778.96 ktCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "1,070.04 ktCO2e*)"
+        },
+        {
+         "year": 2024,
+         "value": "1,237.91 ktCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "GEMS": {
+   "name": "GEMS",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 3,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 33",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Emission reduction target of 5%, calculated from the base year of 2024 (internal target)",
+       "ref": "SR 2025 p. 120",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 298",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable power capacity installed",
+       "disclosed": true,
+       "value": "232,2 kWp",
+       "year": 2023,
+       "ref": "SR 2023 p. 9",
+       "series": null,
+       "id": "EN05",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "7 core green, 7 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "17.29 Hours / employee / year",
+       "ref": "Report 2025 p. 182"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 223"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "South Kalimantan, Jambi, Central Kalimantan, South Sumatra, West Sumatra",
+       "ref": "SR 2025 p. 43",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Tanah Bumbu: coal mines are 7.11% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 4,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "54,95 million tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 46",
+       "series": [
+        {
+         "year": 2020,
+         "value": "33,46 million tons"
+        },
+        {
+         "year": 2021,
+         "value": "29,11 million tons"
+        },
+        {
+         "year": 2022,
+         "value": "38,40 million tons"
+        },
+        {
+         "year": 2023,
+         "value": "46,12 million tons"
+        },
+        {
+         "year": 2024,
+         "value": "50,69 million tons"
+        },
+        {
+         "year": 2025,
+         "value": "54,95 million tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1.288.026,40 tons CO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 118",
+       "series": null,
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": true,
+       "value": "379.756,94 tons CO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 118",
+       "series": null,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 65",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "HRUM": {
+   "name": "HRUM",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2055",
+       "ref": "SR 2025 p. 5",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": true,
+       "value": "69 % of consolidated revenue (nickel segment)",
+       "year": 2025,
+       "ref": "SR 2025 p. 11",
+       "series": [
+        {
+         "year": 2024,
+         "value": "57 % of consolidated revenue (nickel segment)"
+        },
+        {
+         "year": 2025,
+         "value": "69 % of consolidated revenue (nickel segment)"
+        }
+       ],
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "726,334 GJ",
+       "year": 2024,
+       "ref": "SR 2024 p. 100",
+       "series": [
+        {
+         "year": 2022,
+         "value": "98,606* GJ"
+        },
+        {
+         "year": 2023,
+         "value": "264,327 GJ"
+        },
+        {
+         "year": 2024,
+         "value": "726,334 GJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "380 MW gross, 40 MW at its share (1 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2 core green, 6 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "28 Hours / employee / year",
+       "ref": "Report 2025 p. 97"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "East Kalimantan, Central Kalimantan",
+       "ref": "SR 2025 p. 18",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": true,
+       "value": "87.0% % of workforce",
+       "year": 2025,
+       "ref": "SR 2025 p. 102",
+       "series": null,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Kartanegara: coal mines are 8.21% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "4,610,836 Tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 22",
+       "series": [
+        {
+         "year": 2020,
+         "value": "2.8 Juta / million Ton"
+        },
+        {
+         "year": 2021,
+         "value": "3.6 Million Ton"
+        },
+        {
+         "year": 2022,
+         "value": "5.4 Million Ton"
+        },
+        {
+         "year": 2023,
+         "value": "6,955,140 Tons"
+        },
+        {
+         "year": 2024,
+         "value": "6,128,681 Tons"
+        },
+        {
+         "year": 2025,
+         "value": "4,610,836 Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "4,090,620 Ton Co2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 133",
+       "series": [
+        {
+         "year": 2022,
+         "value": "26,202 Ton Co2e"
+        },
+        {
+         "year": 2023,
+         "value": "58,687 Ton Co2e"
+        },
+        {
+         "year": 2024,
+         "value": "2,605,219 Ton Co2e"
+        },
+        {
+         "year": 2025,
+         "value": "4,090,620 Ton Co2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "INDY": {
+   "name": "INDY",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 6,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2050",
+       "ref": "SR 2025 p. 8",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Reduce scope 1 and 2 GHG emissions by 33% in 2030, relative to 2020 baseline (also: intensity per revenue by 55% and intensity per ton coal production by 25% in 2030)",
+       "ref": "SR 2025 p. 13",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": true,
+       "value": "At least 50% of revenue from non-coal businesses by 2028",
+       "ref": "SR 2025 p. 7",
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 73",
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 54",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 97"
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Revenue from outside coal",
+       "disclosed": true,
+       "value": "12.0% % of revenue",
+       "year": 2023,
+       "ref": "SR 2023 p. 5",
+       "series": null,
+       "id": "TR08",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "75.80 MW",
+       "year": 2025,
+       "ref": "SR 2025 p. 66",
+       "series": null,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "4,927,355.14 GJ",
+       "year": 2025,
+       "ref": "SR 2025 p. 72",
+       "series": [
+        {
+         "year": 2021,
+         "value": "30,295 GJ"
+        },
+        {
+         "year": 2022,
+         "value": "4,276,513 GJ"
+        },
+        {
+         "year": 2023,
+         "value": "4,937,289 Gigajoule"
+        },
+        {
+         "year": 2024,
+         "value": "4,666,246 Gigajoule"
+        },
+        {
+         "year": 2025,
+         "value": "4,927,355.14 GJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,584 MW gross, 317 MW at its share (2 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 core green, 1 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 97",
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "26.95 Hours / employee / year",
+       "ref": "Report 2025 p. 109"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": true,
+       "value": "44.77 % of workforce",
+       "year": 2025,
+       "ref": "SR 2025 p. 25",
+       "series": null,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "88.89% % of employees",
+       "year": 2025,
+       "ref": "SR 2025 p. 131",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Paser: coal mines are 3.63% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 3,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "30.51 million tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 18",
+       "series": null,
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "827,795.63 tCO2eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 71",
+       "series": [
+        {
+         "year": 2021,
+         "value": "1,197,167 TONCO2EQ"
+        },
+        {
+         "year": 2022,
+         "value": "1,155,280 TONCO2EQ"
+        },
+        {
+         "year": 2023,
+         "value": "1,023,433 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "906,800 tCO2e"
+        },
+        {
+         "year": 2025,
+         "value": "827,795.63 tCO2eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 154",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "ITMG": {
+   "name": "ITMG",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 5,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060",
+       "ref": "SR 2025 p. 140",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Reduction of GHG emissions in 2026 (-6% from the 2023 base year)",
+       "ref": "SR 2025 p. 29",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 64",
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 139",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 8"
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "held": "Read as USD 5.7 million, but the page may describe planned rather than actual spending; held back until checked.",
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable power capacity installed",
+       "disclosed": true,
+       "value": "2.2 MWp",
+       "year": 2025,
+       "ref": "SR 2025 p. 47",
+       "series": [
+        {
+         "year": 2023,
+         "value": "6.9 MWp"
+        },
+        {
+         "year": 2024,
+         "value": "12.9 MWp"
+        },
+        {
+         "year": 2025,
+         "value": "2.2 MWp"
+        }
+       ],
+       "id": "EN05",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "748,981 GJ",
+       "year": 2025,
+       "ref": "SR 2025 p. 47",
+       "series": [
+        {
+         "year": 2021,
+         "value": "2,773,289 GJ"
+        },
+        {
+         "year": 2022,
+         "value": "2,541,217 GJ"
+        },
+        {
+         "year": 2023,
+         "value": "789,600 GJ"
+        },
+        {
+         "year": 2024,
+         "value": "958,775 GJ"
+        },
+        {
+         "year": 2025,
+         "value": "748,981 GJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "5 core green, 3 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "32 Hours / employee / year",
+       "ref": "Report 2025 p. 106"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 44"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 3,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "East Kalimantan, Central Kalimantan, South Kalimantan",
+       "ref": "SR 2025 p. 59",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": true,
+       "value": "60%",
+       "year": 2024,
+       "ref": "SR 2025 p. 5",
+       "series": [
+        {
+         "year": 2023,
+         "value": "62%"
+        },
+        {
+         "year": 2024,
+         "value": "60%"
+        }
+       ],
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "100% % of employees",
+       "year": 2025,
+       "ref": "SR 2025 p. 101",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Timur: coal mines are 11.55% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 4,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "21.2 Million Tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 18",
+       "series": [
+        {
+         "year": 2021,
+         "value": "18.2 Million Tons"
+        },
+        {
+         "year": 2022,
+         "value": "16.6 Million Tons"
+        },
+        {
+         "year": 2023,
+         "value": "16.9 Million Tons"
+        },
+        {
+         "year": 2024,
+         "value": "20.2 Million Tons"
+        },
+        {
+         "year": 2025,
+         "value": "21.2 Million Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1,144,263 Ton CO₂eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 51",
+       "series": [
+        {
+         "year": 2021,
+         "value": "1,631,375 Ton CO2eq"
+        },
+        {
+         "year": 2022,
+         "value": "819,556 Ton CO2eq"
+        },
+        {
+         "year": 2023,
+         "value": "1,022,235 Ton CO₂eq"
+        },
+        {
+         "year": 2024,
+         "value": "1,091,155 Ton CO₂eq"
+        },
+        {
+         "year": 2025,
+         "value": "1,144,263 Ton CO₂eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": true,
+       "value": "974,878 Ton CO₂eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 51",
+       "series": [
+        {
+         "year": 2021,
+         "value": "749,491 Ton CO2eq"
+        },
+        {
+         "year": 2022,
+         "value": "687,131 Ton CO2eq"
+        },
+        {
+         "year": 2023,
+         "value": "696,534 Ton CO₂eq"
+        },
+        {
+         "year": 2024,
+         "value": "835,161 Ton CO₂eq"
+        },
+        {
+         "year": 2025,
+         "value": "974,878 Ton CO₂eq"
+        }
+       ],
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2023 p. 163",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "KKGI": {
+   "name": "KKGI",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 86",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 core green, 0 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "19.7 Hours / employee / year",
+       "ref": "Report 2025 p. 73"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Timur: coal mines are 11.55% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "3.625.466 Tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 10",
+       "series": [
+        {
+         "year": 2020,
+         "value": "2.864.056 Ton"
+        },
+        {
+         "year": 2021,
+         "value": "2.439.819 Ton"
+        },
+        {
+         "year": 2022,
+         "value": "3.605.261 Tons"
+        },
+        {
+         "year": 2023,
+         "value": "5.337.480 Tons"
+        },
+        {
+         "year": 2024,
+         "value": "5.948.684 Tons"
+        },
+        {
+         "year": 2025,
+         "value": "3.625.466 Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "53.359,50 Ton CO2 equiv",
+       "year": 2025,
+       "ref": "SR 2025 p. 90",
+       "series": [
+        {
+         "year": 2020,
+         "value": "17.4 Ton CO2"
+        },
+        {
+         "year": 2021,
+         "value": "9.5 Ton CO2"
+        },
+        {
+         "year": 2022,
+         "value": "63.512,88 Ton CO2 equiv"
+        },
+        {
+         "year": 2023,
+         "value": "76.556,05 Ton CO2 equiv"
+        },
+        {
+         "year": 2024,
+         "value": "66.599,82 Ton CO2 equiv"
+        },
+        {
+         "year": 2025,
+         "value": "53.359,50 Ton CO2 equiv"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "MBAP": {
+   "name": "MBAP",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2050",
+       "ref": "SR 2024 p. 100",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "25% GHG emissions reduction target by 2030",
+       "ref": "SR 2024 p. 100",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "30.97 MWp",
+       "year": 2025,
+       "ref": "SR 2025 p. 3",
+       "series": [
+        {
+         "year": 2023,
+         "value": "1,75 MWp"
+        },
+        {
+         "year": 2024,
+         "value": "12,80 MWp"
+        },
+        {
+         "year": 2025,
+         "value": "30.97 MWp"
+        }
+       ],
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "2.315,39 GJ",
+       "year": 2025,
+       "ref": "SR 2025 p. 98",
+       "series": [
+        {
+         "year": 2022,
+         "value": "268,73 GJ"
+        },
+        {
+         "year": 2023,
+         "value": "1.492,18 GJ"
+        },
+        {
+         "year": 2024,
+         "value": "2.160,28 GJ"
+        },
+        {
+         "year": 2025,
+         "value": "2.315,39 GJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 core green, 1 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "10 Hours / employee / year",
+       "ref": "Report 2025 p. 140"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "North Kalimantan",
+       "ref": "SR 2025 p. 44",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Malinau: coal mines are 2.31% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "1,95 Million Tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 88",
+       "series": [
+        {
+         "year": 2021,
+         "value": "3,91 million ton"
+        },
+        {
+         "year": 2022,
+         "value": "3,19 million ton"
+        },
+        {
+         "year": 2023,
+         "value": "2,09 Million Tons"
+        },
+        {
+         "year": 2024,
+         "value": "2,30 Million Tons"
+        },
+        {
+         "year": 2025,
+         "value": "1,95 Million Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "41.825,63 Ton CO2eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 102",
+       "series": [
+        {
+         "year": 2022,
+         "value": "51.481,78 Ton CO2eq"
+        },
+        {
+         "year": 2023,
+         "value": "50.489,64 Ton CO2eq"
+        },
+        {
+         "year": 2024,
+         "value": "42.848,09 Ton CO2eq"
+        },
+        {
+         "year": 2025,
+         "value": "41.825,63 Ton CO2eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "MYOH": {
+   "name": "MYOH",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 61",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 core green, 1 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "4.34 Hours / employee / year",
+       "ref": "Report 2025 p. 71"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": true,
+       "value": "82.54 %",
+       "year": 2025,
+       "ref": "SR 2025 p. 76",
+       "series": [
+        {
+         "year": 2023,
+         "value": "81.72 %"
+        },
+        {
+         "year": 2024,
+         "value": "84.09 %"
+        },
+        {
+         "year": 2025,
+         "value": "82.54 %"
+        }
+       ],
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "5.41 Million ton",
+       "year": 2025,
+       "ref": "SR 2025 p. 10",
+       "series": [
+        {
+         "year": 2020,
+         "value": "10,50 million ton"
+        },
+        {
+         "year": 2021,
+         "value": "11.35 Million Ton"
+        },
+        {
+         "year": 2022,
+         "value": "9.52 Million Ton"
+        },
+        {
+         "year": 2023,
+         "value": "7.02 Million ton"
+        },
+        {
+         "year": 2024,
+         "value": "5.91 Million ton"
+        },
+        {
+         "year": 2025,
+         "value": "5.41 Million ton"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "129,044 Ton CO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 60",
+       "series": [
+        {
+         "year": 2022,
+         "value": "371,575 Ton Co2e"
+        },
+        {
+         "year": 2023,
+         "value": "129,868 Ton CO2e"
+        },
+        {
+         "year": 2024,
+         "value": "136,514 Ton CO2e"
+        },
+        {
+         "year": 2025,
+         "value": "129,044 Ton CO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "PTBA": {
+   "name": "PTBA",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 3,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 110",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "BAU emission reduction targets through 2030: 2.70% (2025), 4.60% (2026), 7.50% (2027), 11.20% (2028), 12.50% (2029), >12.5-15.5% (2030)",
+       "ref": "SR 2025 p. 162",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 184",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "146,70 Gigajoule",
+       "year": 2025,
+       "ref": "SR 2025 p. 164",
+       "series": [
+        {
+         "year": 2023,
+         "value": "141,46 Gigajoule"
+        },
+        {
+         "year": 2024,
+         "value": "153,96 Gigajoule"
+        },
+        {
+         "year": 2025,
+         "value": "146,70 Gigajoule"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1,540 MW gross, 725 MW at its share (4 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "4 core green, 21 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "70 Hours / employee / year",
+       "ref": "Report 2025 p. 289"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 125"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "South Sumatra, East Kalimantan, Riau, West Sumatra",
+       "ref": "SR 2025 p. 58",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "100%",
+       "year": 2025,
+       "ref": "SR 2025 p. 300",
+       "series": [
+        {
+         "year": 2023,
+         "value": "100%"
+        },
+        {
+         "year": 2024,
+         "value": "100%"
+        },
+        {
+         "year": 2025,
+         "value": "100%"
+        }
+       ],
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Muara Enim: coal mines are 1.59% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 3,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "47,19 Million Tons",
+       "year": 2025,
+       "ref": "SR 2025 p. 371",
+       "series": [
+        {
+         "year": 2020,
+         "value": "24.842.360 in tons"
+        },
+        {
+         "year": 2021,
+         "value": "30.038.084 in tons"
+        },
+        {
+         "year": 2022,
+         "value": "37.14 million tons"
+        },
+        {
+         "year": 2023,
+         "value": "41.94 million tons"
+        },
+        {
+         "year": 2024,
+         "value": "43,28 Million Tons"
+        },
+        {
+         "year": 2025,
+         "value": "47,19 Million Tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "1.047.895,43 tCO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 169",
+       "series": [
+        {
+         "year": 2020,
+         "value": "386.531,30* tCO2e"
+        },
+        {
+         "year": 2021,
+         "value": "468.215,93 tCO2e"
+        },
+        {
+         "year": 2022,
+         "value": "710.834,31 tCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "904.688,24 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "959.697,45 tCO2e"
+        },
+        {
+         "year": 2025,
+         "value": "1.047.895,43 tCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 485",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "PTRO": {
+   "name": "PTRO",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 0,
+     "of": 6,
+     "status": "none",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": false,
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "14,99 MWh",
+       "year": 2024,
+       "ref": "SR 2025 p. 7",
+       "series": null,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "1 core green, 0 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "30.75 Hours / employee / year",
+       "ref": "Report 2025 p. 75"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "Yes",
+       "ref": "Report 2025 p. 103"
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Kutai Barat: coal mines are 5.26% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 3,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "19,18 Juta/Million Ton",
+       "year": 2025,
+       "ref": "SR 2025 p. 25",
+       "series": [
+        {
+         "year": 2020,
+         "value": "26,79"
+        },
+        {
+         "year": 2021,
+         "value": "31,77 Million Ton"
+        },
+        {
+         "year": 2022,
+         "value": "19,23 Million Ton"
+        },
+        {
+         "year": 2023,
+         "value": "17,07 Juta/Million Ton"
+        },
+        {
+         "year": 2024,
+         "value": "17,99 Juta/Million Ton"
+        },
+        {
+         "year": 2025,
+         "value": "19,18 Juta/Million Ton"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "330.890,59 tCO2e",
+       "year": 2025,
+       "ref": "SR 2025 p. 46",
+       "series": [
+        {
+         "year": 2020,
+         "value": "249.224,47 Ton CO2e"
+        },
+        {
+         "year": 2021,
+         "value": "328.345,62 Ton CO2e"
+        },
+        {
+         "year": 2022,
+         "value": "331.922,37 Ton CO2e"
+        },
+        {
+         "year": 2023,
+         "value": "340.779,18 tCO2e"
+        },
+        {
+         "year": 2024,
+         "value": "302.046,94 tCO2e"
+        },
+        {
+         "year": 2025,
+         "value": "330.890,59 tCO2e"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 4",
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "SMMT": {
+   "name": "SMMT",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 0,
+     "of": 6,
+     "status": "none",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": false,
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": false,
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": false,
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": false,
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "0 core green, 1 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "8 Hours / employee / year",
+       "ref": "Report 2025 p. 203"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": true,
+       "value": "South Sumatra",
+       "ref": "AR 2025 p. 52",
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": false,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Musi Rawas: coal mines are 0.58% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": true,
+       "value": "3.168.039 tons",
+       "year": 2025,
+       "ref": "AR 2025 p. 81",
+       "series": [
+        {
+         "year": 2024,
+         "value": "2.275.731 tons"
+        },
+        {
+         "year": 2025,
+         "value": "3.168.039 tons"
+        }
+       ],
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "763 tCO2e",
+       "year": 2025,
+       "ref": "AR 2025 p. 180",
+       "series": null,
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
+  "UNTR": {
+   "name": "UNTR",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2050",
+       "ref": "SR 2025 p. 53",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": true,
+       "value": "Reduce the Company's Scope 1 and 2 greenhouse gas emissions by 30% (UT 2030 Sustainability Aspirations)",
+       "ref": "SR 2025 p. 60",
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Non-coal revenue target",
+       "disclosed": true,
+       "value": "50% non-coal revenue (target year not stated on this page)",
+       "ref": "SR 2025 p. 32",
+       "id": "X04b",
+       "source": "report"
+      },
+      {
+       "name": "Mine closure plan and end date",
+       "disclosed": false,
+       "id": "X01",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": true,
+       "value": "Yes",
+       "ref": "SR 2025 p. 148",
+       "id": "CR01",
+       "source": "report"
+      },
+      {
+       "id": "G15",
+       "name": "Green workforce plan or just-transition commitment",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Revenue from non-coal business",
+       "disclosed": true,
+       "value": "47 %",
+       "year": 2025,
+       "ref": "SR 2025 p. 164",
+       "series": [
+        {
+         "year": 2023,
+         "value": "41 %"
+        },
+        {
+         "year": 2024,
+         "value": "44 %"
+        },
+        {
+         "year": 2025,
+         "value": "47 %"
+        }
+       ],
+       "id": "X04a",
+       "source": "report"
+      },
+      {
+       "name": "Capital spending on non-coal or low-carbon business",
+       "disclosed": false,
+       "id": "X07",
+       "source": "report"
+      },
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": false,
+       "id": "TR10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 2,
+     "of": 3,
+     "status": "evidence",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": true,
+       "value": "30.2 MWp",
+       "year": 2025,
+       "ref": "SR 2025 p. 49",
+       "series": null,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable power capacity installed",
+       "disclosed": true,
+       "value": "17.5 MWp",
+       "year": 2024,
+       "ref": "SR 2024 p. 81",
+       "series": [
+        {
+         "year": 2023,
+         "value": "15.09 MWp"
+        },
+        {
+         "year": 2024,
+         "value": "17.5 MWp"
+        }
+       ],
+       "id": "EN05",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "22,570,397.03 GJ",
+       "year": 2024,
+       "ref": "SR 2025 p. 104",
+       "series": [
+        {
+         "year": 2021,
+         "value": "12,337,407.90 Gigajoule"
+        },
+        {
+         "year": 2022,
+         "value": "14,838,376.20 Gigajoule"
+        },
+        {
+         "year": 2023,
+         "value": "20,107,601.33 GJ"
+        },
+        {
+         "year": 2024,
+         "value": "22,570,397.03 GJ"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "name": "Coal-fired power capacity owned",
+       "disclosed": false,
+       "id": "TR07",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating coal power it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "2,000 MW gross, 500 MW at its share (2 units)",
+       "ref": "Global Energy Monitor (CC BY 4.0)"
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 3,
+     "status": "none",
+     "items": [
+      {
+       "id": "G08",
+       "name": "Number of green workers",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "G12",
+       "name": "Headcount in sustainability / ESG unit",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      },
+      {
+       "id": "ESCO",
+       "name": "Green roles named in the report, scored with ESCO",
+       "source": "outside",
+       "disclosed": true,
+       "value": "3 core green, 2 greening roles named; no headcount",
+       "ref": "SANARA match of roles named in the report to ESCO occupations"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      },
+      {
+       "id": "T01",
+       "name": "Average training hours per employee",
+       "source": "report",
+       "disclosed": true,
+       "year": 2025,
+       "value": "68 Hours / employee / year",
+       "ref": "Report 2025 p. 185"
+      },
+      {
+       "id": "T03",
+       "name": "Sustainable finance / environmental training provided",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      },
+      {
+       "id": "R01",
+       "name": "Employees with competency certification",
+       "source": "report",
+       "disclosed": false,
+       "year": 2025,
+       "value": null,
+       "ref": null
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Provinces where the company mines coal",
+       "disclosed": false,
+       "id": "X12",
+       "source": "report"
+      },
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "100%",
+       "year": 2025,
+       "ref": "SR 2025 p. 189",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      },
+      {
+       "id": "EXPOSURE",
+       "name": "Most coal-dependent district where it mines",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Barito Utara: coal mines are 6.9% of district employment",
+       "ref": "GEM and BPS Sakernas"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Coal production",
+       "disclosed": false,
+       "id": "OP01",
+       "source": "report"
+      },
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "3,460,058.58 tCO2-eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 114",
+       "series": [
+        {
+         "year": 2021,
+         "value": "2,557,572.35 tonCO2eq"
+        },
+        {
+         "year": 2022,
+         "value": "3,073,382.08 tonCO2e"
+        },
+        {
+         "year": 2023,
+         "value": "3,602,374.18 tCO2-eq"
+        },
+        {
+         "year": 2024,
+         "value": "3,767,932.77 tCO2-eq"
+        },
+        {
+         "year": 2025,
+         "value": "3,460,058.58 tCO2-eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Fugitive methane from mining",
+       "disclosed": false,
+       "id": "EM10",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
