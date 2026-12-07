@@ -25,7 +25,9 @@ STAGES = [
     ("funds", "Funds", "Is money going to business outside coal?",
      [("tx", "X04a"), ("ce", "TR08"), ("tx", "X07"), ("tx", "TR10")]),
     ("builds", "Builds", "Do non-coal and low-carbon assets exist, and how much coal power does it still own?",
-     [("tx", "X06"), ("ce", "EN05"), ("ce", "EN06"), ("tx", "TR07"), ("gem", "coalPower")]),
+     [("tx", "X06"), ("ce", "EN05"), ("ce", "EN06"), ("gem", "coalPower")]),
+    # coal power read from the reports (TR07) found 1 of 19 even with the plant pages read: reports describe plants in prose,
+    # not as a capacity figure. Global Energy Monitor's ownership data is shown instead until the reading is reliable.
     ("hires", "Hires", "Are green roles created, and are they counted?",
      [("wgj", "G08"), ("wgj", "G12"), ("tx", "X05"), ("esco", "roles")]),
     ("trains", "Trains", "Is it preparing its workforce?",

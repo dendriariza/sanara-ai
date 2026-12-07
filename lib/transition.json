@@ -118,7 +118,7 @@
     {
      "key": "builds",
      "disclosed": 2,
-     "of": 3,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -162,12 +162,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -438,7 +432,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -451,12 +445,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -736,8 +724,8 @@
     },
     {
      "key": "builds",
-     "disclosed": 3,
-     "of": 3,
+     "disclosed": 2,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -783,16 +771,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": true,
-       "value": "2x30 MW",
-       "year": 2025,
-       "ref": "SR 2025 p. 55",
-       "series": null,
-       "id": "TR07",
        "source": "report"
       },
       {
@@ -1097,7 +1075,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -1110,12 +1088,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -1388,7 +1360,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -1405,12 +1377,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -1703,7 +1669,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -1733,12 +1699,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -2023,7 +1983,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -2036,12 +1996,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -2331,7 +2285,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -2379,12 +2333,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       },
       {
@@ -2683,7 +2631,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -2706,12 +2654,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -3000,7 +2942,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -3030,12 +2972,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       },
       {
@@ -3352,7 +3288,7 @@
     {
      "key": "builds",
      "disclosed": 2,
-     "of": 3,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -3394,12 +3330,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       },
       {
@@ -3690,7 +3620,7 @@
     {
      "key": "builds",
      "disclosed": 2,
-     "of": 3,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -3751,12 +3681,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -4087,7 +4011,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -4100,12 +4024,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -4400,7 +4318,7 @@
     {
      "key": "builds",
      "disclosed": 2,
-     "of": 3,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -4451,12 +4369,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -4739,7 +4651,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -4752,12 +4664,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -5055,7 +4961,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -5085,12 +4991,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       },
       {
@@ -5410,7 +5310,7 @@
     {
      "key": "builds",
      "disclosed": 1,
-     "of": 3,
+     "of": 2,
      "status": "partial",
      "items": [
       {
@@ -5427,12 +5327,6 @@
        "ref": "SR 2025 p. 7",
        "series": null,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -5725,7 +5619,7 @@
     {
      "key": "builds",
      "disclosed": 0,
-     "of": 3,
+     "of": 2,
      "status": "none",
      "items": [
       {
@@ -5738,12 +5632,6 @@
        "name": "Renewable energy consumed",
        "disclosed": false,
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       }
      ]
@@ -6020,7 +5908,7 @@
     {
      "key": "builds",
      "disclosed": 2,
-     "of": 3,
+     "of": 2,
      "status": "evidence",
      "items": [
       {
@@ -6077,12 +5965,6 @@
         }
        ],
        "id": "EN06",
-       "source": "report"
-      },
-      {
-       "name": "Coal-fired power capacity owned",
-       "disclosed": false,
-       "id": "TR07",
        "source": "report"
       },
       {
