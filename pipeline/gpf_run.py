@@ -931,7 +931,9 @@ def use_dataset(name):
         globals().update(DATASET="tx", RUN_PREFIX="tx", PROMPT_VERSION="t0.1", ANALYSIS="tx_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
                          COMPANIES=base / "companies.json", OUT=ROOT / "lib/tx/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
                          GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS + ["closure", "penutupan tambang", "reskilling", "non-coal", "non-batubara", "diversif", "pltu", "pkb", "serikat pekerja", "local hire", "tenaga kerja lokal"],
-                         to_unit=P.to_unit, ukind=P.ukind, STRONG=P.STRONG, SKIP_PAGE=P.skip_page, ROUTE=lambda dp, unit: dp, WIDEST=set(),
+                         to_unit=P.to_unit, ukind=P.ukind, SKIP_PAGE=P.skip_page, ROUTE=lambda dp, unit: dp, WIDEST=set(),
+                         # power plants are written as "2 x 110 MW" or named PLTU in running text: always read such pages
+                         STRONG=list(P.STRONG) + [re.compile(r"\b\d\s*[x×]\s*\d{2,4}\s*MW", re.I), re.compile(r"\bPLTU\b"), re.compile(r"(?i)coal-fired (steam )?power plant")],
                          run_checks=lambda rows, snaps, years: [],
                          # few datapoints, often one sentence each: a page with two of them, or two keywords of one, is read
                          TAKE=lambda dps, hit, table: len(dps) >= 2 or max(hit.values(), default=0) >= 2)
