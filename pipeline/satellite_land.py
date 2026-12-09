@@ -7,7 +7,8 @@ Method   Inside each outline (pipeline/satellite_aoi.py), every 20 m cell is cla
          observations (scene classification masks cloud, shadow and cirrus; a cell needs MIN_OBS clear looks):
            bare        NDVI < BARE  and not water        pits, dumps, roads, freshly cleared land
            vegetated   NDVI >= VEG                       forest, plantation, and reclamation once plants have grown
-         cells in between are left unclassed. Year on year, among cells classed in both years:
+         cells in between are left unclassed. A cell hidden by cloud all season keeps the class it last showed (carried forward),
+         so cloudy years do not hide change; its first clear year after the gap takes the change. Year on year:
            newly bare  vegetated last year, bare this year   -> compared with the land a company says it opened
            newly green bare last year, vegetated this year   -> compared with the land a company says it reclaimed
          Replanted land takes one to three years to read as vegetated, so the satellite lags the reports.
@@ -25,7 +26,7 @@ AOI = Path("taxonomy/climate-emissions/satellite/aoi.geojson")
 OUT = Path("lib/satellite.json"); PNG = Path("public/satellite")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
 BARE, VEG, MIN_OBS, RES = 0.30, 0.50, 2, 20
-CLEAR = [4, 5, 6, 7, 11]          # scene classes kept: vegetation, bare soil, water, unclassified, snow (cloud, shadow, cirrus dropped)
+CLEAR = [2, 4, 5, 6, 7]           # scene classes kept: dark area (exposed coal, wet pits), vegetation, bare soil, water, unclassified; cloud, shadow, cirrus dropped
 CREDIT = "Contains modified Copernicus Sentinel data"
 
 
@@ -68,7 +69,7 @@ def reading(site, yrs, latest):
     if last.get("newlyBareHa") is not None:
         txt += f"In {b} alone: {last['newlyBareHa']:,} ha newly bare, {last['newlyGreenHa']:,} ha newly vegetated. "
     low = [y for y in ys if yrs[y]["clearShare"] < 0.6]
-    if low: txt += f"Cloud left less than 60% of the area measurable in {', '.join(map(str, low))}; those years are less certain. "
+    if low: txt += f"Cloud hid more than 40% of the area all season in {', '.join(map(str, low))}; hidden cells keep their last clear reading, so change there shows up a year late. "
     return txt.strip()
 
 
@@ -102,15 +103,18 @@ def main():
         p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]
         bbox = geom.bounds
         print(f"== {p['ticker']} {site} ({p['areaHa']:,} ha)", flush=True)
-        yrs, cls_by, rgb_by, inside, outline = {}, {}, {}, None, None
+        yrs, cls_by, rgb_by, inside, outline, carry = {}, {}, {}, None, None, None
         for y in years:
             items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{y}-06-01/{y}-10-31",
-                                    query={"eo:cloud_cover": {"lt": 60}}, max_items=40).items())
+                                    query={"eo:cloud_cover": {"lt": 80}}, max_items=80).items())
             if not items: yrs[y] = {"scenes": 0}; print(f"   {y}: no scenes", flush=True); continue
             ds = odc.stac.load(items, bands=["B04", "B03", "B02", "B08", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES,
                                groupby="solar_day", chunks={"x": 1024, "y": 1024}).compute()
             red, nir, scl = ds.B04.values.astype("float32"), ds.B08.values.astype("float32"), ds.SCL.values
             cls, med, n = classify(red, nir, scl)
+            seen = cls > 0
+            if carry is not None: cls = np.where(seen, cls, carry)   # cloud-hidden cells keep their last clear class
+            carry = cls
             if inside is None:
                 g = gpd.GeoSeries([geom], crs=4326).to_crs(epsg).iloc[0]
                 tr = ds.odc.geobox.affine
@@ -124,7 +128,7 @@ def main():
             rgb = np.dstack([comp("B04"), comp("B03"), comp("B02")]); rgb_by[y] = rgb
             cls_by[y] = cls
             yrs[y] = {"scenes": len(items), "bareHa": round(float(((cls == 1) & inside).sum() * ha)), "vegetatedHa": round(float(((cls == 2) & inside).sum() * ha)),
-                      "clearShare": round(float(((cls > 0) & inside).sum() / max(inside.sum(), 1)), 2)}
+                      "clearShare": round(float((seen & inside).sum() / max(inside.sum(), 1)), 2), "classedShare": round(float(((cls > 0) & inside).sum() / max(inside.sum(), 1)), 2)}
             if y - 1 in cls_by: yrs[y].update(transitions(cls_by[y - 1], cls, inside))
             to_png(rgb, outline, PNG / f"{site}_{y}.png")
             print(f"   {y}: {len(items)} scenes, bare {yrs[y]['bareHa']:,} ha, clear {yrs[y]['clearShare']:.0%}", flush=True)
