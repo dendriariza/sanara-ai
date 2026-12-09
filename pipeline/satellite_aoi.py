@@ -50,7 +50,9 @@ def main():
     for (lat, lon), s in sites.items():
         utm = 32700 + int((lon + 180) // 6) + 1 if lat < 0 else 32600 + int((lon + 180) // 6) + 1
         pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(utm).iloc[0]
-        near = poly.to_crs(utm)
+        d = (RADIUS_KM + 5) / 111
+        near = poly.cx[lon - d:lon + d, lat - d:lat + d].to_crs(utm)
+        near = near.set_geometry(near.geometry.make_valid().buffer(0))
         near = near[near.geometry.centroid.distance(pt) <= RADIUS_KM * 1000]
         if len(near):
             geom = unary_union(list(near.geometry)).buffer(BUFFER_KM * 1000); how = f"{len(near)} footprint polygons within {RADIUS_KM:g} km, widened by {BUFFER_KM:g} km"
