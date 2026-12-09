@@ -134,6 +134,15 @@
   "headline": [],
   "heldBack": []
  },
+ "PLN": {
+  "company": {
+   "ticker": "PLN",
+   "name": "PLN (Perusahaan Listrik Negara)"
+  },
+  "charts": [],
+  "headline": [],
+  "heldBack": []
+ },
  "PTBA": {
   "company": {
    "ticker": "PTBA",

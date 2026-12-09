@@ -1,7 +1,7 @@
 {
  "AADI": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.22,
    "pagesRead": 24,
@@ -163,7 +163,7 @@
  },
  "ADMR": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.26,
    "pagesRead": 26,
@@ -332,7 +332,7 @@
  },
  "ADRO": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.38,
    "pagesRead": 39,
@@ -540,7 +540,7 @@
  },
  "BUMI": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.3,
    "pagesRead": 30,
@@ -726,7 +726,7 @@
  },
  "BYAN": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.36,
    "pagesRead": 29,
@@ -1118,7 +1118,7 @@
  },
  "CUAN": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.19,
    "pagesRead": 18,
@@ -1293,7 +1293,7 @@
  },
  "DOID": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.28,
    "pagesRead": 28,
@@ -1486,7 +1486,7 @@
  },
  "DSSA": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.58,
    "pagesRead": 40,
@@ -2008,7 +2008,7 @@
  },
  "GEMS": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.44,
    "pagesRead": 40,
@@ -2268,7 +2268,7 @@
  },
  "HRUM": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.35,
    "pagesRead": 34,
@@ -2490,7 +2490,7 @@
  },
  "INDY": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.43,
    "pagesRead": 40,
@@ -2745,7 +2745,7 @@
  },
  "ITMG": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.52,
    "pagesRead": 40,
@@ -3015,7 +3015,7 @@
  },
  "KKGI": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.1,
    "pagesRead": 10,
@@ -3177,7 +3177,7 @@
  },
  "MBAP": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.32,
    "pagesRead": 28,
@@ -3432,7 +3432,7 @@
  },
  "MYOH": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.14,
    "pagesRead": 13,
@@ -3658,9 +3658,238 @@
    }
   ]
  },
+ "PLN": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.28,
+   "pagesRead": 25,
+   "pagesChosen": 25,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261209T160733_3158fe",
+    "doc": "reports/PLN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-09T16:09:15Z",
+    "pagesChosen": 25,
+    "pagesRead": 25,
+    "pagesFailed": [],
+    "cost": 0.28,
+    "budget": 3.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 3,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 2,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "9.4 GW (SR 2025 p. 19)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100",
+        "unit": "%",
+        "ref": "SR 2025 p. 90",
+        "kind": "figure",
+        "label": "which protects all, or 100%, of PLN employees, including employees who are not labor union members.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 90"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "2 x 300 MW (SR 2025 p. 127)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "Rp10.23 trillion",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 24",
+        "kind": "figure",
+        "label": "PLN realized an investment budget to support climate change mitigation, with total investment in 2025 reaching Rp10.23 trillion, up 1.59% fr",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 24"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "Rp10.07 trillion",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 24",
+        "kind": "figure",
+        "label": "PLN realized an investment budget to support climate change mitigation, with total investment in 2025 reaching Rp10.23 trillion, up 1.59% fr",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 24"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
  "PTBA": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.48,
    "pagesRead": 40,
@@ -3895,7 +4124,7 @@
  },
  "PTRO": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.21,
    "pagesRead": 18,
@@ -4057,7 +4286,7 @@
  },
  "SMMT": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.42,
    "pagesRead": 40,
@@ -4242,7 +4471,7 @@
  },
  "UNTR": {
   "run": {
-   "combined": "2026-12-07T16:56:35Z",
+   "combined": "2026-12-09T16:09:15Z",
    "docs": 1,
    "cost": 0.42,
    "pagesRead": 40,
