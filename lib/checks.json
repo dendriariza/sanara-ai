@@ -2805,6 +2805,74 @@
  ],
  "PLN": [
   {
+   "topic": "transition",
+   "check": "retirement",
+   "item": "Coal plant retirement: report against units with a planned retirement year",
+   "year": 2025,
+   "unit": "",
+   "report": "No retirement schedule; a study on ending coal plants' operating period early is being prepared, and existing plants are being retrofitted to extend their economic life",
+   "reportRef": "SR 2025 p. 138, 260",
+   "outside": "1,650 MW of its operating coal units carry a planned retirement year by 2040: PLN Paiton power station (2030); Ombilin power station (2030); Pelabuhan Ratu power station (2037)",
+   "outsideBasis": "GEM, planned retirement year on PLN's operating coal units",
+   "source": {
+    "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/"
+   },
+   "label": "differs",
+   "reason": "GEM lists retirement years for named PLN coal units (from announced plans and the transition programme); the report gives no dates and mentions none of these units in connection with retirement (Ombilin appears only for ash reuse, p. 224)."
+  },
+  {
+   "topic": "transition",
+   "check": "added2025",
+   "item": "Capacity added in 2025: renewable claim against PLN-owned units that started in 2025",
+   "year": 2025,
+   "unit": "",
+   "report": "2,000 MW of renewable capacity added in 2025 (on target)",
+   "reportRef": "SR 2025 p. 58",
+   "outside": "PLN-owned units: Coal 2,300 MW; Gas and oil 1,490 MW; Hydro 174 MW; Bioenergy 165 MW. All renewable units GEM lists as starting in 2025 in Indonesia, any owner: 597 MW",
+   "outsideBasis": "GEM, PLN-owned units with a 2025 start year",
+   "source": {
+    "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Not like for like: the report's figure may include plants built by independent producers that sell to PLN, and small or rooftop solar GEM does not track. What GEM shows is that the capacity PLN itself brought online in 2025 was mostly coal and gas, and that GEM sees far less new renewable capacity nationally than the 2,000 MW claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "pipeline",
+   "item": "Planned capacity (RUPTL 2025-2034) against projects GEM can identify for PLN",
+   "year": 2025,
+   "unit": "",
+   "report": "52.83 GW renewable of 69.5 GW to 2034; 3.5 GW of coal in the first five years",
+   "reportRef": "SR 2025 p. 22, 121",
+   "outside": "PLN-held projects under construction or planned: renewable 3,538 MW, gas and oil 12,917 MW, coal 1,200 MW, nuclear 570 MW",
+   "outsideBasis": "GEM, units PLN holds a share in, construction to announced",
+   "source": {
+    "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The plan covers the whole system, and most renewables in it are to be built by independent producers, so GEM's PLN projects are a subset. Most of PLN's own identified pipeline is gas."
+  },
+  {
+   "topic": "transition",
+   "check": "installed",
+   "item": "Installed capacity against GEM's PLN-held units",
+   "year": 2025,
+   "unit": "",
+   "report": "80,189 MW of PLN-owned plants",
+   "reportRef": "SR 2025 p. 104",
+   "outside": "45,931 MW operating, gross (coal 23,321, gas and oil 18,601, hydro 3,829, bioenergy 180)",
+   "outsideBasis": "GEM, operating units PLN holds a share in",
+   "source": {
+    "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "GEM's units cover about 57% of the capacity PLN reports. The rest is likely diesel and small units GEM does not track, and plants GEM does not link to PLN's subsidiaries; not judged."
+  },
+  {
    "topic": "climate-emissions",
    "check": "scope1",
    "item": "Scope 1 emissions against Climate TRACE",

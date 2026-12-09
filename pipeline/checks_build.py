@@ -70,6 +70,52 @@ PROPOSED = {
 }
 
 
+def pln_checks():
+    """PLN's own figures (SR 2025, page-checked) against GEM's power units it holds."""
+    import csv
+    pw = json.loads(Path("lib/power.json").read_text())["companies"]["PLN"]["fuels"]
+    allu = list(csv.DictReader(open("taxonomy/workers-green-jobs/gem/power_units.csv")))
+    # PLN's units: PLN in the parent list, or named as owner where GEM gives no parent
+    units = [u for u in allu if "E100000000537" in (u["parentIds"] or "") or (not u["parentIds"] and re.search(r"\bPLN\b", u["owners"] or ""))]
+    nat25 = sum(float(u["mw"]) for u in allu if u["status"] == "operating" and u["start"] and float(u["start"]) >= 2025 and u["mw"] and u["fuel"] in ("Solar", "Wind", "Hydro", "Geothermal", "Bioenergy"))
+    op = lambda f: pw.get(f, {}).get("operating", {}).get("gross", 0); pl = lambda f: pw.get(f, {}).get("pipeline", {}).get("gross", 0)
+    clean = ("Solar", "Wind", "Hydro", "Geothermal", "Bioenergy")
+    from collections import defaultdict
+    new25 = defaultdict(float)
+    for u in units:
+        if u["status"] == "operating" and u["start"] and float(u["start"]) >= 2025 and u["mw"]: new25[u["fuel"]] += float(u["mw"])
+    ret = sorted({(u["plant"], int(float(u["plannedRetirement"]))) for u in units if u["status"] == "operating" and u["plannedRetirement"] and u["fuel"] == "Coal" and float(u["plannedRetirement"]) <= 2040}, key=lambda x: x[1])
+    ret_mw = sum(float(u["mw"]) for u in units if u["status"] == "operating" and u["plannedRetirement"] and u["fuel"] == "Coal" and float(u["plannedRetirement"]) <= 2040)
+    S = POWER_SRC_GIPT
+    return [
+        {"topic": "transition", "check": "retirement", "item": "Coal plant retirement: report against units with a planned retirement year", "year": 2025, "unit": "",
+         "report": "No retirement schedule; a study on ending coal plants' operating period early is being prepared, and existing plants are being retrofitted to extend their economic life",
+         "reportRef": "SR 2025 p. 138, 260", "outside": f"{ret_mw:,.0f} MW of its operating coal units carry a planned retirement year by 2040: " + "; ".join(f"{p} ({y})" for p, y in ret),
+         "outsideBasis": "GEM, planned retirement year on PLN's operating coal units", "source": S, "label": "differs",
+         "reason": "GEM lists retirement years for named PLN coal units (from announced plans and the transition programme); the report gives no dates and mentions none of these units in connection with retirement (Ombilin appears only for ash reuse, p. 224)."},
+        {"topic": "transition", "check": "added2025", "item": "Capacity added in 2025: renewable claim against PLN-owned units that started in 2025", "year": 2025, "unit": "",
+         "report": "2,000 MW of renewable capacity added in 2025 (on target)", "reportRef": "SR 2025 p. 58",
+         "outside": "PLN-owned units: " + "; ".join(f"{f} {v:,.0f} MW" for f, v in sorted(new25.items(), key=lambda x: -x[1]))
+                    + f". All renewable units GEM lists as starting in 2025 in Indonesia, any owner: {nat25:,.0f} MW",
+         "outsideBasis": "GEM, PLN-owned units with a 2025 start year", "source": S, "label": "outside_estimate",
+         "reason": "Not like for like: the report's figure may include plants built by independent producers that sell to PLN, and small or rooftop solar GEM does not track. "
+                   "What GEM shows is that the capacity PLN itself brought online in 2025 was mostly coal and gas, and that GEM sees far less new renewable capacity nationally than the 2,000 MW claimed."},
+        {"topic": "transition", "check": "pipeline", "item": "Planned capacity (RUPTL 2025-2034) against projects GEM can identify for PLN", "year": 2025, "unit": "",
+         "report": "52.83 GW renewable of 69.5 GW to 2034; 3.5 GW of coal in the first five years", "reportRef": "SR 2025 p. 22, 121",
+         "outside": f"PLN-held projects under construction or planned: renewable {sum(pl(f) for f in clean):,.0f} MW, gas and oil {pl('Gas and oil'):,.0f} MW, coal {pl('Coal'):,.0f} MW, nuclear {pl('Nuclear'):,.0f} MW",
+         "outsideBasis": "GEM, units PLN holds a share in, construction to announced", "source": S, "label": "outside_estimate",
+         "reason": "The plan covers the whole system, and most renewables in it are to be built by independent producers, so GEM's PLN projects are a subset. Most of PLN's own identified pipeline is gas."},
+        {"topic": "transition", "check": "installed", "item": "Installed capacity against GEM's PLN-held units", "year": 2025, "unit": "",
+         "report": "80,189 MW of PLN-owned plants", "reportRef": "SR 2025 p. 104",
+         "outside": f"{sum(op(f) for f in pw):,.0f} MW operating, gross (coal {op('Coal'):,.0f}, gas and oil {op('Gas and oil'):,.0f}, hydro {op('Hydro'):,.0f}, bioenergy {op('Bioenergy'):,.0f})",
+         "outsideBasis": "GEM, operating units PLN holds a share in", "source": S, "label": "outside_estimate",
+         "reason": "GEM's units cover about 57% of the capacity PLN reports. The rest is likely diesel and small units GEM does not track, and plants GEM does not link to PLN's subsidiaries; not judged."},
+    ]
+
+
+POWER_SRC_GIPT = {"label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)", "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/"}
+
+
 def tonnes(raw, unit):
     """Emissions as printed -> tonnes CO2e. Handles 1.047.895,43 / 173,119.39 / 1,237.91 kt."""
     t = re.sub(r"[^\d.,]", "", str(raw).split("*")[0])
@@ -258,7 +304,7 @@ def main():
         e1 = cells(run, t, "EM01"); y1 = max([y for y in YEARS if e1.get(y, {}).get("state") == "ok"], default=None)
         if not (tp.get("consolidated") and y1): continue
         r_1, t_1 = tonnes(e1[y1]["value"], e1[y1].get("unit")), tp["consolidatedByYear"].get(y1, 0)
-        out[t] = [{"topic": "climate-emissions", "check": "scope1", "item": "Scope 1 emissions against Climate TRACE", "year": int(y1), "unit": "tCO2e",
+        out[t] = pln_checks() + [{"topic": "climate-emissions", "check": "scope1", "item": "Scope 1 emissions against Climate TRACE", "year": int(y1), "unit": "tCO2e",
                    "report": round(r_1), "reportRef": e1[y1].get("ref"), "outside": t_1, "gap": round(100 * (r_1 - t_1) / t_1, 1),
                    "outsideBasis": f"Climate TRACE, {tp['consolidated']} power plants held 50% or more", "source": TR_SRC, "label": "outside_estimate",
                    "reason": "Climate TRACE covers the coal, gas and oil plants it can match to PLN through GEM ownership; PLN's Scope 1 also covers diesel units and plants "
