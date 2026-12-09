@@ -17,6 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "reports"
 NAME = re.compile(r"^[A-Z]{3,5}_[A-Z]{2,6}(?:_[A-Z]{2,8})?_\d{4}\.pdf$")      # TICKER_KIND_YEAR.pdf, e.g. BBNI_SR_2024.pdf
 MAX_MB = 95                                                                   # GitHub refuses files over 100 MB
+DL_MB = 400                                                                   # larger downloads are compressed to fit (shrink)
 BROWSER = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf,*/*;q=0.8",
@@ -29,10 +30,21 @@ def opener():
     return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar)), jar
 
 
+def shrink(body):
+    """Recompress an oversized PDF with Ghostscript (images to 150 dpi); text and page numbering are unchanged."""
+    import shutil, subprocess, tempfile
+    if not shutil.which("gs"): return None
+    with tempfile.TemporaryDirectory() as d:
+        src, dst = Path(d) / "in.pdf", Path(d) / "out.pdf"; src.write_bytes(body)
+        r = subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite", "-dPDFSETTINGS=/ebook", f"-sOutputFile={dst}", str(src)],
+                           capture_output=True, timeout=1500)
+        return dst.read_bytes() if r.returncode == 0 and dst.exists() else None
+
+
 def read_all(r):
     """Read until the server stops; a dropped connection returns what arrived so the caller can resume."""
     out = bytearray()
-    while len(out) <= MAX_MB * 1_000_000:
+    while len(out) <= DL_MB * 1_000_000:
         try:
             chunk = r.read(1 << 20)
         except Exception:
@@ -82,7 +94,12 @@ def get_pdf(url, page):
         if st == 200 and body and body.startswith(b"%PDF") and b"%%EOF" not in body[-2048:]:
             print(f"   {how}: PDF has no end marker, treated as incomplete", flush=True); time.sleep(3); continue
         if st == 200 and body and body.startswith(b"%PDF"):
-            if len(body) > MAX_MB * 1_000_000: return None, f"over {MAX_MB} MB, not saved"
+            if len(body) > MAX_MB * 1_000_000:
+                small = shrink(body)
+                if small is None or len(small) > MAX_MB * 1_000_000:
+                    return None, f"over {MAX_MB} MB even after compressing, not saved"
+                print(f"   compressed {len(body) / 1e6:.0f} MB -> {len(small) / 1e6:.0f} MB (images downsampled; text unchanged)", flush=True)
+                body = small
             return body, how
         print(f"   {how}: status {st}, {'not a PDF' if body else note}", flush=True)
         time.sleep(3)
