@@ -5924,9 +5924,9 @@
    "stages": [
     {
      "key": "says",
-     "disclosed": 1,
-     "of": 3,
-     "status": "partial",
+     "disclosed": 3,
+     "of": 4,
+     "status": "evidence",
      "items": [
       {
        "name": "Net-zero target year",
@@ -5937,24 +5937,36 @@
        "source": "report"
       },
       {
-       "name": "Interim emission reduction target",
-       "disclosed": false,
        "id": "TR03",
-       "source": "report"
+       "name": "Interim emission reduction target",
+       "source": "report",
+       "disclosed": true,
+       "value": "127 million t CO2e reduction by 2030 against a 2010 baseline, in support of Indonesia's NDC",
+       "ref": "SR 2025 p. 137",
+       "checked": true
       },
       {
        "name": "Board-level oversight of climate",
        "disclosed": false,
        "id": "CR01",
        "source": "report"
+      },
+      {
+       "id": "PLN-RETIRE",
+       "name": "Coal plant retirement plan",
+       "source": "report",
+       "disclosed": true,
+       "value": "None yet: no coal-fired unit closed in 2025; a study on ending coal plants' operating period early is being prepared under Permen ESDM 10/2025. The assurance statement notes the company is focused on extending existing coal plants' economic life through retrofitting",
+       "ref": "SR 2025 p. 138, 260",
+       "checked": true
       }
      ]
     },
     {
      "key": "funds",
-     "disclosed": 1,
-     "of": 1,
-     "status": "partial",
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence",
      "items": [
       {
        "name": "Low-carbon capital expenditure",
@@ -5983,20 +5995,32 @@
        "value": "Gas and oil 12,917 MW gross (12,917 MW at its share); Hydro 2,893 MW gross (2,893 MW at its share); Coal 1,200 MW gross (930 MW at its share); Nuclear 570 MW gross (570 MW at its share); Geothermal 435 MW gross (415 MW at its share, share unknown for 1 units); Solar 210 MW gross (56 MW at its share, share unknown for 1 units)",
        "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
        "flag": true
+      },
+      {
+       "id": "PLN-RUPTL",
+       "name": "Planned new capacity, electricity plan 2025-2034 (RUPTL)",
+       "source": "report",
+       "disclosed": true,
+       "value": "69.5 GW to 2034, of which 52.83 GW renewable (17.06 GW solar, 11.69 GW hydro, 7.19 GW wind, 5.16 GW geothermal) plus 10.25 GW storage; first five years 27.9 GW including 3.5 GW of coal",
+       "ref": "SR 2025 p. 22, 121",
+       "checked": true
       }
      ]
     },
     {
      "key": "builds",
-     "disclosed": 1,
+     "disclosed": 2,
      "of": 2,
-     "status": "partial",
+     "status": "evidence",
      "items": [
       {
-       "name": "Renewable generating capacity",
-       "disclosed": false,
        "id": "X06",
-       "source": "report"
+       "name": "Renewable generating capacity",
+       "source": "report",
+       "disclosed": true,
+       "value": "Renewable share of electricity 15.75% in 2025 (14.10% in 2024); 2,000 MW of renewable capacity added in 2025; total installed capacity of PLN-owned plants 80,189 MW",
+       "ref": "SR 2025 p. 58, 104, 129",
+       "checked": true
       },
       {
        "name": "Renewable energy consumed",
@@ -6042,29 +6066,35 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
+     "disclosed": 1,
      "of": 1,
-     "status": "none",
+     "status": "partial",
      "items": [
       {
-       "name": "Employees in non-coal businesses",
-       "disclosed": false,
-       "id": "X05",
-       "source": "report"
+       "id": "PLN-JOBS",
+       "name": "Jobs created by transition projects",
+       "source": "report",
+       "disclosed": true,
+       "value": "About 400 construction jobs at the Saguling floating solar plant",
+       "ref": "SR 2025 p. 138",
+       "checked": true
       }
      ]
     },
     {
      "key": "trains",
-     "disclosed": 0,
+     "disclosed": 1,
      "of": 1,
-     "status": "none",
+     "status": "partial",
      "items": [
       {
-       "name": "Reskilling or redeployment for coal workers",
-       "disclosed": false,
        "id": "X03",
-       "source": "report"
+       "name": "Reskilling or redeployment for coal workers",
+       "source": "report",
+       "disclosed": true,
+       "value": "Commits to redeploy employees affected by any early coal plant shutdown instead of dismissing them; no layoffs from the transition to end-2025; climate change training of trainers in December 2025",
+       "ref": "SR 2025 p. 138",
+       "checked": true
       }
      ]
     },
@@ -6094,9 +6124,9 @@
     },
     {
      "key": "results",
-     "disclosed": 1,
+     "disclosed": 2,
      "of": 2,
-     "status": "partial",
+     "status": "evidence",
      "items": [
       {
        "name": "Scope 1 emissions",
@@ -6122,10 +6152,13 @@
        "source": "report"
       },
       {
-       "name": "Emissions data independently assured",
-       "disclosed": false,
        "id": "EM15",
-       "source": "report"
+       "name": "Emissions data independently assured",
+       "source": "report",
+       "disclosed": true,
+       "value": "Yes, moderate assurance (AA1000AS v3, Type 2) covering climate management, by PT Sejahtera Rambah Asia",
+       "ref": "SR 2025 p. 257, 258",
+       "checked": true
       }
      ]
     }

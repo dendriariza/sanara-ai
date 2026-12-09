@@ -99,13 +99,23 @@ LENDERS = {}
 # PLN, the state electricity utility, runs on the same ladder without the coal-mining datapoints: no mines, no mine land, and
 # its workforce is not in the Workers and Green Jobs reading
 UTILITIES = {"PLN"}
+# PLN figures the automated reading missed, read from the pages named (SR 2025); they replace an empty row with the same id or are added
+PAGE_READ = {"PLN": {
+    "says": [("TR03", "Interim emission reduction target", "127 million t CO2e reduction by 2030 against a 2010 baseline, in support of Indonesia's NDC", "SR 2025 p. 137"),
+             ("PLN-RETIRE", "Coal plant retirement plan", "None yet: no coal-fired unit closed in 2025; a study on ending coal plants' operating period early is being prepared under Permen ESDM 10/2025. The assurance statement notes the company is focused on extending existing coal plants' economic life through retrofitting", "SR 2025 p. 138, 260")],
+    "funds": [("PLN-RUPTL", "Planned new capacity, electricity plan 2025-2034 (RUPTL)", "69.5 GW to 2034, of which 52.83 GW renewable (17.06 GW solar, 11.69 GW hydro, 7.19 GW wind, 5.16 GW geothermal) plus 10.25 GW storage; first five years 27.9 GW including 3.5 GW of coal", "SR 2025 p. 22, 121")],
+    "builds": [("X06", "Renewable generating capacity", "Renewable share of electricity 15.75% in 2025 (14.10% in 2024); 2,000 MW of renewable capacity added in 2025; total installed capacity of PLN-owned plants 80,189 MW", "SR 2025 p. 58, 104, 129")],
+    "hires": [("PLN-JOBS", "Jobs created by transition projects", "About 400 construction jobs at the Saguling floating solar plant", "SR 2025 p. 138")],
+    "results": [("EM15", "Emissions data independently assured", "Yes, moderate assurance (AA1000AS v3, Type 2) covering climate management, by PT Sejahtera Rambah Asia", "SR 2025 p. 257, 258")],
+    "trains": [("X03", "Reskilling or redeployment for coal workers", "Commits to redeploy employees affected by any early coal plant shutdown instead of dismissing them; no layoffs from the transition to end-2025; climate change training of trainers in December 2025", "SR 2025 p. 138")],
+}}
 NAMES = {"PLN": "PLN (Perusahaan Listrik Negara)"}
 
 
 def applies(t, src, i):
     if t not in UTILITIES: return True
     # mining-only questions: coal output, mine closure, mining provinces, mine methane, non-coal revenue and capex (a utility's whole business is power)
-    return not (src in ("wgj", "rc", "gem", "reg", "esco") or i in ("OP01", "X01", "X12", "EM10", "X04a", "X04b", "X07", "TR08"))
+    return not (src in ("wgj", "rc", "gem", "reg", "esco") or i in ("OP01", "X01", "X12", "EM10", "X04a", "X04b", "X07", "TR08", "X05"))
 
 
 def power_rows(t, what, p):
@@ -233,6 +243,11 @@ def main():
                         top = ds[0]
                         rows.append({"id": "EXPOSURE", "name": "Most coal-dependent district where it mines", "source": "outside", "disclosed": True,
                                      "value": f"{top['name']}: coal mines are {top['share']}% of district employment", "ref": SRC["reg"]})
+            for i, nm, v, ref in PAGE_READ.get(t, {}).get(key, []):
+                row = {"id": i, "name": nm, "source": "report", "disclosed": True, "value": v, "ref": ref, "checked": True}
+                hit = next((k for k, r in enumerate(rows) if r["id"] == i), None)
+                if hit is None: rows.append(row)
+                else: rows[hit] = row
             # the same fact read by two modules (renewable capacity, non-coal revenue) counts once
             by = {r["id"]: r for r in rows}
             rows = [r for r in rows if not (r["id"] in SAME and (not r["disclosed"] or r.get("held")) and SAME[r["id"]] in by) and not (r["id"] in SAME and r["disclosed"] and by.get(SAME[r["id"]], {}).get("value") == r.get("value"))]
