@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: P) {
 /** A company tab: one topic, the checks, or the documents and data behind them. */
 export default async function CompanyTab({ params }: P) {
   const { ticker, tab } = await params; const topics = topicsOf(ticker);
-  if (!topics.length) notFound();
+  if (!topics.length && !txFor(ticker)) notFound();
   const topic = topics.find((x) => x.set.slug === tab);
   if (topic) return <CompanyShell ticker={ticker} tab={tab}><TopicSections topic={topic} checks={checksFor(ticker, tab)} /></CompanyShell>;
   if (tab === "transition" && txFor(ticker)) return <CompanyShell ticker={ticker} tab={tab}><TransitionLadder ticker={ticker} /></CompanyShell>;

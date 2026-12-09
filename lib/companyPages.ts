@@ -1,3 +1,4 @@
+import { TX } from "@/lib/transition";
 import checksFile from "@/lib/checks.json";
 import regionalFile from "@/lib/wgj/regional.json";
 import { SETS, type Analysis, type AnalysisSet } from "@/lib/analysisData";
@@ -33,6 +34,8 @@ export const lensFor = (c: Chart) => Object.keys(c.lenses)[0] ?? "";
 export type Topic = { set: AnalysisSet; an: Analysis };
 export const topicsOf = (ticker: string): Topic[] =>
   SETS.flatMap((set) => { const an = set.data[ticker.toUpperCase()]; return an ? [{ set, an }] : []; });
-export const allTickers = () => [...new Set(SETS.flatMap((s) => Object.keys(s.data)))];
-export const nameOf = (ticker: string) => topicsOf(ticker)[0]?.an.company.name ?? ticker.toUpperCase();
+export const allTickers = () => [...new Set([...SETS.flatMap((s) => Object.keys(s.data)), ...Object.keys(TX.companies)])];
+export const nameOf = (ticker: string) => topicsOf(ticker)[0]?.an.company.name ?? TX.companies[ticker.toUpperCase()]?.name ?? ticker.toUpperCase();
+/** Companies read only for the transition ladder (PLN): no topic pages, a fixed industry line. */
+export const industryOf = (ticker: string) => topicsOf(ticker)[0]?.an.company.industry ?? (TX.companies[ticker.toUpperCase()]?.kind === "utility" ? "Electric utility · state-owned, not listed" : "");
 export const checksFor = (ticker: string, topic?: string) => (CHECKS[ticker.toUpperCase()] ?? []).filter((c) => !topic || c.topic === topic);

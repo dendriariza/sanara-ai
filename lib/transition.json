@@ -39,6 +39,7 @@
  "companies": {
   "AADI": {
    "name": "AADI",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -420,6 +421,7 @@
   },
   "ADMR": {
    "name": "ADMR",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -768,6 +770,7 @@
   },
   "ADRO": {
    "name": "ADRO",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -1183,6 +1186,7 @@
   },
   "BUMI": {
    "name": "BUMI",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -1532,6 +1536,7 @@
   },
   "BYAN": {
    "name": "BYAN",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -1930,6 +1935,7 @@
   },
   "CUAN": {
    "name": "CUAN",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -2294,6 +2300,7 @@
   },
   "DOID": {
    "name": "DOID",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -2639,6 +2646,7 @@
   },
   "DSSA": {
    "name": "DSSA",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -3107,6 +3115,7 @@
   },
   "GEMS": {
    "name": "GEMS",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -3508,6 +3517,7 @@
   },
   "HRUM": {
    "name": "HRUM",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -3931,6 +3941,7 @@
   },
   "INDY": {
    "name": "INDY",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -4331,6 +4342,7 @@
   },
   "ITMG": {
    "name": "ITMG",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -4816,6 +4828,7 @@
   },
   "KKGI": {
    "name": "KKGI",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -5176,6 +5189,7 @@
   },
   "MBAP": {
    "name": "MBAP",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -5583,6 +5597,7 @@
   },
   "MYOH": {
    "name": "MYOH",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -5903,8 +5918,222 @@
     }
    ]
   },
+  "PLN": {
+   "name": "PLN (Perusahaan Listrik Negara)",
+   "kind": "utility",
+   "stages": [
+    {
+     "key": "says",
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Net-zero target year",
+       "disclosed": true,
+       "value": "2060 (national target)",
+       "ref": "SR 2025 p. 22",
+       "id": "TR01",
+       "source": "report"
+      },
+      {
+       "name": "Interim emission reduction target",
+       "disclosed": false,
+       "id": "TR03",
+       "source": "report"
+      },
+      {
+       "name": "Board-level oversight of climate",
+       "disclosed": false,
+       "id": "CR01",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "funds",
+     "disclosed": 1,
+     "of": 1,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Low-carbon capital expenditure",
+       "disclosed": true,
+       "value": "Rp10.23 trillion",
+       "year": 2025,
+       "ref": "SR 2025 p. 24",
+       "series": [
+        {
+         "year": 2024,
+         "value": "Rp10.07 trillion"
+        },
+        {
+         "year": 2025,
+         "value": "Rp10.23 trillion"
+        }
+       ],
+       "id": "TR10",
+       "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Gas and oil 12,917 MW gross (12,917 MW at its share); Hydro 2,893 MW gross (2,893 MW at its share); Coal 1,200 MW gross (930 MW at its share); Nuclear 570 MW gross (570 MW at its share); Geothermal 435 MW gross (415 MW at its share, share unknown for 1 units); Solar 210 MW gross (56 MW at its share, share unknown for 1 units)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": true
+      }
+     ]
+    },
+    {
+     "key": "builds",
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Renewable generating capacity",
+       "disclosed": false,
+       "id": "X06",
+       "source": "report"
+      },
+      {
+       "name": "Renewable energy consumed",
+       "disclosed": true,
+       "value": "82.752.201 GigaJoule (GJ)",
+       "year": 2025,
+       "ref": "SR 2025 p. 6",
+       "series": [
+        {
+         "year": 2023,
+         "value": "48.787.114 GigaJoule (GJ)"
+        },
+        {
+         "year": 2024,
+         "value": "64.793.688 GigaJoule (GJ)"
+        },
+        {
+         "year": 2025,
+         "value": "82.752.201 GigaJoule (GJ)"
+        }
+       ],
+       "id": "EN06",
+       "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Coal 23,321 MW gross (19,446 MW at its share); Gas and oil 18,601 MW gross (18,544 MW at its share); Hydro 3,829 MW gross (3,121 MW at its share, share unknown for 8 units); Bioenergy 180 MW gross (180 MW at its share)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-CAPTIVE",
+       "name": "Coal plants powering its own industry, such as smelters (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Purwakarta Indorama power station (textiles): 60 MW, operating",
+       "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
+       "flag": true
+      }
+     ]
+    },
+    {
+     "key": "hires",
+     "disclosed": 0,
+     "of": 1,
+     "status": "none",
+     "items": [
+      {
+       "name": "Employees in non-coal businesses",
+       "disclosed": false,
+       "id": "X05",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "trains",
+     "disclosed": 0,
+     "of": 1,
+     "status": "none",
+     "items": [
+      {
+       "name": "Reskilling or redeployment for coal workers",
+       "disclosed": false,
+       "id": "X03",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "where",
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Local hire share",
+       "disclosed": false,
+       "id": "X09",
+       "source": "report"
+      },
+      {
+       "name": "Collective labour agreement coverage",
+       "disclosed": true,
+       "value": "100 %",
+       "year": 2025,
+       "ref": "SR 2025 p. 90",
+       "series": null,
+       "id": "X10",
+       "source": "report"
+      }
+     ]
+    },
+    {
+     "key": "results",
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial",
+     "items": [
+      {
+       "name": "Scope 1 emissions",
+       "disclosed": true,
+       "value": "162,88 Million Tons of CO2eq",
+       "year": 2025,
+       "ref": "SR 2025 p. 133",
+       "series": [
+        {
+         "year": 2023,
+         "value": "150,68 Million Tons of CO2eq"
+        },
+        {
+         "year": 2024,
+         "value": "156,31 Million Tons of CO2eq"
+        },
+        {
+         "year": 2025,
+         "value": "162,88 Million Tons of CO2eq"
+        }
+       ],
+       "id": "EM01",
+       "source": "report"
+      },
+      {
+       "name": "Emissions data independently assured",
+       "disclosed": false,
+       "id": "EM15",
+       "source": "report"
+      }
+     ]
+    }
+   ]
+  },
   "PTBA": {
    "name": "PTBA",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -6342,6 +6571,7 @@
   },
   "PTRO": {
    "name": "PTRO",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -6694,6 +6924,7 @@
   },
   "SMMT": {
    "name": "SMMT",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",
@@ -7014,6 +7245,7 @@
   },
   "UNTR": {
    "name": "UNTR",
+   "kind": "coal",
    "stages": [
     {
      "key": "says",

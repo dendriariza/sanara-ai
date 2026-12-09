@@ -14,7 +14,8 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from gem_build import ENTITIES
+from gem_build import ENTITIES as _E
+ENTITIES = {**_E, "PLN": ["PT PLN (Persero)"]}   # the state utility: power only, not listed
 
 DIR = Path("taxonomy/climate-emissions/trace"); OUT = Path("lib/trace.json")
 YEARS = ["2021", "2022", "2023", "2024", "2025"]   # 2026 is a part year

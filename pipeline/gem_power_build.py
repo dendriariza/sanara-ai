@@ -23,7 +23,8 @@ from pathlib import Path
 import openpyxl
 
 sys.path.insert(0, str(Path(__file__).parent))
-from gem_build import ENTITIES   # the same listed-entity names used for the mines
+from gem_build import ENTITIES as _E
+ENTITIES = {**_E, "PLN": ["PT PLN (Persero)"]}   # the state utility: power only, not listed   # the same listed-entity names used for the mines
 
 COUNTRY = "Indonesia"
 OUT = Path("taxonomy/workers-green-jobs/gem"); LIB = Path("lib/power.json")
@@ -156,6 +157,7 @@ def main():
         top = max(ps, key=lambda x: x[1] or 0)[0]
         if top == PLN: return "PLN (state)"
         for t in ENTITIES:
+            if t == "PLN": continue   # PLN has its own group
             if top in roots[t] or top in below[t]: return "Listed coal companies we track"
         hq = (ents.get(top) or {}).get("Headquarters Country") or ""
         if hq == "Indonesia": return "Other Indonesian owners"

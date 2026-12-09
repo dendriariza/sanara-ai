@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: P) { const { ticker } = await
 /** Company overview: the headline figures of every topic, and what the outside checks found. */
 export default async function CompanyOverview({ params }: P) {
   const { ticker } = await params; const topics = topicsOf(ticker);
-  if (!topics.length) notFound();
+  if (!topics.length && !txFor(ticker)) notFound();
   const t = ticker.toLowerCase(); const checks = checksFor(ticker);
   const count = (k: string) => checks.filter((c) => c.label === k).length;
   return (

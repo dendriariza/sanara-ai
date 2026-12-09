@@ -396,6 +396,100 @@
    "captiveCoal": [],
    "units": 0,
    "entityFound": true
+  },
+  "PLN": {
+   "fuels": {
+    "Solar": {
+     "pipeline": {
+      "gross": 210,
+      "equity": 56,
+      "unknownShare": 1
+     }
+    },
+    "Geothermal": {
+     "pipeline": {
+      "gross": 435,
+      "equity": 415,
+      "unknownShare": 1
+     }
+    },
+    "Hydro": {
+     "operating": {
+      "gross": 3829,
+      "equity": 3121,
+      "unknownShare": 8
+     },
+     "pipeline": {
+      "gross": 2893,
+      "equity": 2893,
+      "unknownShare": 0
+     }
+    },
+    "Coal": {
+     "operating": {
+      "gross": 23321,
+      "equity": 19446,
+      "unknownShare": 0
+     },
+     "pipeline": {
+      "gross": 1200,
+      "equity": 930,
+      "unknownShare": 0
+     }
+    },
+    "Nuclear": {
+     "pipeline": {
+      "gross": 570,
+      "equity": 570,
+      "unknownShare": 0
+     }
+    },
+    "Gas and oil": {
+     "pipeline": {
+      "gross": 12917,
+      "equity": 12917,
+      "unknownShare": 0
+     },
+     "operating": {
+      "gross": 18601,
+      "equity": 18544,
+      "unknownShare": 0
+     }
+    },
+    "Bioenergy": {
+     "operating": {
+      "gross": 180,
+      "equity": 180,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [
+    {
+     "id": "G100000113843",
+     "plant": "Purwakarta Indorama power station",
+     "unit": "Unit 1",
+     "mw": 30.0,
+     "status": "operating",
+     "captive": "textiles",
+     "share": 1.0,
+     "province": "Jawa",
+     "start": 2006.0
+    },
+    {
+     "id": "G100000113844",
+     "plant": "Purwakarta Indorama power station",
+     "unit": "Unit 2",
+     "mw": 30.0,
+     "status": "operating",
+     "captive": "textiles",
+     "share": 1.0,
+     "province": "Jawa",
+     "start": 2006.0
+    }
+   ],
+   "units": 389,
+   "entityFound": true
   }
  },
  "national": {

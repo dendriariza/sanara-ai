@@ -96,6 +96,17 @@ def run_item(run, t, i):
 
 LENDERS = {}
 
+# PLN, the state electricity utility, runs on the same ladder without the coal-mining datapoints: no mines, no mine land, and
+# its workforce is not in the Workers and Green Jobs reading
+UTILITIES = {"PLN"}
+NAMES = {"PLN": "PLN (Perusahaan Listrik Negara)"}
+
+
+def applies(t, src, i):
+    if t not in UTILITIES: return True
+    # mining-only questions: coal output, mine closure, mining provinces, mine methane, non-coal revenue and capex (a utility's whole business is power)
+    return not (src in ("wgj", "rc", "gem", "reg", "esco") or i in ("OP01", "X01", "X12", "EM10", "X04a", "X04b", "X07", "TR08"))
+
 
 def power_rows(t, what, p):
     """Outside rows from GEM's Global Integrated Power and Coal Plant trackers: power it holds a share in, by fuel and stage."""
@@ -178,7 +189,7 @@ def main():
         for d in b["deals"]:
             for u in d.get("units", []): LENDERS.setdefault(u, set()).add(f"{b['name']} ({d['year']})" if d["year"] else b["name"]); esco = json.loads(ESCO.read_text())
     wg = W.load_all(); wg = wg[0] if isinstance(wg, tuple) else wg
-    tickers = sorted(set(tx) & set(wg))
+    tickers = sorted(set(tx) & (set(wg) | UTILITIES))
     out = {"stages": [{"key": k, "name": n, "question": q} for k, n, q, _ in STAGES], "companies": {}}
     for t in tickers:
         stages = []
@@ -186,6 +197,7 @@ def main():
             rows = []
             for src, i in items:
                 if src == "rc" and rc is None: continue
+                if not applies(t, src, i): continue
                 if src in ("tx", "ce", "rc"):
                     it = run_item({"tx": tx, "ce": ce, "rc": rc}[src], t, i)
                     if src == "rc" and (t, i) in FIX:
@@ -231,13 +243,14 @@ def main():
             # count questions, not items: a climate item and the transition item asking the same thing are one question
             groups = {}
             for src, i in items:
+                if not applies(t, src, i): continue
                 if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None): groups.setdefault(SAME.get(i, i), False)
             for r in rows:
                 if r["source"] == "report" and r["disclosed"]: groups[SAME.get(r["id"], r["id"])] = True
             n, of = sum(groups.values()), len(groups)
             status = "none" if n == 0 else "partial" if n < max(2, of // 2) else "evidence"
             stages.append({"key": key, "disclosed": n, "of": of, "status": status, "items": rows})
-        out["companies"][t] = {"name": t, "stages": stages}
+        out["companies"][t] = {"name": NAMES.get(t, t), "kind": "utility" if t in UTILITIES else "coal", "stages": stages}
         print(t, " ".join(f"{s['key']} {s['disclosed']}/{s['of']}" for s in stages))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
 

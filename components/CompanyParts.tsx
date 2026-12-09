@@ -3,16 +3,16 @@ import type { ReactNode } from "react";
 import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
 import { STATUS, TX, txFor } from "@/lib/transition";
-import { LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
+import { industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
 
 /** The shell every company tab shares: the existing page head, with the company's tabs in the existing switch style. */
 export function CompanyShell({ ticker, tab, children }: { ticker: string; tab: string; children: ReactNode }) {
   const t = ticker.toLowerCase(); const topics = topicsOf(ticker); const an = topics[0]?.an;
   const tabs = [{ key: "", name: "Overview" }, ...(txFor(ticker) ? [{ key: "transition", name: "Transition" }] : []), ...topics.map((x) => ({ key: x.set.slug, name: x.set.name })), { key: "checks", name: "Checks" }, { key: "data", name: "Documents and data" }];
   return (
-    <BrandPage active="Companies" wide kicker={<><Link href="/companies/">Companies</Link> / {an?.company.industry ?? topics[0]?.set.industry ?? ""}</>}
+    <BrandPage active="Companies" wide kicker={<><Link href="/companies/">Companies</Link> / {industryOf(ticker) || topics[0]?.set.industry || ""}</>}
       title={<>{nameOf(ticker)} <span className="b-em" style={{ color: "var(--lime)" }}>{ticker.toUpperCase()}</span></>}
-      meta={an ? <>Years {Math.min(...topics.map((x) => x.an.years[0]))} to {Math.max(...topics.map((x) => x.an.years[1]))}<br />Updated {an.updated}<br /><b>Not reviewed</b></> : undefined}>
+      meta={an ? <>Years {Math.min(...topics.map((x) => x.an.years[0]))} to {Math.max(...topics.map((x) => x.an.years[1]))}<br />Updated {an.updated}<br /><b>Not reviewed</b></> : <>Sustainability Report 2025<br /><b>Not reviewed</b></>}>
       <nav className="an-switch" aria-label="Company sections">
         {tabs.map((x) => <Link key={x.key} href={`/companies/${t}/${x.key ? x.key + "/" : ""}`} className={x.key === tab ? "active" : undefined} scroll={false}>{x.name}</Link>)}
       </nav>
@@ -94,6 +94,7 @@ export function TransitionLadder({ ticker }: { ticker: string }) {
     <>
       <h3 className="ds-h">Is it moving away from coal? Seven stages</h3>
       <p className="ds-note" style={{ marginTop: -6 }}>A company that is transitioning would say so, fund it, build it, hire for it, train for it and change where its people work, and the results would show. Each box counts what the company’s own report gives for that stage; <span className="an-label an-label-outside_estimate">Outside estimate</span> and <span className="an-label an-label-pending">Context</span> rows come from other sources and are never counted. Not disclosed means the report does not print it, not that it does not happen.</p>
+      {c.kind === "utility" && <p className="ds-note">A state electricity utility, read on the same seven stages without the coal-mining questions (coal output, mine closure, mining provinces, mine methane, non-coal revenue). Its coal is in the power plants it owns, under Builds and Funds.</p>}
       <TransitionScore ticker={ticker} here />
       {c.stages.map((s, i) => (
         <section key={s.key} id={s.key}>

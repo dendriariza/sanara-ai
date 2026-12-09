@@ -2802,5 +2802,25 @@
    "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
    "outside": 1
   }
+ ],
+ "PLN": [
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 162880000,
+   "reportRef": "SR 2025 p. 133",
+   "outside": 67283371,
+   "gap": 142.1,
+   "outsideBasis": "Climate TRACE, 59 power plants held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "Climate TRACE covers the coal, gas and oil plants it can match to PLN through GEM ownership; PLN's Scope 1 also covers diesel units and plants GEM does not attribute to it, so the report is expected to be higher. Not like for like, so no match is claimed."
+  }
  ]
 }

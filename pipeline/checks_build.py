@@ -252,6 +252,17 @@ def main():
         out[t] = rows
         lab = {k: sum(r["label"] == k for r in rows) for k in order}
         print(f"{t}: {lab}")
+    # ---- PLN: no mines; Scope 1 against Climate TRACE's figure for the power plants it consolidates
+    for t in ("PLN",):
+        tp = tr["companies"].get(t, {}).get("plants", {})
+        e1 = cells(run, t, "EM01"); y1 = max([y for y in YEARS if e1.get(y, {}).get("state") == "ok"], default=None)
+        if not (tp.get("consolidated") and y1): continue
+        r_1, t_1 = tonnes(e1[y1]["value"], e1[y1].get("unit")), tp["consolidatedByYear"].get(y1, 0)
+        out[t] = [{"topic": "climate-emissions", "check": "scope1", "item": "Scope 1 emissions against Climate TRACE", "year": int(y1), "unit": "tCO2e",
+                   "report": round(r_1), "reportRef": e1[y1].get("ref"), "outside": t_1, "gap": round(100 * (r_1 - t_1) / t_1, 1),
+                   "outsideBasis": f"Climate TRACE, {tp['consolidated']} power plants held 50% or more", "source": TR_SRC, "label": "outside_estimate",
+                   "reason": "Climate TRACE covers the coal, gas and oil plants it can match to PLN through GEM ownership; PLN's Scope 1 also covers diesel units and plants "
+                             "GEM does not attribute to it, so the report is expected to be higher. Not like for like, so no match is claimed."}]
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 
