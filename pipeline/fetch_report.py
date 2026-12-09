@@ -35,7 +35,7 @@ def shrink(body):
     import shutil, subprocess, tempfile
     if not shutil.which("gs"): return None
     with tempfile.TemporaryDirectory() as d:
-        src, dst = Path(d) / "in.pdf", Path(d) / "out.pdf"; src.write_bytes(body)
+        src, dst = pathlib.Path(d) / "in.pdf", pathlib.Path(d) / "out.pdf"; src.write_bytes(body)
         r = subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite", "-dPDFSETTINGS=/ebook", f"-sOutputFile={dst}", str(src)],
                            capture_output=True, timeout=1500)
         return dst.read_bytes() if r.returncode == 0 and dst.exists() else None
