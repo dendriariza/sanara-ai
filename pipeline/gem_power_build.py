@@ -145,7 +145,7 @@ def main():
         fuels = {f: {s: {k: round(v) if k != "unknownShare" else v for k, v in d.items()} for s, d in st.items()} for f, st in by.items()}
         cap = [u for u in mine if u["fuel"] == "Coal" and u["captive"] and (u["status"] in OPERATING | PIPELINE)]
         comp[t] = {"fuels": fuels,
-                   "captiveCoal": [{k: u[k] for k in ("plant", "unit", "mw", "status", "captive", "share", "province", "start")} for u in sorted(cap, key=lambda x: (x["status"], x["plant"]))],
+                   "captiveCoal": [{k: u[k] for k in ("id", "plant", "unit", "mw", "status", "captive", "share", "province", "start")} for u in sorted(cap, key=lambda x: (x["status"], x["plant"]))],
                    "units": len(mine), "entityFound": bool(roots[t])}
         if mine: print(t, {f: {s: (d["gross"], d["equity"]) for s, d in st.items()} for f, st in fuels.items()}, f"captive coal {len(cap)}", file=sys.stderr)
 
@@ -195,20 +195,21 @@ def main():
              "Close Year", "This Financier's Total Financing per Transaction", "Plant name", "Unit name", "Status", "Capacity (MW)", "Owner", "Parent", "Captive", "GEM unit/phase ID", "Wiki URL"]
     with open(OUT / "coal_finance.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fcols, extrasaction="ignore"); w.writeheader(); w.writerows(fin)
-    deals = {}
+    deals, dunits = {}, defaultdict(set)
     for r in fin:   # one row per financier, plant, year and finance type (GEM repeats a deal per unit)
         k = (r["Financier"], r["Plant name"], r["Close Year"], r["Type of Finance"])
         if k not in deals: deals[k] = r
+        dunits[k].add(r["GEM unit/phase ID"])
     byc = defaultdict(lambda: {"plants": set(), "deals": 0, "since2021": 0})
     banks = defaultdict(lambda: {"plants": set(), "deals": [], "known": 0.0, "unknownAmount": 0, "type": None})
     for (fn, plant, yr, typ), r in deals.items():
-        c = r["Financier Country/Area"] or "Unknown"; y = num(yr)
+        fn0 = fn; c = r["Financier Country/Area"] or "Unknown"; y = num(yr)
         byc[c]["plants"].add(plant); byc[c]["deals"] += 1; byc[c]["since2021"] += bool(y and y >= 2021)
         if c == COUNTRY and fn and BANK.search(fn):
             fn = re.sub(r"\s+", " ", fn).strip(); fn = ALIAS.get(fn, fn); b = banks[fn]; b["plants"].add(plant); b["type"] = r["Financier Type"]; amt = num(r["This Financier's Total Financing per Transaction"])
             if amt: b["known"] += amt
             else: b["unknownAmount"] += 1
-            b["deals"].append({"plant": plant, "year": int(y) if y else None, "type": typ, "usd": amt, "captive": r.get("Captive") or None,
+            b["deals"].append({"plant": plant, "units": sorted(dunits[(fn0, plant, yr, typ)]), "year": int(y) if y else None, "type": typ, "usd": amt, "captive": r.get("Captive") or None,
                                "plantStatus": r["Status"], "owner": r["Owner"], "parent": r["Parent"]})
     finance = {"byCountry": sorted(({"country": c, "plants": len(v["plants"]), "deals": v["deals"], "since2021": v["since2021"]} for c, v in byc.items()), key=lambda x: -x["deals"]),
                "banks": sorted(({"name": k, "type": v["type"], "plants": len(v["plants"]), "dealCount": len(v["deals"]), "knownUsd": round(v["known"]), "unknownAmount": v["unknownAmount"],

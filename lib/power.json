@@ -31,6 +31,7 @@
    },
    "captiveCoal": [
     {
+     "id": "G100001092190",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase II Unit 2",
      "mw": 150.0,
@@ -41,6 +42,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100001092191",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase II Unit 3",
      "mw": 380.0,
@@ -51,6 +53,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100001092192",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase II Unit 4",
      "mw": 380.0,
@@ -61,6 +64,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100000115748",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase I Unit 1",
      "mw": 150.0,
@@ -71,6 +75,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100001052602",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase I Unit 2",
      "mw": 150.0,
@@ -81,6 +86,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100001052603",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase I Unit 3",
      "mw": 380.0,
@@ -91,6 +97,7 @@
      "start": 2025.0
     },
     {
+     "id": "G100001052604",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase I Unit 4",
      "mw": 380.0,
@@ -101,6 +108,7 @@
      "start": 2025.0
     },
     {
+     "id": "G100000115905",
      "plant": "AlamTri Aluminum Smelter power station",
      "unit": "Phase II Unit 1",
      "mw": 150.0,
@@ -111,6 +119,7 @@
      "start": 2026.0
     },
     {
+     "id": "G100000109792",
      "plant": "Tabalong Wisesa power station",
      "unit": "Unit 1",
      "mw": 30.0,
@@ -121,6 +130,7 @@
      "start": 2013.0
     },
     {
+     "id": "G100000109793",
      "plant": "Tabalong Wisesa power station",
      "unit": "Unit 2",
      "mw": 30.0,
@@ -184,6 +194,7 @@
    },
    "captiveCoal": [
     {
+     "id": "G100000115270",
      "plant": "Weda Bay power station",
      "unit": "Unit 7",
      "mw": 380.0,
@@ -253,6 +264,7 @@
    },
    "captiveCoal": [
     {
+     "id": "G100001094663",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 1",
      "mw": 200.0,
@@ -263,6 +275,7 @@
      "start": 2028.0
     },
     {
+     "id": "G100001094664",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 2",
      "mw": 200.0,
@@ -273,6 +286,7 @@
      "start": 2028.0
     },
     {
+     "id": "G100001094665",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 3",
      "mw": 200.0,
@@ -283,6 +297,7 @@
      "start": 2028.0
     },
     {
+     "id": "G100001094666",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 4",
      "mw": 200.0,
@@ -293,6 +308,7 @@
      "start": 2028.0
     },
     {
+     "id": "G100001094667",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 5",
      "mw": 200.0,
@@ -303,6 +319,7 @@
      "start": 2028.0
     },
     {
+     "id": "G100001094668",
      "plant": "Mempawah SGAR power station",
      "unit": "Unit 6",
      "mw": 200.0,
@@ -360,6 +377,7 @@
    },
    "captiveCoal": [
     {
+     "id": "G100001090880",
      "plant": "East Halmahera power station",
      "unit": "--",
      "mw": 680.0,
@@ -953,6 +971,10 @@
     "deals": [
      {
       "plant": "Bangko Tengah power station",
+      "units": [
+       "G100000100510",
+       "G100000100511"
+      ],
       "year": 2024,
       "type": "Refinancing loan",
       "usd": 1270000000.0,
@@ -963,6 +985,12 @@
      },
      {
       "plant": "AlamTri Aluminum Smelter power station",
+      "units": [
+       "G100000115748",
+       "G100001052602",
+       "G100001052603",
+       "G100001052604"
+      ],
       "year": 2023,
       "type": "Loan",
       "usd": 133000000.0,
@@ -973,6 +1001,15 @@
      },
      {
       "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "units": [
+       "G100000115067",
+       "G100000115068",
+       "G100000115069",
+       "G100000115070",
+       "G100000115126",
+       "G100000115127",
+       "G100000115359"
+      ],
       "year": 2021,
       "type": "Loan",
       "usd": null,
@@ -983,6 +1020,10 @@
      },
      {
       "plant": "Banten Suralaya power station",
+      "units": [
+       "G100000100538",
+       "G100000113472"
+      ],
       "year": 2020,
       "type": "Loan",
       "usd": 105730000.0,
@@ -993,6 +1034,10 @@
      },
      {
       "plant": "Sulut-3 power station",
+      "units": [
+       "G100000109687",
+       "G100000109688"
+      ],
       "year": 2018,
       "type": "Loan",
       "usd": 210000000.0,
@@ -1003,6 +1048,10 @@
      },
      {
       "plant": "Sulbagut-1 power station",
+      "units": [
+       "G100000109670",
+       "G100000109671"
+      ],
       "year": 2017,
       "type": "Loan",
       "usd": 210000000.0,
@@ -1013,6 +1062,10 @@
      },
      {
       "plant": "Kalselteng-1 power station",
+      "units": [
+       "G100000105484",
+       "G100000105485"
+      ],
       "year": 2016,
       "type": "Loan",
       "usd": 250000000.0,
@@ -1023,6 +1076,10 @@
      },
      {
       "plant": "East Halmahera power station",
+      "units": [
+       "G100000113973",
+       "G100000113974"
+      ],
       "year": 2012,
       "type": "Loan",
       "usd": null,
@@ -1033,6 +1090,10 @@
      },
      {
       "plant": "Tonasa Cement Plant power station",
+      "units": [
+       "G100000110240",
+       "G100000110241"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 149820000.0,
@@ -1043,6 +1104,10 @@
      },
      {
       "plant": "Banjarsari power station",
+      "units": [
+       "G100000100519",
+       "G100000100520"
+      ],
       "year": 2008,
       "type": "Loan",
       "usd": 90000000.0,
@@ -1053,6 +1118,11 @@
      },
      {
       "plant": "Indramayu power station",
+      "units": [
+       "G100000104852",
+       "G100000104853",
+       "G100000104854"
+      ],
       "year": 2008,
       "type": "Loan",
       "usd": 45930000.0,
@@ -1075,6 +1145,12 @@
     "deals": [
      {
       "plant": "AlamTri Aluminum Smelter power station",
+      "units": [
+       "G100000115748",
+       "G100001052602",
+       "G100001052603",
+       "G100001052604"
+      ],
       "year": 2023,
       "type": "Loan",
       "usd": 133000000.0,
@@ -1085,6 +1161,15 @@
      },
      {
       "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "units": [
+       "G100000115067",
+       "G100000115068",
+       "G100000115069",
+       "G100000115070",
+       "G100000115126",
+       "G100000115127",
+       "G100000115359"
+      ],
       "year": 2021,
       "type": "Loan",
       "usd": null,
@@ -1095,6 +1180,10 @@
      },
      {
       "plant": "Banten Suralaya power station",
+      "units": [
+       "G100000100538",
+       "G100000113472"
+      ],
       "year": 2020,
       "type": "Loan",
       "usd": 105730000.0,
@@ -1105,6 +1194,10 @@
      },
      {
       "plant": "Kaltim Teluk Balikpapan power station",
+      "units": [
+       "G100000105492",
+       "G100000105493"
+      ],
       "year": 2015,
       "type": "Loan",
       "usd": 35150376.0,
@@ -1115,6 +1208,10 @@
      },
      {
       "plant": "Keban Agung power station",
+      "units": [
+       "G100000105632",
+       "G100000105633"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 59510000.0,
@@ -1125,6 +1222,10 @@
      },
      {
       "plant": "Tanjung Awar-Awar power station",
+      "units": [
+       "G100000109946",
+       "G100000109947"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 50650000.0,
@@ -1135,6 +1236,11 @@
      },
      {
       "plant": "Indramayu power station",
+      "units": [
+       "G100000104852",
+       "G100000104853",
+       "G100000104854"
+      ],
       "year": 2008,
       "type": "Loan",
       "usd": 45930000.0,
@@ -1157,6 +1263,12 @@
     "deals": [
      {
       "plant": "AlamTri Aluminum Smelter power station",
+      "units": [
+       "G100000115748",
+       "G100001052602",
+       "G100001052603",
+       "G100001052604"
+      ],
       "year": 2023,
       "type": "Loan",
       "usd": 133000000.0,
@@ -1167,6 +1279,10 @@
      },
      {
       "plant": "Banten Suralaya power station",
+      "units": [
+       "G100000100538",
+       "G100000113472"
+      ],
       "year": 2020,
       "type": "Loan",
       "usd": 105730000.0,
@@ -1177,6 +1293,9 @@
      },
      {
       "plant": "Cilacap Sumber power station",
+      "units": [
+       "G100000101589"
+      ],
       "year": 2016,
       "type": "Loan",
       "usd": 300000000.0,
@@ -1187,6 +1306,10 @@
      },
      {
       "plant": "East Halmahera power station",
+      "units": [
+       "G100000113973",
+       "G100000113974"
+      ],
       "year": 2012,
       "type": "Loan",
       "usd": null,
@@ -1197,6 +1320,10 @@
      },
      {
       "plant": "Tanjung Awar-Awar power station",
+      "units": [
+       "G100000109946",
+       "G100000109947"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 50640000.0,
@@ -1207,6 +1334,10 @@
      },
      {
       "plant": "Tonasa Cement Plant power station",
+      "units": [
+       "G100000110240",
+       "G100000110241"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 97790000.0,
@@ -1217,6 +1348,11 @@
      },
      {
       "plant": "Indramayu power station",
+      "units": [
+       "G100000104852",
+       "G100000104853",
+       "G100000104854"
+      ],
       "year": 2008,
       "type": "Loan",
       "usd": 45930000.0,
@@ -1239,6 +1375,10 @@
     "deals": [
      {
       "plant": "Banten Suralaya power station",
+      "units": [
+       "G100000100538",
+       "G100000113472"
+      ],
       "year": 2020,
       "type": "Loan",
       "usd": 105730000.0,
@@ -1249,6 +1389,11 @@
      },
      {
       "plant": "Ketapang Smelter power station",
+      "units": [
+       "G100000105680",
+       "G100000114899",
+       "G100000114900"
+      ],
       "year": 2019,
       "type": "Loan",
       "usd": null,
@@ -1259,6 +1404,9 @@
      },
      {
       "plant": "Ketapang Smelter power station",
+      "units": [
+       "G100000105679"
+      ],
       "year": 2017,
       "type": "Loan",
       "usd": null,
@@ -1269,6 +1417,10 @@
      },
      {
       "plant": "Banjarsari power station",
+      "units": [
+       "G100000100519",
+       "G100000100520"
+      ],
       "year": 2008,
       "type": "Loan",
       "usd": 90000000.0,
@@ -1291,6 +1443,11 @@
     "deals": [
      {
       "plant": "Gallant Venture power station",
+      "units": [
+       "G100001054770",
+       "G100001054771",
+       "G100001054774"
+      ],
       "year": 2026,
       "type": "Loan",
       "usd": null,
@@ -1301,6 +1458,12 @@
      },
      {
       "plant": "AlamTri Aluminum Smelter power station",
+      "units": [
+       "G100000115748",
+       "G100001052602",
+       "G100001052603",
+       "G100001052604"
+      ],
       "year": 2023,
       "type": "Loan",
       "usd": 133000000.0,
@@ -1311,6 +1474,15 @@
      },
      {
       "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "units": [
+       "G100000115067",
+       "G100000115068",
+       "G100000115069",
+       "G100000115070",
+       "G100000115126",
+       "G100000115127",
+       "G100000115359"
+      ],
       "year": 2021,
       "type": "Loan",
       "usd": null,
@@ -1333,6 +1505,12 @@
     "deals": [
      {
       "plant": "AlamTri Aluminum Smelter power station",
+      "units": [
+       "G100000115748",
+       "G100001052602",
+       "G100001052603",
+       "G100001052604"
+      ],
       "year": 2023,
       "type": "Loan",
       "usd": 133000000.0,
@@ -1355,6 +1533,11 @@
     "deals": [
      {
       "plant": "Banten Lontar power station",
+      "units": [
+       "G100000100532",
+       "G100000100533",
+       "G100000100534"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 110000000.0,
@@ -1377,6 +1560,11 @@
     "deals": [
      {
       "plant": "Gallant Venture power station",
+      "units": [
+       "G100001054770",
+       "G100001054771",
+       "G100001054774"
+      ],
       "year": 2026,
       "type": "Loan",
       "usd": null,
@@ -1399,6 +1587,10 @@
     "deals": [
      {
       "plant": "Keban Agung power station",
+      "units": [
+       "G100000105632",
+       "G100000105633"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 59510000.0,
@@ -1421,6 +1613,10 @@
     "deals": [
      {
       "plant": "Keban Agung power station",
+      "units": [
+       "G100000105632",
+       "G100000105633"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 59510000.0,
@@ -1443,6 +1639,10 @@
     "deals": [
      {
       "plant": "Keban Agung power station",
+      "units": [
+       "G100000105632",
+       "G100000105633"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 59510000.0,
@@ -1465,6 +1665,10 @@
     "deals": [
      {
       "plant": "Nagan Raya power station",
+      "units": [
+       "G100000107177",
+       "G100000107178"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 57530000.0,
@@ -1487,6 +1691,11 @@
     "deals": [
      {
       "plant": "Pelabuhan Ratu power station",
+      "units": [
+       "G100000107917",
+       "G100000107918",
+       "G100000107919"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 175590000.0,
@@ -1509,6 +1718,15 @@
     "deals": [
      {
       "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "units": [
+       "G100000115067",
+       "G100000115068",
+       "G100000115069",
+       "G100000115070",
+       "G100000115126",
+       "G100000115127",
+       "G100000115359"
+      ],
       "year": 2021,
       "type": "Loan",
       "usd": null,
@@ -1531,6 +1749,10 @@
     "deals": [
      {
       "plant": "Teluk Sirih power station",
+      "units": [
+       "G100000109998",
+       "G100000109999"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 36767696.0,
@@ -1553,6 +1775,10 @@
     "deals": [
      {
       "plant": "Tonasa Cement Plant power station",
+      "units": [
+       "G100000110240",
+       "G100000110241"
+      ],
       "year": 2009,
       "type": "Loan",
       "usd": 97790000.0,

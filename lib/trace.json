@@ -1,0 +1,1228 @@
+{
+ "source": {
+  "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+  "url": "https://climatetrace.org/"
+ },
+ "years": [
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "companies": {
+  "ADMR": {
+   "mines": {
+    "assets": 5,
+    "consolidated": 5,
+    "consolidatedByYear": {
+     "2021": 385747,
+     "2022": 545727,
+     "2023": 805881,
+     "2024": 805881,
+     "2025": 805881
+    },
+    "equityByYear": {
+     "2021": 385669,
+     "2022": 545618,
+     "2023": 805720,
+     "2024": 805720,
+     "2025": 805720
+    },
+    "list": [
+     {
+      "name": "AMC Coal Mines",
+      "share": 0.9998000099999999,
+      "co2e2025": 764017
+     },
+     {
+      "name": "Lahai Coal Mine",
+      "share": 0.9998000099999999,
+      "co2e2025": 41864
+     },
+     {
+      "name": "Bumbun Coal Project",
+      "share": 0.9998000099999999,
+      "co2e2025": 0
+     },
+     {
+      "name": "Luon Coal Project",
+      "share": 0.9998000099999999,
+      "co2e2025": 0
+     },
+     {
+      "name": "Sumber Barito Coal Mine",
+      "share": 0.99,
+      "co2e2025": 0
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "ADRO": {
+   "mines": {
+    "assets": 5,
+    "consolidated": 5,
+    "consolidatedByYear": {
+     "2021": 385747,
+     "2022": 545727,
+     "2023": 805881,
+     "2024": 805881,
+     "2025": 805881
+    },
+    "equityByYear": {
+     "2021": 323345,
+     "2022": 457446,
+     "2023": 675516,
+     "2024": 675516,
+     "2025": 675516
+    },
+    "list": [
+     {
+      "name": "AMC Coal Mines",
+      "share": 0.8382323283839999,
+      "co2e2025": 764017
+     },
+     {
+      "name": "Lahai Coal Mine",
+      "share": 0.8382323283839999,
+      "co2e2025": 41864
+     },
+     {
+      "name": "Bumbun Coal Project",
+      "share": 0.8382323283839999,
+      "co2e2025": 0
+     },
+     {
+      "name": "Luon Coal Project",
+      "share": 0.8382323283839999,
+      "co2e2025": 0
+     },
+     {
+      "name": "Sumber Barito Coal Mine",
+      "share": 0.830016,
+      "co2e2025": 0
+     }
+    ]
+   },
+   "plants": {
+    "assets": 3,
+    "consolidated": 1,
+    "consolidatedByYear": {
+     "2021": 1122980,
+     "2022": 1120810,
+     "2023": 1041070,
+     "2024": 1050380,
+     "2025": 1047560
+    },
+    "equityByYear": {
+     "2021": 729937,
+     "2022": 2983168,
+     "2023": 2770858,
+     "2024": 2795643,
+     "2025": 2788166
+    },
+    "list": [
+     {
+      "name": "Central Java Power Project",
+      "share": 0.34,
+      "co2e2025": 6197800
+     },
+     {
+      "name": "Tabalong power station",
+      "share": 0.65,
+      "co2e2025": 1047560
+     },
+     {
+      "name": "Tabalong Wisesa power station",
+      "share": null,
+      "co2e2025": 288740
+     }
+    ]
+   }
+  },
+  "AADI": {
+   "mines": {
+    "assets": 7,
+    "consolidated": 7,
+    "consolidatedByYear": {
+     "2021": 2936969,
+     "2022": 3488846,
+     "2023": 3878367,
+     "2024": 4074868,
+     "2025": 4074868
+    },
+    "equityByYear": {
+     "2021": 2485553,
+     "2022": 2951265,
+     "2023": 3277725,
+     "2024": 3442490,
+     "2025": 3442490
+    },
+    "list": [
+     {
+      "name": "Tutupan Coal Mine",
+      "share": 0.885,
+      "co2e2025": 2593851
+     },
+     {
+      "name": "Wara Coal Mine",
+      "share": 0.885,
+      "co2e2025": 414542
+     },
+     {
+      "name": "MIP Adaro Coal Mine",
+      "share": 0.75,
+      "co2e2025": 309130
+     },
+     {
+      "name": "LSA Coal Mine",
+      "share": 0.75,
+      "co2e2025": 242803
+     },
+     {
+      "name": "SCM Coal Mine",
+      "share": 0.75,
+      "co2e2025": 230959
+     },
+     {
+      "name": "PCS Coal Mine",
+      "share": 0.75,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Bukit Enim Energi Coal Mine",
+      "share": 0.6103999999999999,
+      "co2e2025": 141790
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "BUMI": {
+   "mines": {
+    "assets": 6,
+    "consolidated": 5,
+    "consolidatedByYear": {
+     "2021": 1514987,
+     "2022": 1331989,
+     "2023": 1361892,
+     "2024": 1237973,
+     "2025": 1237973
+    },
+    "equityByYear": {
+     "2021": 3265852,
+     "2022": 2898531,
+     "2023": 3054025,
+     "2024": 2967282,
+     "2025": 2967282
+    },
+    "list": [
+     {
+      "name": "KPC Operation Coal Mine",
+      "share": 0.25,
+      "co2e2025": 8013959
+     },
+     {
+      "name": "Batulicin Coal Mine",
+      "share": 0.7,
+      "co2e2025": 373088
+     },
+     {
+      "name": "Asam-Asam Coal Mine",
+      "share": 0.7,
+      "co2e2025": 331634
+     },
+     {
+      "name": "PEB Coal Mine",
+      "share": 0.9998000099999999,
+      "co2e2025": 324253
+     },
+     {
+      "name": "Satui Coal Mine",
+      "share": 0.7,
+      "co2e2025": 176427
+     },
+     {
+      "name": "Senakin Coal Mine",
+      "share": 0.7,
+      "co2e2025": 32571
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "BYAN": {
+   "mines": {
+    "assets": 11,
+    "consolidated": 11,
+    "consolidatedByYear": {
+     "2021": 4121951,
+     "2022": 4063302,
+     "2023": 4259328,
+     "2024": 4347472,
+     "2025": 4347472
+    },
+    "equityByYear": {
+     "2021": 3652757,
+     "2022": 3609059,
+     "2023": 3757614,
+     "2024": 3824078,
+     "2025": 3824078
+    },
+    "list": [
+     {
+      "name": "Bara Tabang Coal Mine",
+      "share": 0.9,
+      "co2e2025": 2990628
+     },
+     {
+      "name": "FSP Coal Mine",
+      "share": 0.9,
+      "co2e2025": 489910
+     },
+     {
+      "name": "WBM Coal Mine",
+      "share": 0.75,
+      "co2e2025": 351358
+     },
+     {
+      "name": "FKP Coal Mine",
+      "share": 0.75,
+      "co2e2025": 328931
+     },
+     {
+      "name": "Cahaya Alam Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 141790
+     },
+     {
+      "name": "GBP Coal Mine",
+      "share": 0.8828748,
+      "co2e2025": 44854
+     },
+     {
+      "name": "Tiwa Abadi Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 0
+     },
+     {
+      "name": "Apira Utama Coal Mine",
+      "share": 0.99,
+      "co2e2025": 0
+     },
+     {
+      "name": "Brian Anjat Sentosa Coal Mine",
+      "share": 0.9990000000000001,
+      "co2e2025": 0
+     },
+     {
+      "name": "Silau Kencana Coal Mine",
+      "share": 0.99,
+      "co2e2025": 0
+     },
+     {
+      "name": "Tanur Jaya Coal Mine",
+      "share": 0.99,
+      "co2e2025": 0
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "DSSA": {
+   "mines": {
+    "assets": 6,
+    "consolidated": 6,
+    "consolidatedByYear": {
+     "2021": 2004025,
+     "2022": 2533427,
+     "2023": 3029885,
+     "2024": 3031311,
+     "2025": 3031311
+    },
+    "equityByYear": {
+     "2021": 1069241,
+     "2022": 1333835,
+     "2023": 1595491,
+     "2024": 1596218,
+     "2025": 1596218
+    },
+    "list": [
+     {
+      "name": "Borneo Indobara Coal Mine",
+      "share": 0.5003054813999999,
+      "co2e2025": 2495546
+     },
+     {
+      "name": "KIM Coal Mine",
+      "share": 0.509949,
+      "co2e2025": 145090
+     },
+     {
+      "name": "TKS Coal Mine",
+      "share": 0.509949,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Wahana Rimba Lestari Coal Mine",
+      "share": 0.51,
+      "co2e2025": 94616
+     },
+     {
+      "name": "Manggala Alam Lestari Coal Mine",
+      "share": 0.9997000299989998,
+      "co2e2025": 80244
+     },
+     {
+      "name": "SKS Coal Mine",
+      "share": 0.985,
+      "co2e2025": 74025
+     }
+    ]
+   },
+   "plants": {
+    "assets": 3,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 734297,
+     "2022": 732894,
+     "2023": 680697,
+     "2024": 686789,
+     "2025": 684939
+    },
+    "list": [
+     {
+      "name": "Sumsel-5 power station",
+      "share": 0.24997499999999997,
+      "co2e2025": 1331900
+     },
+     {
+      "name": "Kalselteng-1 power station",
+      "share": 0.24997499999999997,
+      "co2e2025": 919720
+     },
+     {
+      "name": "Kendari-3 power station",
+      "share": 0.24997499999999997,
+      "co2e2025": 488410
+     }
+    ]
+   }
+  },
+  "GEMS": {
+   "mines": {
+    "assets": 4,
+    "consolidated": 4,
+    "consolidatedByYear": {
+     "2021": 1876376,
+     "2022": 2405778,
+     "2023": 2875616,
+     "2024": 2877042,
+     "2025": 2877042
+    },
+    "equityByYear": {
+     "2021": 1847699,
+     "2022": 2366511,
+     "2023": 2828150,
+     "2024": 2829575,
+     "2025": 2829575
+    },
+    "list": [
+     {
+      "name": "Borneo Indobara Coal Mine",
+      "share": 0.9809911399999999,
+      "co2e2025": 2495546
+     },
+     {
+      "name": "KIM Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 145090
+     },
+     {
+      "name": "TKS Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Wahana Rimba Lestari Coal Mine",
+      "share": 1.0,
+      "co2e2025": 94616
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "HRUM": {
+   "mines": {
+    "assets": 4,
+    "consolidated": 4,
+    "consolidatedByYear": {
+     "2021": 617030,
+     "2022": 869459,
+     "2023": 1019807,
+     "2024": 960001,
+     "2025": 960001
+    },
+    "equityByYear": {
+     "2021": 510070,
+     "2022": 708117,
+     "2023": 826924,
+     "2024": 779080,
+     "2025": 779080
+    },
+    "list": [
+     {
+      "name": "MSJ Coal Mine",
+      "share": 0.8,
+      "co2e2025": 867182
+     },
+     {
+      "name": "SB Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 74757
+     },
+     {
+      "name": "KUP Coal Mine",
+      "share": 0.505,
+      "co2e2025": 15101
+     },
+     {
+      "name": "BKP Coal Mine",
+      "share": 0.9990000000000001,
+      "co2e2025": 2961
+     }
+    ]
+   },
+   "plants": {
+    "assets": 1,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 36777,
+     "2022": 82008,
+     "2023": 76172,
+     "2024": 76852,
+     "2025": 76646
+    },
+    "list": [
+     {
+      "name": "Weda Bay power station",
+      "share": 0.00883035,
+      "co2e2025": 8679800
+     }
+    ]
+   }
+  },
+  "INDY": {
+   "mines": {
+    "assets": 2,
+    "consolidated": 2,
+    "consolidatedByYear": {
+     "2021": 2963563,
+     "2022": 2893362,
+     "2023": 2526863,
+     "2024": 2528288,
+     "2025": 2528288
+    },
+    "equityByYear": {
+     "2021": 1518603,
+     "2022": 1482863,
+     "2023": 1296280,
+     "2024": 1297084,
+     "2025": 1297084
+    },
+    "list": [
+     {
+      "name": "Pasir Coal Mine",
+      "share": 0.51,
+      "co2e2025": 2386498
+     },
+     {
+      "name": "Mitra Energi Agung Coal Mine",
+      "share": 0.564,
+      "co2e2025": 141790
+     }
+    ]
+   },
+   "plants": {
+    "assets": 1,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 543520,
+     "2022": 542420,
+     "2023": 1093960,
+     "2024": 1103740,
+     "2025": 1100760
+    },
+    "list": [
+     {
+      "name": "Cirebon power station",
+      "share": 0.2,
+      "co2e2025": 5503800
+     }
+    ]
+   }
+  },
+  "ITMG": {
+   "mines": {
+    "assets": 6,
+    "consolidated": 6,
+    "consolidatedByYear": {
+     "2021": 1063598,
+     "2022": 1008523,
+     "2023": 1074257,
+     "2024": 1198028,
+     "2025": 1198028
+    },
+    "equityByYear": {
+     "2021": 1042004,
+     "2022": 986929,
+     "2023": 1052663,
+     "2024": 1176434,
+     "2025": 1176434
+    },
+    "list": [
+     {
+      "name": "Bharinto Ekatama Coal Mine",
+      "share": 1.0,
+      "co2e2025": 503373
+     },
+     {
+      "name": "Indominco Mandiri Coal Mine",
+      "share": 1.0,
+      "co2e2025": 435270
+     },
+     {
+      "name": "Trubaindo Coal Mine",
+      "share": 1.0,
+      "co2e2025": 174108
+     },
+     {
+      "name": "GPK Coal Mine",
+      "share": 0.6654899999999999,
+      "co2e2025": 64550
+     },
+     {
+      "name": "JBG Coal Mine",
+      "share": 1.0,
+      "co2e2025": 10660
+     },
+     {
+      "name": "TIS Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 10067
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "KKGI": {
+   "mines": {
+    "assets": 3,
+    "consolidated": 3,
+    "consolidatedByYear": {
+     "2021": 280202,
+     "2022": 350647,
+     "2023": 459833,
+     "2024": 495606,
+     "2025": 495606
+    },
+    "equityByYear": {
+     "2021": 245629,
+     "2022": 315777,
+     "2023": 423418,
+     "2024": 458831,
+     "2025": 458831
+    },
+    "list": [
+     {
+      "name": "IBP Coal Mine",
+      "share": 0.9998999999999999,
+      "co2e2025": 350584
+     },
+     {
+      "name": "Kaltim Mineral Coal Mine",
+      "share": 0.75,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Loa Haur Coal Mine",
+      "share": 0.6,
+      "co2e2025": 3231
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "MBAP": {
+   "mines": {
+    "assets": 1,
+    "consolidated": 1,
+    "consolidatedByYear": {
+     "2021": 231552,
+     "2022": 188913,
+     "2023": 123771,
+     "2024": 123771,
+     "2025": 123771
+    },
+    "equityByYear": {
+     "2021": 231552,
+     "2022": 188913,
+     "2023": 123771,
+     "2024": 123771,
+     "2025": 123771
+    },
+    "list": [
+     {
+      "name": "BDMD Coal Mine",
+      "share": 1.0,
+      "co2e2025": 123771
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "PTBA": {
+   "mines": {
+    "assets": 2,
+    "consolidated": 2,
+    "consolidatedByYear": {
+     "2021": 4533393,
+     "2022": 5604478,
+     "2023": 6295515,
+     "2024": 6295515,
+     "2025": 6295515
+    },
+    "equityByYear": {
+     "2021": 4512819,
+     "2022": 5579232,
+     "2023": 6269399,
+     "2024": 6269399,
+     "2025": 6269399
+    },
+    "list": [
+     {
+      "name": "PTBA Coal Mines",
+      "share": 1.0,
+      "co2e2025": 6242217
+     },
+     {
+      "name": "IPC Coal Mine",
+      "share": 0.51,
+      "co2e2025": 53298
+     }
+    ]
+   },
+   "plants": {
+    "assets": 2,
+    "consolidated": 1,
+    "consolidatedByYear": {
+     "2021": 1087490,
+     "2022": 1085390,
+     "2023": 1008150,
+     "2024": 1017130,
+     "2025": 1014400
+    },
+    "equityByYear": {
+     "2021": 649775,
+     "2022": 648521,
+     "2023": 2839860,
+     "2024": 2865160,
+     "2025": 2857454
+    },
+    "list": [
+     {
+      "name": "Bangko Tengah power station",
+      "share": 0.45,
+      "co2e2025": 5003000
+     },
+     {
+      "name": "Banjarsari power station",
+      "share": 0.5975,
+      "co2e2025": 1014400
+     }
+    ]
+   }
+  },
+  "UNTR": {
+   "mines": {
+    "assets": 9,
+    "consolidated": 9,
+    "consolidatedByYear": {
+     "2021": 1539792,
+     "2022": 1399112,
+     "2023": 1806545,
+     "2024": 1810821,
+     "2025": 1810821
+    },
+    "equityByYear": {
+     "2021": 1148076,
+     "2022": 1056835,
+     "2023": 1392963,
+     "2024": 1395529,
+     "2025": 1395529
+    },
+    "list": [
+     {
+      "name": "ABB Coal Mine",
+      "share": 0.754,
+      "co2e2025": 687765
+     },
+     {
+      "name": "SMM Coal Mine",
+      "share": 0.8,
+      "co2e2025": 379766
+     },
+     {
+      "name": "TOP Coal Mine",
+      "share": 1.0,
+      "co2e2025": 272414
+     },
+     {
+      "name": "PTDN Coal Mine",
+      "share": 0.6,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Duta Sejahtera Mine",
+      "share": 0.6,
+      "co2e2025": 141790
+     },
+     {
+      "name": "PJU Coal Mine",
+      "share": 0.6,
+      "co2e2025": 141790
+     },
+     {
+      "name": "Agung Bara Prima Coal Mine",
+      "share": 1.0,
+      "co2e2025": 38398
+     },
+     {
+      "name": "KCM Coal Mine",
+      "share": 1.0,
+      "co2e2025": 7106
+     },
+     {
+      "name": "ABJ Coal Mine",
+      "share": 0.754,
+      "co2e2025": 0
+     }
+    ]
+   },
+   "plants": {
+    "assets": 1,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 1245073,
+     "2022": 2139915,
+     "2023": 1987556,
+     "2024": 2005335,
+     "2025": 1999948
+    },
+    "list": [
+     {
+      "name": "Tanjung Jati B power station",
+      "share": 0.10775,
+      "co2e2025": 18561000
+     }
+    ]
+   }
+  },
+  "DOID": {
+   "mines": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "PTRO": {
+   "mines": {
+    "assets": 1,
+    "consolidated": 1,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 17174,
+     "2024": 17174,
+     "2025": 17174
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 17167,
+     "2024": 17167,
+     "2025": 17167
+    },
+    "list": [
+     {
+      "name": "CEP Coal Mine",
+      "share": 0.99960004,
+      "co2e2025": 17174
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "MYOH": {
+   "mines": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "CUAN": {
+   "mines": {
+    "assets": 2,
+    "consolidated": 2,
+    "consolidatedByYear": {
+     "2021": 239223,
+     "2022": 269126,
+     "2023": 224271,
+     "2024": 224271,
+     "2025": 224271
+    },
+    "equityByYear": {
+     "2021": 239223,
+     "2022": 269126,
+     "2023": 224271,
+     "2024": 224271,
+     "2025": 224271
+    },
+    "list": [
+     {
+      "name": "MTU Coal Mine",
+      "share": 1.0,
+      "co2e2025": 224271
+     },
+     {
+      "name": "DBK Coal Mine",
+      "share": 0.65,
+      "co2e2025": 0
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  },
+  "SMMT": {
+   "mines": {
+    "assets": 1,
+    "consolidated": 1,
+    "consolidatedByYear": {
+     "2021": 75210,
+     "2022": 138576,
+     "2023": 103636,
+     "2024": 103636,
+     "2025": 103636
+    },
+    "equityByYear": {
+     "2021": 63372,
+     "2022": 116765,
+     "2023": 87324,
+     "2024": 87324,
+     "2025": 87324
+    },
+    "list": [
+     {
+      "name": "Triaryani Coal Mine",
+      "share": 0.8426049999999999,
+      "co2e2025": 103636
+     }
+    ]
+   },
+   "plants": {
+    "assets": 0,
+    "consolidated": 0,
+    "consolidatedByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "equityByYear": {
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
+    },
+    "list": []
+   }
+  }
+ }
+}

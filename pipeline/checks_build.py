@@ -19,7 +19,7 @@ from pathlib import Path
 RUN = Path("lib/ce/run_full.json"); GOLD = Path("taxonomy/climate-emissions/gold.json")
 GEM = Path("lib/wgj/gem.json"); PROD = Path("taxonomy/workers-green-jobs/gem/production.csv")
 MINES = Path("taxonomy/workers-green-jobs/gem/mines.csv"); WGJ = Path("lib/wgj/analysis.json")
-OUT = Path("lib/checks.json")
+OUT = Path("lib/checks.json"); TRACE = Path("lib/trace.json")
 YEARS = ["2022", "2023", "2024", "2025"]
 CONTRACTORS = {"DOID", "MYOH", "PTRO"}   # mining contractors: the volume they report is moved for clients, not their own mines
 GEM_SRC = {"label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)", "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"}
@@ -45,6 +45,44 @@ def num(raw, unit):
     return v if million else v / 1e6
 
 
+# captive coal plants (GEM Coal Plant Tracker) against what the report says about them; page-checked by reading the pages named
+POWER_SRC = {"label": "Global Energy Monitor, Global Coal Plant Tracker (July 2026)", "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"}
+CAPTIVE = {
+    "PTBA": ("checked", "1,250 MW off-grid coal power plant for MIND ID Group smelters", "SR 2025 p. 193", "Mempawah SGAR power station, 1,200 MW, pre-construction (aluminium)",
+             "The report names the plant and its size; GEM's figure is within 5%."),
+    "CUAN": ("checked", "680 MW coal-fired power plant in the Feni Haltim Industrial Park", "SR 2025 p. 11, 14", "East Halmahera power station, 680 MW, pre-construction (nickel)",
+             "Same plant, same capacity."),
+    "HRUM": ("checked", "Smelters rely on coal: IMI on the industrial estate's captive plant, WMI on its own steam power plants; no capacity given", "SR 2025 p. 134",
+             "Weda Bay power station, 380 MW operating (nickel), held about 11%", "Mentioned as a source of electricity; no capacity, so only the fact of captive coal is confirmed."),
+    "ADRO": ("differs", "Names PT Kalimantan Energi Lestari Indonesia among its coal-fired power subsidiaries, with no capacity; the aluminium smelter is presented next to the 1,375 MW Mentarang hydropower project as a source of environmentally friendly electricity",
+             "SR 2025 p. 46, 55", "AlamTri Aluminum Smelter power station, 2,120 MW under construction or announced (aluminium)",
+             "The report does not say that the smelter's power comes from a coal plant or how large it is; GEM lists 2,120 MW of coal being built for it."),
+}
+
+
+# new mines GEM lists as proposed, against what the report says (searched by mine and company name, pages read)
+PROPOSED = {
+    "AADI": ("differs", "None of the three named", None, "Bhakti Energi Persada (East Kutai), Pari (Mahakam Ulu), Ratah (Murung Raya, West Kutai)",
+             "The report does not mention these concessions or any plan for new mines; GEM lists them as proposed."),
+    "BYAN": ("checked", "Orkida and Sumber Api named in the group structure; Bara Sejati's licence extended in August 2024; no development plan stated", "SR 2025 p. 38, 90",
+             "Bara Sejati, Dermaga Energi, Orkida Makmur, Sumber Api (all Kutai Kartanegara)", "The concessions are disclosed as holdings, not as planned new mines."),
+    "ITMG": ("checked", "PT Nusa Persada Resources (NPR) named, 'not yet operational'", "SR 2025 p. 23, 94", "NPR (North Barito)", "Same project, disclosed as not yet operating."),
+}
+
+
+def tonnes(raw, unit):
+    """Emissions as printed -> tonnes CO2e. Handles 1.047.895,43 / 173,119.39 / 1,237.91 kt."""
+    t = re.sub(r"[^\d.,]", "", str(raw).split("*")[0])
+    if not t: return None
+    if "," in t and "." in t: t = t.replace(",", "") if t.rfind(".") > t.rfind(",") else t.replace(".", "").replace(",", ".")
+    elif "," in t: t = t.replace(",", "") if re.fullmatch(r"\d{1,3}(,\d{3})+", t) else t.replace(",", ".")
+    elif t.count(".") > 1 or re.fullmatch(r"\d{1,3}\.\d{3}", t): t = t.replace(".", "")
+    v = float(t); u = f"{unit} {raw}".lower()
+    if re.search(r"\bkt|kilo|ribu", u): v *= 1e3
+    elif re.search(r"\bmt\b|million|juta", u): v *= 1e6
+    return v
+
+
 def cells(run, t, ind):
     for b in run.get(t, {}).get("blocks", []):
         for r in b["rows"]:
@@ -62,7 +100,26 @@ def main():
     prod = {r["GEM Mine ID"]: r for r in csv.DictReader(PROD.open())}
     mines = {r["GEM Mine ID"]: r for r in csv.DictReader(MINES.open())}
     wgj = json.loads(WGJ.read_text())
+    tr = json.loads(TRACE.read_text()); TR_SRC = tr["source"]
+    tx = json.loads(Path("lib/tx/run.json").read_text())
     out = {}
+    # ---- banks: their own coal policy against GEM's coal-plant finance record (banks with a page here)
+    pol = json.loads(Path("taxonomy/green-financing/coal_policies.json").read_text())["banks"]
+    fin = {b["name"]: b for b in json.loads(Path("lib/power.json").read_text())["finance"]["banks"]}
+    FIN_SRC = {"label": "Global Energy Monitor, Global Coal Project Finance Tracker (August 2026)", "url": "https://globalenergymonitor.org/projects/global-coal-project-finance-tracker/"}
+    gpf = json.loads(Path("lib/gpf/analysis.json").read_text())
+    for name, p_ in pol.items():
+        if p_["ticker"] not in gpf: continue
+        b = fin.get(name, {"deals": []}); recent = [d for d in b["deals"] if (d["year"] or 0) >= 2021]
+        listing = "; ".join(f"{d['plant']} ({d['year']}{', captive ' + d['captive'] if d['captive'] else ''})" for d in recent) or "none"
+        exit_ = p_["kind"] == "exit"
+        out[p_["ticker"]] = [{"topic": "green-project-financing", "check": "coal_policy", "item": "Coal policy against coal-plant finance closed since 2021",
+                              "year": None, "unit": "", "report": p_["says"], "reportRef": p_["report"], "outside": f"{len(recent)} deal{'s' if len(recent) != 1 else ''}: {listing}",
+                              "outsideBasis": "GEM, loans and equity on Indonesian coal plants", "source": FIN_SRC,
+                              "label": "differs" if exit_ and recent else "outside_estimate",
+                              "reason": ("The bank says it stopped financing coal plants, yet GEM records deals after that." if exit_ and recent else
+                                         "The policy sets conditions rather than an exit, so these deals do not contradict it; most are captive plants for smelters, which the policy's PLN-focused terms do not address." if p_["kind"] == "conditions" and recent else
+                                         "No coal-plant deal recorded since 2021.")}]
     for t, g in gem.items():
         rows = []
         cons = [m for m in g["mines"] if m["share"] != "unknown" and m["share"] >= 0.5 and str(m["status"]).lower() == "operating"]
@@ -105,7 +162,7 @@ def main():
         g_m = 1e6 * sum(float(mines[m["id"]]["CMM Emissions (CO2e 100 years)"] or 0) for m in cons if mines[m["id"]]["CMM Emissions (CO2e 100 years)"] not in ("", None))
         em = cells(run, t, "EM10"); y_m = max([y for y in YEARS if em.get(y, {}).get("state") == "ok"], default=None)
         if g_m or y_m:
-            r_m = num(em[y_m]["value"], "t") * 1e6 if y_m else None
+            r_m = tonnes(em[y_m]["value"], em[y_m].get("unit")) if y_m else None
             row = {"topic": "climate-emissions", "check": "methane", "item": "Fugitive methane", "year": int(y_m) if y_m else None, "unit": "tCO2e",
                    "report": round(r_m) if r_m else None, "reportRef": em[y_m].get("ref") if y_m else None,
                    "outside": round(g_m) if g_m else None, "outsideBasis": "GEM estimate, 100-year warming potential, consolidated mines", "source": GEM_SRC}
@@ -132,7 +189,62 @@ def main():
                              "reason": note(t, "workforce", None) or ("Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled." if ratio and ratio > 2 else "Within a factor of two; not like for like, so no match is claimed.")})
 
         # ---- designed, not yet available
-        rows.append({"topic": "climate-emissions", "check": "scope1", "item": "Scope 1 emissions against Climate TRACE", "label": "pending", "reason": "Climate TRACE download not run yet."})
+        # ---- Climate TRACE (independent, asset-level, mostly modelled): fugitive methane and Scope 1
+        tc = tr["companies"].get(t, {})
+        tm, tp = tc.get("mines", {}), tc.get("plants", {})
+        if tm.get("consolidated") and t not in CONTRACTORS:
+            em = cells(run, t, "EM10"); y_m = max([y for y in YEARS if em.get(y, {}).get("state") == "ok" and y in tm["consolidatedByYear"]], default=None)
+            y = y_m or "2025"; t_m = tm["consolidatedByYear"][y]
+            r_m = tonnes(em[y_m]["value"], em[y_m].get("unit")) if y_m else None
+            row = {"topic": "climate-emissions", "check": "methane_trace", "item": "Fugitive methane against Climate TRACE", "year": int(y), "unit": "tCO2e",
+                   "report": round(r_m) if r_m else None, "reportRef": em[y_m].get("ref") if y_m else None, "outside": t_m,
+                   "outsideBasis": f"Climate TRACE, {tm['consolidated']} mine{'s' if tm['consolidated'] != 1 else ''} held 50% or more, 100-year warming potential", "source": TR_SRC}
+            if r_m:
+                d = abs(r_m - t_m) / max(r_m, t_m)
+                row.update(label="checked" if d <= 0.25 else "outside_estimate", gap=round(100 * (r_m - t_m) / t_m, 1),
+                           reason=None if d <= 0.25 else "Climate TRACE's mine figure is modelled; differences beyond 25% are shown, not judged.")
+            else:
+                row.update(label="outside_estimate", reason="The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's.")
+            rows.append(row)
+        if (tm.get("consolidated") or tp.get("consolidated")) and t not in CONTRACTORS:
+            e1 = cells(run, t, "EM01"); y1 = max([y for y in YEARS if e1.get(y, {}).get("state") == "ok"], default=None)
+            y = y1 or "2025"; t_1 = tm.get("consolidatedByYear", {}).get(y, 0) + tp.get("consolidatedByYear", {}).get(y, 0)
+            r_1 = tonnes(e1[y1]["value"], e1[y1].get("unit")) if y1 else None
+            row = {"topic": "climate-emissions", "check": "scope1", "item": "Scope 1 emissions against Climate TRACE", "year": int(y), "unit": "tCO2e",
+                   "report": round(r_1) if r_1 else None, "reportRef": e1[y1].get("ref") if y1 else None, "outside": t_1,
+                   "outsideBasis": f"Climate TRACE, mines ({tm.get('consolidated', 0)}) and power plants ({tp.get('consolidated', 0)}) held 50% or more", "source": TR_SRC,
+                   "label": "outside_estimate"}
+            if r_1 and t_1:
+                row["gap"] = round(100 * (r_1 - t_1) / t_1, 1)
+                row["reason"] = ("Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means "
+                                 "fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+                                 if r_1 < t_1 else "The report is above Climate TRACE's partial figure, as a full Scope 1 should be; not like for like, so no match is claimed.")
+            else:
+                row["reason"] = "The report does not disclose Scope 1; Climate TRACE's partial figure is the only one." if t_1 else "Climate TRACE has no figure for this year."
+            rows.append(row)
+        if t in PROPOSED:
+            lab, said, ref, gem_s, why = PROPOSED[t]
+            rows.append({"topic": "transition", "check": "proposed", "item": "New coal mines GEM lists as proposed: in the report?", "year": 2025, "unit": "",
+                         "report": said, "reportRef": ref, "outside": gem_s, "outsideBasis": "GEM, proposed mines the company holds", "source": GEM_SRC, "label": lab, "reason": why})
+        if t in CAPTIVE:
+            lab, said, ref, gem_s, why = CAPTIVE[t]
+            rows.append({"topic": "transition", "check": "captive", "item": "Coal plant powering its smelter: disclosed?", "year": 2025, "unit": "",
+                         "report": said, "reportRef": ref, "outside": gem_s, "outsideBasis": "GEM, captive coal units the company holds a share in",
+                         "source": POWER_SRC, "label": lab, "reason": why})
+        # ---- licence end against a published closure plan (transition reading X01)
+        h = 2031
+        op_m = [m for m in g["mines"] if str(m["status"]).lower() == "operating" and m.get("workforce")]
+        end = [m for m in op_m if m.get("closingYear") and m["closingYear"] <= h]
+        if op_m and t not in CONTRACTORS:
+            w_all, w_end = sum(m["workforce"] for m in op_m), sum(m["workforce"] for m in end)
+            x01 = next((r.get("statement") or {} for b in tx.get(t, {}).get("blocks", []) for r in b["rows"] if r["id"] == "X01"), {})
+            plan = x01.get("state") == "ok" and str(x01.get("answer", "")).strip().upper() not in ("", "N", "NO", "NOT STATED", "NONE")
+            if w_end:
+                rows.append({"topic": "transition", "check": "closure", "item": f"Licence ends by {h}: closure plan published?", "year": None, "unit": "workers",
+                             "report": "Closure plan published" if plan else "No closure plan found", "reportRef": x01.get("ref") if plan else None,
+                             "outside": w_end, "outsideBasis": f"GEM: {w_end:,} of {w_all:,} workers at mines whose licence ends by {h} ({', '.join(str(y) for y in sorted({m['closingYear'] for m in end}))})",
+                             "source": GEM_SRC, "label": "checked" if plan else "differs",
+                             "reason": None if plan else "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."})
         rows.append({"topic": "climate-emissions", "check": "coverage", "item": "Mines covered by the report", "label": "pending",
                      "reason": f"GEM lists {g['operating']} operating mine{'s' if g['operating'] != 1 else ''}; the report's own list of mines is not read yet.", "outside": g["operating"]})
         order = {"differs": 0, "checked": 1, "outside_estimate": 2, "pending": 3}

@@ -51,8 +51,18 @@ FIX = {
     ("GEMS", "RC02"): {"value": "1,455.07 ha", "year": 2025, "ref": "SR 2025 p. 154"},   # 218.93 ha on p.155 is reclaimed since a reference date
     ("AADI", "RC01"): {"value": "622.15 ha", "year": 2025, "ref": "SR 2025 p. 12", "series": [{"year": 2023, "value": "475.24 ha"}, {"year": 2024, "value": "533.98 ha"}, {"year": 2025, "value": "622.15 ha"}]},
     ("ITMG", "RC03"): {"value": "Opened in the year: 691.07 ha (2023), 863.75 ha (2024), 1,283.31 ha (2025); no total to date printed", "year": 2025, "ref": "SR 2025 p. 64"},
+    ("INDY", "RC01"): None,   # p.19: the 5,384.24 ha is reclamation to date, net of re-disturbance at Kideco, not the year's
+    ("INDY", "RC02"): {"value": "5,384.24 ha (2024: 5,234.98; 2023: 5,879.42); falls when reclaimed land is disturbed again, mainly at Kideco", "year": 2025, "ref": "SR 2025 p. 17, 19"},
     ("SMMT", "RC03"): {"value": "372 ha (2024: 328; 2023: 130); the table title does not say whether yearly or to date", "year": 2025, "ref": "AR 2025 p. 190"},
     ("DOID", "RC02"): {"value": "189 ha, Commodore and Meandu mines, Australia", "year": 2024, "ref": "SR 2024 p. 113"},
+}
+
+# land reclaimed and newly opened in the same year, both from the report (page-checked): reclaimed per hectare opened
+LAND = {
+    "ITMG": [("Company", 475.82, 1283.31, "SR 2025 p. 64")],
+    "BUMI": [("KPC", 1277.29, 1310.30, "SR 2025 p. 174"), ("Arutmin", 328.97, 202.96, "SR 2025 p. 174")],
+    "GEMS": [("Company", 177.72, 9169.06 - 8138.44, "SR 2025 p. 154 (opened = growth in total footprint)")],
+    "DSSA": [("Coal (GEMS)", 177.72, 9169.06 - 8138.44, "GEMS SR 2025 p. 154; DSSA AR 2025 p. 348")],
 }
 
 SRC = {"gem": "Global Energy Monitor (CC BY 4.0)", "reg": "GEM and BPS Sakernas", "esco": "SANARA match of roles named in the report to ESCO occupations"}
@@ -84,6 +94,9 @@ def run_item(run, t, i):
     return None
 
 
+LENDERS = {}
+
+
 def power_rows(t, what, p):
     """Outside rows from GEM's Global Integrated Power and Coal Plant trackers: power it holds a share in, by fuel and stage."""
     SRCP = "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
@@ -113,8 +126,10 @@ def power_rows(t, what, p):
         if not cs: return []
         plants = {}
         for u in cs:
-            k = (u["plant"], u["captive"]); d = plants.setdefault(k, {"mw": 0, "status": set()}); d["mw"] += u["mw"] or 0; d["status"].add(u["status"])
-        v = "; ".join(f"{pl} ({ind}): {d['mw']:,.0f} MW, {', '.join(sorted(d['status']))}" for (pl, ind), d in plants.items())
+            k = (u["plant"], u["captive"]); d = plants.setdefault(k, {"mw": 0, "status": set(), "lenders": set()}); d["mw"] += u["mw"] or 0; d["status"].add(u["status"])
+            d["lenders"] |= LENDERS.get(u.get("id"), set())
+        v = "; ".join(f"{pl} ({ind}): {d['mw']:,.0f} MW, {', '.join(sorted(d['status']))}"
+                      + (f". Indonesian bank finance recorded by GEM: {', '.join(sorted(d['lenders']))}" if d["lenders"] else "") for (pl, ind), d in plants.items())
         return [{"id": "GEM-CAPTIVE", "name": "Coal plants powering its own industry, such as smelters (GEM)", "source": "outside", "disclosed": True,
                  "value": v, "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)", "flag": True}]
     return []
@@ -156,7 +171,12 @@ def gem_mines(t, what, gem, reg):
 def main():
     rc = json.loads(RC.read_text()) if RC.exists() else None   # mine land: added to Results once the reading has run
     tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
-    reg = json.loads(REG.read_text()); power = json.loads(POWER.read_text())["companies"]; esco = json.loads(ESCO.read_text())
+    reg = json.loads(REG.read_text()); pw = json.loads(POWER.read_text()); power = pw["companies"]
+    global LENDERS
+    LENDERS = {}
+    for b in pw["finance"]["banks"]:
+        for d in b["deals"]:
+            for u in d.get("units", []): LENDERS.setdefault(u, set()).add(f"{b['name']} ({d['year']})" if d["year"] else b["name"]); esco = json.loads(ESCO.read_text())
     wg = W.load_all(); wg = wg[0] if isinstance(wg, tuple) else wg
     tickers = sorted(set(tx) & set(wg))
     out = {"stages": [{"key": k, "name": n, "question": q} for k, n, q, _ in STAGES], "companies": {}}
@@ -204,6 +224,10 @@ def main():
             # the same fact read by two modules (renewable capacity, non-coal revenue) counts once
             by = {r["id"]: r for r in rows}
             rows = [r for r in rows if not (r["id"] in SAME and (not r["disclosed"] or r.get("held")) and SAME[r["id"]] in by) and not (r["id"] in SAME and r["disclosed"] and by.get(SAME[r["id"]], {}).get("value") == r.get("value"))]
+            if key == "results" and t in LAND:
+                v = "; ".join(f"{n}: {r / o:.2f} ha reclaimed per ha opened ({r:,.0f} reclaimed, {o:,.0f} opened)" if len(LAND[t]) > 1 else f"{r / o:.2f} ha reclaimed per ha opened ({r:,.0f} reclaimed, {o:,.0f} opened)" for n, r, o, _ in LAND[t])
+                rows.append({"id": "LAND-RATIO", "name": "Land reclaimed per hectare newly opened, 2025 (from the report's figures)", "source": "derived", "disclosed": True,
+                             "value": v + ". Below 1 means the open area is growing.", "ref": "; ".join(ref for *_, ref in LAND[t]), "checked": True})
             # count questions, not items: a climate item and the transition item asking the same thing are one question
             groups = {}
             for src, i in items:

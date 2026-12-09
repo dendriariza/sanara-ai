@@ -8,7 +8,7 @@ import type { Chart } from "@/components/AnalysisCharts";
 
 export type Check = {
   topic: string; check: string; item: string; year?: number | null; unit?: string; label: "checked" | "differs" | "outside_estimate" | "pending";
-  report?: number | null; reportRef?: string | null; outside?: number | null; outsideBasis?: string; gap?: number; reason?: string | null;
+  report?: number | string | null; reportRef?: string | null; outside?: number | string | null; outsideBasis?: string; gap?: number; reason?: string | null;
   source?: { label: string; url: string };
 };
 export const CHECKS = checksFile as unknown as Record<string, Check[]>;

@@ -928,7 +928,7 @@
        "name": "Coal plants powering its own industry, such as smelters (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "AlamTri Aluminum Smelter power station (aluminum): 2,120 MW, announced, construction; Tabalong Wisesa power station (other metals & mining): 60 MW, operating",
+       "value": "AlamTri Aluminum Smelter power station (aluminum): 2,120 MW, announced, construction. Indonesian bank finance recorded by GEM: Bank Central Asia (BCA) (2023), Bank Mandiri (2023), Bank Negara Indonesia (BNI) (2023), Bank Permata (2023), Bank Rakyat Indonesia (BRI) (2023); Tabalong Wisesa power station (other metals & mining): 60 MW, operating",
        "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
        "flag": true
       }
@@ -1516,6 +1516,15 @@
        "ref": "SR 2025 p. 174",
        "id": "RC03",
        "source": "report"
+      },
+      {
+       "id": "LAND-RATIO",
+       "name": "Land reclaimed per hectare newly opened, 2025 (from the report's figures)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "KPC: 0.97 ha reclaimed per ha opened (1,277 reclaimed, 1,310 opened); Arutmin: 1.62 ha reclaimed per ha opened (329 reclaimed, 203 opened). Below 1 means the open area is growing.",
+       "ref": "SR 2025 p. 174; SR 2025 p. 174",
+       "checked": true
       }
      ]
     }
@@ -3082,6 +3091,15 @@
        "series": null,
        "id": "RC03",
        "source": "report"
+      },
+      {
+       "id": "LAND-RATIO",
+       "name": "Land reclaimed per hectare newly opened, 2025 (from the report's figures)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "0.17 ha reclaimed per ha opened (178 reclaimed, 1,031 opened). Below 1 means the open area is growing.",
+       "ref": "GEMS SR 2025 p. 154; DSSA AR 2025 p. 348",
+       "checked": true
       }
      ]
     }
@@ -3474,6 +3492,15 @@
        ],
        "id": "RC03",
        "source": "report"
+      },
+      {
+       "id": "LAND-RATIO",
+       "name": "Land reclaimed per hectare newly opened, 2025 (from the report's figures)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "0.17 ha reclaimed per ha opened (178 reclaimed, 1,031 opened). Below 1 means the open area is growing.",
+       "ref": "SR 2025 p. 154 (opened = growth in total footprint)",
+       "checked": true
       }
      ]
     }
@@ -4277,30 +4304,18 @@
       },
       {
        "name": "Mine land reclaimed in the year",
-       "disclosed": true,
-       "value": "5,384.24 Hectare",
-       "year": 2025,
-       "ref": "SR 2025 p. 17",
-       "series": [
-        {
-         "year": 2023,
-         "value": "5,879.42 Hectare"
-        },
-        {
-         "year": 2024,
-         "value": "5,234.98 Hectare"
-        },
-        {
-         "year": 2025,
-         "value": "5,384.24 Hectare"
-        }
-       ],
+       "disclosed": false,
        "id": "RC01",
        "source": "report"
       },
       {
        "name": "Mine land reclaimed to date (cumulative)",
-       "disclosed": false,
+       "disclosed": true,
+       "checked": true,
+       "series": null,
+       "value": "5,384.24 ha (2024: 5,234.98; 2023: 5,879.42); falls when reclaimed land is disturbed again, mainly at Kideco",
+       "year": 2025,
+       "ref": "SR 2025 p. 17, 19",
        "id": "RC02",
        "source": "report"
       },
@@ -4785,6 +4800,15 @@
        "ref": "SR 2025 p. 64",
        "id": "RC03",
        "source": "report"
+      },
+      {
+       "id": "LAND-RATIO",
+       "name": "Land reclaimed per hectare newly opened, 2025 (from the report's figures)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "0.37 ha reclaimed per ha opened (476 reclaimed, 1,283 opened). Below 1 means the open area is growing.",
+       "ref": "SR 2025 p. 64",
+       "checked": true
       }
      ]
     }

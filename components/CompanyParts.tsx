@@ -22,7 +22,7 @@ export function CompanyShell({ ticker, tab, children }: { ticker: string; tab: s
   );
 }
 
-const n = (v: number | null | undefined, unit?: string) => v == null ? "—" : unit === "Mt" ? `${v.toLocaleString("en-US", { maximumFractionDigits: 2 })} Mt` : v.toLocaleString("en-US", { maximumFractionDigits: 0 }) + (unit === "tCO2e" ? " tCO₂e" : "");
+const n = (v: number | string | null | undefined, unit?: string) => v == null ? "—" : typeof v === "string" ? v : unit === "workers" ? `${v.toLocaleString("en-US")} workers` : unit === "Mt" ? `${v.toLocaleString("en-US", { maximumFractionDigits: 2 })} Mt` : v.toLocaleString("en-US", { maximumFractionDigits: 0 }) + (unit === "tCO2e" ? " tCO₂e" : "");
 
 /** Report against outside source, one row per comparison, in the site's data-table style. */
 export function CheckTable({ rows, showTopic }: { rows: Check[]; showTopic?: boolean }) {
@@ -34,10 +34,10 @@ export function CheckTable({ rows, showTopic }: { rows: Check[]; showTopic?: boo
         <tbody>
           {rows.map((r, i) => (
             <tr key={i}>
-              <td>{r.item}{showTopic && <div className="dim">{r.topic === "climate-emissions" ? "Climate and emissions" : "Workers and green jobs"}</div>}</td>
+              <td>{r.item}{showTopic && <div className="dim">{r.topic === "climate-emissions" ? "Climate and emissions" : r.topic === "transition" ? "Transition" : r.topic === "green-project-financing" ? "Green project financing" : "Workers and green jobs"}</div>}</td>
               <td className="dim">{r.year ?? "—"}</td>
-              <td className="num">{n(r.report, r.unit)}{r.reportRef && <div className="dim">{r.reportRef}</div>}</td>
-              <td className="num">{n(r.outside, r.unit)}{r.outsideBasis && <div className="dim">{r.outsideBasis}</div>}</td>
+              <td className={typeof r.report === "string" ? undefined : "num"}>{n(r.report, r.unit)}{r.reportRef && <div className="dim">{r.reportRef}</div>}</td>
+              <td className={typeof r.outside === "string" ? undefined : "num"}>{n(r.outside, r.unit)}{r.outsideBasis && <div className="dim">{r.outsideBasis}</div>}</td>
               <td><span className={`an-label an-label-${r.label}`}>{LABEL[r.label]}</span>{r.gap != null && r.label !== "pending" && <div className="dim">{r.gap > 0 ? "+" : ""}{r.gap}%</div>}</td>
               <td className="dim">{r.reason ?? (r.label === "checked" ? "Within the threshold" : "Cause not known: worth a reviewer’s look")}</td>
             </tr>
@@ -102,7 +102,7 @@ export function TransitionLadder({ ticker }: { ticker: string }) {
             <ul className="tx-items">
               {s.items.map((it) => (
                 <li key={it.id}>
-                  <div>{it.name}{it.source === "outside" && <div><span className={`an-label ${it.id === "EXPOSURE" ? "an-label-pending" : "an-label-outside_estimate"}`}>{it.id === "EXPOSURE" ? "Context" : "Outside estimate"}</span></div>}</div>
+                  <div>{it.name}{it.source === "derived" && <div><span className="an-label an-label-pending">Calculated</span></div>}{it.source === "outside" && <div><span className={`an-label ${it.id === "EXPOSURE" ? "an-label-pending" : "an-label-outside_estimate"}`}>{it.id === "EXPOSURE" ? "Context" : "Outside estimate"}</span></div>}</div>
                   <div>{it.disclosed ? <>
                     {it.series ? it.series.map((p) => `${p.year}: ${p.value}`).join(" · ") : it.value}{it.year && !it.series ? <span className="dim"> ({it.year})</span> : null}
                     {it.ref && <div className="dim">{it.ref}{it.checked ? " · checked against the page" : ""}</div>}

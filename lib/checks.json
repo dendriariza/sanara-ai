@@ -1,5 +1,77 @@
 {
+ "BMRI": [
+  {
+   "topic": "green-project-financing",
+   "check": "coal_policy",
+   "item": "Coal policy against coal-plant finance closed since 2021",
+   "year": null,
+   "unit": "",
+   "report": "Coal mining and coal power are financed subject to criteria: no financing for mines at exploration stage; for new coal-fired plants selling to PLN, and for mines supplying them, the loan term must fit the coal phase-out in PLN's electricity plan (RUPTL).",
+   "reportRef": "SR 2025 p. 187",
+   "outside": "3 deals: Bangko Tengah power station (2024); AlamTri Aluminum Smelter power station (2023, captive aluminum); PT Halmahera Persada Lygend Nickel Smelter power station (2021, captive nickel)",
+   "outsideBasis": "GEM, loans and equity on Indonesian coal plants",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Project Finance Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-project-finance-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The policy sets conditions rather than an exit, so these deals do not contradict it; most are captive plants for smelters, which the policy's PLN-focused terms do not address."
+  }
+ ],
+ "BBNI": [
+  {
+   "topic": "green-project-financing",
+   "check": "coal_policy",
+   "item": "Coal policy against coal-plant finance closed since 2021",
+   "year": null,
+   "unit": "",
+   "report": "Coal-fired power financing gives priority to clients with an energy-transition, emission-reduction or impact-reduction strategy; coal mining and coal power are named as sectors under specific ESG criteria.",
+   "reportRef": "SR 2025 p. 41, 76, 161",
+   "outside": "2 deals: AlamTri Aluminum Smelter power station (2023, captive aluminum); PT Halmahera Persada Lygend Nickel Smelter power station (2021, captive nickel)",
+   "outsideBasis": "GEM, loans and equity on Indonesian coal plants",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Project Finance Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-project-finance-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "The policy sets conditions rather than an exit, so these deals do not contradict it; most are captive plants for smelters, which the policy's PLN-focused terms do not address."
+  }
+ ],
  "AADI": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 764,
+   "outsideBasis": "GEM: 764 of 4,574 workers at mines whose licence ends by 2031 (2029)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
+  {
+   "topic": "transition",
+   "check": "proposed",
+   "item": "New coal mines GEM lists as proposed: in the report?",
+   "year": 2025,
+   "unit": "",
+   "report": "None of the three named",
+   "reportRef": null,
+   "outside": "Bhakti Energi Persada (East Kutai), Pari (Mahakam Ulu), Ratah (Murung Raya, West Kutai)",
+   "outsideBasis": "GEM, proposed mines the company holds",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The report does not mention these concessions or any plan for new mines; GEM lists them as proposed."
+  },
   {
    "topic": "climate-emissions",
    "check": "methane",
@@ -16,6 +88,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 4074868,
+   "outsideBasis": "Climate TRACE, 7 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 173119,
+   "reportRef": "SR 2025 p. 68",
+   "outside": 4074868,
+   "outsideBasis": "Climate TRACE, mines (7) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -95.8,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "workers-green-jobs",
@@ -108,16 +215,26 @@
    "label": "pending",
    "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
    "outside": 6
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "ADRO": [
+  {
+   "topic": "transition",
+   "check": "captive",
+   "item": "Coal plant powering its smelter: disclosed?",
+   "year": 2025,
+   "unit": "",
+   "report": "Names PT Kalimantan Energi Lestari Indonesia among its coal-fired power subsidiaries, with no capacity; the aluminium smelter is presented next to the 1,375 MW Mentarang hydropower project as a source of environmentally friendly electricity",
+   "reportRef": "SR 2025 p. 46, 55",
+   "outside": "AlamTri Aluminum Smelter power station, 2,120 MW under construction or announced (aluminium)",
+   "outsideBasis": "GEM, captive coal units the company holds a share in",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Plant Tracker (July 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+   },
+   "label": "differs",
+   "reason": "The report does not say that the smelter's power comes from a coal plant or how large it is; GEM lists 2,120 MW of coal being built for it."
+  },
   {
    "topic": "climate-emissions",
    "check": "production",
@@ -189,6 +306,41 @@
   },
   {
    "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 805881,
+   "outsideBasis": "Climate TRACE, 5 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 1065921,
+   "reportRef": "SR 2025 p. 131",
+   "outside": 1853441,
+   "outsideBasis": "Climate TRACE, mines (5) and power plants (1) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -42.5,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
    "check": "production",
    "item": "Coal production",
    "year": 2025,
@@ -228,13 +380,6 @@
    "label": "pending",
    "reason": "GEM lists 5 operating mines; the report's own list of mines is not read yet.",
    "outside": 5
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "ADMR": [
@@ -309,18 +454,46 @@
   },
   {
    "topic": "climate-emissions",
-   "check": "coverage",
-   "item": "Mines covered by the report",
-   "label": "pending",
-   "reason": "GEM lists 5 operating mines; the report's own list of mines is not read yet.",
-   "outside": 5
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 805881,
+   "outsideBasis": "Climate TRACE, 5 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
   },
   {
    "topic": "climate-emissions",
    "check": "scope1",
    "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 13917,
+   "reportRef": "SR 2025 p. 116",
+   "outside": 805881,
+   "outsideBasis": "Climate TRACE, mines (5) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -98.3,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "coverage",
+   "item": "Mines covered by the report",
    "label": "pending",
-   "reason": "Climate TRACE download not run yet."
+   "reason": "GEM lists 5 operating mines; the report's own list of mines is not read yet.",
+   "outside": 5
   }
  ],
  "BUMI": [
@@ -361,6 +534,23 @@
    "reason": null
   },
   {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 22163,
+   "outsideBasis": "GEM: 22,163 of 24,139 workers at mines whose licence ends by 2031 (2030, 2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
+  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -376,6 +566,40 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1237973,
+   "outsideBasis": "Climate TRACE, 5 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1237973,
+   "outsideBasis": "Climate TRACE, mines (5) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose Scope 1; Climate TRACE's partial figure is the only one."
   },
   {
    "topic": "climate-emissions",
@@ -418,13 +642,6 @@
    "label": "pending",
    "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
    "outside": 6
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "BYAN": [
@@ -447,6 +664,40 @@
    "reason": null
   },
   {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Closure plan published",
+   "reportRef": "SR 2025 p. 89",
+   "outside": 3733,
+   "outsideBasis": "GEM: 3,733 of 6,525 workers at mines whose licence ends by 2031 (2028)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "reason": null
+  },
+  {
+   "topic": "transition",
+   "check": "proposed",
+   "item": "New coal mines GEM lists as proposed: in the report?",
+   "year": 2025,
+   "unit": "",
+   "report": "Orkida and Sumber Api named in the group structure; Bara Sejati's licence extended in August 2024; no development plan stated",
+   "reportRef": "SR 2025 p. 38, 90",
+   "outside": "Bara Sejati, Dermaga Energi, Orkida Makmur, Sumber Api (all Kutai Kartanegara)",
+   "outsideBasis": "GEM, proposed mines the company holds",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "reason": "The concessions are disclosed as holdings, not as planned new mines."
+  },
+  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -462,6 +713,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 4347472,
+   "outsideBasis": "Climate TRACE, 11 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 1223989,
+   "reportRef": "SR 2025 p. 93",
+   "outside": 4347472,
+   "outsideBasis": "Climate TRACE, mines (11) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -71.8,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "workers-green-jobs",
@@ -537,13 +823,6 @@
    "label": "pending",
    "reason": "GEM lists 11 operating mines; the report's own list of mines is not read yet.",
    "outside": 11
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "DSSA": [
@@ -584,6 +863,23 @@
    "reason": null
   },
   {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Closure plan published",
+   "reportRef": "AR 2025 p. 413",
+   "outside": 811,
+   "outsideBasis": "GEM: 811 of 2,994 workers at mines whose licence ends by 2031 (2027, 2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "reason": null
+  },
+  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -599,6 +895,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 3031311,
+   "outsideBasis": "Climate TRACE, 6 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2024,
+   "unit": "tCO2e",
+   "report": 1237912,
+   "reportRef": "AR 2024 p. 318",
+   "outside": 3031311,
+   "outsideBasis": "Climate TRACE, mines (6) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -59.2,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "workers-green-jobs",
@@ -657,16 +988,26 @@
    "label": "pending",
    "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
    "outside": 6
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "GEMS": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 657,
+   "outsideBasis": "GEM: 657 of 2,614 workers at mines whose licence ends by 2031 (2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -739,6 +1080,42 @@
   },
   {
    "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 379757,
+   "reportRef": "SR 2025 p. 118",
+   "outside": 2877042,
+   "outsideBasis": "Climate TRACE, 4 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -86.8,
+   "reason": "Climate TRACE's mine figure is modelled; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 1288026,
+   "reportRef": "SR 2025 p. 118",
+   "outside": 2877042,
+   "outsideBasis": "Climate TRACE, mines (4) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -55.2,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
    "check": "production",
    "item": "Coal production",
    "year": 2025,
@@ -778,16 +1155,26 @@
    "label": "pending",
    "reason": "GEM lists 4 operating mines; the report's own list of mines is not read yet.",
    "outside": 4
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "HRUM": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 604,
+   "outsideBasis": "GEM: 604 of 1,690 workers at mines whose licence ends by 2031 (2026, 2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -803,6 +1190,23 @@
    },
    "label": "differs",
    "reason": "HRUM's employee count includes its nickel subsidiaries; GEM counts coal-mine sites only."
+  },
+  {
+   "topic": "transition",
+   "check": "captive",
+   "item": "Coal plant powering its smelter: disclosed?",
+   "year": 2025,
+   "unit": "",
+   "report": "Smelters rely on coal: IMI on the industrial estate's captive plant, WMI on its own steam power plants; no capacity given",
+   "reportRef": "SR 2025 p. 134",
+   "outside": "Weda Bay power station, 380 MW operating (nickel), held about 11%",
+   "outsideBasis": "GEM, captive coal units the company holds a share in",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Plant Tracker (July 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+   },
+   "label": "checked",
+   "reason": "Mentioned as a source of electricity; no capacity, so only the fact of captive coal is confirmed."
   },
   {
    "topic": "climate-emissions",
@@ -859,6 +1263,41 @@
   },
   {
    "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 960001,
+   "outsideBasis": "Climate TRACE, 4 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 4090620,
+   "reportRef": "SR 2025 p. 133",
+   "outside": 960001,
+   "outsideBasis": "Climate TRACE, mines (4) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": 326.1,
+   "reason": "The report is above Climate TRACE's partial figure, as a full Scope 1 should be; not like for like, so no match is claimed."
+  },
+  {
+   "topic": "climate-emissions",
    "check": "production",
    "item": "Coal production",
    "year": 2025,
@@ -898,13 +1337,6 @@
    "label": "pending",
    "reason": "GEM lists 4 operating mines; the report's own list of mines is not read yet.",
    "outside": 4
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "INDY": [
@@ -940,6 +1372,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 2528288,
+   "outsideBasis": "Climate TRACE, 2 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 827796,
+   "reportRef": "SR 2025 p. 71",
+   "outside": 2528288,
+   "outsideBasis": "Climate TRACE, mines (2) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -67.3,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "climate-emissions",
@@ -999,13 +1466,6 @@
    "label": "pending",
    "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
    "outside": 1
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "ITMG": [
@@ -1065,6 +1525,58 @@
   },
   {
    "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 974878,
+   "reportRef": "SR 2025 p. 51",
+   "outside": 1198028,
+   "outsideBasis": "Climate TRACE, 6 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "checked",
+   "gap": -18.6,
+   "reason": null
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Closure plan published",
+   "reportRef": "SR 2025 p. 64",
+   "outside": 1999,
+   "outsideBasis": "GEM: 1,999 of 3,816 workers at mines whose licence ends by 2031 (2029, 2030)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "reason": null
+  },
+  {
+   "topic": "transition",
+   "check": "proposed",
+   "item": "New coal mines GEM lists as proposed: in the report?",
+   "year": 2025,
+   "unit": "",
+   "report": "PT Nusa Persada Resources (NPR) named, 'not yet operational'",
+   "reportRef": "SR 2025 p. 23, 94",
+   "outside": "NPR (North Barito)",
+   "outsideBasis": "GEM, proposed mines the company holds",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "checked",
+   "reason": "Same project, disclosed as not yet operating."
+  },
+  {
+   "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
    "year": 2025,
@@ -1080,6 +1592,24 @@
    "label": "outside_estimate",
    "gap": 103.1,
    "reason": "GEM's figure is an emission-factor estimate; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 1144263,
+   "reportRef": "SR 2025 p. 51",
+   "outside": 1198028,
+   "outsideBasis": "Climate TRACE, mines (6) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -4.5,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "workers-green-jobs",
@@ -1121,13 +1651,6 @@
    "label": "pending",
    "reason": "GEM lists 6 operating mines; the report's own list of mines is not read yet.",
    "outside": 6
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "KKGI": [
@@ -1203,6 +1726,41 @@
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
   },
   {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 495606,
+   "outsideBasis": "Climate TRACE, 3 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 53360,
+   "reportRef": "SR 2025 p. 90",
+   "outside": 495606,
+   "outsideBasis": "Climate TRACE, mines (3) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -89.2,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+  },
+  {
    "topic": "workers-green-jobs",
    "check": "workforce",
    "item": "Workers (employees and contractor workers)",
@@ -1242,16 +1800,26 @@
    "label": "pending",
    "reason": "GEM lists 3 operating mines; the report's own list of mines is not read yet.",
    "outside": 3
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "MBAP": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 739,
+   "outsideBasis": "GEM: 739 of 739 workers at mines whose licence ends by 2031 (2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "climate-emissions",
    "check": "production",
@@ -1304,6 +1872,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 123771,
+   "outsideBasis": "Climate TRACE, 1 mine held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 41826,
+   "reportRef": "SR 2025 p. 102",
+   "outside": 123771,
+   "outsideBasis": "Climate TRACE, mines (1) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -66.2,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "workers-green-jobs",
@@ -1362,16 +1965,26 @@
    "label": "pending",
    "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
    "outside": 1
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "PTBA": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 2184,
+   "outsideBasis": "GEM: 2,184 of 2,184 workers at mines whose licence ends by 2031 (2026, 2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -1387,6 +2000,23 @@
    },
    "label": "differs",
    "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
+  },
+  {
+   "topic": "transition",
+   "check": "captive",
+   "item": "Coal plant powering its smelter: disclosed?",
+   "year": 2025,
+   "unit": "",
+   "report": "1,250 MW off-grid coal power plant for MIND ID Group smelters",
+   "reportRef": "SR 2025 p. 193",
+   "outside": "Mempawah SGAR power station, 1,200 MW, pre-construction (aluminium)",
+   "outsideBasis": "GEM, captive coal units the company holds a share in",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Plant Tracker (July 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+   },
+   "label": "checked",
+   "reason": "The report names the plant and its size; GEM's figure is within 5%."
   },
   {
    "topic": "climate-emissions",
@@ -1443,6 +2073,41 @@
   },
   {
    "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 6295515,
+   "outsideBasis": "Climate TRACE, 2 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 1047895,
+   "reportRef": "SR 2025 p. 169",
+   "outside": 7309915,
+   "outsideBasis": "Climate TRACE, mines (2) and power plants (1) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -85.7,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
+  },
+  {
+   "topic": "climate-emissions",
    "check": "production",
    "item": "Coal production",
    "year": 2025,
@@ -1482,16 +2147,26 @@
    "label": "pending",
    "reason": "GEM lists 2 operating mines; the report's own list of mines is not read yet.",
    "outside": 2
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "UNTR": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 638,
+   "outsideBasis": "GEM: 638 of 2,468 workers at mines whose licence ends by 2031 (2027, 2029)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -1524,6 +2199,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 1810821,
+   "outsideBasis": "Climate TRACE, 9 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 3460059,
+   "reportRef": "SR 2025 p. 114",
+   "outside": 1810821,
+   "outsideBasis": "Climate TRACE, mines (9) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": 91.1,
+   "reason": "The report is above Climate TRACE's partial figure, as a full Scope 1 should be; not like for like, so no match is claimed."
   },
   {
    "topic": "climate-emissions",
@@ -1566,13 +2276,6 @@
    "label": "pending",
    "reason": "GEM lists 8 operating mines; the report's own list of mines is not read yet.",
    "outside": 8
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "DOID": [
@@ -1617,13 +2320,6 @@
    "label": "pending",
    "reason": "GEM lists 0 operating mines; the report's own list of mines is not read yet.",
    "outside": 0
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "PTRO": [
@@ -1735,13 +2431,6 @@
    "label": "pending",
    "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
    "outside": 1
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "MYOH": [
@@ -1820,13 +2509,6 @@
    "label": "pending",
    "reason": "GEM lists 0 operating mines; the report's own list of mines is not read yet.",
    "outside": 0
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "CUAN": [
@@ -1847,6 +2529,23 @@
    "reason": "Not like for like: the report covers the whole group, GEM covers mine sites and is partly modelled."
   },
   {
+   "topic": "transition",
+   "check": "captive",
+   "item": "Coal plant powering its smelter: disclosed?",
+   "year": 2025,
+   "unit": "",
+   "report": "680 MW coal-fired power plant in the Feni Haltim Industrial Park",
+   "reportRef": "SR 2025 p. 11, 14",
+   "outside": "East Halmahera power station, 680 MW, pre-construction (nickel)",
+   "outsideBasis": "GEM, captive coal units the company holds a share in",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Plant Tracker (July 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+   },
+   "label": "checked",
+   "reason": "Same plant, same capacity."
+  },
+  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -1862,6 +2561,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 224271,
+   "outsideBasis": "Climate TRACE, 2 mines held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 597220,
+   "reportRef": "SR 2025 p. 47",
+   "outside": 224271,
+   "outsideBasis": "Climate TRACE, mines (2) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": 166.3,
+   "reason": "The report is above Climate TRACE's partial figure, as a full Scope 1 should be; not like for like, so no match is claimed."
   },
   {
    "topic": "climate-emissions",
@@ -1904,16 +2638,26 @@
    "label": "pending",
    "reason": "GEM lists 2 operating mines; the report's own list of mines is not read yet.",
    "outside": 2
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ],
  "SMMT": [
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan published?",
+   "year": null,
+   "unit": "workers",
+   "report": "No closure plan found",
+   "reportRef": null,
+   "outside": 239,
+   "outsideBasis": "GEM: 239 of 239 workers at mines whose licence ends by 2031 (2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "differs",
+   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
+  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -1946,6 +2690,41 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; GEM's estimate is the only figure."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "methane_trace",
+   "item": "Fugitive methane against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": null,
+   "reportRef": null,
+   "outside": 103636,
+   "outsideBasis": "Climate TRACE, 1 mine held 50% or more, 100-year warming potential",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "climate-emissions",
+   "check": "scope1",
+   "item": "Scope 1 emissions against Climate TRACE",
+   "year": 2025,
+   "unit": "tCO2e",
+   "report": 763,
+   "reportRef": "AR 2025 p. 180",
+   "outside": 103636,
+   "outsideBasis": "Climate TRACE, mines (1) and power plants (0) held 50% or more",
+   "source": {
+    "label": "Climate TRACE V5.13.0 (CC BY 4.0)",
+    "url": "https://climatetrace.org/"
+   },
+   "label": "outside_estimate",
+   "gap": -99.3,
+   "reason": "Climate TRACE covers only mine methane and power plants, so a full Scope 1 should be at least its figure. The report is lower, which usually means fugitive methane is left out or estimated with a lower factor; Climate TRACE's mine figure is modelled, so this is shown, not judged."
   },
   {
    "topic": "climate-emissions",
@@ -2022,13 +2801,6 @@
    "label": "pending",
    "reason": "GEM lists 1 operating mine; the report's own list of mines is not read yet.",
    "outside": 1
-  },
-  {
-   "topic": "climate-emissions",
-   "check": "scope1",
-   "item": "Scope 1 emissions against Climate TRACE",
-   "label": "pending",
-   "reason": "Climate TRACE download not run yet."
   }
  ]
 }
