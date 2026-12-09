@@ -59,7 +59,11 @@ export function TopicSections({ topic, checks }: { topic: Topic; checks: Check[]
       {body}
     </section>
   );
-  const grid = (cs: typeof charts) => <div className="an-charts">{cs.map((c) => <ChartCard key={c.id} c={c} lensKey={lensFor(c)} />)}</div>;
+  // every lens's reading is kept: the first is drawn on the chart, the others are listed under it by lens name
+  const lensName = Object.fromEntries(topic.an.lenses.map((l) => [l.key, l.name]));
+  const others = (c: (typeof charts)[number]) => Object.entries(c.lenses).filter(([k, l]) => k !== lensFor(c) && (l.reading || (l.pins ?? []).length))
+    .map(([k, l]) => ({ name: lensName[k] ?? k, reading: l.reading, pins: l.pins }));
+  const grid = (cs: typeof charts) => <div className="an-charts">{cs.map((c) => <ChartCard key={c.id} c={c} lensKey={lensFor(c)} others={others(c)} />)}</div>;
   return (
     <>
       <div className="an-tiles">

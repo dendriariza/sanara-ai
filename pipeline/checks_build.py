@@ -60,6 +60,22 @@ CAPTIVE = {
 }
 
 
+# what each report says about mine closure, page-checked (every mining licence holder must have an approved closure plan and
+# guarantee by law; the question is whether the report publishes a plan with dates and what happens to the workers)
+CLOSURE = {
+    "BUMI": ("Mine closure named as part of operational planning and risk management; no closure dates or plan for workers", "SR 2025 p. 10, 15"),
+    "PTBA": ("One mining licence expired on 25 October 2025 and is in the mine closure process; no group closure schedule or plan for workers", "SR 2025 p. 59"),
+    "MBAP": ("Post-mining environmental control and reclamation described; no closure dates or plan for workers", "SR 2025 p. 32, 109"),
+    "HRUM": ("Reclamation and mine closure guarantees placed and withdrawn; target to strengthen responsible mine closure; no closure dates or plan for workers", "SR 2025 p. 35, 36, 45"),
+    "GEMS": ("Refers to its approved Mine Closure Plan (RPT) as a planning basis, without publishing it; no closure dates or plan for workers", "SR 2025 p. 105"),
+    "UNTR": ("Reclamation once a site reaches its final condition; no closure dates or plan for workers", "SR 2025 p. 139"),
+    "AADI": ("Post-mining programmes carried out under the applicable planning documents; no closure dates or plan for workers", "SR 2025 p. 62"),
+    "BYAN": ("Reclamation and revegetation from pre-mining to post-mining described; no closure dates or plan for workers", "SR 2025 p. 89"),
+    "DSSA": ("Mine closure and rehabilitation under approved post-mining plans, covering 7,863.97 ha; no closure dates or plan for workers", "AR 2025 p. 413"),
+    "ITMG": ("Reclamation and post-mining activity (475.82 ha reclaimed, voids backfilled); no closure dates or plan for workers", "SR 2025 p. 64"),
+    "SMMT": ("Provision for reclamation and mine closure in the accounts, and mine closure named in group planning; no closure dates or plan for workers", "AR 2025 p. 86, 232, 250"),
+}
+
 # new mines GEM lists as proposed, against what the report says (searched by mine and company name, pages read)
 PROPOSED = {
     "AADI": ("differs", "None of the three named", None, "Bhakti Energi Persada (East Kutai), Pari (Mahakam Ulu), Ratah (Murung Raya, West Kutai)",
@@ -286,11 +302,14 @@ def main():
             x01 = next((r.get("statement") or {} for b in tx.get(t, {}).get("blocks", []) for r in b["rows"] if r["id"] == "X01"), {})
             plan = x01.get("state") == "ok" and str(x01.get("answer", "")).strip().upper() not in ("", "N", "NO", "NOT STATED", "NONE")
             if w_end:
-                rows.append({"topic": "transition", "check": "closure", "item": f"Licence ends by {h}: closure plan published?", "year": None, "unit": "workers",
-                             "report": "Closure plan published" if plan else "No closure plan found", "reportRef": x01.get("ref") if plan else None,
+                said, ref = CLOSURE.get(t, ("Closure plan published" if plan else "No closure plan found", x01.get("ref") if plan else None))
+                rows.append({"topic": "transition", "check": "closure", "item": f"Licence ends by {h}: closure plan with dates and for workers published?", "year": None, "unit": "workers",
+                             "report": said, "reportRef": ref,
                              "outside": w_end, "outsideBasis": f"GEM: {w_end:,} of {w_all:,} workers at mines whose licence ends by {h} ({', '.join(str(y) for y in sorted({m['closingYear'] for m in end}))})",
-                             "source": GEM_SRC, "label": "checked" if plan else "differs",
-                             "reason": None if plan else "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."})
+                             "source": GEM_SRC, "label": "outside_estimate" if t in CLOSURE else ("checked" if plan else "differs"),
+                             "reason": ("Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. "
+                                        "GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure.") if t in CLOSURE else
+                                       (None if plan else "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure.")})
         rows.append({"topic": "climate-emissions", "check": "coverage", "item": "Mines covered by the report", "label": "pending",
                      "reason": f"GEM lists {g['operating']} operating mine{'s' if g['operating'] != 1 else ''}; the report's own list of mines is not read yet.", "outside": g["operating"]})
         order = {"differs": 0, "checked": 1, "outside_estimate": 2, "pending": 3}

@@ -40,23 +40,6 @@
  "AADI": [
   {
    "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 764,
-   "outsideBasis": "GEM: 764 of 4,574 workers at mines whose licence ends by 2031 (2029)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
-  {
-   "topic": "transition",
    "check": "proposed",
    "item": "New coal mines GEM lists as proposed: in the report?",
    "year": 2025,
@@ -105,6 +88,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Post-mining programmes carried out under the applicable planning documents; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 62",
+   "outside": 764,
+   "outsideBasis": "GEM: 764 of 4,574 workers at mines whose licence ends by 2031 (2029)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -534,23 +534,6 @@
    "reason": null
   },
   {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 22163,
-   "outsideBasis": "GEM: 22,163 of 24,139 workers at mines whose licence ends by 2031 (2030, 2031)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
-  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -583,6 +566,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Mine closure named as part of operational planning and risk management; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 10, 15",
+   "outside": 22163,
+   "outsideBasis": "GEM: 22,163 of 24,139 workers at mines whose licence ends by 2031 (2030, 2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -665,23 +665,6 @@
   },
   {
    "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "Closure plan published",
-   "reportRef": "SR 2025 p. 89",
-   "outside": 3733,
-   "outsideBasis": "GEM: 3,733 of 6,525 workers at mines whose licence ends by 2031 (2028)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "checked",
-   "reason": null
-  },
-  {
-   "topic": "transition",
    "check": "proposed",
    "item": "New coal mines GEM lists as proposed: in the report?",
    "year": 2025,
@@ -730,6 +713,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Reclamation and revegetation from pre-mining to post-mining described; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 89",
+   "outside": 3733,
+   "outsideBasis": "GEM: 3,733 of 6,525 workers at mines whose licence ends by 2031 (2028)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -863,23 +863,6 @@
    "reason": null
   },
   {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "Closure plan published",
-   "reportRef": "AR 2025 p. 413",
-   "outside": 811,
-   "outsideBasis": "GEM: 811 of 2,994 workers at mines whose licence ends by 2031 (2027, 2031)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "checked",
-   "reason": null
-  },
-  {
    "topic": "climate-emissions",
    "check": "methane",
    "item": "Fugitive methane",
@@ -912,6 +895,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Mine closure and rehabilitation under approved post-mining plans, covering 7,863.97 ha; no closure dates or plan for workers",
+   "reportRef": "AR 2025 p. 413",
+   "outside": 811,
+   "outsideBasis": "GEM: 811 of 2,994 workers at mines whose licence ends by 2031 (2027, 2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -991,23 +991,6 @@
   }
  ],
  "GEMS": [
-  {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 657,
-   "outsideBasis": "GEM: 657 of 2,614 workers at mines whose licence ends by 2031 (2027)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -1097,6 +1080,23 @@
    "reason": "Climate TRACE's mine figure is modelled; differences beyond 25% are shown, not judged."
   },
   {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Refers to its approved Mine Closure Plan (RPT) as a planning basis, without publishing it; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 105",
+   "outside": 657,
+   "outsideBasis": "GEM: 657 of 2,614 workers at mines whose licence ends by 2031 (2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
+  },
+  {
    "topic": "climate-emissions",
    "check": "scope1",
    "item": "Scope 1 emissions against Climate TRACE",
@@ -1158,23 +1158,6 @@
   }
  ],
  "HRUM": [
-  {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 604,
-   "outsideBasis": "GEM: 604 of 1,690 workers at mines whose licence ends by 2031 (2026, 2027)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -1277,6 +1260,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Reclamation and mine closure guarantees placed and withdrawn; target to strengthen responsible mine closure; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 35, 36, 45",
+   "outside": 604,
+   "outsideBasis": "GEM: 604 of 1,690 workers at mines whose licence ends by 2031 (2026, 2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -1543,23 +1543,6 @@
   },
   {
    "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "Closure plan published",
-   "reportRef": "SR 2025 p. 64",
-   "outside": 1999,
-   "outsideBasis": "GEM: 1,999 of 3,816 workers at mines whose licence ends by 2031 (2029, 2030)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "checked",
-   "reason": null
-  },
-  {
-   "topic": "transition",
    "check": "proposed",
    "item": "New coal mines GEM lists as proposed: in the report?",
    "year": 2025,
@@ -1592,6 +1575,23 @@
    "label": "outside_estimate",
    "gap": 103.1,
    "reason": "GEM's figure is an emission-factor estimate; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Reclamation and post-mining activity (475.82 ha reclaimed, voids backfilled); no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 64",
+   "outside": 1999,
+   "outsideBasis": "GEM: 1,999 of 3,816 workers at mines whose licence ends by 2031 (2029, 2030)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -1804,23 +1804,6 @@
  ],
  "MBAP": [
   {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 739,
-   "outsideBasis": "GEM: 739 of 739 workers at mines whose licence ends by 2031 (2027)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
-  {
    "topic": "climate-emissions",
    "check": "production",
    "item": "Coal production",
@@ -1889,6 +1872,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Post-mining environmental control and reclamation described; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 32, 109",
+   "outside": 739,
+   "outsideBasis": "GEM: 739 of 739 workers at mines whose licence ends by 2031 (2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -1968,23 +1968,6 @@
   }
  ],
  "PTBA": [
-  {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 2184,
-   "outsideBasis": "GEM: 2,184 of 2,184 workers at mines whose licence ends by 2031 (2026, 2027)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
   {
    "topic": "workers-green-jobs",
    "check": "workforce",
@@ -2089,6 +2072,23 @@
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
   },
   {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "One mining licence expired on 25 October 2025 and is in the mine closure process; no group closure schedule or plan for workers",
+   "reportRef": "SR 2025 p. 59",
+   "outside": 2184,
+   "outsideBasis": "GEM: 2,184 of 2,184 workers at mines whose licence ends by 2031 (2026, 2027)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
+  },
+  {
    "topic": "climate-emissions",
    "check": "scope1",
    "item": "Scope 1 emissions against Climate TRACE",
@@ -2151,23 +2151,6 @@
  ],
  "UNTR": [
   {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 638,
-   "outsideBasis": "GEM: 638 of 2,468 workers at mines whose licence ends by 2031 (2027, 2029)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
-  {
    "topic": "workers-green-jobs",
    "check": "workforce",
    "item": "Workers (employees and contractor workers)",
@@ -2216,6 +2199,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Reclamation once a site reaches its final condition; no closure dates or plan for workers",
+   "reportRef": "SR 2025 p. 139",
+   "outside": 638,
+   "outsideBasis": "GEM: 638 of 2,468 workers at mines whose licence ends by 2031 (2027, 2029)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",
@@ -2642,23 +2642,6 @@
  ],
  "SMMT": [
   {
-   "topic": "transition",
-   "check": "closure",
-   "item": "Licence ends by 2031: closure plan published?",
-   "year": null,
-   "unit": "workers",
-   "report": "No closure plan found",
-   "reportRef": null,
-   "outside": 239,
-   "outsideBasis": "GEM: 239 of 239 workers at mines whose licence ends by 2031 (2031)",
-   "source": {
-    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
-    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
-   },
-   "label": "differs",
-   "reason": "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure."
-  },
-  {
    "topic": "workers-green-jobs",
    "check": "workforce",
    "item": "Workers (employees and contractor workers)",
@@ -2707,6 +2690,23 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "closure",
+   "item": "Licence ends by 2031: closure plan with dates and for workers published?",
+   "year": null,
+   "unit": "workers",
+   "report": "Provision for reclamation and mine closure in the accounts, and mine closure named in group planning; no closure dates or plan for workers",
+   "reportRef": "AR 2025 p. 86, 232, 250",
+   "outside": 239,
+   "outsideBasis": "GEM: 239 of 239 workers at mines whose licence ends by 2031 (2031)",
+   "source": {
+    "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026)",
+    "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+   },
+   "label": "outside_estimate",
+   "reason": "Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure."
   },
   {
    "topic": "climate-emissions",

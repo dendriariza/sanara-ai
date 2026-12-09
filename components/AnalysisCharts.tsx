@@ -224,7 +224,10 @@ function HBarChart({ c, lens }: { c: Chart; lens: Lens }) {
 }
 
 /* ------------------------------------------------------------------ the chart card */
-export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
+/** Other angles on the same chart: the reading and points each further lens draws attention to (marks are drawn for the first only). */
+export type OtherLens = { name: string; reading?: string; pins?: Pin[] };
+
+export function ChartCard({ c, lensKey, others = [] }: { c: Chart; lensKey: string; others?: OtherLens[] }) {
   const lens = c.lenses[lensKey] ?? {};
   const pins = lens.pins ?? [];
   return (
@@ -289,6 +292,17 @@ export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
       )}
       {pins.length > 0 && c.kind === "ladder" && <ol className="an-pins">{pins.map((p) => <li key={p.n}><b className="an-pin">{p.n}</b>{p.text}</li>)}</ol>}
       {c.caveat && <p className="an-caveat">{c.caveat}</p>}
+      {others.length > 0 && (
+        <div className="an-others">
+          {others.map((o) => (
+            <div key={o.name}>
+              <h4>{o.name}</h4>
+              {o.reading && <p>{o.reading}</p>}
+              {(o.pins ?? []).length > 0 && <ul>{o.pins!.map((p) => <li key={p.n}>{p.text}</li>)}</ul>}
+            </div>
+          ))}
+        </div>
+      )}
       <footer>
         {c.series.length > 0 && !["ladder"].includes(c.kind) && (
           <details>
