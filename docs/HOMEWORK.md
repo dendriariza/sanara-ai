@@ -3,9 +3,9 @@
 Work agreed but parked. Nothing here is deleted: every dataset and chart gathered so far is kept, and these items are where it
 gets used later. Newest decisions first within each section.
 
-## Waiting on Dendri
-- Merge PR #11 (17 reports carried over from PR #2).
-- Review and merge PR #10 (restructured site: Transition, Checks, coal power, coal finance, PLN).
+## Decided against
+- Lens questions and lens chart paths: superseded by the seven-stage ladder; each lens's reading stays under its charts. A reader
+  filter ("show charts for: workforce / investor") is the fallback if a guided route is needed later.
 
 ## Companies to add
 - **Nickel companies** (NCKL Harita Nickel, MBMA Merdeka Battery Materials, INCO Vale Indonesia, ANTM): the chain coal miner ->
@@ -28,7 +28,6 @@ gets used later. Newest decisions first within each section.
 - Job postings for the Hires stage: decide the source (licensed feed or a public portal).
 - ESCO green-skill wordings into the keyword screen.
 - GEM methane emitters, steel and cement trackers (lower priority). Coal terminals skipped (data from 2024).
-- Lens questions: each chart now keeps every lens's reading; the lens-level questions are not shown yet.
 
 ## Infrastructure
 - Workload identity federation test for the Anthropic key.
