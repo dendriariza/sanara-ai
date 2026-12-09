@@ -18,6 +18,7 @@ from pathlib import Path
 
 GEM = Path("lib/wgj/gem.json"); MINES = Path("taxonomy/workers-green-jobs/gem/mines.csv")
 BPS = Path("taxonomy/workers-green-jobs/bps/data"); OUT = Path("lib/wgj/regional.json")
+HORIZON = 2035   # "licence ends by": GEM's closing year for Indonesian mines is usually the licence or contract end, often extended
 DIRS = {"east": "timur", "west": "barat", "north": "utara", "south": "selatan", "central": "tengah"}
 # GEM spellings and sub-district names -> BPS district name
 ALIAS = {"gunungmas": "gunung mas", "kapaus": "kapuas", "murar enim": "muara enim", "kutai kartanegara regency": "kutai kartanegara",
@@ -81,10 +82,11 @@ def main():
             if d and val is not None: d.update(unemploymentRate=val, unemploymentYear=y)
 
     # place each operating mine
-    unmatched, placed = defaultdict(int), defaultdict(lambda: {"workforce": 0, "estimated": 0, "split": 0, "mines": []})
+    unmatched, placed = defaultdict(int), defaultdict(lambda: {"workforce": 0, "ending": 0, "estimated": 0, "split": 0, "mines": []})
     for m in csv.DictReader(MINES.open()):
         if m["Status"] != "Operating": continue
         wf = float(m["Workforce Size"]) if m["Workforce Size"] not in ("", None) else None
+        close = int(float(m["Closing Year"])) if m.get("Closing Year") not in ("", None) else None
         names = [x for x in re.split(r"[,;]", m["Prefecture, District"] or "") if x.strip()]
         want = PROV.get(m["State, Province"])
         hits = []
@@ -98,14 +100,17 @@ def main():
             p = placed[d["code"]]
             share = (wf or 0) / len(hits)
             p["workforce"] += share; p["split"] += len(hits) > 1
+            if close is not None and close <= HORIZON: p["ending"] += share
             p["estimated"] += m["Workforce Accuracy"] == "Estimate"
             p["mines"].append({"id": m["GEM Mine ID"], "name": m["Mine Name"], "workforce": round(share) if wf is not None else None,
-                               "accuracy": m["Workforce Accuracy"] or None, "companies": sorted(owners.get(m["GEM Mine ID"], []))})
+                               "accuracy": m["Workforce Accuracy"] or None, "closingYear": close, "companies": sorted(owners.get(m["GEM Mine ID"], []))})
 
     districts = []
     for code, p in placed.items():
         d = dict(dist[code]); wf = round(p["workforce"])
+        end = round(p["ending"])
         d.update(gemWorkforce=wf, employedYear=y_emp, share=round(100 * wf / d["employed"], 2) if d["employed"] else None,
+                 workforceLicenceEnding=end, shareLicenceEnding=round(100 * end / d["employed"], 2) if d["employed"] else None,
                  minesEstimated=p["estimated"], minesSplit=p["split"], mines=sorted(p["mines"], key=lambda x: -(x["workforce"] or 0)))
         districts.append(d)
     districts.sort(key=lambda d: -(d["share"] or 0))
@@ -131,17 +136,19 @@ def main():
 
     companies = {}
     for t, c in gem.items():
-        ds = defaultdict(int)
+        ds, de = defaultdict(int), defaultdict(int)
         for d in districts:
             for m in d["mines"]:
-                if t in m["companies"]: ds[d["code"]] += m["workforce"] or 0
+                if t in m["companies"]:
+                    ds[d["code"]] += m["workforce"] or 0
+                    if m["closingYear"] is not None and m["closingYear"] <= HORIZON: de[d["code"]] += m["workforce"] or 0
         companies[t] = {"workforceGross": c["workforceGross"], "workforceEquity": c["workforceEquity"], "operatingMines": c["operating"],
                         "estimatedMines": c["workforceEstimated"], "missingWorkforce": c["workforceMissing"],
-                        "districts": [{"code": k, "name": dist[k]["name"], "province": dist[k]["province"], "workforce": w,
+                        "districts": [{"code": k, "name": dist[k]["name"], "province": dist[k]["province"], "workforce": w, "workforceLicenceEnding": de[k],
                                        "share": next(d["share"] for d in districts if d["code"] == k)} for k, w in sorted(ds.items(), key=lambda x: -x[1])]}
 
     OUT.write_text(json.dumps({"source": {"gem": json.loads(GEM.read_text())["source"], "bps": {"employedYear": y_emp, "provinceYear": y_p}},
-                               "districts": districts, "provinces": provinces, "companies": companies,
+                               "horizon": HORIZON, "districts": districts, "provinces": provinces, "companies": companies,
                                "unmatched": dict(sorted(unmatched.items()))}, ensure_ascii=False, indent=1))
     print(f"{len(districts)} districts, {len(provinces)} provinces; unmatched: {dict(unmatched) or 'none'}")
     for d in districts[:12]:

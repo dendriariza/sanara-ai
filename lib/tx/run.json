@@ -1,0 +1,4813 @@
+{
+ "AADI": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.22,
+   "pagesRead": 24,
+   "pagesChosen": 24,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165423_bdaf1a",
+    "doc": "reports/AADI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:28Z",
+    "pagesChosen": 24,
+    "pagesRead": 24,
+    "pagesFailed": [],
+    "cost": 0.22,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "ADMR": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.26,
+   "pagesRead": 26,
+   "pagesChosen": 26,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165429_e69a3a",
+    "doc": "reports/ADMR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:33Z",
+    "pagesChosen": 26,
+    "pagesRead": 26,
+    "pagesFailed": [],
+    "cost": 0.26,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Central Kalimantan, East Kalimantan",
+       "quote": "AMI holds five Coal Contract of Works (CCoWs) for metallurgical coal concession areas in Central and East Kalimantan",
+       "ref": "SR 2025 p. 42",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "ADRO": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.38,
+   "pagesRead": 39,
+   "pagesChosen": 39,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165435_cb2aa4",
+    "doc": "reports/ADRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:41Z",
+    "pagesChosen": 39,
+    "pagesRead": 39,
+    "pagesFailed": [],
+    "cost": 0.38,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 5,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "200",
+        "unit": "kWp",
+        "ref": "SR 2025 p. 56",
+        "kind": "figure",
+        "label": "reaching a total installed capacity of 200 kWp by the end of 2025",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: kWp"
+        ],
+        "others": [
+         "598 kWp (SR 2025 p. 57)"
+        ],
+        "refs": [
+         "SR 2025 p. 126",
+         "SR 2025 p. 56",
+         "SR 2025 p. 57"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Central Kalimantan, East Kalimantan (AMI metallurgical coal concessions)",
+       "quote": "AMI holds five Coal Contract of Work (CCoW) for metallurgical coal concession areas in Central and East Kalimantan, collectively totaling 146,579 ha in area size.",
+       "ref": "SR 2025 p. 49",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "2x30",
+        "unit": "MW",
+        "ref": "SR 2025 p. 55",
+        "kind": "figure",
+        "label": "MSW builds, owns, and operates a 2x30 MW coal-fired steam power plant (PLTU) located in Tabalong, South Kalimantan.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 55"
+        ]
+       }
+      }
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "BUMI": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.3,
+   "pagesRead": 30,
+   "pagesChosen": 30,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165442_51e360",
+    "doc": "reports/BUMI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:46Z",
+    "pagesChosen": 30,
+    "pagesRead": 30,
+    "pagesFailed": [],
+    "cost": 0.3,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100",
+        "unit": "%",
+        "ref": "SR 2025 p. 113",
+        "kind": "figure",
+        "label": "This PKB protects 100% of employees in holdings and business units, while contractor employees follow their respective PKB or contractor com",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 113"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "East Kalimantan; South Kalimantan",
+       "quote": "Sangatta and Bengalon in East Kutai Regency, East Kalimantan Province.",
+       "ref": "SR 2025 p. 45",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "BYAN": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.36,
+   "pagesRead": 29,
+   "pagesChosen": 29,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165447_17b717",
+    "doc": "reports/BYAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:52Z",
+    "pagesChosen": 29,
+    "pagesRead": 29,
+    "pagesFailed": [],
+    "cost": 0.36,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 6,
+   "agree": 6,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 5,
+   "held": 0,
+   "datapointsWithValue": 5
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "The BAYAN Group has gone through careful and measurable planning as stated in the Reclamation Plan and Mine Closure Plan (RPT) documents that have been approved by the",
+       "ref": "SR 2025 p. 89",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1.5",
+        "unit": "mWp",
+        "ref": "SR 2025 p. 49",
+        "kind": "figure",
+        "label": "In 2025, our 1.5 mWp solar farm near our Senyiur barge loading facility in East Kalimantan",
+        "dash": false,
+        "flags": [
+         "unit as printed: mWp"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 49",
+         "SR 2025 p. 81"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "73",
+        "unit": "% of total employees",
+        "ref": "SR 2025 p. 103",
+        "kind": "figure",
+        "label": "has 3,161 local employed employees (all employees are from Kalimantan), or 73% of the BAYAN Group’s total employees.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 103"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "East Kalimantan, South Kalimantan",
+       "quote": "DKI Jakarta, East Kalimantan, South Kalimantan",
+       "ref": "SR 2025 p. 29",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "± Rp3 miliar/billion",
+        "unit": "Rp miliar/billion",
+        "ref": "SR 2025 p. 80",
+        "kind": "table",
+        "label": "Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 80"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "± Rp1.9 miliar/billion",
+        "unit": "Rp miliar/billion",
+        "ref": "SR 2025 p. 80",
+        "kind": "table",
+        "label": "Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 80"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "± Rp4.4 miliar/billion",
+        "unit": "Rp miliar/billion",
+        "ref": "SR 2025 p. 80",
+        "kind": "table",
+        "label": "Realization",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 80"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Economic Value Produced - Coal revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Economic Value Produced - Non-coal revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Economic Value Produced - Finance income",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Economic Value Produced - Non-operational income, net",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Economic Value Produced - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Operational cost",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Employee cost",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Non-operational cost, net",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Financial cost",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Dividends to shareholders",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Tax, royalty, production fee, and land & building tax",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Social activities cost*",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Distributed Economic Value - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 79,
+    "table": "Retained Economic Value [GRI 12.8.2; 12.21.2; 201-1]",
+    "label": "Retained Economic Value",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 79"
+   },
+   {
+    "page": 80,
+    "table": "Comparison of Target and Realization of Solar Panel Investment for Public Environment",
+    "label": "Target",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165447_17b717",
+    "ref": "SR 2025 p. 80"
+   }
+  ]
+ },
+ "CUAN": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.19,
+   "pagesRead": 18,
+   "pagesChosen": 18,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165453_4911a7",
+    "doc": "reports/CUAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:54:56Z",
+    "pagesChosen": 18,
+    "pagesRead": 18,
+    "pagesFailed": [],
+    "cost": 0.19,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Central Kalimantan",
+       "quote": "As a thermal coal and metallurgical coal mining company located in Central Kalimantan, MUTU is a holder of a generation 3 Coal Contract of Work (PKP2B)",
+       "ref": "SR 2025 p. 25",
+       "more": [
+        {
+         "answer": "Central Kalimantan, East Kalimantan",
+         "quote": "Central Kalimantan",
+         "ref": "SR 2025 p. 33"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "DOID": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.28,
+   "pagesRead": 28,
+   "pagesChosen": 28,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165458_096809",
+    "doc": "reports/DOID_SR_2024.pdf",
+    "label": "SR 2024",
+    "fy": 2024,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:02Z",
+    "pagesChosen": 28,
+    "pagesRead": 28,
+    "pagesFailed": [],
+    "cost": 0.28,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Less than 50% of revenue from thermal coal by 2028",
+       "quote": "reduce the proportion of revenue from thermal coal to less than 50% by 2028",
+       "ref": "SR 2024 p. 23",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2024": {
+        "state": "ok",
+        "value": "90%",
+        "unit": "% of workforce",
+        "ref": "SR 2024 p. 140",
+        "kind": "figure",
+        "label": "As a result, 90% of the Company’s workforce is covered by the CLA.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 140"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "South Kalimantan, East Kalimantan, Central Kalimantan (Indonesia); Central Queensland, South Burnett Queensland (Australia)",
+       "quote": "Kalimantan Tengah |Central Kalimantan",
+       "ref": "SR 2024 p. 34",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "DSSA": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.58,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165509_b15c1a",
+    "doc": "reports/DSSA_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:15Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.58,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 9,
+   "agree": 4,
+   "differ": 0,
+   "one": 5,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 4,
+   "datapointsWithValue": 4
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023",
+   "2022",
+   "2021"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "7,863.97 hectares have approved mine closure and rehabilitation plans;",
+       "ref": "AR 2025 p. 413",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1.6",
+        "unit": "MWp",
+        "ref": "AR 2025 p. 115",
+        "kind": "figure",
+        "label": "rooftop solar installations in Marunda and Sentul, West Java, with a total installed capacity of 1.6 MWp",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: MWp"
+        ],
+        "others": [
+         "0.8 MWp (AR 2025 p. 115)"
+        ],
+        "refs": [
+         "AR 2025 p. 115"
+        ]
+       },
+       "2024": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "1.25 MWh (AR 2025 p. 345)"
+        ]
+       },
+       "2023": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "- MWh (AR 2025 p. 345)"
+        ]
+       },
+       "2022": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "- MWh (AR 2025 p. 345)"
+        ]
+       },
+       "2021": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "- MWh (AR 2025 p. 345)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "390.1",
+        "unit": "million USD",
+        "ref": "AR 2025 p. 157",
+        "kind": "table",
+        "label": "Significant Capital Expenditure - Multimedia Infrastructure",
+        "dash": false,
+        "flags": [
+         "unit as printed: million USD"
+        ],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 157"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "335.0",
+        "unit": "million USD",
+        "ref": "AR 2025 p. 157",
+        "kind": "table",
+        "label": "Significant Capital Expenditure - Multimedia Infrastructure",
+        "dash": false,
+        "flags": [
+         "unit as printed: million USD"
+        ],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 157"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Jambi, South Sumatra, Central Kalimantan, South Kalimantan",
+       "quote": "KIM Block Jambi",
+       "ref": "AR 2025 p. 37",
+       "more": [
+        {
+         "answer": "South Sumatra, Jambi, Central Kalimantan, South Kalimantan",
+         "quote": "The mining assets managed are spread across strategic regions in South Sumatra, Jambi, Central Kalimantan, and South Kalimantan",
+         "ref": "AR 2025 p. 105"
+        },
+        {
+         "answer": "Jambi; Central Kalimantan",
+         "quote": "Provinsi/Province Jambi",
+         "ref": "AR 2025 p. 493"
+        },
+        {
+         "answer": "South Sumatra, Central Kalimantan",
+         "quote": "Kalimantan Tengah/Central",
+         "ref": "AR 2025 p. 497"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Coal mining & trading",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Pay TV & internet",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Trading - net",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "NRE",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Power & steam generation",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Others",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 147,
+    "table": "Revenue Per Segment (In million USD, unless otherwise stated)",
+    "label": "Total Revenues",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 147"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Financial - Revenues",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Financial - Profit for the Year",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Electricity Offtake from Captive Power Plants",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Steam Offtake from Captive Power Plants",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Coal Sales Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Number of Homepasses",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Number of Subscribers",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Fertilizer Sales Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Pesticide Sales Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Operational - Chemical Sales Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Significant Capital Expenditure - Mining",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 157,
+    "table": "Comparison between Targets and Realization of 2024 and 2025",
+    "label": "Significant Capital Expenditure - Total",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 157"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Mining - Production Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Mining - Sales Volume",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "NRE - Installed Capacity of Solar Cells and Panels",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Technology - Multimedia",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Chemicals - Fertilizer",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Chemicals - Pesticide",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   },
+   {
+    "page": 345,
+    "table": "Economic Performance - Production or Services Quantity for Sale",
+    "label": "Chemicals - Chemicals",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165509_b15c1a",
+    "ref": "AR 2025 p. 345"
+   }
+  ]
+ },
+ "GEMS": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.44,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165517_54b524",
+    "doc": "reports/GEMS_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:23Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.44,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 2,
+   "agree": 0,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 2,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2020"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "17,5% (SR 2025 p. 67)"
+        ]
+       },
+       "2020": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "17,6% (SR 2025 p. 67)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "South Kalimantan, Jambi, Central Kalimantan, South Sumatra, West Sumatra",
+       "quote": "North Barito and East Barito Regency, Central Kalimantan",
+       "ref": "SR 2025 p. 43",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Water Resource Protection - % Ground water consumed at BIB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Water Resource Protection - % Ground water consumed at BIB and contractors",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Water Resource Protection - # Water Quality Breaching at BIB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Occupational Health and Safety (OHS) Improvement - Number of Fatalities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Occupational Health and Safety (OHS) Improvement - LTIFR (Lost Time Injury Frequency Rate) at BIB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Promoting Equality within the Organization - % Female Employees at GEMS",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   },
+   {
+    "page": 67,
+    "table": "Sustainability targets and 2025 position (metrics at BIB and GEMS)",
+    "label": "Promoting Equality within the Organization - % Local Workforce (Regency & Province) at BIB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165517_54b524",
+    "ref": "SR 2025 p. 67"
+   }
+  ]
+ },
+ "HRUM": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.35,
+   "pagesRead": 34,
+   "pagesChosen": 34,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165525_8c1236",
+    "doc": "reports/HRUM_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:30Z",
+    "pagesChosen": 34,
+    "pagesRead": 34,
+    "pagesFailed": [],
+    "cost": 0.35,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 3
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "69",
+        "unit": "% of consolidated revenue (nickel segment)",
+        "ref": "SR 2025 p. 11",
+        "kind": "figure",
+        "label": "By the end of 2025, this figure had increased to 69%",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 11"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "57",
+        "unit": "% of consolidated revenue (nickel segment)",
+        "ref": "SR 2025 p. 11",
+        "kind": "figure",
+        "label": "In 2024, the nickel segment contributed approximately 57% of our consolidated revenue.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 11"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "87.0%",
+        "unit": "% of workforce",
+        "ref": "SR 2025 p. 102",
+        "kind": "figure",
+        "label": "In mining and shipping operations, local employees account for 87.0% of the total workforce",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 102"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "East Kalimantan, Central Kalimantan",
+       "quote": "Coal mining located in East and Central Kalimantan;",
+       "ref": "SR 2025 p. 18",
+       "more": [
+        {
+         "answer": "East Kalimantan, Central Kalimantan",
+         "quote": "Pertambangan Batu Bara / Coal Mining",
+         "ref": "SR 2025 p. 30"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "INDY": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.43,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165531_1895b0",
+    "doc": "reports/INDY_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:38Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.43,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 7,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 6
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "In the long term, Kideco has developed Mine Closure Plans to guide responsible management throughout the full mining life cycle in Paser Regency, East Kalimantan province.",
+       "ref": "SR 2025 p. 73",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "We strengthen workforce readiness through targeted training, reskilling, and upskilling programs designed to prepare employees for evolving roles as the business transitions.",
+       "ref": "SR 2025 p. 97",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "At least 50% of revenue from non-coal businesses by 2028",
+       "quote": "We remain focused on our goal of generating at least 50% of revenue from non-coal businesses by 2028",
+       "ref": "SR 2025 p. 7",
+       "more": [
+        {
+         "answer": "50% non-coal revenue by 2028",
+         "quote": "Our commitments toward 50% non-coal revenue by 2028 and net zero by 2050 reflect how the Group is sequencing change",
+         "ref": "SR 2025 p. 12"
+        },
+        {
+         "answer": "At least 50% of revenue from non-coal businesses by 2028",
+         "quote": "By 2028, at least 50% of our revenue will be generated from non-coal businesses",
+         "ref": "SR 2025 p. 33"
+        },
+        {
+         "answer": "50% non-coal revenue by 2028",
+         "quote": "progress toward the Group’s target of achieving 50% non-coal revenue by 2028",
+         "ref": "SR 2025 p. 66"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "75.80",
+        "unit": "MW",
+        "ref": "SR 2025 p. 66",
+        "kind": "figure",
+        "label": "as of 2025, EMITS has expanded its installed solar PV capacity to 75.80 MW",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 27",
+         "SR 2025 p. 66",
+         "SR 2025 p. 68"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "44.77",
+        "unit": "% of workforce",
+        "ref": "SR 2025 p. 25",
+        "kind": "figure",
+        "label": "we directly and indirectly employed 4,306 individuals, with 44.77% of our workforce sourced locally",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 105",
+         "SR 2025 p. 25",
+         "SR 2025 p. 27"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "88.89%",
+        "unit": "% of employees",
+        "ref": "SR 2025 p. 131",
+        "kind": "figure",
+        "label": "collective bargaining agreements are in place at Kideco, covering 88.89% of its employees.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 131"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "ITMG": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.52,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165540_6a1a0f",
+    "doc": "reports/ITMG_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:47Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.52,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 5,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 4,
+   "held": 3,
+   "datapointsWithValue": 5
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "ITM regularly updates its mine closure plan to ensure alignment with technical developments and regulatory requirements.",
+       "ref": "SR 2025 p. 64",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "2.2 MWp (SR 2025 p. 47)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "5.7",
+        "unit": "USD million",
+        "ref": "SR 2025 p. 141",
+        "kind": "figure",
+        "label": "Additional CAPEX in 2025 for renewable energy will be USD 5.7 million.",
+        "dash": false,
+        "flags": [
+         "unit as printed: USD million"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 141"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "quote not found on the page"
+        ],
+        "tried": [
+         "56% (SR 2025 p. 5)"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "60%",
+        "unit": "%",
+        "ref": "SR 2025 p. 5",
+        "kind": "figure",
+        "label": "2024 : 60%",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 5"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "62%",
+        "unit": "%",
+        "ref": "SR 2025 p. 5",
+        "kind": "figure",
+        "label": "2023 : 62%",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 5"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100%",
+        "unit": "% of employees",
+        "ref": "SR 2025 p. 101",
+        "kind": "figure",
+        "label": "The CLA applies to all (100%) ITM employees as well as other workers working within the Mining Business License (WIUP) area.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 101"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "East Kalimantan, Central Kalimantan, South Kalimantan",
+       "quote": "East Kalimantan, Central Kalimantan",
+       "ref": "SR 2025 p. 59",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "5.7 USD million (SR 2025 p. 141)"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "KKGI": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.1,
+   "pagesRead": 10,
+   "pagesChosen": 10,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165548_b79e85",
+    "doc": "reports/KKGI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:55:51Z",
+    "pagesChosen": 10,
+    "pagesRead": 10,
+    "pagesFailed": [],
+    "cost": 0.1,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "MBAP": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.32,
+   "pagesRead": 28,
+   "pagesChosen": 28,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165553_d63c90",
+    "doc": "reports/MBAP_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:00Z",
+    "pagesChosen": 28,
+    "pagesRead": 28,
+    "pagesFailed": [],
+    "cost": 0.32,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 8,
+   "agree": 8,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "30.97",
+        "unit": "MWp",
+        "ref": "SR 2025 p. 3",
+        "kind": "figure",
+        "label": "the expansion of Solar Power Plant (PLTS) capacity to 30.97 MWp by 2025",
+        "dash": false,
+        "flags": [
+         "unit as printed: MWp"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 3",
+         "SR 2025 p. 38",
+         "SR 2025 p. 39",
+         "SR 2025 p. 46",
+         "SR 2025 p. 8"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "12,80",
+        "unit": "MWp",
+        "ref": "SR 2025 p. 8",
+        "kind": "figure",
+        "label": "2024 12,80",
+        "dash": false,
+        "flags": [
+         "unit as printed: MWp"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 38",
+         "SR 2025 p. 8"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "1,75",
+        "unit": "MWp",
+        "ref": "SR 2025 p. 8",
+        "kind": "figure",
+        "label": "2023 1,75",
+        "dash": false,
+        "flags": [
+         "unit as printed: MWp"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 8"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "North Kalimantan",
+       "quote": "Mitrabara holds a coal mining business license with its concession area located in Loreh Village, South Malinau District, Malinau Regency, North Kalimantan Province (formerly East Kalimantan).",
+       "ref": "SR 2025 p. 44",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Local Hiring*",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165553_d63c90",
+    "ref": "SR 2025 p. 135"
+   },
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Non-local",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165553_d63c90",
+    "ref": "SR 2025 p. 135"
+   },
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165553_d63c90",
+    "ref": "SR 2025 p. 135"
+   }
+  ]
+ },
+ "MYOH": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.14,
+   "pagesRead": 13,
+   "pagesChosen": 13,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165600_b83863",
+    "doc": "reports/MYOH_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:02Z",
+    "pagesChosen": 13,
+    "pagesRead": 13,
+    "pagesFailed": [],
+    "cost": 0.14,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "82.54",
+        "unit": "%",
+        "ref": "SR 2025 p. 76",
+        "kind": "table",
+        "label": "Local Employees Percentage (%)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 76"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "84.09",
+        "unit": "%",
+        "ref": "SR 2025 p. 76",
+        "kind": "table",
+        "label": "Local Employees Percentage (%)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 76"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "81.72",
+        "unit": "%",
+        "ref": "SR 2025 p. 76",
+        "kind": "table",
+        "label": "Local Employees Percentage (%)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 76"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 76,
+    "table": "Local Labor Composition",
+    "label": "Local Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165600_b83863",
+    "ref": "SR 2025 p. 76"
+   },
+   {
+    "page": 76,
+    "table": "Local Labor Composition",
+    "label": "Total Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165600_b83863",
+    "ref": "SR 2025 p. 76"
+   }
+  ]
+ },
+ "PLN": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.28,
+   "pagesRead": 25,
+   "pagesChosen": 25,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261209T160733_3158fe",
+    "doc": "reports/PLN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-09T16:09:15Z",
+    "pagesChosen": 25,
+    "pagesRead": 25,
+    "pagesFailed": [],
+    "cost": 0.28,
+    "budget": 3.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 5,
+   "agree": 3,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 2,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "9.4 GW (SR 2025 p. 19)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100",
+        "unit": "%",
+        "ref": "SR 2025 p. 90",
+        "kind": "figure",
+        "label": "which protects all, or 100%, of PLN employees, including employees who are not labor union members.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 90"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "2 x 300 MW (SR 2025 p. 127)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "Rp10.23 trillion",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 24",
+        "kind": "figure",
+        "label": "PLN realized an investment budget to support climate change mitigation, with total investment in 2025 reaching Rp10.23 trillion, up 1.59% fr",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 24"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "Rp10.07 trillion",
+        "unit": "Rp trillion",
+        "ref": "SR 2025 p. 24",
+        "kind": "figure",
+        "label": "PLN realized an investment budget to support climate change mitigation, with total investment in 2025 reaching Rp10.23 trillion, up 1.59% fr",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 24"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "PTBA": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.48,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165607_20e894",
+    "doc": "reports/PTBA_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:14Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.48,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100%",
+        "unit": "%",
+        "ref": "SR 2025 p. 300",
+        "kind": "table",
+        "label": "Percentage",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 300"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "100%",
+        "unit": "%",
+        "ref": "SR 2025 p. 300",
+        "kind": "table",
+        "label": "Percentage",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 300"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "100%",
+        "unit": "%",
+        "ref": "SR 2025 p. 300",
+        "kind": "table",
+        "label": "Percentage",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 300"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "South Sumatra, East Kalimantan, Riau, West Sumatra",
+       "quote": "Samarinda, Kalimantan Timur",
+       "ref": "SR 2025 p. 58",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 300,
+    "table": "Table of Number of Employees in Labor Unions during 2023–2025",
+    "label": "Total Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165607_20e894",
+    "ref": "SR 2025 p. 300"
+   },
+   {
+    "page": 300,
+    "table": "Table of Number of Employees in Labor Unions during 2023–2025",
+    "label": "Number of Employees Covered by the PKB",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165607_20e894",
+    "ref": "SR 2025 p. 300"
+   }
+  ]
+ },
+ "PTRO": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.21,
+   "pagesRead": 18,
+   "pagesChosen": 18,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165615_24e69c",
+    "doc": "reports/PTRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:19Z",
+    "pagesChosen": 18,
+    "pagesRead": 18,
+    "pagesFailed": [],
+    "cost": 0.21,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "SMMT": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.42,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165621_3a43da",
+    "doc": "reports/SMMT_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:27Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.42,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "South Sumatra",
+       "quote": "Rawas Ilir Sub-district, North Musi Rawas Regency, South Sumatra",
+       "ref": "AR 2025 p. 52",
+       "more": [
+        {
+         "answer": "East Kalimantan",
+         "quote": "Palaran, Samarinda, East Kalimantan",
+         "ref": "AR 2025 p. 53"
+        },
+        {
+         "answer": "South Sumatra; East Kalimantan",
+         "quote": "Musi Rawas Utara Regency, South Sumatra Province, and",
+         "ref": "AR 2025 p. 82"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "UNTR": {
+  "run": {
+   "combined": "2026-12-09T16:09:15Z",
+   "docs": 1,
+   "cost": 0.42,
+   "pagesRead": 40,
+   "pagesChosen": 40,
+   "model": "claude-sonnet-5-5",
+   "prompt": "t0.1",
+   "definitions": "0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "tx_20261207T165628_10f2e9",
+    "doc": "reports/UNTR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-07T16:56:35Z",
+    "pagesChosen": 40,
+    "pagesRead": 40,
+    "pagesFailed": [],
+    "cost": 0.42,
+    "budget": 2.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 8,
+   "agree": 7,
+   "differ": 0,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 5,
+   "held": 1,
+   "datapointsWithValue": 4
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "X",
+    "name": "Transition",
+    "rows": [
+     {
+      "id": "X01",
+      "name": "Mine closure plan and end date",
+      "unit": "Y/N; year",
+      "type": "Y/N + Text",
+      "statement": null
+     },
+     {
+      "id": "X02",
+      "name": "Employees at mines closing by 2040",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X03",
+      "name": "Reskilling or redeployment for coal workers",
+      "unit": "Y/N; Persons",
+      "type": "Y/N + Number",
+      "statement": null
+     },
+     {
+      "id": "X04a",
+      "name": "Revenue from non-coal business",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "47",
+        "unit": "%",
+        "ref": "SR 2025 p. 164",
+        "kind": "table",
+        "label": "Financials - Revenue from Non-Coal Businesses",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 164"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "44",
+        "unit": "%",
+        "ref": "SR 2025 p. 164",
+        "kind": "table",
+        "label": "Financials - Revenue from Non-Coal Businesses",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 164"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "41",
+        "unit": "%",
+        "ref": "SR 2025 p. 164",
+        "kind": "table",
+        "label": "Financials - Revenue from Non-Coal Businesses",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 164"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X04b",
+      "name": "Non-coal revenue target",
+      "unit": "% by year",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "50% non-coal revenue (target year not stated on this page)",
+       "quote": "strengthen business resilience by increasing non-coal revenue to 50%.",
+       "ref": "SR 2025 p. 32",
+       "more": [
+        {
+         "answer": "Up to 50% non-coal revenue by 2030",
+         "quote": "Achieve business resilience by increasing non-coal revenue by up to 50%.",
+         "ref": "SR 2025 p. 60"
+        },
+        {
+         "answer": "50% of total portfolio by 2030",
+         "quote": "the Company has set a target for the contribution of non-coal businesses to reach 50% of the total portfolio by 2030.",
+         "ref": "SR 2025 p. 63"
+        }
+       ],
+       "conflict": false
+      }
+     },
+     {
+      "id": "X05",
+      "name": "Employees in non-coal businesses",
+      "unit": "Persons",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X06",
+      "name": "Renewable generating capacity",
+      "unit": "MW",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "30.2",
+        "unit": "MWp",
+        "ref": "SR 2025 p. 49",
+        "kind": "figure",
+        "label": "Installed rooftop solar PV capacity 30.2 MWp",
+        "dash": false,
+        "flags": [
+         "unit as printed: MWp"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 49"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X07",
+      "name": "Capital spending on non-coal or low-carbon business",
+      "unit": "Currency as printed",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X09",
+      "name": "Local hire share",
+      "unit": "% of workforce",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "X10",
+      "name": "Collective labour agreement coverage",
+      "unit": "% of employees",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "100%",
+        "unit": "%",
+        "ref": "SR 2025 p. 189",
+        "kind": "figure",
+        "label": "The Collective Labor Agreement (CLA) at PT United Tractors Tbk applies to all workers.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 189"
+        ]
+       }
+      }
+     },
+     {
+      "id": "X11",
+      "name": "Worker consultation on closure or transition",
+      "unit": "Y/N",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "X12",
+      "name": "Provinces where the company mines coal",
+      "unit": "Provinces",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTA Besai Kemu",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTA Cikopo 2",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTA Tomasa",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTA Koro Yaentu",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTA Kukusan 2",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTMH Kalipelus",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 52,
+    "table": "Table of Renewable Energy Development",
+    "label": "PLTMH Tomoni",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 52"
+   },
+   {
+    "page": 164,
+    "table": "Climate-Related Risk and Opportunity Assessment Metrics",
+    "label": "Greenhouse Gas Emissions from Operations - Scope 1 Emissions",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 164"
+   },
+   {
+    "page": 164,
+    "table": "Climate-Related Risk and Opportunity Assessment Metrics",
+    "label": "Greenhouse Gas Emissions from Operations - Scope 2 Emissions",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "tx_20261207T165628_10f2e9",
+    "ref": "SR 2025 p. 164"
+   }
+  ]
+ }
+}

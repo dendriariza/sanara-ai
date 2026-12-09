@@ -88,7 +88,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -573,7 +573,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -591,7 +591,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Energy Manager; Technical Energy Auditor",
       "quote": "energy management teams at several subsidiaries and led by certified energy managers.",
       "ref": "Sustainability Report 2025, p. 64"
@@ -634,10 +634,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -1129,15 +1129,15 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "23 in 2025 against 23 in 2024. Green-jobs datapoints: 1 in 2025."
+      "reading": "23 in 2025 against 23 in 2024. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -1341,7 +1341,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -1808,7 +1808,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -1826,7 +1826,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "HSE & CD-CSR Department",
       "quote": "HSE & CD-CSR Department",
       "ref": "Sustainability Report 2025, p. 59"
@@ -1869,10 +1869,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -2307,15 +2307,15 @@
       "slot": 3,
       "values": [
        0,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "17 in 2025 against 15 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "17 in 2025 against 15 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -2527,7 +2527,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -2986,7 +2986,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -3004,7 +3004,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -3047,10 +3047,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -3637,7 +3637,7 @@
       "slot": 3,
       "values": [
        0,
-       1,
+       0,
        0
       ]
      }
@@ -3859,7 +3859,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -4344,7 +4344,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -4362,7 +4362,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Sustainability Officer",
       "quote": "Sustainability Officers in each Subsidiary facilitate coordination with relevant divisions, enabling the integration of sustainability aspects into all the Company's activities.",
       "ref": "Sustainability Report 2025, p. 60"
@@ -4405,10 +4405,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -5054,15 +5054,15 @@
       "values": [
        0,
        1,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "25 in 2025 against 14 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "25 in 2025 against 14 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -5277,7 +5277,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -5762,7 +5762,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -5780,7 +5780,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -5823,10 +5823,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -6633,7 +6633,7 @@
       "slot": 3,
       "values": [
        0,
-       3,
+       2,
        1
       ]
      }
@@ -6847,7 +6847,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "2 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -7332,7 +7332,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -7350,7 +7350,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Environmental Supervisor; Wastewater Treatment Operational Officer (POPAL)",
       "quote": "Environmental Supervisor Certification",
       "ref": "Sustainability Report 2025, p. 174"
@@ -7393,10 +7393,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -7936,14 +7936,14 @@
       "slot": 3,
       "values": [
        0,
-       2
+       1
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "31 in 2025 against 26 in 2023. Green-jobs datapoints: 2 in 2025."
+      "reading": "31 in 2025 against 26 in 2023. Green-jobs datapoints: 1 in 2025."
      }
     },
     "sources": [],
@@ -8153,7 +8153,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -8620,7 +8620,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -8638,7 +8638,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -8681,10 +8681,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -9430,7 +9430,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -9907,7 +9907,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -9925,7 +9925,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -9968,10 +9968,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -10676,7 +10676,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -11161,7 +11161,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -11179,7 +11179,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "East Block Environment Quality Control Sub-Section Head",
       "quote": "East Block Environment Quality Control Sub-Section Head",
       "ref": "Sustainability Report 2025, p. 426"
@@ -11222,10 +11222,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -11876,17 +11876,17 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1,
-       1,
-       1
+       0,
+       0,
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "29 in 2025 against 27 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "29 in 2025 against 27 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -12096,7 +12096,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -12154,7 +12154,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -12172,7 +12172,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -12215,10 +12215,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -12742,8 +12742,8 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1,
+       0,
+       0,
        0
       ]
      }
@@ -12952,7 +12952,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "2 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -13012,7 +13012,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -13030,7 +13030,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Deputy Director ESG; General Manager ESG; General Manager ESG Financing Development; ESG PMO and Business Portfolios Manager",
       "quote": "Achmad Zulfikar Khomaini Manajer PMO ESG dan Portfolio Bisnis ESG PMO and Business Portfolios Manager",
       "ref": "Sustainability Report 2024, p. 57"
@@ -13073,10 +13073,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -13635,14 +13635,14 @@
       "values": [
        0,
        0,
-       2
+       1
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "23 in 2024 against 25 in 2022. Green-jobs datapoints: 2 in 2024."
+      "reading": "23 in 2024 against 25 in 2022. Green-jobs datapoints: 1 in 2024."
      }
     },
     "sources": [],
@@ -13766,7 +13766,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -13834,7 +13834,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -13852,7 +13852,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Energy Manager; Technical Energy Auditor",
       "quote": "personnel of AlamTri and its subsidiaries have obtained certification as energy managers. At MC and MSW, designated personnel have also been certified as technical energy auditors",
       "ref": "Sustainability Report 2025, p. 123"
@@ -13895,10 +13895,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -14544,16 +14544,16 @@
       "slot": 3,
       "values": [
        0,
-       1,
-       1,
-       1
+       0,
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "23 in 2025 against 21 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "23 in 2025 against 21 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -14765,7 +14765,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -14833,7 +14833,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -14851,7 +14851,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Department Head - Environment; Section Head - Rehabilitation & Reclamation",
       "quote": "Kepala Seksi Rehabilitation & Reclamation",
       "ref": "Sustainability Report 2025, p. 171"
@@ -14894,10 +14894,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -15491,15 +15491,15 @@
       "values": [
        0,
        0,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "22 in 2025 against 8 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "22 in 2025 against 8 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -15712,7 +15712,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -15770,7 +15770,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -15788,7 +15788,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -15831,10 +15831,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -16689,7 +16689,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -16747,7 +16747,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -16765,7 +16765,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Sustainability Officer",
       "quote": "The Company continues to broaden the knowledge of its sustainability officers to foster best practices in implementing",
       "ref": "Sustainability Report 2025, p. 42"
@@ -16808,10 +16808,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -17230,14 +17230,14 @@
        0,
        0,
        0,
-       1
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "17 in 2025 against 6 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "17 in 2025 against 6 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -17359,7 +17359,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -17372,7 +17372,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -17390,7 +17390,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -17433,10 +17433,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -18127,7 +18127,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -18195,7 +18195,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -18213,7 +18213,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -18256,10 +18256,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -19001,7 +19001,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -19472,7 +19472,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -19490,7 +19490,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -19533,10 +19533,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,

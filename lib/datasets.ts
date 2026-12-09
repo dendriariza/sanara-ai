@@ -33,7 +33,7 @@ export const DATASETS: Dataset[] = [
     covers: ["Sustainable and green lending by official category", "Green and sustainability bonds: use of proceeds and impact", "Financed emissions and fossil sector exposure", "Coal and sector lending policies", "Classification, external review and assurance"],
     industries: ["Banking"],
     status: "development",
-    href: "/analysis/",
+    href: "/topics/",
     pilot: { datapoints: gpf.counts.total, company: gpf.pilot.name },
   },
   shell("coal-transition-mine-closure", "Coal Transition and Mine Closure",

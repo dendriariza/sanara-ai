@@ -33,7 +33,8 @@ MINE_COLS = ["GEM Mine ID", "Mine Name", "Status", "Owners", "Parent Company", "
              "Year of Production", "Mine Type", "Mining Method", "Workforce Size", "Workforce Accuracy", "Coal Type",
              "Opening Year", "Closing Year", "Prefecture, District", "State, Province", "Latitude", "Longitude",
              "Location Accuracy", "GEM Coal Mine Methane Emissions Estimate (M tonnes/yr)", "CMM Emissions (CO2e 100 years)",
-             "GEM Wiki Page (ENG)"]
+             "GEM Wiki Page (ENG)", "Project Type", "Total Reserves (Proven and Probable, Mt)", "Year of Total Reserves Recorded",
+             "Reserve to Production Ratio (R/P)", "Reported Life of Mine"]
 NODE = re.compile(r"^(.*?)\s*\[(unknown|[\d.]+)\s*%\]$")
 
 
@@ -122,7 +123,11 @@ def main():
                         "workforce": round(wf) if wf is not None else None, "workforceAccuracy": m["Workforce Accuracy"],
                         "production": num(m["Production (Mtpa)"]), "productionYear": m["Year of Production"],
                         "district": m["Prefecture, District"], "province": m["State, Province"],
-                        "lat": num(m["Latitude"]), "lon": num(m["Longitude"]), "wiki": m["GEM Wiki Page (ENG)"]})
+                        "lat": num(m["Latitude"]), "lon": num(m["Longitude"]), "wiki": m["GEM Wiki Page (ENG)"],
+                        # closing year in GEM is usually the licence or contract end, not a planned closure; licences are often extended
+                        "closingYear": int(num(m["Closing Year"])) if num(m["Closing Year"]) else None, "projectType": m["Project Type"] or None,
+                        "reservesMt": num(m["Total Reserves (Proven and Probable, Mt)"]), "reservesYear": m["Year of Total Reserves Recorded"] or None,
+                        "rp": num(m["Reserve to Production Ratio (R/P)"])})
         out[t] = {"mines": lst, **summary(lst)}
 
     # GEM still files the thermal-coal companies under Alamtri (ADRO), as before the 2024 demerger that moved them to
@@ -136,6 +141,24 @@ def main():
         for t in ("AADI", "ADRO"): out[t].update(summary(out[t]["mines"]))
         print(f"ADRO/AADI: {len(moved)} pre-demerger mines reassigned to AADI")
     for t in out: print(f"{t}: {out[t]['operating']} operating mines, GEM workforce {out[t]['workforceGross']:,} gross / {out[t]['workforceEquity']:,} equity")
+
+    # coal-fired power plants each company holds any share of (ownership tracker), operating units only: an outside figure for
+    # "coal-fired power capacity owned", which reports state in prose rather than in a year-by-year table
+    power = {t: {} for t in ENTITIES}
+    for r in rows(a.geot, "Coal Plant Ownership"):
+        path = str(r.get("Ownership Path"))
+        for t, names in ENTITIES.items():
+            b = below(path, {norm(n) for n in names})
+            if b is None or str(r.get("Status")).lower() != "operating": continue
+            u = power[t].setdefault(r["Project"], {"unit": r["Project"], "mw": num(r.get("Capacity (MW)")), "routes": set()}); u["routes"].add(b)
+    for t in ENTITIES:
+        units = []
+        for u in power[t].values():
+            sh = [share_of(x) for x in u["routes"]]; known = [x for x in sh if x != "unknown"]
+            units.append({"unit": u["unit"], "mw": u["mw"], "share": round(min(1.0, sum(known)), 4) if known else "unknown"})
+        out[t]["coalPower"] = {"units": sorted(units, key=lambda x: x["unit"]), "mwGross": round(sum(x["mw"] or 0 for x in units)),
+                               "mwEquity": round(sum((x["mw"] or 0) * x["share"] for x in units if x["share"] != "unknown"))}
+        if units: print(f"{t}: {len(units)} operating coal power units, {out[t]['coalPower']['mwGross']:,} MW gross / {out[t]['coalPower']['mwEquity']:,} MW equity")
 
     src = {"tracker": Path(a.gcmt).name, "ownership": Path(a.geot).name, "country": COUNTRY,
            "license": "CC BY 4.0", "attribution": "Global Energy Monitor, Global Coal Mine Tracker and Global Energy Ownership Tracker"}

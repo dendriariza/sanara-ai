@@ -21,6 +21,10 @@ OUT = ROOT / "lib" / "wgj" / "analysis.json"
 PEER_YEAR = 2025                                       # the year every company in the peer group has a report for
 NOT_APPLICABLE = {"G14a", "G14b"}                       # banks only
 GREEN = ["G05", "G06", "G07", "G08", "G09", "G12", "G15", "G16"]
+# G07 is SANARA's match of roles the report names against the national green-occupation list, not something the company
+# labels green, so it is shown in the table but not counted as a green-jobs datapoint the company discloses
+GREEN_OWN = [k for k in GREEN if k != "G07"]
+G07_NAME = "Roles matching green occupations (SANARA's match; not labelled green by the company)"
 LENSES = [("investor", "Investor", "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?"),
           ("workforce", "Workforce", "Who does the work, on what terms, and how are they being prepared for change?"),
           ("disclosure", "Disclosure quality", "What do the reports print about jobs, and what do they leave out?")]
@@ -122,14 +126,14 @@ def build_company(t, qc, C, peers, reading, allyears):
         if k == "G07" and quote:                        # the role, not the person: a quote from an organisation chart starts with the holder's name
             first = clean(r["value"]).split(";")[0].strip(); i = quote.rfind(first)
             if i > 0: quote = quote[i:]
-        return {"id": k, "name": r["name"], "answer": answer(k, r), "quote": quote,
+        return {"id": k, "name": G07_NAME if k == "G07" else r["name"], "answer": answer(k, r), "quote": quote,
                 "ref": f"{doc}, p. {r['page']}" if r["disclosed"] and r["page"] else None}
 
     emp, perm, fixed, outs = num(q, "G10"), num(q, "J01"), num(q, "J02"), num(q, "J03")
     women, wmgmt, train = num(q, "I01"), num(q, "I02"), num(q, "T01")
     applicable = [k for k in q if k not in NOT_APPLICABLE]
     disclosed = sum(1 for k in applicable if q[k]["disclosed"])
-    green = sum(1 for k in GREEN if q[k]["disclosed"])
+    green = sum(1 for k in GREEN_OWN if q[k]["disclosed"])
     def dcount(tk, y=None):
         rows_ = allyears[tk][y or PEER_YEAR]; return sum(1 for k in rows_ if k not in NOT_APPLICABLE and rows_[k]["disclosed"])
     med = statistics.median(dcount(p) for p in peers)
@@ -199,8 +203,9 @@ def build_company(t, qc, C, peers, reading, allyears):
         add({"id": cid, "title": title, "kind": "table", "unit": "", "x": [], "series": [], "method": method, "rows": [row(cid, k) for k in keys], "lenses": lenses, "caveat": caveat})
     g7 = q["G07"]
     table("greenjobs", "What the report says about green jobs", GREEN,
-          "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
-          {k: {"reading": f"{green} of 8 green-jobs datapoints are disclosed. " + ("The report labels no job or headcount as green." if not q["G08"]["disclosed"] else "")} for k in ("workforce", "disclosure")},
+          "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+          {k: {"reading": f"{green} of {len(GREEN_OWN)} green-jobs datapoints are disclosed by the company. " + ("The report labels no job or headcount as green. " if not q["G08"]["disclosed"] else "")
+                           + ("SANARA matched roles the report names to the national list of green occupations; the company does not call them green." if g7["disclosed"] else "No role the report names matches the national list of green occupations.")} for k in ("workforce", "disclosure")},
           caveat=("The two readings did not agree on the roles named; treat the match as provisional." if g7["disclosed"] and g7["check"] in ("DISAGREE", "AUDITOR ONLY") else None))
     table("terms", "Pay, security and progression, as printed", ["C01", "C02", "C03", "J07", "P01", "P02", "P04", "F03"],
           "Each row is one datapoint as the report prints it, with the sentence or table row it was read from. Reports print wage ratios and turnover on different bases, so these are shown company by company and not ranked.",
@@ -226,7 +231,7 @@ def build_company(t, qc, C, peers, reading, allyears):
         {"label": "Employees on fixed-term contracts", "value": pc(fixed / emp * 100, 0) if fixed is not None and emp else "Not printed", "note": f"{n0(fixed)} of {n0(emp)}, {YEAR}" if fixed is not None and emp else f"{YEAR} report", "lens": "workforce"},
         {"label": "Women in the workforce", "value": pc(women) if women is not None else "Not printed", "note": (f"{YEAR} · {pc(wmgmt)} of management" if wmgmt is not None else f"{YEAR}"), "lens": "workforce"},
         {"label": "Datapoints disclosed", "value": f"{disclosed} of {len(applicable)}", "note": (f"median of {len(peers)} coal companies: {med:g}" if in_peers else f"{Y} report"), "lens": "disclosure"},
-        {"label": "Green-jobs datapoints disclosed", "value": f"{green} of 8", "note": "no job is labelled green" if not q["G08"]["disclosed"] else "", "lens": "disclosure"},
+        {"label": "Green-jobs datapoints disclosed", "value": f"{green} of {len(GREEN_OWN)}", "note": "no job is labelled green" if not q["G08"]["disclosed"] else "", "lens": "disclosure"},
     ]
     held = [{"item": "Injury rates, wage ratios and turnover ranked across companies", "why": "The reports print these on different bases: injury rates per 1,000,000 or 200,000 hours, entry wages as a ratio or a percentage by region, turnover with or without contracts that ended. They are shown company by company until each is put on one basis."},
             {"item": "Green workforce by tier", "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."}]
@@ -489,7 +494,7 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts, C):
             put("ts_checks", ["disclosure"])
 
     counts = [sum(1 for k in series[y] if k not in NOT_APPLICABLE and series[y][k]["disclosed"]) for y in yrs]
-    green = [sum(1 for k in GREEN if k in series[y] and series[y][k]["disclosed"]) for y in yrs]
+    green = [sum(1 for k in GREEN_OWN if k in series[y] and series[y][k]["disclosed"]) for y in yrs]
     applicable = len([k for k in series[yrs[-1]] if k not in NOT_APPLICABLE])
     add({"id": "ts_disclosure", "title": f"Datapoints each year's report discloses, of {applicable}", "kind": "bars", "unit": "Datapoints", "x": X,
          "series": [{"key": "all", "label": "All datapoints", "slot": 1, "values": counts}, {"key": "green", "label": "Green-jobs datapoints", "slot": 3, "values": green}],

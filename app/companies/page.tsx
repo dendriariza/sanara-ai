@@ -3,6 +3,7 @@ import { Link } from "next-view-transitions";
 import CompanyDirectory from "@/components/CompanyDirectory";
 import { loadCompanies } from "@/lib/companies";
 import { DATASETS } from "@/lib/datasets";
+import { allTickers } from "@/lib/companyPages";
 
 export const revalidate = 300; // refresh from the database every 5 minutes
 export const metadata = { title: "Companies — Sanara Intelligence" };
@@ -28,7 +29,7 @@ export default async function Companies() {
         </div>
       </section>
       <section className="b-sec b-inner wide">
-        {rows.length > 0 ? <CompanyDirectory rows={rows} inds={mxInds} initial={initial} /> : <div className="b-card">No companies are loaded yet.</div>}
+        {rows.length > 0 ? <CompanyDirectory rows={rows} inds={mxInds} initial={initial} pages={allTickers()} /> : <div className="b-card">No companies are loaded yet.</div>}
       </section>
       <div className="b-foot">
         <div>Counts of disclosed datapoints, not a rating. Based on published reports; companies were not consulted.</div>

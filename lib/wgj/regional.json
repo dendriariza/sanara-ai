@@ -12,6 +12,7 @@
    "provinceYear": "2025"
   }
  },
+ "horizon": 2035,
  "districts": [
   {
    "code": 6404,
@@ -23,6 +24,8 @@
    "gemWorkforce": 26090,
    "employedYear": "2025",
    "share": 11.55,
+   "workforceLicenceEnding": 21532,
+   "shareLicenceEnding": 9.53,
    "minesEstimated": 8,
    "minesSplit": 1,
    "mines": [
@@ -31,6 +34,7 @@
      "name": "KPC Operation Coal Mine",
      "workforce": 20000,
      "accuracy": "Exact",
+     "closingYear": 2031,
      "companies": [
       "BUMI"
      ]
@@ -40,6 +44,7 @@
      "name": "Indexim Coalindo Coal Mine",
      "workforce": 2080,
      "accuracy": "Estimate",
+     "closingYear": 2040,
      "companies": []
     },
     {
@@ -47,6 +52,7 @@
      "name": "GAM Coal Mine",
      "workforce": 1079,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -54,6 +60,7 @@
      "name": "Tekno Orbit Persada Mine",
      "workforce": 654,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": []
     },
     {
@@ -61,6 +68,7 @@
      "name": "PIK Coal Mine",
      "workforce": 500,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -68,6 +76,7 @@
      "name": "Tambang Damai Coal Mine",
      "workforce": 480,
      "accuracy": "Estimate",
+     "closingYear": 2042,
      "companies": []
     },
     {
@@ -75,6 +84,7 @@
      "name": "Indominco Mandiri Coal Mine",
      "workforce": 452,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": [
       "ITMG"
      ]
@@ -84,6 +94,7 @@
      "name": "Arkara Prathama Energi Mine",
      "workforce": 422,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -91,6 +102,7 @@
      "name": "TMR Coal Mine",
      "workforce": 422,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": []
     },
     {
@@ -98,6 +110,7 @@
      "name": "Damanka Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     },
     {
@@ -105,6 +118,7 @@
      "name": "Kaltim Mineral Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2034,
      "companies": [
       "KKGI"
      ]
@@ -121,6 +135,8 @@
    "gemWorkforce": 31407,
    "employedYear": "2025",
    "share": 8.21,
+   "workforceLicenceEnding": 26835,
+   "shareLicenceEnding": 7.02,
    "minesEstimated": 72,
    "minesSplit": 2,
    "mines": [
@@ -129,6 +145,7 @@
      "name": "Bara Tabang Coal Mine",
      "workforce": 3733,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": [
       "BYAN"
      ]
@@ -138,6 +155,7 @@
      "name": "FSP Coal Mine",
      "workforce": 1583,
      "accuracy": "Estimate",
+     "closingYear": 2035,
      "companies": [
       "BYAN"
      ]
@@ -147,6 +165,7 @@
      "name": "IKJ Coal Mine",
      "workforce": 1405,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -154,6 +173,7 @@
      "name": "MHU Coal Mine",
      "workforce": 1106,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -161,6 +181,7 @@
      "name": "ABK Coal Mines",
      "workforce": 1012,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -168,6 +189,7 @@
      "name": "IBP Coal Mine",
      "workforce": 951,
      "accuracy": "Estimate",
+     "closingYear": 2036,
      "companies": [
       "KKGI"
      ]
@@ -177,6 +199,7 @@
      "name": "BSSR Coal Mine",
      "workforce": 889,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -184,6 +207,7 @@
      "name": "MSJ Coal Mine",
      "workforce": 810,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": [
       "HRUM"
      ]
@@ -193,6 +217,7 @@
      "name": "Jembayan Coal Mine",
      "workforce": 750,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -200,6 +225,7 @@
      "name": "Kutai Coal Mine",
      "workforce": 744,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -207,6 +233,7 @@
      "name": "Singlurus Pratama Coal Mine",
      "workforce": 700,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": []
     },
     {
@@ -214,6 +241,7 @@
      "name": "Lanna Harita Coal Mine",
      "workforce": 648,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -221,6 +249,7 @@
      "name": "APT Coal Mine",
      "workforce": 629,
      "accuracy": "Exact",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -228,6 +257,7 @@
      "name": "ABN Coal Mine",
      "workforce": 529,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -235,6 +265,7 @@
      "name": "MSA Coal Mine",
      "workforce": 518,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -242,6 +273,7 @@
      "name": "KPB Coal Mine",
      "workforce": 502,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -249,6 +281,7 @@
      "name": "Alhasanie Coal Mine",
      "workforce": 491,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -256,6 +289,7 @@
      "name": "TMU Coal Mine",
      "workforce": 456,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -263,6 +297,7 @@
      "name": "Indominco Mandiri Coal Mine",
      "workforce": 452,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": [
       "ITMG"
      ]
@@ -272,6 +307,7 @@
      "name": "Indo Bara Pratama Coal Mine",
      "workforce": 446,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -279,6 +315,7 @@
      "name": "KUP Coal Mine",
      "workforce": 384,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": [
       "HRUM"
      ]
@@ -288,6 +325,7 @@
      "name": "ADP Coal Mine",
      "workforce": 359,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -295,6 +333,7 @@
      "name": "GPB Coal Mine",
      "workforce": 349,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -302,6 +341,7 @@
      "name": "BEP Coal Mine",
      "workforce": 336,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -309,6 +349,7 @@
      "name": "KMIA Coal Mine",
      "workforce": 309,
      "accuracy": "Estimate",
+     "closingYear": 2035,
      "companies": []
     },
     {
@@ -316,6 +357,7 @@
      "name": "Indomining Coal Mine",
      "workforce": 306,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -323,6 +365,7 @@
      "name": "RKBM Coal Mine",
      "workforce": 302,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -330,6 +373,7 @@
      "name": "SKN Coal Mines",
      "workforce": 298,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -337,6 +381,7 @@
      "name": "ABE Coal Mine",
      "workforce": 277,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -344,6 +389,7 @@
      "name": "BIC Coal Mine",
      "workforce": 277,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -351,6 +397,7 @@
      "name": "SB Coal Mine",
      "workforce": 276,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": [
       "HRUM"
      ]
@@ -360,6 +407,7 @@
      "name": "BKS Coal Mine",
      "workforce": 267,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -367,6 +415,7 @@
      "name": "Komunitas Bangun Bersama Coal Mine",
      "workforce": 264,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -374,6 +423,7 @@
      "name": "Kartika Selabumi Coal Mine",
      "workforce": 256,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -381,6 +431,7 @@
      "name": "Arini Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -388,6 +439,7 @@
      "name": "JMS Coal Mine",
      "workforce": 243,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -395,6 +447,7 @@
      "name": "Anggaraksa Adisarana Coal Mine",
      "workforce": 241,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -402,6 +455,7 @@
      "name": "BEB Coal Mine",
      "workforce": 241,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -409,6 +463,7 @@
      "name": "KKE Coal Mine",
      "workforce": 241,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -416,6 +471,7 @@
      "name": "GDM Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -423,6 +479,7 @@
      "name": "KB Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -430,6 +487,7 @@
      "name": "Lembuswana Perkasa Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -437,6 +495,7 @@
      "name": "KD Coal Mine",
      "workforce": 236,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -444,6 +503,7 @@
      "name": "Megaprima Persada Coal Mine",
      "workforce": 233,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -451,6 +511,7 @@
      "name": "BEH Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -458,6 +519,7 @@
      "name": "Elynda Jaya Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -465,6 +527,7 @@
      "name": "Jongkang I Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -472,6 +535,7 @@
      "name": "Koetaindo Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -479,6 +543,7 @@
      "name": "MMC Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -486,6 +551,7 @@
      "name": "MPK Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -493,6 +559,7 @@
      "name": "BML Coal Mine",
      "workforce": 229,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -500,6 +567,7 @@
      "name": "KRA Coal Mine",
      "workforce": 228,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -507,6 +575,7 @@
      "name": "La Tahzan Coal Mine",
      "workforce": 228,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -514,6 +583,7 @@
      "name": "RMB Coal Mine",
      "workforce": 228,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -521,6 +591,7 @@
      "name": "CBS Coal Mine",
      "workforce": 227,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -528,6 +599,7 @@
      "name": "MPP Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -535,6 +607,7 @@
      "name": "PHI Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -542,6 +615,7 @@
      "name": "PK Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -549,6 +623,7 @@
      "name": "SBA Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -556,6 +631,7 @@
      "name": "GIE Coal Mine",
      "workforce": 224,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -563,6 +639,7 @@
      "name": "Madani Citra Mandiri Coal Mine",
      "workforce": 224,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -570,6 +647,7 @@
      "name": "BJPE Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -577,6 +655,7 @@
      "name": "BRCM Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -584,6 +663,7 @@
      "name": "JP Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -591,6 +671,7 @@
      "name": "Citra Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -598,6 +679,7 @@
      "name": "APC Coal Mine",
      "workforce": 219,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -605,6 +687,7 @@
      "name": "BPEP Coal Mine",
      "workforce": 219,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -612,6 +695,7 @@
      "name": "BU Coal Mine",
      "workforce": 219,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -619,6 +703,7 @@
      "name": "BPI Coal Mine",
      "workforce": 218,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -626,6 +711,7 @@
      "name": "Bara Mahakam Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -633,6 +719,7 @@
      "name": "Betuah Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -640,6 +727,7 @@
      "name": "DPP Coal Mine",
      "workforce": 207,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -647,6 +735,7 @@
      "name": "BBE Coal Mine",
      "workforce": 132,
      "accuracy": "Estimate",
+     "closingYear": 2035,
      "companies": []
     },
     {
@@ -654,6 +743,7 @@
      "name": "Apira Utama Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2028,
      "companies": [
       "BYAN"
      ]
@@ -663,6 +753,7 @@
      "name": "Brian Anjat Sentosa Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2038,
      "companies": [
       "BYAN"
      ]
@@ -672,6 +763,7 @@
      "name": "Cahaya Alam Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2028,
      "companies": [
       "BYAN"
      ]
@@ -681,6 +773,7 @@
      "name": "Silau Kencana Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2041,
      "companies": [
       "BYAN"
      ]
@@ -690,6 +783,7 @@
      "name": "Tanur Jaya Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2040,
      "companies": [
       "BYAN"
      ]
@@ -699,6 +793,7 @@
      "name": "Tiwa Abadi Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2038,
      "companies": [
       "BYAN"
      ]
@@ -715,6 +810,8 @@
    "gemWorkforce": 5232,
    "employedYear": "2025",
    "share": 7.51,
+   "workforceLicenceEnding": 4899,
+   "shareLicenceEnding": 7.03,
    "minesEstimated": 13,
    "minesSplit": 1,
    "mines": [
@@ -723,6 +820,7 @@
      "name": "Mandiri Jaya Makmur Coal Mine",
      "workforce": 1408,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -730,6 +828,7 @@
      "name": "JDM Coal Mine",
      "workforce": 1357,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -737,6 +836,7 @@
      "name": "SEM Coal Mine",
      "workforce": 316,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -744,6 +844,7 @@
      "name": "REM Coal Mine",
      "workforce": 267,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -751,6 +852,7 @@
      "name": "Batubara Kalimantan Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -758,6 +860,7 @@
      "name": "RTP Coal Mine",
      "workforce": 228,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -765,6 +868,7 @@
      "name": "Maslapita Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -772,6 +876,7 @@
      "name": "BNJM Coal Mine",
      "workforce": 222,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -779,6 +884,7 @@
      "name": "BBP Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -786,6 +892,7 @@
      "name": "KGLR Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -793,6 +900,7 @@
      "name": "Padang Mulia Coal Mine",
      "workforce": 218,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -800,6 +908,7 @@
      "name": "RBT Coal Mine",
      "workforce": 207,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -807,6 +916,7 @@
      "name": "MTU Coal Mine",
      "workforce": 112,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": [
       "CUAN"
      ]
@@ -816,6 +926,7 @@
      "name": "SPD Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2031,
      "companies": []
     }
    ]
@@ -828,6 +939,8 @@
    "gemWorkforce": 11486,
    "employedYear": "2025",
    "share": 7.11,
+   "workforceLicenceEnding": 7659,
+   "shareLicenceEnding": 4.74,
    "minesEstimated": 20,
    "minesSplit": 0,
    "mines": [
@@ -836,6 +949,7 @@
      "name": "LCP Coal Mine",
      "workforce": 2129,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -843,6 +957,7 @@
      "name": "Borneo Indobara Coal Mine",
      "workforce": 1957,
      "accuracy": "Estimate",
+     "closingYear": 2036,
      "companies": [
       "DSSA",
       "GEMS"
@@ -853,6 +968,7 @@
      "name": "TBR Coal Mine",
      "workforce": 826,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -860,6 +976,7 @@
      "name": "Asam-Asam Coal Mine",
      "workforce": 824,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": [
       "BUMI"
      ]
@@ -869,6 +986,7 @@
      "name": "SDJ Coal Mine",
      "workforce": 669,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -876,6 +994,7 @@
      "name": "Batulicin Coal Mine",
      "workforce": 663,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": [
       "BUMI"
      ]
@@ -885,6 +1004,7 @@
      "name": "TIA Coal Mine",
      "workforce": 544,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -892,6 +1012,7 @@
      "name": "Hasil Bumi Persada Coal Mine",
      "workforce": 495,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -899,6 +1020,7 @@
      "name": "WBM Coal Mine",
      "workforce": 477,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": [
       "BYAN"
      ]
@@ -908,6 +1030,7 @@
      "name": "Putri Ahdadia Coal Mine",
      "workforce": 388,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -915,6 +1038,7 @@
      "name": "Satui Coal Mine",
      "workforce": 339,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": [
       "BUMI"
      ]
@@ -924,6 +1048,7 @@
      "name": "AJE Coal Mine",
      "workforce": 314,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -931,6 +1056,7 @@
      "name": "UBJ Coal Mine",
      "workforce": 249,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -938,6 +1064,7 @@
      "name": "MSTB Coal Mine",
      "workforce": 238,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -945,6 +1072,7 @@
      "name": "Baramega Berkah Utama Coal Mine",
      "workforce": 235,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -952,6 +1080,7 @@
      "name": "Berkat Bersujud Coal Mine",
      "workforce": 233,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -959,6 +1088,7 @@
      "name": "MJA Coal Mine",
      "workforce": 229,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -966,6 +1096,7 @@
      "name": "CAS Coal Mine",
      "workforce": 228,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -973,6 +1104,7 @@
      "name": "AAB Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -980,6 +1112,7 @@
      "name": "Sarana Usaha Coal Mine",
      "workforce": 224,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -987,6 +1120,7 @@
      "name": "Praharana Muda Parama Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     },
     {
@@ -994,6 +1128,7 @@
      "name": "TCM Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2035,
      "companies": []
     }
    ]
@@ -1008,6 +1143,8 @@
    "gemWorkforce": 6106,
    "employedYear": "2025",
    "share": 6.9,
+   "workforceLicenceEnding": 4498,
+   "shareLicenceEnding": 5.08,
    "minesEstimated": 19,
    "minesSplit": 3,
    "mines": [
@@ -1016,6 +1153,7 @@
      "name": "Berkat Bumi Persada Coal Mine",
      "workforce": 1339,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1023,6 +1161,7 @@
      "name": "Bharinto Ekatama Coal Mine",
      "workforce": 592,
      "accuracy": "Estimate",
+     "closingYear": 2041,
      "companies": [
       "ITMG"
      ]
@@ -1032,6 +1171,7 @@
      "name": "SMM Coal Mine",
      "workforce": 563,
      "accuracy": "Estimate",
+     "closingYear": 2044,
      "companies": [
       "UNTR"
      ]
@@ -1041,6 +1181,7 @@
      "name": "UN Coal Mine",
      "workforce": 265,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1048,6 +1189,7 @@
      "name": "PI Coal Mine",
      "workforce": 249,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1055,6 +1197,7 @@
      "name": "Hamparan Mulya Coal Mine",
      "workforce": 246,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1062,6 +1205,7 @@
      "name": "UMP Coal Mine",
      "workforce": 246,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1069,6 +1213,7 @@
      "name": "Borneo Prima Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -1076,6 +1221,7 @@
      "name": "Mega Multi Energi Coal Mine",
      "workforce": 239,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -1083,6 +1229,7 @@
      "name": "BDA Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2047,
      "companies": []
     },
     {
@@ -1090,6 +1237,7 @@
      "name": "VDTM Coal Mine",
      "workforce": 226,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1097,6 +1245,7 @@
      "name": "Arjuna Coal Mine",
      "workforce": 222,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1104,6 +1253,7 @@
      "name": "BKP Coal Mine",
      "workforce": 220,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "HRUM"
      ]
@@ -1113,6 +1263,7 @@
      "name": "NBL Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1120,6 +1271,7 @@
      "name": "Bunda Kandung Coal Mine",
      "workforce": 209,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1127,6 +1279,7 @@
      "name": "SRE Coal Mine",
      "workforce": 209,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1134,6 +1287,7 @@
      "name": "Yastra Energy Coal Mine",
      "workforce": 208,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1141,6 +1295,7 @@
      "name": "PIS Coal Mine",
      "workforce": 165,
      "accuracy": "Exact",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -1148,6 +1303,7 @@
      "name": "MTU Coal Mine",
      "workforce": 112,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": [
       "CUAN"
      ]
@@ -1157,6 +1313,7 @@
      "name": "Lahai Coal Mine",
      "workforce": 104,
      "accuracy": "Estimate",
+     "closingYear": 2044,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1167,6 +1324,7 @@
      "name": "CSMP Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1174,6 +1332,7 @@
      "name": "Duta Sejahtera Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2028,
      "companies": [
       "UNTR"
      ]
@@ -1183,6 +1342,7 @@
      "name": "GCM Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1190,6 +1350,7 @@
      "name": "Padang Anugerah Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1197,6 +1358,7 @@
      "name": "Pagun Taka Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1204,6 +1366,7 @@
      "name": "PTDN Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2026,
      "companies": [
       "UNTR"
      ]
@@ -1213,6 +1376,7 @@
      "name": "Sinomast Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1220,6 +1384,7 @@
      "name": "TKS Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2026,
      "companies": [
       "DSSA",
       "GEMS"
@@ -1237,6 +1402,8 @@
    "gemWorkforce": 8518,
    "employedYear": "2025",
    "share": 6.15,
+   "workforceLicenceEnding": 3774,
+   "shareLicenceEnding": 2.72,
    "minesEstimated": 16,
    "minesSplit": 0,
    "mines": [
@@ -1245,6 +1412,7 @@
      "name": "Binungan Coal Mine",
      "workforce": 2005,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1252,6 +1420,7 @@
      "name": "Lati Coal Mine",
      "workforce": 928,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1259,6 +1428,7 @@
      "name": "Gurimbang Coal Mine",
      "workforce": 821,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1266,6 +1436,7 @@
      "name": "Sambarata Coal Mine",
      "workforce": 711,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1273,6 +1444,7 @@
      "name": "BJU Coal Mine",
      "workforce": 641,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1280,6 +1452,7 @@
      "name": "NBC Coal Mine",
      "workforce": 451,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1287,6 +1460,7 @@
      "name": "Kaltim Jaya Bara Coal Mine",
      "workforce": 412,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1294,6 +1468,7 @@
      "name": "Berau Bara Energi Coal Mine",
      "workforce": 350,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1301,6 +1476,7 @@
      "name": "BBA Coal Mine",
      "workforce": 342,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1308,6 +1484,7 @@
      "name": "MAS Coal Mine",
      "workforce": 342,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1315,6 +1492,7 @@
      "name": "ATM Coal Mine",
      "workforce": 279,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1322,6 +1500,7 @@
      "name": "SBE Coal Mine",
      "workforce": 279,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1329,6 +1508,7 @@
      "name": "HAA Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1336,6 +1516,7 @@
      "name": "RUB Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1343,6 +1524,7 @@
      "name": "SBB Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1350,6 +1532,7 @@
      "name": "PSB Coal Mine",
      "workforce": 222,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -1362,6 +1545,8 @@
    "gemWorkforce": 5622,
    "employedYear": "2025",
    "share": 5.51,
+   "workforceLicenceEnding": 5118,
+   "shareLicenceEnding": 5.02,
    "minesEstimated": 11,
    "minesSplit": 1,
    "mines": [
@@ -1370,6 +1555,7 @@
      "name": "AGM Coal Mine",
      "workforce": 1235,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -1377,6 +1563,7 @@
      "name": "BRE Coal Mine",
      "workforce": 1196,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1384,6 +1571,7 @@
      "name": "BMB Block 2 Coal Mine",
      "workforce": 1031,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -1391,6 +1579,7 @@
      "name": "EBL Coal Mine",
      "workforce": 499,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1398,6 +1587,7 @@
      "name": "SKB Coal Mine",
      "workforce": 295,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1405,6 +1595,7 @@
      "name": "Makmur Coal Mine",
      "workforce": 272,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1412,6 +1603,7 @@
      "name": "BMB Coal Mine",
      "workforce": 243,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1419,6 +1611,7 @@
      "name": "BMR Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1426,6 +1619,7 @@
      "name": "TSB Coal Mine",
      "workforce": 234,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -1433,6 +1627,7 @@
      "name": "EBT Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1440,6 +1635,7 @@
      "name": "BBPK Coal Mine",
      "workforce": 148,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -1447,6 +1643,7 @@
      "name": "BMB Block 3 Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2032,
      "companies": []
     }
    ]
@@ -1461,6 +1658,8 @@
    "gemWorkforce": 5002,
    "employedYear": "2025",
    "share": 5.26,
+   "workforceLicenceEnding": 3452,
+   "shareLicenceEnding": 3.63,
    "minesEstimated": 13,
    "minesSplit": 1,
    "mines": [
@@ -1469,6 +1668,7 @@
      "name": "BISM Coal Mine",
      "workforce": 743,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1476,6 +1676,7 @@
      "name": "Trubaindo Coal Mine",
      "workforce": 634,
      "accuracy": "Estimate",
+     "closingYear": 2035,
      "companies": [
       "ITMG"
      ]
@@ -1485,6 +1686,7 @@
      "name": "Bharinto Ekatama Coal Mine",
      "workforce": 592,
      "accuracy": "Estimate",
+     "closingYear": 2041,
      "companies": [
       "ITMG"
      ]
@@ -1494,6 +1696,7 @@
      "name": "FKP Coal Mine",
      "workforce": 428,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": [
       "BYAN"
      ]
@@ -1503,6 +1706,7 @@
      "name": "GBU Coal Mine",
      "workforce": 359,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -1510,6 +1714,7 @@
      "name": "TIS Coal Mine",
      "workforce": 356,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": [
       "ITMG"
      ]
@@ -1519,6 +1724,7 @@
      "name": "GPK Coal Mine",
      "workforce": 344,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": [
       "ITMG"
      ]
@@ -1528,6 +1734,7 @@
      "name": "Bumi Enggang Khatulistiwa Coal Mine",
      "workforce": 306,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -1535,6 +1742,7 @@
      "name": "GBP Coal Mine",
      "workforce": 304,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": [
       "BYAN"
      ]
@@ -1544,6 +1752,7 @@
      "name": "DKB Coal Mine",
      "workforce": 280,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -1551,6 +1760,7 @@
      "name": "Harindo Wahana Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1558,6 +1768,7 @@
      "name": "CEP Coal Mine",
      "workforce": 226,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": [
       "PTRO"
      ]
@@ -1567,6 +1778,7 @@
      "name": "Pratama Bersama Coal Mine",
      "workforce": 199,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1574,6 +1786,7 @@
      "name": "EAB Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1581,6 +1794,7 @@
      "name": "STT Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2032,
      "companies": []
     }
    ]
@@ -1595,6 +1809,8 @@
    "gemWorkforce": 728,
    "employedYear": "2025",
    "share": 4.9,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 1,
    "minesSplit": 1,
    "mines": [
@@ -1603,6 +1819,7 @@
      "name": "MIP Coal Mine",
      "workforce": 728,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     }
    ]
@@ -1617,6 +1834,8 @@
    "gemWorkforce": 4117,
    "employedYear": "2025",
    "share": 4.72,
+   "workforceLicenceEnding": 1562,
+   "shareLicenceEnding": 1.79,
    "minesEstimated": 5,
    "minesSplit": 0,
    "mines": [
@@ -1625,6 +1844,7 @@
      "name": "LIM Coal Mine",
      "workforce": 1500,
      "accuracy": "Exact",
+     "closingYear": 2036,
      "companies": []
     },
     {
@@ -1632,6 +1852,7 @@
      "name": "PKN Coal Mines",
      "workforce": 1055,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": []
     },
     {
@@ -1639,6 +1860,7 @@
      "name": "GTB Coal Mine",
      "workforce": 799,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -1646,6 +1868,7 @@
      "name": "BSS Coal Mine",
      "workforce": 279,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1653,6 +1876,7 @@
      "name": "Perkasa Energi Coal Mine",
      "workforce": 242,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -1660,6 +1884,7 @@
      "name": "Tubindo Coal Mine",
      "workforce": 242,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -1672,6 +1897,8 @@
    "gemWorkforce": 3500,
    "employedYear": "2025",
    "share": 3.85,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 0,
    "minesSplit": 0,
    "mines": [
@@ -1680,6 +1907,7 @@
      "name": "Mifa Bersaudara Coal Mine",
      "workforce": 3500,
      "accuracy": "Exact",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1687,6 +1915,7 @@
      "name": "Nirmala Coal Nusantara Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -1701,6 +1930,8 @@
    "gemWorkforce": 4895,
    "employedYear": "2025",
    "share": 3.63,
+   "workforceLicenceEnding": 3379,
+   "shareLicenceEnding": 2.5,
    "minesEstimated": 14,
    "minesSplit": 0,
    "mines": [
@@ -1709,6 +1940,7 @@
      "name": "Pasir Coal Mine",
      "workforce": 1627,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": [
       "INDY"
      ]
@@ -1718,6 +1950,7 @@
      "name": "Bumi Petangis Coal Mine",
      "workforce": 483,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": []
     },
     {
@@ -1725,6 +1958,7 @@
      "name": "Kendilo Coal Indonesia Coal Mine",
      "workforce": 346,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1732,6 +1966,7 @@
      "name": "BSA Coal Mine",
      "workforce": 246,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1739,6 +1974,7 @@
      "name": "ISR Coal Mine",
      "workforce": 243,
      "accuracy": "Estimate",
+     "closingYear": 2036,
      "companies": []
     },
     {
@@ -1746,6 +1982,7 @@
      "name": "TMJ Coal Mine",
      "workforce": 241,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -1753,6 +1990,7 @@
      "name": "DTKB Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -1760,6 +1998,7 @@
      "name": "PMT Coal Mine",
      "workforce": 217,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1767,6 +2006,7 @@
      "name": "CG Coal Mine",
      "workforce": 214,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1774,6 +2014,7 @@
      "name": "Karya Silvi Coal Mine",
      "workforce": 214,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1781,6 +2022,7 @@
      "name": "Madhucon Pasir Makmur Coal Mine",
      "workforce": 214,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1788,6 +2030,7 @@
      "name": "BSI Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -1795,6 +2038,7 @@
      "name": "SMG Coal Mine",
      "workforce": 209,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -1802,6 +2046,7 @@
      "name": "Batubara Selaras Sapta Mine",
      "workforce": 203,
      "accuracy": "Estimate",
+     "closingYear": 2049,
      "companies": []
     }
    ]
@@ -1816,6 +2061,8 @@
    "gemWorkforce": 2013,
    "employedYear": "2025",
    "share": 3.47,
+   "workforceLicenceEnding": 1153,
+   "shareLicenceEnding": 1.99,
    "minesEstimated": 6,
    "minesSplit": 1,
    "mines": [
@@ -1824,6 +2071,7 @@
      "name": "AMC Coal Mines",
      "workforce": 756,
      "accuracy": "Estimate",
+     "closingYear": 2047,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1834,6 +2082,7 @@
      "name": "MGM Coal Mine",
      "workforce": 442,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1841,6 +2090,7 @@
      "name": "Bumi Barito Mineral Coal Mine",
      "workforce": 262,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -1848,6 +2098,7 @@
      "name": "Loa Haur Coal Mine",
      "workforce": 239,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": [
       "KKGI"
      ]
@@ -1857,6 +2108,7 @@
      "name": "AUJS Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -1864,6 +2116,7 @@
      "name": "Lahai Coal Mine",
      "workforce": 104,
      "accuracy": "Estimate",
+     "closingYear": 2044,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1874,6 +2127,7 @@
      "name": "Bumbun Coal Project",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2049,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1884,6 +2138,7 @@
      "name": "DBK Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": [
       "CUAN"
      ]
@@ -1893,6 +2148,7 @@
      "name": "Luon Coal Project",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2049,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1903,6 +2159,7 @@
      "name": "Sumber Barito Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2049,
      "companies": [
       "ADMR",
       "ADRO"
@@ -1913,6 +2170,7 @@
      "name": "Tuhup Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2032,
      "companies": []
     }
    ]
@@ -1925,6 +2183,8 @@
    "gemWorkforce": 4444,
    "employedYear": "2025",
    "share": 3.26,
+   "workforceLicenceEnding": 4178,
+   "shareLicenceEnding": 3.06,
    "minesEstimated": 7,
    "minesSplit": 1,
    "mines": [
@@ -1933,6 +2193,7 @@
      "name": "Tutupan Coal Mine",
      "workforce": 2021,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": [
       "AADI"
      ]
@@ -1942,6 +2203,7 @@
      "name": "Wara Coal Mine",
      "workforce": 1227,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": [
       "AADI"
      ]
@@ -1951,6 +2213,7 @@
      "name": "GME Coal Mine",
      "workforce": 315,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -1958,6 +2221,7 @@
      "name": "SPK Coal Mine",
      "workforce": 270,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -1965,6 +2229,7 @@
      "name": "BPA Coal Mine",
      "workforce": 266,
      "accuracy": "Estimate",
+     "closingYear": 2047,
      "companies": []
     },
     {
@@ -1972,6 +2237,7 @@
      "name": "Ciracap Sumber Prima Coal Mine",
      "workforce": 209,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -1979,6 +2245,7 @@
      "name": "Mantimin Coal Mine",
      "workforce": 136,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -1986,6 +2253,7 @@
      "name": "Suryaraya Pusaka Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -2000,6 +2268,8 @@
    "gemWorkforce": 1879,
    "employedYear": "2025",
    "share": 2.84,
+   "workforceLicenceEnding": 1767,
+   "shareLicenceEnding": 2.67,
    "minesEstimated": 4,
    "minesSplit": 1,
    "mines": [
@@ -2008,6 +2278,7 @@
      "name": "BPM Coal Mine",
      "workforce": 948,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2015,6 +2286,7 @@
      "name": "Jangkar Prima Coal Mine",
      "workforce": 599,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2022,6 +2294,7 @@
      "name": "PIR Coal Mine",
      "workforce": 220,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2029,6 +2302,7 @@
      "name": "MTU Coal Mine",
      "workforce": 112,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": [
       "CUAN"
      ]
@@ -2043,6 +2317,8 @@
    "gemWorkforce": 4839,
    "employedYear": "2025",
    "share": 2.53,
+   "workforceLicenceEnding": 2773,
+   "shareLicenceEnding": 1.45,
    "minesEstimated": 15,
    "minesSplit": 0,
    "mines": [
@@ -2051,6 +2327,7 @@
      "name": "DGL Coal Mine",
      "workforce": 648,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2058,6 +2335,7 @@
      "name": "EEI Coal Mine",
      "workforce": 417,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2065,6 +2343,7 @@
      "name": "JBG Coal Mine",
      "workforce": 394,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": [
       "ITMG"
      ]
@@ -2074,6 +2353,7 @@
      "name": "SSDK Coal Mine",
      "workforce": 392,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2081,6 +2361,7 @@
      "name": "ADK Coal Mine",
      "workforce": 286,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2088,6 +2369,7 @@
      "name": "Megah Mulia Persada Jaya Coal Mine",
      "workforce": 284,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2095,6 +2377,7 @@
      "name": "Akbar Mitra Jaya Coal Mine",
      "workforce": 278,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2102,6 +2385,7 @@
      "name": "Dutadharma Utama Coal Mine",
      "workforce": 265,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -2109,6 +2393,7 @@
      "name": "BTU Coal Mine",
      "workforce": 250,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2116,6 +2401,7 @@
      "name": "WBS Coal Mine",
      "workforce": 250,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2123,6 +2409,7 @@
      "name": "ALE Coal Mine",
      "workforce": 245,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -2130,6 +2417,7 @@
      "name": "Bersama Alam Sentosa Coal Mine",
      "workforce": 235,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2137,6 +2425,7 @@
      "name": "RDU Coal Mine",
      "workforce": 233,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2144,6 +2433,7 @@
      "name": "BUK Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2151,6 +2441,7 @@
      "name": "SSDB Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2158,6 +2449,7 @@
      "name": "Anzawara Satria Coal Mine",
      "workforce": 208,
      "accuracy": "Exact",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2165,6 +2457,7 @@
      "name": "A3M Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -2179,6 +2472,8 @@
    "gemWorkforce": 1747,
    "employedYear": "2025",
    "share": 2.43,
+   "workforceLicenceEnding": 1747,
+   "shareLicenceEnding": 2.43,
    "minesEstimated": 3,
    "minesSplit": 0,
    "mines": [
@@ -2187,6 +2482,7 @@
      "name": "DMP Coal Mine",
      "workforce": 1310,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2194,6 +2490,7 @@
      "name": "SKS Coal Mine",
      "workforce": 226,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": [
       "DSSA"
      ]
@@ -2203,6 +2500,7 @@
      "name": "TAM Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     }
    ]
@@ -2217,6 +2515,8 @@
    "gemWorkforce": 1132,
    "employedYear": "2025",
    "share": 2.31,
+   "workforceLicenceEnding": 1132,
+   "shareLicenceEnding": 2.31,
    "minesEstimated": 2,
    "minesSplit": 0,
    "mines": [
@@ -2225,6 +2525,7 @@
      "name": "BDMD Coal Mine",
      "workforce": 739,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "MBAP"
      ]
@@ -2234,6 +2535,7 @@
      "name": "AMNK Coal Mine",
      "workforce": 393,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -2246,6 +2548,8 @@
    "gemWorkforce": 785,
    "employedYear": "2025",
    "share": 2.11,
+   "workforceLicenceEnding": 785,
+   "shareLicenceEnding": 2.11,
    "minesEstimated": 3,
    "minesSplit": 0,
    "mines": [
@@ -2254,6 +2558,7 @@
      "name": "Parambahan Coal Mine",
      "workforce": 346,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2261,6 +2566,7 @@
      "name": "DSAS Coal Mine",
      "workforce": 222,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2268,6 +2574,7 @@
      "name": "PSPN Coal Mine",
      "workforce": 217,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -2280,6 +2587,8 @@
    "gemWorkforce": 1462,
    "employedYear": "2025",
    "share": 1.95,
+   "workforceLicenceEnding": 1462,
+   "shareLicenceEnding": 1.95,
    "minesEstimated": 3,
    "minesSplit": 1,
    "mines": [
@@ -2288,6 +2597,7 @@
      "name": "SCM Coal Mine",
      "workforce": 620,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": [
       "AADI"
      ]
@@ -2297,6 +2607,7 @@
      "name": "LSA Coal Mine",
      "workforce": 562,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": [
       "AADI"
      ]
@@ -2306,6 +2617,7 @@
      "name": "PCS Coal Mine",
      "workforce": 144,
      "accuracy": "Exact",
+     "closingYear": 2029,
      "companies": [
       "AADI"
      ]
@@ -2315,6 +2627,7 @@
      "name": "Mantimin Coal Mine",
      "workforce": 136,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     }
    ]
@@ -2327,6 +2640,8 @@
    "gemWorkforce": 4237,
    "employedYear": "2025",
    "share": 1.8,
+   "workforceLicenceEnding": 4112,
+   "shareLicenceEnding": 1.75,
    "minesEstimated": 17,
    "minesSplit": 1,
    "mines": [
@@ -2335,6 +2650,7 @@
      "name": "BAU Coal Mine",
      "workforce": 374,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -2342,6 +2658,7 @@
      "name": "Dizamatra Powerindo Coal Mine",
      "workforce": 341,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2349,6 +2666,7 @@
      "name": "BGG Coal Mine",
      "workforce": 283,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2356,6 +2674,7 @@
      "name": "Banjarsari Pribumi Coal Mine",
      "workforce": 272,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2363,6 +2682,7 @@
      "name": "Golden Great Borneo Coal Mine",
      "workforce": 267,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2370,6 +2690,7 @@
      "name": "BPAC Coal Mine",
      "workforce": 238,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -2377,6 +2698,7 @@
      "name": "SCG Coal Mine",
      "workforce": 238,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2384,6 +2706,7 @@
      "name": "BME Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2391,6 +2714,7 @@
      "name": "EEM Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2398,6 +2722,7 @@
      "name": "Batubara Lahat Coal Mine",
      "workforce": 235,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2405,6 +2730,7 @@
      "name": "BMS Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2412,6 +2738,7 @@
      "name": "Bukit Telunjuk Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2419,6 +2746,7 @@
      "name": "DRP Coal Mine",
      "workforce": 224,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -2426,6 +2754,7 @@
      "name": "TMP Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2433,6 +2762,7 @@
      "name": "DAS Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -2440,6 +2770,7 @@
      "name": "Muara Alam Sejahtera Coal Mine",
      "workforce": 159,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2447,6 +2778,7 @@
      "name": "Batualam Selaras Coal Mine",
      "workforce": 125,
      "accuracy": "Exact",
+     "closingYear": 2038,
      "companies": []
     },
     {
@@ -2454,6 +2786,7 @@
      "name": "KKA Coal Mine",
      "workforce": 119,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     }
    ]
@@ -2466,6 +2799,8 @@
    "gemWorkforce": 3028,
    "employedYear": "2025",
    "share": 1.77,
+   "workforceLicenceEnding": 1964,
+   "shareLicenceEnding": 1.15,
    "minesEstimated": 10,
    "minesSplit": 0,
    "mines": [
@@ -2474,6 +2809,7 @@
      "name": "Dwi Ghita Karya Mandiri Coal Mine",
      "workforce": 1064,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2481,6 +2817,7 @@
      "name": "Tebo Agung Internasional Coal Mine",
      "workforce": 277,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2488,6 +2825,7 @@
      "name": "Asia Multi Investama Coal Mine",
      "workforce": 230,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2495,6 +2833,7 @@
      "name": "AAAA Coal Mine",
      "workforce": 217,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2502,6 +2841,7 @@
      "name": "Tebo Prima Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2509,6 +2849,7 @@
      "name": "Winner Prima Sekata Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2516,6 +2857,7 @@
      "name": "BUP Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2523,6 +2865,7 @@
      "name": "Tebo Batubara Investama Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2530,6 +2873,7 @@
      "name": "DBS Coal Mine",
      "workforce": 202,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2537,6 +2881,7 @@
      "name": "Haswi Kencana Indah Coal Mine",
      "workforce": 189,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -2549,6 +2894,8 @@
    "gemWorkforce": 2490,
    "employedYear": "2025",
    "share": 1.73,
+   "workforceLicenceEnding": 1996,
+   "shareLicenceEnding": 1.39,
    "minesEstimated": 11,
    "minesSplit": 1,
    "mines": [
@@ -2557,6 +2904,7 @@
      "name": "KBB Coal Mine",
      "workforce": 304,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2564,6 +2912,7 @@
      "name": "CTSP Coal Mine",
      "workforce": 269,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2571,6 +2920,7 @@
      "name": "Minemex Indonesia Coal Mine",
      "workforce": 260,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -2578,6 +2928,7 @@
      "name": "Seluma Prima Coal Mine",
      "workforce": 243,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -2585,6 +2936,7 @@
      "name": "Marga Perkasa Coal Mine",
      "workforce": 217,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2592,6 +2944,7 @@
      "name": "Sarolangun Bara Prima Coal Mine",
      "workforce": 214,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2599,6 +2952,7 @@
      "name": "Tamarona Mas International Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2606,6 +2960,7 @@
      "name": "Marlin Serantau Alam Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2613,6 +2968,7 @@
      "name": "Surya Global Makmur Coal Mine",
      "workforce": 200,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2620,6 +2976,7 @@
      "name": "TMI Coal Mine",
      "workforce": 191,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2627,6 +2984,7 @@
      "name": "SSKB Coal Mine",
      "workforce": 130,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2634,6 +2992,7 @@
      "name": "Jambi Prima Coal Mine",
      "workforce": 39,
      "accuracy": "Exact",
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -2646,6 +3005,8 @@
    "gemWorkforce": 2603,
    "employedYear": "2025",
    "share": 1.65,
+   "workforceLicenceEnding": 2603,
+   "shareLicenceEnding": 1.65,
    "minesEstimated": 4,
    "minesSplit": 0,
    "mines": [
@@ -2654,6 +3015,7 @@
      "name": "Senakin Coal Mine",
      "workforce": 1000,
      "accuracy": "Exact",
+     "closingYear": 2030,
      "companies": [
       "BUMI"
      ]
@@ -2663,6 +3025,7 @@
      "name": "BCMP Coal Mine",
      "workforce": 637,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2670,6 +3033,7 @@
      "name": "Sebuku Coal Mine",
      "workforce": 384,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2677,6 +3041,7 @@
      "name": "KEL Coal Mine",
      "workforce": 359,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2684,6 +3049,7 @@
      "name": "SPC Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2691,6 +3057,7 @@
      "name": "Ekasatya Yanatama Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2698,6 +3065,7 @@
      "name": "KGB Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": null,
      "companies": []
     }
    ]
@@ -2710,6 +3078,8 @@
    "gemWorkforce": 5116,
    "employedYear": "2025",
    "share": 1.59,
+   "workforceLicenceEnding": 3354,
+   "shareLicenceEnding": 1.04,
    "minesEstimated": 10,
    "minesSplit": 1,
    "mines": [
@@ -2718,6 +3088,7 @@
      "name": "PTBA Coal Mines",
      "workforce": 1722,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "PTBA"
      ]
@@ -2727,6 +3098,7 @@
      "name": "PEB Coal Mine",
      "workforce": 1313,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": [
       "BUMI"
      ]
@@ -2736,6 +3108,7 @@
      "name": "MME Coal Mine",
      "workforce": 449,
      "accuracy": "Estimate",
+     "closingYear": 2038,
      "companies": []
     },
     {
@@ -2743,6 +3116,7 @@
      "name": "SBP Coal Mine",
      "workforce": 313,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2750,6 +3124,7 @@
      "name": "Musi Prima Coal Mine",
      "workforce": 273,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2757,6 +3132,7 @@
      "name": "BAS Coal Mine",
      "workforce": 244,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -2764,6 +3140,7 @@
      "name": "PMSS Coal Mine",
      "workforce": 238,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -2771,6 +3148,7 @@
      "name": "DBU Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     },
     {
@@ -2778,6 +3156,7 @@
      "name": "PGU Coal Mine",
      "workforce": 222,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -2785,6 +3164,7 @@
      "name": "KKA Coal Mine",
      "workforce": 119,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2792,6 +3172,7 @@
      "name": "Bukit Enim Energi Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2031,
      "companies": [
       "AADI"
      ]
@@ -2806,6 +3187,8 @@
    "gemWorkforce": 927,
    "employedYear": "2025",
    "share": 1.52,
+   "workforceLicenceEnding": 237,
+   "shareLicenceEnding": 0.39,
    "minesEstimated": 3,
    "minesSplit": 0,
    "mines": [
@@ -2814,6 +3197,7 @@
      "name": "KRU Coal Mine",
      "workforce": 380,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2821,6 +3205,7 @@
      "name": "Bencoolen Coal Mine",
      "workforce": 310,
      "accuracy": "Estimate",
+     "closingYear": 2036,
      "companies": []
     },
     {
@@ -2828,6 +3213,7 @@
      "name": "Inti Bara Perdana Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     }
    ]
@@ -2840,6 +3226,8 @@
    "gemWorkforce": 1874,
    "employedYear": "2025",
    "share": 1.23,
+   "workforceLicenceEnding": 1658,
+   "shareLicenceEnding": 1.09,
    "minesEstimated": 9,
    "minesSplit": 1,
    "mines": [
@@ -2848,6 +3236,7 @@
      "name": "Nan Riang Coal Mine",
      "workforce": 269,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2855,6 +3244,7 @@
      "name": "Bara Batin Pratama Coal Mine",
      "workforce": 216,
      "accuracy": "Estimate",
+     "closingYear": 2036,
      "companies": []
     },
     {
@@ -2862,6 +3252,7 @@
      "name": "KAI Coal Mine",
      "workforce": 216,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -2869,6 +3260,7 @@
      "name": "IBN Coal Mine",
      "workforce": 214,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -2876,6 +3268,7 @@
      "name": "BEI Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -2883,6 +3276,7 @@
      "name": "Tambang Bukit Tambi Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -2890,6 +3284,7 @@
      "name": "BBMM Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -2897,6 +3292,7 @@
      "name": "Sentosa Prima Coal Mine",
      "workforce": 193,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2904,6 +3300,7 @@
      "name": "SSKB Coal Mine",
      "workforce": 130,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     }
    ]
@@ -2918,6 +3315,8 @@
    "gemWorkforce": 3724,
    "employedYear": "2025",
    "share": 0.92,
+   "workforceLicenceEnding": 3492,
+   "shareLicenceEnding": 0.86,
    "minesEstimated": 15,
    "minesSplit": 1,
    "mines": [
@@ -2926,6 +3325,7 @@
      "name": "IPC Coal Mine",
      "workforce": 462,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": [
       "PTBA"
      ]
@@ -2935,6 +3335,7 @@
      "name": "Cahaya Energi Mandiri Coal Mine",
      "workforce": 354,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2942,6 +3343,7 @@
      "name": "MEC Coal Mine",
      "workforce": 254,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2949,6 +3351,7 @@
      "name": "DUM Coal Mine",
      "workforce": 244,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -2956,6 +3359,7 @@
      "name": "KMB Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2963,6 +3367,7 @@
      "name": "Mada Perkasa Coal Mine",
      "workforce": 233,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2970,6 +3375,7 @@
      "name": "PMM Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -2977,6 +3383,7 @@
      "name": "TBB Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2984,6 +3391,7 @@
      "name": "BEK Coal Mine",
      "workforce": 231,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2991,6 +3399,7 @@
      "name": "PBSM Coal Mine",
      "workforce": 227,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -2998,6 +3407,7 @@
      "name": "ATU Coal Mine",
      "workforce": 224,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -3005,6 +3415,7 @@
      "name": "NCI Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3012,6 +3423,7 @@
      "name": "SBJ Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3019,6 +3431,7 @@
      "name": "BN Coal Mine",
      "workforce": 220,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -3026,6 +3439,7 @@
      "name": "BBE Coal Mine",
      "workforce": 132,
      "accuracy": "Estimate",
+     "closingYear": 2035,
      "companies": []
     }
    ]
@@ -3040,6 +3454,8 @@
    "gemWorkforce": 978,
    "employedYear": "2025",
    "share": 0.85,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 2,
    "minesSplit": 1,
    "mines": [
@@ -3048,6 +3464,7 @@
      "name": "MIP Coal Mine",
      "workforce": 728,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -3055,6 +3472,7 @@
      "name": "DTSA Coal Mine",
      "workforce": 250,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     }
    ]
@@ -3069,6 +3487,8 @@
    "gemWorkforce": 1779,
    "employedYear": "2025",
    "share": 0.81,
+   "workforceLicenceEnding": 864,
+   "shareLicenceEnding": 0.39,
    "minesEstimated": 4,
    "minesSplit": 0,
    "mines": [
@@ -3077,6 +3497,7 @@
      "name": "ABB Coal Mine",
      "workforce": 915,
      "accuracy": "Estimate",
+     "closingYear": 2042,
      "companies": [
       "UNTR"
      ]
@@ -3086,6 +3507,7 @@
      "name": "Agung Bara Prima Coal Mine",
      "workforce": 338,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": [
       "UNTR"
      ]
@@ -3095,6 +3517,7 @@
      "name": "TOP Coal Mine",
      "workforce": 300,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "UNTR"
      ]
@@ -3104,6 +3527,7 @@
      "name": "KBU Coal Mine",
      "workforce": 226,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3111,6 +3535,7 @@
      "name": "PJU Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2032,
      "companies": [
       "UNTR"
      ]
@@ -3125,6 +3550,8 @@
    "gemWorkforce": 2332,
    "employedYear": "2025",
    "share": 0.7,
+   "workforceLicenceEnding": 1680,
+   "shareLicenceEnding": 0.5,
    "minesEstimated": 12,
    "minesSplit": 2,
    "mines": [
@@ -3133,6 +3560,7 @@
      "name": "Baturona Adimulya Coal Mine",
      "workforce": 325,
      "accuracy": "Estimate",
+     "closingYear": 2039,
      "companies": []
     },
     {
@@ -3140,6 +3568,7 @@
      "name": "Wahana Rimba Lestari Coal Mine",
      "workforce": 263,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "DSSA",
       "GEMS"
@@ -3150,6 +3579,7 @@
      "name": "BMP Coal Mine",
      "workforce": 225,
      "accuracy": "Estimate",
+     "closingYear": 2044,
      "companies": []
     },
     {
@@ -3157,6 +3587,7 @@
      "name": "Buana Bara Ekapratama Coal Mine",
      "workforce": 213,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -3164,6 +3595,7 @@
      "name": "Tigadaya Minergy Coal Mine",
      "workforce": 210,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -3171,6 +3603,7 @@
      "name": "TER Coal Mine",
      "workforce": 202,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -3178,6 +3611,7 @@
      "name": "IBPE Coal Mine",
      "workforce": 177,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -3185,6 +3619,7 @@
      "name": "APE Coal Mine",
      "workforce": 163,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     },
     {
@@ -3192,6 +3627,7 @@
      "name": "BSPC Coal Mine",
      "workforce": 154,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -3199,6 +3635,7 @@
      "name": "Manggala Alam Lestari Coal Mine",
      "workforce": 154,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": [
       "DSSA"
      ]
@@ -3208,6 +3645,7 @@
      "name": "PMC Coal Mine",
      "workforce": 144,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -3215,6 +3653,7 @@
      "name": "BSL Coal Mine",
      "workforce": 101,
      "accuracy": "Estimate",
+     "closingYear": 2041,
      "companies": []
     },
     {
@@ -3222,6 +3661,7 @@
      "name": "SAS Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2047,
      "companies": []
     }
    ]
@@ -3234,6 +3674,8 @@
    "gemWorkforce": 2168,
    "employedYear": "2025",
    "share": 0.7,
+   "workforceLicenceEnding": 1446,
+   "shareLicenceEnding": 0.47,
    "minesEstimated": 8,
    "minesSplit": 1,
    "mines": [
@@ -3242,6 +3684,7 @@
      "name": "TAJ Coal Mine",
      "workforce": 371,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -3249,6 +3692,7 @@
      "name": "KCM Coal Mine",
      "workforce": 352,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": [
       "UNTR"
      ]
@@ -3258,6 +3702,7 @@
      "name": "EBJM Coal Mine",
      "workforce": 326,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -3265,6 +3710,7 @@
      "name": "BUMD Coal Mine",
      "workforce": 289,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -3272,6 +3718,7 @@
      "name": "CPP Coal Mine",
      "workforce": 232,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -3279,6 +3726,7 @@
      "name": "Lestari Coal Mine",
      "workforce": 227,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -3286,6 +3734,7 @@
      "name": "Suraindo Bara Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     },
     {
@@ -3293,6 +3742,7 @@
      "name": "BBPK Coal Mine",
      "workforce": 148,
      "accuracy": "Estimate",
+     "closingYear": 2034,
      "companies": []
     },
     {
@@ -3300,6 +3750,7 @@
      "name": "MMI Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2030,
      "companies": []
     }
    ]
@@ -3312,6 +3763,8 @@
    "gemWorkforce": 1280,
    "employedYear": "2025",
    "share": 0.58,
+   "workforceLicenceEnding": 1179,
+   "shareLicenceEnding": 0.53,
    "minesEstimated": 5,
    "minesSplit": 1,
    "mines": [
@@ -3320,6 +3773,7 @@
      "name": "GPU Coal Mine",
      "workforce": 398,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -3327,6 +3781,7 @@
      "name": "BKL Coal Mine",
      "workforce": 274,
      "accuracy": "Estimate",
+     "closingYear": 2030,
      "companies": []
     },
     {
@@ -3334,6 +3789,7 @@
      "name": "Gorby Energy Coal Mine",
      "workforce": 268,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -3341,6 +3797,7 @@
      "name": "Triaryani Coal Mine",
      "workforce": 239,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": [
       "SMMT"
      ]
@@ -3350,6 +3807,7 @@
      "name": "BSL Coal Mine",
      "workforce": 101,
      "accuracy": "Estimate",
+     "closingYear": 2041,
      "companies": []
     }
    ]
@@ -3362,6 +3820,8 @@
    "gemWorkforce": 1037,
    "employedYear": "2025",
    "share": 0.54,
+   "workforceLicenceEnding": 1037,
+   "shareLicenceEnding": 0.54,
    "minesEstimated": 4,
    "minesSplit": 0,
    "mines": [
@@ -3370,6 +3830,7 @@
      "name": "KIM Coal Mine",
      "workforce": 394,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": [
       "DSSA",
       "GEMS"
@@ -3380,6 +3841,7 @@
      "name": "Surya Anugrah Sejahtera Coal Mine",
      "workforce": 217,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     },
     {
@@ -3387,6 +3849,7 @@
      "name": "BRASU Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3394,6 +3857,7 @@
      "name": "IBAP Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -3408,6 +3872,8 @@
    "gemWorkforce": 104,
    "employedYear": "2025",
    "share": 0.52,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 1,
    "minesSplit": 1,
    "mines": [
@@ -3416,6 +3882,7 @@
      "name": "Lahai Coal Mine",
      "workforce": 104,
      "accuracy": "Estimate",
+     "closingYear": 2044,
      "companies": [
       "ADMR",
       "ADRO"
@@ -3431,6 +3898,8 @@
    "gemWorkforce": 404,
    "employedYear": "2025",
    "share": 0.49,
+   "workforceLicenceEnding": 404,
+   "shareLicenceEnding": 0.49,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3439,6 +3908,7 @@
      "name": "BEL Coal Mine",
      "workforce": 404,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -3451,6 +3921,8 @@
    "gemWorkforce": 649,
    "employedYear": "2025",
    "share": 0.41,
+   "workforceLicenceEnding": 434,
+   "shareLicenceEnding": 0.28,
    "minesEstimated": 3,
    "minesSplit": 0,
    "mines": [
@@ -3459,6 +3931,7 @@
      "name": "IRS Coal Mine",
      "workforce": 223,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3466,6 +3939,7 @@
      "name": "CDE Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     },
     {
@@ -3473,6 +3947,7 @@
      "name": "Kaltim Global Coal Mine",
      "workforce": 211,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     }
    ]
@@ -3487,6 +3962,8 @@
    "gemWorkforce": 332,
    "employedYear": "2025",
    "share": 0.4,
+   "workforceLicenceEnding": 332,
+   "shareLicenceEnding": 0.4,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3495,6 +3972,7 @@
      "name": "PTKR Coal Mine",
      "workforce": 332,
      "accuracy": "Estimate",
+     "closingYear": 2031,
      "companies": []
     }
    ]
@@ -3507,6 +3985,8 @@
    "gemWorkforce": 296,
    "employedYear": "2025",
    "share": 0.25,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3515,6 +3995,7 @@
      "name": "BIL Coal Mine",
      "workforce": 296,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     }
    ]
@@ -3527,6 +4008,8 @@
    "gemWorkforce": 235,
    "employedYear": "2025",
    "share": 0.21,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3535,6 +4018,7 @@
      "name": "Sebakis Coal Mine",
      "workforce": 235,
      "accuracy": "Estimate",
+     "closingYear": null,
      "companies": []
     }
    ]
@@ -3547,6 +4031,8 @@
    "gemWorkforce": 424,
    "employedYear": "2025",
    "share": 0.19,
+   "workforceLicenceEnding": 424,
+   "shareLicenceEnding": 0.19,
    "minesEstimated": 2,
    "minesSplit": 0,
    "mines": [
@@ -3555,6 +4041,7 @@
      "name": "BJL Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3562,6 +4049,7 @@
      "name": "CJP Coal Mine",
      "workforce": 209,
      "accuracy": "Estimate",
+     "closingYear": 2026,
      "companies": []
     }
    ]
@@ -3576,6 +4064,8 @@
    "gemWorkforce": 218,
    "employedYear": "2025",
    "share": 0.19,
+   "workforceLicenceEnding": 218,
+   "shareLicenceEnding": 0.19,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3584,6 +4074,7 @@
      "name": "CKT Coal Mine",
      "workforce": 218,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -3596,6 +4087,8 @@
    "gemWorkforce": 236,
    "employedYear": "2025",
    "share": 0.12,
+   "workforceLicenceEnding": 236,
+   "shareLicenceEnding": 0.12,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3604,6 +4097,7 @@
      "name": "BNY Coal Mine",
      "workforce": 236,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     },
     {
@@ -3611,6 +4105,7 @@
      "name": "HEB Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2030,
      "companies": []
     }
    ]
@@ -3625,6 +4120,8 @@
    "gemWorkforce": 237,
    "employedYear": "2025",
    "share": 0.11,
+   "workforceLicenceEnding": 237,
+   "shareLicenceEnding": 0.11,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3633,6 +4130,7 @@
      "name": "SRI Coal Mine",
      "workforce": 237,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     }
    ]
@@ -3645,6 +4143,8 @@
    "gemWorkforce": 101,
    "employedYear": "2025",
    "share": 0.1,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 1,
    "minesSplit": 1,
    "mines": [
@@ -3653,6 +4153,7 @@
      "name": "BSL Coal Mine",
      "workforce": 101,
      "accuracy": "Estimate",
+     "closingYear": 2041,
      "companies": []
     }
    ]
@@ -3665,6 +4166,8 @@
    "gemWorkforce": 221,
    "employedYear": "2025",
    "share": 0.1,
+   "workforceLicenceEnding": 221,
+   "shareLicenceEnding": 0.1,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3673,6 +4176,7 @@
      "name": "Pengembangan Investasi Riau Coal Mine",
      "workforce": 221,
      "accuracy": "Estimate",
+     "closingYear": 2032,
      "companies": []
     }
    ]
@@ -3685,6 +4189,8 @@
    "gemWorkforce": 410,
    "employedYear": "2025",
    "share": 0.1,
+   "workforceLicenceEnding": 410,
+   "shareLicenceEnding": 0.1,
    "minesEstimated": 2,
    "minesSplit": 1,
    "mines": [
@@ -3693,6 +4199,7 @@
      "name": "Trimata Benua Coal Mine",
      "workforce": 266,
      "accuracy": "Estimate",
+     "closingYear": 2029,
      "companies": []
     },
     {
@@ -3700,6 +4207,7 @@
      "name": "PMC Coal Mine",
      "workforce": 144,
      "accuracy": "Estimate",
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -3712,6 +4220,8 @@
    "gemWorkforce": 215,
    "employedYear": "2025",
    "share": 0.07,
+   "workforceLicenceEnding": 215,
+   "shareLicenceEnding": 0.07,
    "minesEstimated": 1,
    "minesSplit": 0,
    "mines": [
@@ -3720,6 +4230,7 @@
      "name": "BPP Coal Mine",
      "workforce": 215,
      "accuracy": "Estimate",
+     "closingYear": 2033,
      "companies": []
     }
    ]
@@ -3732,6 +4243,8 @@
    "gemWorkforce": 0,
    "employedYear": "2025",
    "share": 0.0,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
    "minesEstimated": 0,
    "minesSplit": 0,
    "mines": [
@@ -3740,6 +4253,7 @@
      "name": "Lumpo Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2027,
      "companies": []
     },
     {
@@ -3747,6 +4261,7 @@
      "name": "Prima Perkasa Abadi Coal Mine",
      "workforce": null,
      "accuracy": null,
+     "closingYear": 2028,
      "companies": []
     }
    ]
@@ -3847,6 +4362,7 @@
      "name": "Tabalong",
      "province": "KALIMANTAN SELATAN",
      "workforce": 3248,
+     "workforceLicenceEnding": 3248,
      "share": 3.26
     },
     {
@@ -3854,6 +4370,7 @@
      "name": "Balangan",
      "province": "KALIMANTAN SELATAN",
      "workforce": 1326,
+     "workforceLicenceEnding": 1326,
      "share": 1.95
     },
     {
@@ -3861,6 +4378,7 @@
      "name": "Muara Enim",
      "province": "SUMATERA SELATAN",
      "workforce": 0,
+     "workforceLicenceEnding": 0,
      "share": 1.59
     }
    ]
@@ -3877,6 +4395,7 @@
      "name": "Murung Raya",
      "province": "KALIMANTAN TENGAH",
      "workforce": 860,
+     "workforceLicenceEnding": 0,
      "share": 3.47
     },
     {
@@ -3884,6 +4403,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 104,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     },
     {
@@ -3891,6 +4411,7 @@
      "name": "Mahakam Ulu",
      "province": "KALIMANTAN TIMUR",
      "workforce": 104,
+     "workforceLicenceEnding": 0,
      "share": 0.52
     }
    ]
@@ -3907,6 +4428,7 @@
      "name": "Murung Raya",
      "province": "KALIMANTAN TENGAH",
      "workforce": 860,
+     "workforceLicenceEnding": 0,
      "share": 3.47
     },
     {
@@ -3914,6 +4436,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 104,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     },
     {
@@ -3921,6 +4444,7 @@
      "name": "Mahakam Ulu",
      "province": "KALIMANTAN TIMUR",
      "workforce": 104,
+     "workforceLicenceEnding": 0,
      "share": 0.52
     }
    ]
@@ -3937,6 +4461,7 @@
      "name": "Kutai Timur",
      "province": "KALIMANTAN TIMUR",
      "workforce": 20000,
+     "workforceLicenceEnding": 20000,
      "share": 11.55
     },
     {
@@ -3944,6 +4469,7 @@
      "name": "Tanah Bumbu",
      "province": "KALIMANTAN SELATAN",
      "workforce": 1826,
+     "workforceLicenceEnding": 1163,
      "share": 7.11
     },
     {
@@ -3951,6 +4477,7 @@
      "name": "Muara Enim",
      "province": "SUMATERA SELATAN",
      "workforce": 1313,
+     "workforceLicenceEnding": 0,
      "share": 1.59
     },
     {
@@ -3958,6 +4485,7 @@
      "name": "Kotabaru",
      "province": "KALIMANTAN SELATAN",
      "workforce": 1000,
+     "workforceLicenceEnding": 1000,
      "share": 1.65
     }
    ]
@@ -3974,6 +4502,7 @@
      "name": "Kutai Kartanegara",
      "province": "KALIMANTAN TIMUR",
      "workforce": 5316,
+     "workforceLicenceEnding": 5316,
      "share": 8.21
     },
     {
@@ -3981,6 +4510,7 @@
      "name": "Kutai Barat",
      "province": "KALIMANTAN TIMUR",
      "workforce": 732,
+     "workforceLicenceEnding": 0,
      "share": 5.26
     },
     {
@@ -3988,6 +4518,7 @@
      "name": "Tanah Bumbu",
      "province": "KALIMANTAN SELATAN",
      "workforce": 477,
+     "workforceLicenceEnding": 0,
      "share": 7.11
     }
    ]
@@ -4004,6 +4535,7 @@
      "name": "Tanah Bumbu",
      "province": "KALIMANTAN SELATAN",
      "workforce": 1957,
+     "workforceLicenceEnding": 0,
      "share": 7.11
     },
     {
@@ -4011,6 +4543,7 @@
      "name": "Musi Banyuasin",
      "province": "SUMATERA SELATAN",
      "workforce": 417,
+     "workforceLicenceEnding": 417,
      "share": 0.7
     },
     {
@@ -4018,6 +4551,7 @@
      "name": "Bungo",
      "province": "JAMBI",
      "workforce": 394,
+     "workforceLicenceEnding": 394,
      "share": 0.54
     },
     {
@@ -4025,6 +4559,7 @@
      "name": "Gunung Mas",
      "province": "KALIMANTAN TENGAH",
      "workforce": 226,
+     "workforceLicenceEnding": 226,
      "share": 2.43
     },
     {
@@ -4032,6 +4567,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 0,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     }
    ]
@@ -4048,6 +4584,7 @@
      "name": "Tanah Bumbu",
      "province": "KALIMANTAN SELATAN",
      "workforce": 1957,
+     "workforceLicenceEnding": 0,
      "share": 7.11
     },
     {
@@ -4055,6 +4592,7 @@
      "name": "Bungo",
      "province": "JAMBI",
      "workforce": 394,
+     "workforceLicenceEnding": 394,
      "share": 0.54
     },
     {
@@ -4062,6 +4600,7 @@
      "name": "Musi Banyuasin",
      "province": "SUMATERA SELATAN",
      "workforce": 263,
+     "workforceLicenceEnding": 263,
      "share": 0.7
     },
     {
@@ -4069,6 +4608,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 0,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     }
    ]
@@ -4085,6 +4625,7 @@
      "name": "Kutai Kartanegara",
      "province": "KALIMANTAN TIMUR",
      "workforce": 1470,
+     "workforceLicenceEnding": 1194,
      "share": 8.21
     },
     {
@@ -4092,6 +4633,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 220,
+     "workforceLicenceEnding": 220,
      "share": 6.9
     }
    ]
@@ -4108,6 +4650,7 @@
      "name": "Paser",
      "province": "KALIMANTAN TIMUR",
      "workforce": 1627,
+     "workforceLicenceEnding": 1627,
      "share": 3.63
     }
    ]
@@ -4124,6 +4667,7 @@
      "name": "Kutai Barat",
      "province": "KALIMANTAN TIMUR",
      "workforce": 1926,
+     "workforceLicenceEnding": 1334,
      "share": 5.26
     },
     {
@@ -4131,6 +4675,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 592,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     },
     {
@@ -4138,6 +4683,7 @@
      "name": "Kutai Timur",
      "province": "KALIMANTAN TIMUR",
      "workforce": 452,
+     "workforceLicenceEnding": 452,
      "share": 11.55
     },
     {
@@ -4145,6 +4691,7 @@
      "name": "Kutai Kartanegara",
      "province": "KALIMANTAN TIMUR",
      "workforce": 452,
+     "workforceLicenceEnding": 452,
      "share": 8.21
     },
     {
@@ -4152,6 +4699,7 @@
      "name": "Tanah Laut",
      "province": "KALIMANTAN SELATAN",
      "workforce": 394,
+     "workforceLicenceEnding": 394,
      "share": 2.53
     }
    ]
@@ -4168,6 +4716,7 @@
      "name": "Kutai Kartanegara",
      "province": "KALIMANTAN TIMUR",
      "workforce": 951,
+     "workforceLicenceEnding": 0,
      "share": 8.21
     },
     {
@@ -4175,6 +4724,7 @@
      "name": "Murung Raya",
      "province": "KALIMANTAN TENGAH",
      "workforce": 239,
+     "workforceLicenceEnding": 239,
      "share": 3.47
     },
     {
@@ -4182,6 +4732,7 @@
      "name": "Kutai Timur",
      "province": "KALIMANTAN TIMUR",
      "workforce": 0,
+     "workforceLicenceEnding": 0,
      "share": 11.55
     }
    ]
@@ -4198,6 +4749,7 @@
      "name": "Malinau",
      "province": "KALIMANTAN UTARA",
      "workforce": 739,
+     "workforceLicenceEnding": 739,
      "share": 2.31
     }
    ]
@@ -4214,6 +4766,7 @@
      "name": "Muara Enim",
      "province": "SUMATERA SELATAN",
      "workforce": 1722,
+     "workforceLicenceEnding": 1722,
      "share": 1.59
     },
     {
@@ -4221,6 +4774,7 @@
      "name": "Kota Samarinda",
      "province": "KALIMANTAN TIMUR",
      "workforce": 462,
+     "workforceLicenceEnding": 462,
      "share": 0.92
     }
    ]
@@ -4237,6 +4791,7 @@
      "name": "Kapuas",
      "province": "KALIMANTAN TENGAH",
      "workforce": 1553,
+     "workforceLicenceEnding": 638,
      "share": 0.81
     },
     {
@@ -4244,6 +4799,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 563,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     },
     {
@@ -4251,6 +4807,7 @@
      "name": "Banjar",
      "province": "KALIMANTAN SELATAN",
      "workforce": 352,
+     "workforceLicenceEnding": 0,
      "share": 0.7
     }
    ]
@@ -4275,6 +4832,7 @@
      "name": "Kutai Barat",
      "province": "KALIMANTAN TIMUR",
      "workforce": 226,
+     "workforceLicenceEnding": 0,
      "share": 5.26
     }
    ]
@@ -4299,6 +4857,7 @@
      "name": "Barito Timur",
      "province": "KALIMANTAN TENGAH",
      "workforce": 112,
+     "workforceLicenceEnding": 0,
      "share": 7.51
     },
     {
@@ -4306,6 +4865,7 @@
      "name": "Barito Utara",
      "province": "KALIMANTAN TENGAH",
      "workforce": 112,
+     "workforceLicenceEnding": 0,
      "share": 6.9
     },
     {
@@ -4313,6 +4873,7 @@
      "name": "Barito Selatan",
      "province": "KALIMANTAN TENGAH",
      "workforce": 112,
+     "workforceLicenceEnding": 0,
      "share": 2.84
     },
     {
@@ -4320,6 +4881,7 @@
      "name": "Murung Raya",
      "province": "KALIMANTAN TENGAH",
      "workforce": 0,
+     "workforceLicenceEnding": 0,
      "share": 3.47
     }
    ]
@@ -4336,6 +4898,7 @@
      "name": "Musi Rawas",
      "province": "SUMATERA SELATAN",
      "workforce": 239,
+     "workforceLicenceEnding": 239,
      "share": 0.58
     }
    ]
