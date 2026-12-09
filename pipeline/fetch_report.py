@@ -29,12 +29,39 @@ def opener():
     return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar)), jar
 
 
+def read_all(r):
+    """Read until the server stops; a dropped connection returns what arrived so the caller can resume."""
+    out = bytearray()
+    while len(out) <= MAX_MB * 1_000_000:
+        try:
+            chunk = r.read(1 << 20)
+        except Exception:
+            break
+        if not chunk: break
+        out += chunk
+    return bytes(out)
+
+
 def fetch(url, headers, op=None):
     """(status, body bytes or None, note)."""
     try:
-        with (op or urllib.request.build_opener()).open(urllib.request.Request(url, headers=headers), timeout=180) as r:
-            body = r.read(MAX_MB * 1_000_000 + 1)
-            return r.status, body, r.headers.get("Content-Type", "")
+        o = op or urllib.request.build_opener()
+        with o.open(urllib.request.Request(url, headers=headers), timeout=180) as r:
+            st, ctype, want = r.status, r.headers.get("Content-Type", ""), int(r.headers.get("Content-Length") or 0)
+            body = read_all(r)
+        # some servers drop large downloads part-way: resume with Range requests until the length is complete
+        for _ in range(8):
+            if not want or len(body) >= want: break
+            print(f"   incomplete ({len(body):,} of {want:,} bytes), resuming", flush=True)
+            try:
+                with o.open(urllib.request.Request(url, headers={**headers, "Range": f"bytes={len(body)}-"}), timeout=180) as r2:
+                    if r2.status != 206: break
+                    body += read_all(r2)
+            except Exception as e:
+                print(f"   resume failed: {type(e).__name__}", flush=True)
+        if want and len(body) < want:
+            return None, None, f"incomplete download: {len(body):,} of {want:,} bytes"
+        return st, body, ctype
     except urllib.error.HTTPError as e:
         return e.code, None, e.reason
     except Exception as e:
@@ -52,6 +79,8 @@ def get_pdf(url, page):
     tries.append(("after opening the report page", via_page))
     for how, go in tries:
         st, body, note = go()
+        if st == 200 and body and body.startswith(b"%PDF") and b"%%EOF" not in body[-2048:]:
+            print(f"   {how}: PDF has no end marker, treated as incomplete", flush=True); time.sleep(3); continue
         if st == 200 and body and body.startswith(b"%PDF"):
             if len(body) > MAX_MB * 1_000_000: return None, f"over {MAX_MB} MB, not saved"
             return body, how
