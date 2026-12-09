@@ -2812,7 +2812,7 @@
    "unit": "",
    "report": "No retirement schedule; a study on ending coal plants' operating period early is being prepared, and existing plants are being retrofitted to extend their economic life",
    "reportRef": "SR 2025 p. 138, 260",
-   "outside": "1,650 MW of its operating coal units carry a planned retirement year by 2040: PLN Paiton power station (2030); Ombilin power station (2030); Pelabuhan Ratu power station (2037)",
+   "outside": "1,650 MW of its operating coal units carry a planned retirement year by 2040: Ombilin power station (2030); PLN Paiton power station (2030); Pelabuhan Ratu power station (2037)",
    "outsideBasis": "GEM, planned retirement year on PLN's operating coal units",
    "source": {
     "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",
@@ -2844,8 +2844,8 @@
    "item": "Planned capacity (RUPTL 2025-2034) against projects GEM can identify for PLN",
    "year": 2025,
    "unit": "",
-   "report": "52.83 GW renewable of 69.5 GW to 2034; 3.5 GW of coal in the first five years",
-   "reportRef": "SR 2025 p. 22, 121",
+   "report": "About 42 GW renewable and 10.3 GW storage of 69.1 to 69.5 GW to 2034; 3.5 GW of coal in the first five years",
+   "reportRef": "SR 2025 p. 22, 121; TNFD 2025 p. 51",
    "outside": "PLN-held projects under construction or planned: renewable 3,538 MW, gas and oil 12,917 MW, coal 1,200 MW, nuclear 570 MW",
    "outsideBasis": "GEM, units PLN holds a share in, construction to announced",
    "source": {

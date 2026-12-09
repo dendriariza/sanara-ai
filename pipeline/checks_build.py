@@ -117,7 +117,7 @@ def pln_checks():
          "reason": "Not like for like: the report's figure may include plants built by independent producers that sell to PLN, and small or rooftop solar GEM does not track. "
                    "What GEM shows is that the capacity PLN itself brought online in 2025 was mostly coal and gas, and that GEM sees far less new renewable capacity nationally than the 2,000 MW claimed."},
         {"topic": "transition", "check": "pipeline", "item": "Planned capacity (RUPTL 2025-2034) against projects GEM can identify for PLN", "year": 2025, "unit": "",
-         "report": "52.83 GW renewable of 69.5 GW to 2034; 3.5 GW of coal in the first five years", "reportRef": "SR 2025 p. 22, 121",
+         "report": "About 42 GW renewable and 10.3 GW storage of 69.1 to 69.5 GW to 2034; 3.5 GW of coal in the first five years", "reportRef": "SR 2025 p. 22, 121; TNFD 2025 p. 51",
          "outside": f"PLN-held projects under construction or planned: renewable {sum(pl(f) for f in clean):,.0f} MW, gas and oil {pl('Gas and oil'):,.0f} MW, coal {pl('Coal'):,.0f} MW, nuclear {pl('Nuclear'):,.0f} MW",
          "outsideBasis": "GEM, units PLN holds a share in, construction to announced", "source": S, "label": "outside_estimate",
          "reason": "The plan covers the whole system, and most renewables in it are to be built by independent producers, so GEM's PLN projects are a subset. Most of PLN's own identified pipeline is gas."},

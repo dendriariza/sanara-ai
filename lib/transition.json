@@ -5924,7 +5924,7 @@
    "stages": [
     {
      "key": "says",
-     "disclosed": 3,
+     "disclosed": 4,
      "of": 4,
      "status": "evidence",
      "items": [
@@ -5946,18 +5946,21 @@
        "checked": true
       },
       {
-       "name": "Board-level oversight of climate",
-       "disclosed": false,
        "id": "CR01",
-       "source": "report"
+       "name": "Board oversight of climate",
+       "source": "report",
+       "disclosed": true,
+       "value": "A Sustainability Committee set up by Board of Directors decree (2021, renewed 2024) runs workstreams including coal plant retirement and decarbonisation of coal and gas plants, reporting to the Board of Directors; a Chief Technology, Engineering and Sustainability Officer post was created in 2025",
+       "ref": "TNFD 2025 p. 20, 21",
+       "checked": true
       },
       {
        "id": "PLN-RETIRE",
        "name": "Coal plant retirement plan",
        "source": "report",
        "disclosed": true,
-       "value": "None yet: no coal-fired unit closed in 2025; a study on ending coal plants' operating period early is being prepared under Permen ESDM 10/2025. The assurance statement notes the company is focused on extending existing coal plants' economic life through retrofitting",
-       "ref": "SR 2025 p. 138, 260",
+       "value": "None yet: no coal-fired unit closed in 2025; a study on ending coal plants' operating period early is being prepared under Permen ESDM 10/2025, and coal plant retirement is a workstream of the Sustainability Committee. The assurance statement notes the company is focused on extending existing coal plants' economic life through retrofitting",
+       "ref": "SR 2025 p. 138, 260; TNFD 2025 p. 21",
        "checked": true
       }
      ]
@@ -6001,8 +6004,8 @@
        "name": "Planned new capacity, electricity plan 2025-2034 (RUPTL)",
        "source": "report",
        "disclosed": true,
-       "value": "69.5 GW to 2034, of which 52.83 GW renewable (17.06 GW solar, 11.69 GW hydro, 7.19 GW wind, 5.16 GW geothermal) plus 10.25 GW storage; first five years 27.9 GW including 3.5 GW of coal",
-       "ref": "SR 2025 p. 22, 121",
+       "value": "69.1 to 69.5 GW to 2034: about 42 GW renewable (17.06 GW solar, 11.69 GW hydro, 7.19 GW wind, 5.16 GW geothermal), 10.3 GW storage and 16.7 GW fossil, for a 34.3% renewable mix by 2034; the sustainability report's 52.83 GW counts renewables and storage together. First five years: 27.9 GW, including 3.5 GW of coal in final construction",
+       "ref": "SR 2025 p. 22, 121; TNFD 2025 p. 51",
        "checked": true
       }
      ]
