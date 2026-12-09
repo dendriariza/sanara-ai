@@ -24,5 +24,20 @@
   "caveats": {
    "intensity": "The intensity the report prints as its headline (0.0246 tCO2e per tonne in 2025) is the figure its own table gives for the Tanjung Enim Mining Site: 1,138,231 tCO2e over 46,261,672 tonnes (Sustainability Report 2025, p. 172). The second line divides company-wide Scope 1 and 2 by company-wide production."
   }
+ },
+ "PLN": {
+  "name": "PLN (Perusahaan Listrik Negara)",
+  "industry": "Electric utility (state-owned, not listed)",
+  "documents": {
+   "SR 2025": [
+    "Sustainability Report 2025",
+    "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf"
+   ]
+  },
+  "notes": [
+   {
+    "text": "State-owned electricity utility (Persero); its shares are not listed. Included as the owner of the largest share of Indonesia's coal power."
+   }
+  ]
  }
 }
