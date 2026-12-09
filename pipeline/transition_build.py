@@ -17,15 +17,15 @@ sys.path.insert(0, str(Path(__file__).parent))
 import wgj_analysis as W
 
 RC = Path("lib/rc/run.json"); TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
-REG = Path("lib/wgj/regional.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT = Path("lib/transition.json")
+REG = Path("lib/wgj/regional.json"); POWER = Path("lib/power.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT = Path("lib/transition.json")
 
 STAGES = [
     ("says", "Says", "Has it committed to move away from coal?",
      [("ce", "TR01"), ("ce", "TR03"), ("tx", "X04b"), ("tx", "X01"), ("ce", "CR01"), ("wgj", "G15"), ("gem", "proposed")]),
     ("funds", "Funds", "Is money going to business outside coal?",
-     [("tx", "X04a"), ("ce", "TR08"), ("tx", "X07"), ("tx", "TR10")]),
+     [("tx", "X04a"), ("ce", "TR08"), ("tx", "X07"), ("tx", "TR10"), ("power", "pipeline")]),
     ("builds", "Builds", "Do non-coal and low-carbon assets exist, and how much coal power does it still own?",
-     [("tx", "X06"), ("ce", "EN05"), ("ce", "EN06"), ("gem", "coalPower")]),
+     [("tx", "X06"), ("ce", "EN05"), ("ce", "EN06"), ("power", "operating"), ("power", "captive")]),
     # coal power read from the reports (TR07) found 1 of 19 even with the plant pages read: reports describe plants in prose,
     # not as a capacity figure. Global Energy Monitor's ownership data is shown instead until the reading is reliable.
     ("hires", "Hires", "Are green roles created, and are they counted?",
@@ -84,6 +84,42 @@ def run_item(run, t, i):
     return None
 
 
+def power_rows(t, what, p):
+    """Outside rows from GEM's Global Integrated Power and Coal Plant trackers: power it holds a share in, by fuel and stage."""
+    SRCP = "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+    if not p or not p["units"]:
+        v = ("GEM lists no power plants owned by the company" if p and p.get("entityFound") else
+             "GEM's ownership data has no entry for this company yet, so its plants cannot be matched (after a demerger they may still sit under the former parent)")
+        return [{"id": "GEM-POWER", "name": "Power plants it holds a share in (GEM)", "source": "outside", "disclosed": True, "value": v, "ref": SRCP}] if what == "operating" else []
+    def line(stage):
+        parts = []
+        for f, st in sorted(p["fuels"].items(), key=lambda x: -x[1].get(stage, {}).get("gross", 0)):
+            d = st.get(stage)
+            if not d or not d["gross"]: continue
+            eq = f"{d['equity']:,} MW at its share" + (f", share unknown for {d['unknownShare']} units" if d["unknownShare"] else "")
+            parts.append(f"{f} {d['gross']:,} MW gross ({eq})")
+        return "; ".join(parts)
+    if what == "operating":
+        v = line("operating") or "None operating"
+        clean = [f for f in p["fuels"] if f in ("Solar", "Wind", "Hydro", "Geothermal", "Bioenergy") and p["fuels"][f].get("operating", {}).get("gross")]
+        if not clean: v += ". GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)"
+        return [{"id": "GEM-POWER", "name": "Operating power plants it holds a share in, by fuel (GEM)", "source": "outside", "disclosed": True, "value": v, "ref": SRCP}]
+    if what == "pipeline":
+        v = line("pipeline")
+        return [{"id": "GEM-PIPELINE", "name": "Power plants under construction or planned, by fuel (GEM)", "source": "outside", "disclosed": True,
+                 "value": v or "None listed", "ref": SRCP, "flag": "Coal" in (v or "")}]
+    if what == "captive":
+        cs = p["captiveCoal"]
+        if not cs: return []
+        plants = {}
+        for u in cs:
+            k = (u["plant"], u["captive"]); d = plants.setdefault(k, {"mw": 0, "status": set()}); d["mw"] += u["mw"] or 0; d["status"].add(u["status"])
+        v = "; ".join(f"{pl} ({ind}): {d['mw']:,.0f} MW, {', '.join(sorted(d['status']))}" for (pl, ind), d in plants.items())
+        return [{"id": "GEM-CAPTIVE", "name": "Coal plants powering its own industry, such as smelters (GEM)", "source": "outside", "disclosed": True,
+                 "value": v, "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)", "flag": True}]
+    return []
+
+
 def gem_mines(t, what, gem, reg):
     """Outside rows from GEM's Global Coal Mine Tracker: new mines still proposed, licences ending, reserves left."""
     ms = gem.get(t, {}).get("mines") or []
@@ -120,7 +156,7 @@ def gem_mines(t, what, gem, reg):
 def main():
     rc = json.loads(RC.read_text()) if RC.exists() else None   # mine land: added to Results once the reading has run
     tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
-    reg = json.loads(REG.read_text()); esco = json.loads(ESCO.read_text())
+    reg = json.loads(REG.read_text()); power = json.loads(POWER.read_text())["companies"]; esco = json.loads(ESCO.read_text())
     wg = W.load_all(); wg = wg[0] if isinstance(wg, tuple) else wg
     tickers = sorted(set(tx) & set(wg))
     out = {"stages": [{"key": k, "name": n, "question": q} for k, n, q, _ in STAGES], "companies": {}}
@@ -143,6 +179,8 @@ def main():
                     rows.append({"id": i, "name": r["name"], "source": "report", "disclosed": bool(r["disclosed"]), "year": int(y),
                                  "value": fmt(r) if r["disclosed"] else None,
                                  "ref": f"Report {y} p. {r['page']}" if r["disclosed"] and r.get("page") else None})
+                elif src == "power":
+                    rows += power_rows(t, i, power.get(t))
                 elif src == "gem" and i != "coalPower":
                     rows += gem_mines(t, i, gem, reg)
                 elif src == "gem":

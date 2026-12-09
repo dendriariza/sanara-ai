@@ -1,0 +1,1570 @@
+{
+ "source": {
+  "gipt": "Global_Integrated_Power_September_2026_V2.xlsx",
+  "gcpt": "6cdabcd6-Global-Coal-Plant-Tracker-July-2026.xlsx",
+  "finance": "d16ac8a2-Global_Coal_Project_Finance_Tracker_August_2026_Global_Energy_Monitor.xlsx",
+  "geot": "Global-Energy-Ownership-Tracker-November-2026-V2.xlsx",
+  "licence": "CC BY 4.0, Global Energy Monitor",
+  "country": "Indonesia"
+ },
+ "companies": {
+  "AADI": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": false
+  },
+  "ADRO": {
+   "fuels": {
+    "Coal": {
+     "pipeline": {
+      "gross": 2120,
+      "equity": 1781,
+      "unknownShare": 0
+     },
+     "operating": {
+      "gross": 2160,
+      "equity": 836,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase II Unit 2",
+     "mw": 150.0,
+     "status": "announced",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase II Unit 3",
+     "mw": 380.0,
+     "status": "announced",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase II Unit 4",
+     "mw": 380.0,
+     "status": "announced",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase I Unit 1",
+     "mw": 150.0,
+     "status": "construction",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase I Unit 2",
+     "mw": 150.0,
+     "status": "construction",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase I Unit 3",
+     "mw": 380.0,
+     "status": "construction",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2025.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase I Unit 4",
+     "mw": 380.0,
+     "status": "construction",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2025.0
+    },
+    {
+     "plant": "AlamTri Aluminum Smelter power station",
+     "unit": "Phase II Unit 1",
+     "mw": 150.0,
+     "status": "construction",
+     "captive": "aluminum",
+     "share": 0.84,
+     "province": "Kalimantan",
+     "start": 2026.0
+    },
+    {
+     "plant": "Tabalong Wisesa power station",
+     "unit": "Unit 1",
+     "mw": 30.0,
+     "status": "operating",
+     "captive": "other metals & mining",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2013.0
+    },
+    {
+     "plant": "Tabalong Wisesa power station",
+     "unit": "Unit 2",
+     "mw": 30.0,
+     "status": "operating",
+     "captive": "other metals & mining",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2013.0
+    }
+   ],
+   "units": 16,
+   "entityFound": true
+  },
+  "ADMR": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "BUMI": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 2,
+   "entityFound": true
+  },
+  "BYAN": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "DSSA": {
+   "fuels": {
+    "Coal": {
+     "operating": {
+      "gross": 600,
+      "equity": 150,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [],
+   "units": 9,
+   "entityFound": true
+  },
+  "GEMS": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "HRUM": {
+   "fuels": {
+    "Coal": {
+     "operating": {
+      "gross": 380,
+      "equity": 40,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [
+    {
+     "plant": "Weda Bay power station",
+     "unit": "Unit 7",
+     "mw": 380.0,
+     "status": "operating",
+     "captive": "nickel",
+     "share": 0.106,
+     "province": "Maluku",
+     "start": 2022.0
+    }
+   ],
+   "units": 1,
+   "entityFound": true
+  },
+  "INDY": {
+   "fuels": {
+    "Coal": {
+     "operating": {
+      "gross": 1584,
+      "equity": 317,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [],
+   "units": 5,
+   "entityFound": true
+  },
+  "ITMG": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "KKGI": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "MBAP": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "PTBA": {
+   "fuels": {
+    "Solar": {
+     "pipeline": {
+      "gross": 600,
+      "equity": 600,
+      "unknownShare": 0
+     }
+    },
+    "Coal": {
+     "operating": {
+      "gross": 1540,
+      "equity": 726,
+      "unknownShare": 0
+     },
+     "pipeline": {
+      "gross": 1200,
+      "equity": 1200,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 1",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    },
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 2",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    },
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 3",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    },
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 4",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    },
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 5",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    },
+    {
+     "plant": "Mempawah SGAR power station",
+     "unit": "Unit 6",
+     "mw": 200.0,
+     "status": "pre-construction",
+     "captive": "aluminum",
+     "share": 1.0,
+     "province": "Kalimantan",
+     "start": 2028.0
+    }
+   ],
+   "units": 23,
+   "entityFound": true
+  },
+  "UNTR": {
+   "fuels": {
+    "Coal": {
+     "operating": {
+      "gross": 2000,
+      "equity": 500,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [],
+   "units": 2,
+   "entityFound": true
+  },
+  "DOID": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "PTRO": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  },
+  "MYOH": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": false
+  },
+  "CUAN": {
+   "fuels": {
+    "Coal": {
+     "pipeline": {
+      "gross": 680,
+      "equity": 612,
+      "unknownShare": 0
+     }
+    }
+   },
+   "captiveCoal": [
+    {
+     "plant": "East Halmahera power station",
+     "unit": "--",
+     "mw": 680.0,
+     "status": "pre-construction",
+     "captive": "nickel",
+     "share": 0.9,
+     "province": "Maluku",
+     "start": 2028.0
+    }
+   ],
+   "units": 1,
+   "entityFound": true
+  },
+  "SMMT": {
+   "fuels": {},
+   "captiveCoal": [],
+   "units": 0,
+   "entityFound": true
+  }
+ },
+ "national": {
+  "byFuel": {
+   "Solar": {
+    "operating": 959,
+    "pipeline": 7949
+   },
+   "Wind": {
+    "operating": 157,
+    "pipeline": 1900
+   },
+   "Geothermal": {
+    "operating": 2510,
+    "pipeline": 3382
+   },
+   "Hydro": {
+    "operating": 5579,
+    "pipeline": 17963
+   },
+   "Coal": {
+    "operating": 60610,
+    "pipeline": 18350
+   },
+   "Nuclear": {
+    "operating": 0,
+    "pipeline": 2190
+   },
+   "Gas and oil": {
+    "operating": 25586,
+    "pipeline": 16337
+   },
+   "Bioenergy": {
+    "operating": 1052,
+    "pipeline": 0
+   }
+  },
+  "coalByGroup": {
+   "PLN (state)": {
+    "operating": 18529,
+    "pipeline": 900
+   },
+   "Listed coal companies we track": {
+    "operating": 480,
+    "pipeline": 4000
+   },
+   "Other Indonesian owners": {
+    "operating": 7342,
+    "pipeline": 1000
+   },
+   "Japan-based": {
+    "operating": 8424,
+    "pipeline": 0
+   },
+   "Other foreign": {
+    "operating": 6422,
+    "pipeline": 6190
+   },
+   "China-based": {
+    "operating": 16918,
+    "pipeline": 4000
+   },
+   "Unknown": {
+    "operating": 2295,
+    "pipeline": 2260
+   },
+   "Korea-based": {
+    "operating": 200,
+    "pipeline": 0
+   }
+  },
+  "coalCaptive": {
+   "operating": {
+    "captive": 19644,
+    "grid": 40966
+   },
+   "pipeline": {
+    "captive": 15050,
+    "grid": 3300
+   }
+  },
+  "captiveByIndustry": {
+   "aluminum": {
+    "operating": 315,
+    "pipeline": 4590
+   },
+   "other metals & mining": {
+    "operating": 379,
+    "pipeline": 0
+   },
+   "chemicals": {
+    "operating": 460,
+    "pipeline": 0
+   },
+   "textiles": {
+    "operating": 157,
+    "pipeline": 0
+   },
+   "cement & building": {
+    "operating": 130,
+    "pipeline": 0
+   },
+   "industrial park": {
+    "operating": 630,
+    "pipeline": 7150
+   },
+   "nickel": {
+    "operating": 12382,
+    "pipeline": 2170
+   },
+   "pulp & paper": {
+    "operating": 1571,
+    "pipeline": 0
+   },
+   "iron & steel": {
+    "operating": 60,
+    "pipeline": 0
+   },
+   "chemicals, iron & steel": {
+    "operating": 200,
+    "pipeline": 0
+   },
+   "aluminum, nickel": {
+    "operating": 3360,
+    "pipeline": 1140
+   }
+  },
+  "coalAge": {
+   "10 to 19 years": 16662,
+   "20 to 29 years": 6754,
+   "under 10 years": 33583,
+   "30 years or more": 3611
+  },
+  "plannedRetirement": [
+   {
+    "plant": "Batu Hijau power station",
+    "unit": "Unit 1",
+    "mw": 31.0,
+    "year": 2024,
+    "owners": "PT Amman Mineral Internasional Tbk [100.0%]"
+   },
+   {
+    "plant": "Batu Hijau power station",
+    "unit": "Unit 2",
+    "mw": 31.0,
+    "year": 2024,
+    "owners": "PT Amman Mineral Internasional Tbk [100.0%]"
+   },
+   {
+    "plant": "Batu Hijau power station",
+    "unit": "Unit 3",
+    "mw": 31.0,
+    "year": 2024,
+    "owners": "PT Amman Mineral Internasional Tbk [100.0%]"
+   },
+   {
+    "plant": "Batu Hijau power station",
+    "unit": "Unit 4",
+    "mw": 31.0,
+    "year": 2024,
+    "owners": "PT Amman Mineral Internasional Tbk [100.0%]"
+   },
+   {
+    "plant": "Amamapare Port power station",
+    "unit": "Unit 1",
+    "mw": 65.0,
+    "year": 2027,
+    "owners": "PT Mineral Industri Indonesia (Persero) [51.2%]; FreePort-McMoran Inc [48.8%]"
+   },
+   {
+    "plant": "Amamapare Port power station",
+    "unit": "Unit 2",
+    "mw": 65.0,
+    "year": 2027,
+    "owners": "PT Mineral Industri Indonesia (Persero) [51.2%]; FreePort-McMoran Inc [48.8%]"
+   },
+   {
+    "plant": "Amamapare Port power station",
+    "unit": "Unit 3",
+    "mw": 65.0,
+    "year": 2027,
+    "owners": "PT Mineral Industri Indonesia (Persero) [51.2%]; FreePort-McMoran Inc [48.8%]"
+   },
+   {
+    "plant": "Cilegon PTIP Power Station",
+    "unit": "--",
+    "mw": 40.0,
+    "year": 2028,
+    "owners": "Indorama Ventures PCL [100.0%]"
+   },
+   {
+    "plant": "Ombilin power station",
+    "unit": "Unit 1",
+    "mw": 100.0,
+    "year": 2030,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Ombilin power station",
+    "unit": "Unit 2",
+    "mw": 100.0,
+    "year": 2030,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "PLN Paiton power station",
+    "unit": "Unit 1",
+    "mw": 400.0,
+    "year": 2030,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Pelabuhan Ratu power station",
+    "unit": "Unit 1",
+    "mw": 350.0,
+    "year": 2037,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Pelabuhan Ratu power station",
+    "unit": "Unit 2",
+    "mw": 350.0,
+    "year": 2037,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Pelabuhan Ratu power station",
+    "unit": "Unit 3",
+    "mw": 350.0,
+    "year": 2037,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Sumsel-5 power station",
+    "unit": "Unit 1",
+    "mw": 150.0,
+    "year": 2041,
+    "owners": "China Datang Overseas Investment Co Ltd [75.0%]; PT Dian Swastatika Sentosa Tbk [25.0%]"
+   },
+   {
+    "plant": "Sumsel-5 power station",
+    "unit": "Unit 2",
+    "mw": 150.0,
+    "year": 2041,
+    "owners": "China Datang Overseas Investment Co Ltd [75.0%]; PT Dian Swastatika Sentosa Tbk [25.0%]"
+   },
+   {
+    "plant": "Cirebon power station",
+    "unit": "Unit 1",
+    "mw": 660.0,
+    "year": 2042,
+    "owners": "Marubeni Corp [32.5%]; Korea Electric Power Corp [27.5%]; PT Indika Energy Tbk [20.0%]; Samchully Co Ltd [20.0%]"
+   },
+   {
+    "plant": "Kendari-3 power station",
+    "unit": "Unit 1",
+    "mw": 50.0,
+    "year": 2044,
+    "owners": "China Datang Overseas Investment Co Ltd [75.0%]; PT Dian Swastatika Sentosa Tbk [25.0%]"
+   },
+   {
+    "plant": "Kendari-3 power station",
+    "unit": "Unit 2",
+    "mw": 50.0,
+    "year": 2044,
+    "owners": "China Datang Overseas Investment Co Ltd [75.0%]; PT Dian Swastatika Sentosa Tbk [25.0%]"
+   },
+   {
+    "plant": "Tanjung Jati B power station",
+    "unit": "Unit 5",
+    "mw": 1000.0,
+    "year": 2047,
+    "owners": "Sumitomo Corp [50.0%]; Kansai Electric Power Co [25.0%]; PT United Tractors Tbk [25.0%]"
+   },
+   {
+    "plant": "Tanjung Jati B power station",
+    "unit": "Unit 6",
+    "mw": 1000.0,
+    "year": 2047,
+    "owners": "Sumitomo Corp [50.0%]; Kansai Electric Power Co [25.0%]; PT United Tractors Tbk [25.0%]"
+   },
+   {
+    "plant": "Teluk Sirih power station",
+    "unit": "Unit 1",
+    "mw": 112.0,
+    "year": 2060,
+    "owners": "PT PLN (Persero) [100.0%]"
+   },
+   {
+    "plant": "Teluk Sirih power station",
+    "unit": "Unit 2",
+    "mw": 112.0,
+    "year": 2060,
+    "owners": "PT PLN (Persero) [100.0%]"
+   }
+  ]
+ },
+ "owners": [
+  {
+   "name": "PT PLN (Persero)",
+   "hq": "Indonesia",
+   "operating": 19446,
+   "pipeline": 930,
+   "plants": 43
+  },
+  {
+   "name": "Sumitomo Corp",
+   "hq": "Japan",
+   "operating": 3640,
+   "pipeline": 0,
+   "plants": 1
+  },
+  {
+   "name": "PT Alamtri Resources Indonesia Tbk",
+   "hq": "Indonesia",
+   "operating": 836,
+   "pipeline": 1781,
+   "plants": 4
+  },
+  {
+   "name": "Xinyi Glass Holdings Ltd",
+   "hq": "Cayman Islands",
+   "operating": 0,
+   "pipeline": 2500,
+   "plants": 1
+  },
+  {
+   "name": "Gallant Venture Ltd",
+   "hq": "Singapore",
+   "operating": 0,
+   "pipeline": 2250,
+   "plants": 1
+  },
+  {
+   "name": "Hongshi Holding Group Co Ltd",
+   "hq": "China",
+   "operating": 0,
+   "pipeline": 2000,
+   "plants": 1
+  },
+  {
+   "name": "Jiangsu Delong Nickel Industry Co Ltd",
+   "hq": "China",
+   "operating": 1839,
+   "pipeline": 109,
+   "plants": 3
+  },
+  {
+   "name": "China Shenhua Energy Co Ltd",
+   "hq": "China",
+   "operating": 1947,
+   "pipeline": 0,
+   "plants": 3
+  },
+  {
+   "name": "PT Bukit Asam Tbk",
+   "hq": "Indonesia",
+   "operating": 726,
+   "pipeline": 1200,
+   "plants": 3
+  },
+  {
+   "name": "China Huadian Corp Ltd",
+   "hq": "China",
+   "operating": 939,
+   "pipeline": 480,
+   "plants": 3
+  },
+  {
+   "name": "PT Barito Pacific Tbk",
+   "hq": "Indonesia",
+   "operating": 980,
+   "pipeline": 200,
+   "plants": 2
+  },
+  {
+   "name": "PT Sumberenergy Sakti Prima",
+   "hq": "Indonesia",
+   "operating": 1153,
+   "pipeline": 0,
+   "plants": 1
+  },
+  {
+   "name": "PT Trimegah Bangun Persada Tbk",
+   "hq": "Indonesia",
+   "operating": 772,
+   "pipeline": 304,
+   "plants": 2
+  },
+  {
+   "name": "Eternal Tsingshan Group Ltd",
+   "hq": "China",
+   "operating": 600,
+   "pipeline": 399,
+   "plants": 2
+  },
+  {
+   "name": "PT Indah Kiat Pulp & Paper Tbk",
+   "hq": "Indonesia",
+   "operating": 965,
+   "pipeline": 0,
+   "plants": 2
+  },
+  {
+   "name": "TSINGSHAN Holding Group Co Ltd",
+   "hq": "China",
+   "operating": 943,
+   "pipeline": 0,
+   "plants": 2
+  },
+  {
+   "name": "RATCH Group PCL",
+   "hq": "Thailand",
+   "operating": 930,
+   "pipeline": 0,
+   "plants": 2
+  },
+  {
+   "name": "Xiamen Xiangyu Group Co Ltd",
+   "hq": "China",
+   "operating": 920,
+   "pipeline": 0,
+   "plants": 1
+  },
+  {
+   "name": "Lygend New Power (Hong Kong) Ltd",
+   "hq": null,
+   "operating": 456,
+   "pipeline": 456,
+   "plants": 1
+  },
+  {
+   "name": "Dingxin Group",
+   "hq": "China",
+   "operating": 908,
+   "pipeline": 0,
+   "plants": 2
+  }
+ ],
+ "finance": {
+  "byCountry": [
+   {
+    "country": "Unknown",
+    "plants": 110,
+    "deals": 114,
+    "since2021": 2
+   },
+   {
+    "country": "China",
+    "plants": 42,
+    "deals": 85,
+    "since2021": 6
+   },
+   {
+    "country": "Indonesia",
+    "plants": 34,
+    "deals": 73,
+    "since2021": 12
+   },
+   {
+    "country": "Japan",
+    "plants": 11,
+    "deals": 57,
+    "since2021": 0
+   },
+   {
+    "country": "Singapore",
+    "plants": 10,
+    "deals": 17,
+    "since2021": 3
+   },
+   {
+    "country": "United Kingdom",
+    "plants": 6,
+    "deals": 12,
+    "since2021": 0
+   },
+   {
+    "country": "South Korea",
+    "plants": 3,
+    "deals": 12,
+    "since2021": 0
+   },
+   {
+    "country": "Malaysia",
+    "plants": 3,
+    "deals": 9,
+    "since2021": 1
+   },
+   {
+    "country": "France",
+    "plants": 5,
+    "deals": 7,
+    "since2021": 1
+   },
+   {
+    "country": "United States",
+    "plants": 4,
+    "deals": 5,
+    "since2021": 0
+   },
+   {
+    "country": "Netherlands",
+    "plants": 3,
+    "deals": 4,
+    "since2021": 0
+   },
+   {
+    "country": "Philippines",
+    "plants": 3,
+    "deals": 3,
+    "since2021": 1
+   },
+   {
+    "country": "Hong Kong",
+    "plants": 2,
+    "deals": 3,
+    "since2021": 1
+   },
+   {
+    "country": "Poland",
+    "plants": 1,
+    "deals": 2,
+    "since2021": 0
+   },
+   {
+    "country": "Thailand",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   },
+   {
+    "country": "Türkiye",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   },
+   {
+    "country": "Australia",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   },
+   {
+    "country": "Canada",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   },
+   {
+    "country": "Belgium",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   },
+   {
+    "country": "India",
+    "plants": 1,
+    "deals": 1,
+    "since2021": 0
+   }
+  ],
+  "banks": [
+   {
+    "name": "Bank Mandiri",
+    "type": "Government-owned commercial institution",
+    "plants": 11,
+    "dealCount": 11,
+    "knownUsd": 2464480000,
+    "unknownAmount": 2,
+    "since2021": 3,
+    "captive": 4,
+    "deals": [
+     {
+      "plant": "Bangko Tengah power station",
+      "year": 2024,
+      "type": "Refinancing loan",
+      "usd": 1270000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Huadian Bukit Asam Power [100%]",
+      "parent": "China Huadian Corp Ltd [55.0%]; PT Bukit Asam Tbk [45.0%]"
+     },
+     {
+      "plant": "AlamTri Aluminum Smelter power station",
+      "year": 2023,
+      "type": "Loan",
+      "usd": 133000000.0,
+      "captive": "aluminum",
+      "plantStatus": "construction",
+      "owner": "PT Kaltara Power Indonesia [100%]",
+      "parent": "PT Alamtri Resources Indonesia Tbk [84.0%]; PT Cita Mineral Investindo Tbk [16.0%]"
+     },
+     {
+      "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "year": 2021,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "operating",
+      "owner": "PT Halmahera Persada Lygend [100%]",
+      "parent": "Harita Group [63.1%]; Ningbo Lygend [36.9%]"
+     },
+     {
+      "plant": "Banten Suralaya power station",
+      "year": 2020,
+      "type": "Loan",
+      "usd": 105730000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [51%]; PT Barito Pacific Tbk [49%]",
+      "parent": "PT PLN (Persero) [51.0%]; PT Barito Pacific Tbk [49.0%]"
+     },
+     {
+      "plant": "Sulut-3 power station",
+      "year": 2018,
+      "type": "Loan",
+      "usd": 210000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Minahasa Cahaya Lestari [100%]",
+      "parent": "China Hydropower Construction Group New Energy Development Co Ltd [10.0%]; PT Medco Energi Internasional Tbk"
+     },
+     {
+      "plant": "Sulbagut-1 power station",
+      "year": 2017,
+      "type": "Loan",
+      "usd": 210000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Gorontalo Listrik Perdana [100%]",
+      "parent": "Shanghai Electric Power Construction Co Ltd [20.0%]; PT Medco Energi Internasional Tbk"
+     },
+     {
+      "plant": "Kalselteng-1 power station",
+      "year": 2016,
+      "type": "Loan",
+      "usd": 250000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Datang DSSP Power Indonesia [100%]",
+      "parent": "China Datang Overseas Investment Co Ltd [75.0%]; PT Dian Swastatika Sentosa Tbk [25.0%]"
+     },
+     {
+      "plant": "East Halmahera power station",
+      "year": 2012,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "cancelled",
+      "owner": "PT Tambang Batubara Bukit Asam [100%]",
+      "parent": "PT Tambang Batubara Bukit Asam [100.0%]"
+     },
+     {
+      "plant": "Tonasa Cement Plant power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 149820000.0,
+      "captive": "cement & building",
+      "plantStatus": "operating",
+      "owner": "PT Semen Gresik [100%]",
+      "parent": "PT Semen Indonesia (Persero) Tbk [100.0%]"
+     },
+     {
+      "plant": "Banjarsari power station",
+      "year": 2008,
+      "type": "Loan",
+      "usd": 90000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Bukit Pembangkit Innovative [100%]",
+      "parent": "PT Bukit Asam Tbk [59.8%]; PT PLN (Persero) [37.2%]; unknown [3.0%]"
+     },
+     {
+      "plant": "Indramayu power station",
+      "year": 2008,
+      "type": "Loan",
+      "usd": 45930000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Negara Indonesia (BNI)",
+    "type": "Government-owned commercial institution",
+    "plants": 7,
+    "dealCount": 7,
+    "knownUsd": 429970376,
+    "unknownAmount": 1,
+    "since2021": 2,
+    "captive": 2,
+    "deals": [
+     {
+      "plant": "AlamTri Aluminum Smelter power station",
+      "year": 2023,
+      "type": "Loan",
+      "usd": 133000000.0,
+      "captive": "aluminum",
+      "plantStatus": "construction",
+      "owner": "PT Kaltara Power Indonesia [100%]",
+      "parent": "PT Alamtri Resources Indonesia Tbk [84.0%]; PT Cita Mineral Investindo Tbk [16.0%]"
+     },
+     {
+      "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "year": 2021,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "operating",
+      "owner": "PT Halmahera Persada Lygend [100%]",
+      "parent": "Harita Group [63.1%]; Ningbo Lygend [36.9%]"
+     },
+     {
+      "plant": "Banten Suralaya power station",
+      "year": 2020,
+      "type": "Loan",
+      "usd": 105730000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [51%]; PT Barito Pacific Tbk [49%]",
+      "parent": "PT PLN (Persero) [51.0%]; PT Barito Pacific Tbk [49.0%]"
+     },
+     {
+      "plant": "Kaltim Teluk Balikpapan power station",
+      "year": 2015,
+      "type": "Loan",
+      "usd": 35150376.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     },
+     {
+      "plant": "Keban Agung power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 59510000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Priamanaya Energi [100%]",
+      "parent": "PT Priamanaya Djan International"
+     },
+     {
+      "plant": "Tanjung Awar-Awar power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 50650000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     },
+     {
+      "plant": "Indramayu power station",
+      "year": 2008,
+      "type": "Loan",
+      "usd": 45930000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Rakyat Indonesia (BRI)",
+    "type": "Government-owned commercial institution",
+    "plants": 7,
+    "dealCount": 7,
+    "knownUsd": 733090000,
+    "unknownAmount": 1,
+    "since2021": 1,
+    "captive": 3,
+    "deals": [
+     {
+      "plant": "AlamTri Aluminum Smelter power station",
+      "year": 2023,
+      "type": "Loan",
+      "usd": 133000000.0,
+      "captive": "aluminum",
+      "plantStatus": "construction",
+      "owner": "PT Kaltara Power Indonesia [100%]",
+      "parent": "PT Alamtri Resources Indonesia Tbk [84.0%]; PT Cita Mineral Investindo Tbk [16.0%]"
+     },
+     {
+      "plant": "Banten Suralaya power station",
+      "year": 2020,
+      "type": "Loan",
+      "usd": 105730000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [51%]; PT Barito Pacific Tbk [49%]",
+      "parent": "PT PLN (Persero) [51.0%]; PT Barito Pacific Tbk [49.0%]"
+     },
+     {
+      "plant": "Cilacap Sumber power station",
+      "year": 2016,
+      "type": "Loan",
+      "usd": 300000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Sumber Segara Primadaya [100%]",
+      "parent": "PT Sumberenergy Sakti Prima [51.0%]; PT PLN (Persero) [49.0%]"
+     },
+     {
+      "plant": "East Halmahera power station",
+      "year": 2012,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "cancelled",
+      "owner": "PT Tambang Batubara Bukit Asam [100%]",
+      "parent": "PT Tambang Batubara Bukit Asam [100.0%]"
+     },
+     {
+      "plant": "Tanjung Awar-Awar power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 50640000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     },
+     {
+      "plant": "Tonasa Cement Plant power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 97790000.0,
+      "captive": "cement & building",
+      "plantStatus": "operating",
+      "owner": "PT Semen Gresik [100%]",
+      "parent": "PT Semen Indonesia (Persero) Tbk [100.0%]"
+     },
+     {
+      "plant": "Indramayu power station",
+      "year": 2008,
+      "type": "Loan",
+      "usd": 45930000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Indonesia Eximbank",
+    "type": "Government Policy Institution",
+    "plants": 3,
+    "dealCount": 4,
+    "knownUsd": 195730000,
+    "unknownAmount": 2,
+    "since2021": 0,
+    "captive": 2,
+    "deals": [
+     {
+      "plant": "Banten Suralaya power station",
+      "year": 2020,
+      "type": "Loan",
+      "usd": 105730000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [51%]; PT Barito Pacific Tbk [49%]",
+      "parent": "PT PLN (Persero) [51.0%]; PT Barito Pacific Tbk [49.0%]"
+     },
+     {
+      "plant": "Ketapang Smelter power station",
+      "year": 2019,
+      "type": "Loan",
+      "usd": null,
+      "captive": "aluminum",
+      "plantStatus": "operating",
+      "owner": "PT Well Harvest Winning Alumina Refinery [100%]",
+      "parent": "China Hongqiao Group Ltd; Harita Group"
+     },
+     {
+      "plant": "Ketapang Smelter power station",
+      "year": 2017,
+      "type": "Loan",
+      "usd": null,
+      "captive": "aluminum",
+      "plantStatus": "operating",
+      "owner": "PT Well Harvest Winning Alumina Refinery [100%]",
+      "parent": "China Hongqiao Group Ltd; Harita Group"
+     },
+     {
+      "plant": "Banjarsari power station",
+      "year": 2008,
+      "type": "Loan",
+      "usd": 90000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Bukit Pembangkit Innovative [100%]",
+      "parent": "PT Bukit Asam Tbk [59.8%]; PT PLN (Persero) [37.2%]; unknown [3.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Central Asia (BCA)",
+    "type": "Privately-owned commercial institution",
+    "plants": 3,
+    "dealCount": 3,
+    "knownUsd": 133000000,
+    "unknownAmount": 2,
+    "since2021": 3,
+    "captive": 3,
+    "deals": [
+     {
+      "plant": "Gallant Venture power station",
+      "year": 2026,
+      "type": "Loan",
+      "usd": null,
+      "captive": "industrial park",
+      "plantStatus": "construction",
+      "owner": "Gallant Venture Ltd",
+      "parent": "Gallant Venture Ltd"
+     },
+     {
+      "plant": "AlamTri Aluminum Smelter power station",
+      "year": 2023,
+      "type": "Loan",
+      "usd": 133000000.0,
+      "captive": "aluminum",
+      "plantStatus": "construction",
+      "owner": "PT Kaltara Power Indonesia [100%]",
+      "parent": "PT Alamtri Resources Indonesia Tbk [84.0%]; PT Cita Mineral Investindo Tbk [16.0%]"
+     },
+     {
+      "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "year": 2021,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "operating",
+      "owner": "PT Halmahera Persada Lygend [100%]",
+      "parent": "Harita Group [63.1%]; Ningbo Lygend [36.9%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Permata",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 133000000,
+    "unknownAmount": 0,
+    "since2021": 1,
+    "captive": 1,
+    "deals": [
+     {
+      "plant": "AlamTri Aluminum Smelter power station",
+      "year": 2023,
+      "type": "Loan",
+      "usd": 133000000.0,
+      "captive": "aluminum",
+      "plantStatus": "construction",
+      "owner": "PT Kaltara Power Indonesia [100%]",
+      "parent": "PT Alamtri Resources Indonesia Tbk [84.0%]; PT Cita Mineral Investindo Tbk [16.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Bukopin",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 110000000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Banten Lontar power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 110000000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Tabungan Negara",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 0,
+    "unknownAmount": 1,
+    "since2021": 1,
+    "captive": 1,
+    "deals": [
+     {
+      "plant": "Gallant Venture power station",
+      "year": 2026,
+      "type": "Loan",
+      "usd": null,
+      "captive": "industrial park",
+      "plantStatus": "construction",
+      "owner": "Gallant Venture Ltd",
+      "parent": "Gallant Venture Ltd"
+     }
+    ]
+   },
+   {
+    "name": "Bank Sumsel Babel (Bank Pembangunan Daerah Sumatera Selatan dan Bangka Belitung)",
+    "type": "Government-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 59510000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Keban Agung power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 59510000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Priamanaya Energi [100%]",
+      "parent": "PT Priamanaya Djan International"
+     }
+    ]
+   },
+   {
+    "name": "PT Bank Pembangunan Daerah Jawa Barat dan Banten (Bank BJB)",
+    "type": "Government-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 59510000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Keban Agung power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 59510000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Priamanaya Energi [100%]",
+      "parent": "PT Priamanaya Djan International"
+     }
+    ]
+   },
+   {
+    "name": "PT Bank Pembangunan Daerah Jawa Tengah (Bank Jateng)",
+    "type": "Government-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 59510000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Keban Agung power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 59510000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT Priamanaya Energi [100%]",
+      "parent": "PT Priamanaya Djan International"
+     }
+    ]
+   },
+   {
+    "name": "PT Bank Pembangunan Daerah Bali",
+    "type": "Government-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 57530000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Nagan Raya power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 57530000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Mega",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 175590000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Pelabuhan Ratu power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 175590000.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN Indonesia Power [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "OCBC NISP",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 0,
+    "unknownAmount": 1,
+    "since2021": 1,
+    "captive": 1,
+    "deals": [
+     {
+      "plant": "PT Halmahera Persada Lygend Nickel Smelter power station",
+      "year": 2021,
+      "type": "Loan",
+      "usd": null,
+      "captive": "nickel",
+      "plantStatus": "operating",
+      "owner": "PT Halmahera Persada Lygend [100%]",
+      "parent": "Harita Group [63.1%]; Ningbo Lygend [36.9%]"
+     }
+    ]
+   },
+   {
+    "name": "Asosiasi Bank Pembangunan Daerah (Asbanda)",
+    "type": "Privately-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 36767696,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 0,
+    "deals": [
+     {
+      "plant": "Teluk Sirih power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 36767696.0,
+      "captive": null,
+      "plantStatus": "operating",
+      "owner": "PT PLN (Persero) [100%]",
+      "parent": "PT PLN (Persero) [100.0%]"
+     }
+    ]
+   },
+   {
+    "name": "Bank Jatim",
+    "type": "Government-owned commercial institution",
+    "plants": 1,
+    "dealCount": 1,
+    "knownUsd": 97790000,
+    "unknownAmount": 0,
+    "since2021": 0,
+    "captive": 1,
+    "deals": [
+     {
+      "plant": "Tonasa Cement Plant power station",
+      "year": 2009,
+      "type": "Loan",
+      "usd": 97790000.0,
+      "captive": "cement & building",
+      "plantStatus": "operating",
+      "owner": "PT Semen Gresik [100%]",
+      "parent": "PT Semen Indonesia (Persero) Tbk [100.0%]"
+     }
+    ]
+   }
+  ],
+  "deals": 409,
+  "unknownFinancier": 114
+ }
+}

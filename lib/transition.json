@@ -172,6 +172,14 @@
        ],
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM's ownership data has no entry for this company yet, so its plants cannot be matched (after a demerger they may still sit under the former parent)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -516,6 +524,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -836,6 +852,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Coal 2,120 MW gross (1,781 MW at its share)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -892,11 +917,20 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "2,160 MW gross, 776 MW at its share (6 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 2,160 MW gross (836 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-CAPTIVE",
+       "name": "Coal plants powering its own industry, such as smelters (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "AlamTri Aluminum Smelter power station (aluminum): 2,120 MW, announced, construction; Tabalong Wisesa power station (other metals & mining): 60 MW, operating",
+       "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -1233,6 +1267,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -1253,6 +1296,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None operating. GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -1595,6 +1646,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -1944,6 +2003,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Coal 680 MW gross (612 MW at its share)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -1981,6 +2049,23 @@
        ],
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None operating. GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-CAPTIVE",
+       "name": "Coal plants powering its own industry, such as smelters (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "East Halmahera power station (nickel): 680 MW, pre-construction",
+       "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -2316,6 +2401,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -2638,6 +2731,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -2696,11 +2798,11 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "600 MW gross, 150 MW at its share (6 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 600 MW gross (150 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -3103,6 +3205,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -3466,6 +3576,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -3506,11 +3625,20 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "380 MW gross, 40 MW at its share (1 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 380 MW gross (40 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-CAPTIVE",
+       "name": "Coal plants powering its own industry, such as smelters (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Weda Bay power station (nickel): 380 MW, operating",
+       "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -3876,6 +4004,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -3928,11 +4065,11 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "1,584 MW gross, 317 MW at its share (2 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 1,584 MW gross (317 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -4336,6 +4473,14 @@
        ],
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -4749,6 +4894,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -5141,6 +5294,14 @@
        ],
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -5491,6 +5652,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM's ownership data has no entry for this company yet, so its plants cannot be matched (after a demerger they may still sit under the former parent)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -5798,6 +5967,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Coal 1,200 MW gross (1,200 MW at its share); Solar 600 MW gross (600 MW at its share)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -5838,11 +6016,20 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "1,540 MW gross, 725 MW at its share (4 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 1,540 MW gross (726 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
+      },
+      {
+       "id": "GEM-CAPTIVE",
+       "name": "Coal plants powering its own industry, such as smelters (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "Mempawah SGAR power station (aluminum): 1,200 MW, pre-construction",
+       "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
+       "flag": true
       }
      ]
     },
@@ -6235,6 +6422,14 @@
        "series": null,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -6575,6 +6770,14 @@
        "disclosed": false,
        "id": "EN06",
        "source": "report"
+      },
+      {
+       "id": "GEM-POWER",
+       "name": "Power plants it holds a share in (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM lists no power plants owned by the company",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },
@@ -6892,6 +7095,15 @@
        "disclosed": false,
        "id": "TR10",
        "source": "report"
+      },
+      {
+       "id": "GEM-PIPELINE",
+       "name": "Power plants under construction or planned, by fuel (GEM)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "None listed",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)",
+       "flag": false
       }
      ]
     },
@@ -6959,11 +7171,11 @@
       },
       {
        "id": "GEM-POWER",
-       "name": "Operating coal power it holds a share in (GEM)",
+       "name": "Operating power plants it holds a share in, by fuel (GEM)",
        "source": "outside",
        "disclosed": true,
-       "value": "2,000 MW gross, 500 MW at its share (2 units)",
-       "ref": "Global Energy Monitor (CC BY 4.0)"
+       "value": "Coal 2,000 MW gross (500 MW at its share). GEM lists no operating solar, wind, hydro, geothermal or bioenergy plant for it (GEM covers utility-scale plants; small on-site solar may be missing)",
+       "ref": "Global Energy Monitor, Global Integrated Power and Coal Plant trackers (CC BY 4.0)"
       }
      ]
     },

@@ -56,7 +56,7 @@ export default function TransitionTopic() {
         <h3 className="ds-h">How to read it</h3>
         <div className="b-card"><ul className="tx-items">
           <li><div><b>Disclosed, not done</b></div><div>The grid measures what the reports print. A blank cell means the report does not say, not that nothing happens. It is not a rating.</div></li>
-          <li><div><b>Outside sources are beside, not inside</b></div><div>New coal mines still proposed, licences ending and reserves left (Global Energy Monitor), coal power from Global Energy Monitor, district dependence from GEM and BPS Sakernas, and green roles scored with ESCO appear on each company’s Transition tab but are never counted in the grid.</div></li>
+          <li><div><b>Outside sources are beside, not inside</b></div><div>New coal mines still proposed, licences ending and reserves left, power plants by fuel and stage and captive coal (Global Energy Monitor), district dependence from GEM and BPS Sakernas, and green roles scored with ESCO appear on each company’s Transition tab but are never counted in the grid.</div></li>
           {reach[3] === 0 && <li><div><b>Hires is empty for every company</b></div><div>No report in this set counts green workers or names green roles with a headcount. The roles they mention, scored with ESCO, are listed on each company page as an outside estimate.</div></li>}
           <li><div><b>Latest year</b></div><div>Counts use each company’s latest report read; Results shows the years available so trends can be seen.</div></li>
         </ul></div>
