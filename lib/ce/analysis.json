@@ -9,7 +9,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -1017,7 +1017,7 @@
    2022,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -1746,7 +1746,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -2477,7 +2477,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -3206,7 +3206,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -3841,7 +3841,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -4640,7 +4640,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -5282,7 +5282,7 @@
    2020,
    2024
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -6105,7 +6105,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -6905,7 +6905,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -7818,7 +7818,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -8689,7 +8689,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -9453,7 +9453,7 @@
    2021,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -10317,7 +10317,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -11068,7 +11068,7 @@
    2021,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -11974,7 +11974,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -12679,6 +12679,651 @@
    }
   ]
  },
+ "PLN": {
+  "company": {
+   "ticker": "PLN",
+   "name": "PLN (Perusahaan Listrik Negara)",
+   "industry": "Electric utility (state-owned, not listed)"
+  },
+  "years": [
+   2023,
+   2025
+  ],
+  "updated": "9 December 2026",
+  "definitions": "0.3",
+  "lenses": [
+   {
+    "key": "investor",
+    "name": "Investor",
+    "question": "How exposed is the business to the move away from coal?",
+    "charts": [
+     "emissions",
+     "transition",
+     "targets",
+     "risk",
+     "energy"
+    ]
+   },
+   {
+    "key": "sustainability",
+    "name": "Sustainability",
+    "question": "Are emissions and energy use falling, and against what target?",
+    "charts": [
+     "emissions",
+     "energy",
+     "reductions",
+     "targets"
+    ]
+   },
+   {
+    "key": "disclosure",
+    "name": "Disclosure quality",
+    "question": "How far do the reports agree with themselves and with each other?",
+    "charts": [
+     "checks",
+     "emissions",
+     "method"
+    ]
+   }
+  ],
+  "headline": [
+   {
+    "label": "Scope 1 and 2 emissions",
+    "value": "174.63 Mt",
+    "note": "CO2e, 2025 · 159.47 Mt in 2023",
+    "lens": "sustainability"
+   },
+   {
+    "label": "Arithmetic checks that do not tie",
+    "value": "0 of 0",
+    "note": "9 figures printed two ways",
+    "lens": "disclosure"
+   }
+  ],
+  "charts": [
+   {
+    "id": "emissions",
+    "title": "Emissions the company reports, by type",
+    "kind": "stack",
+    "unit": "Thousand tCO2e",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s1",
+      "label": "Scope 1",
+      "slot": 1,
+      "values": [
+       150680.0,
+       156310.0,
+       162880.0
+      ]
+     },
+     {
+      "key": "s2",
+      "label": "Scope 2",
+      "slot": 2,
+      "values": [
+       8790.0,
+       13590.0,
+       11750.0
+      ]
+     }
+    ],
+    "method": "Scope 1, Scope 2 and land-use change emissions as printed, in thousand tonnes of CO2-equivalent. Land-use change is drawn as its own band because the company prints it on a separate line, outside the Scope 1 total it uses for its headline figures. Scope 3 is not drawn: see the marks.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "s1",
+       "s2"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "s1",
+        "text": "Scope 1 and 2: 174,630 thousand tCO2e in 2025; 159,470 thousand tCO2e in 2023.",
+        "n": 1
+       }
+      ],
+      "reading": "From 2023 to 2025, Scope 1 and 2 emissions rose 9.5%."
+     },
+     "investor": {
+      "emph": [
+       "s1",
+       "s2"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": null,
+        "text": "No Scope 3 total was located.",
+        "n": 1
+       }
+      ],
+      "reading": "Scope 1 and 2 emissions were 174,630 thousand tCO2e in 2025."
+     },
+     "disclosure": {
+      "emph": [
+       "s1",
+       "s2",
+       "lu"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": null,
+        "text": "No Scope 3 total was located.",
+        "n": 1
+       }
+      ],
+      "reading": "The printed Scope 3 total covers a small part of the value chain; the largest category for a coal producer, the burning of the coal it sells, is not quantified."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 133, 134",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=133"
+     }
+    ]
+   },
+   {
+    "id": "energy",
+    "title": "Energy consumption",
+    "kind": "bars",
+    "unit": "Million GJ",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "gj",
+      "label": "Total energy consumption",
+      "slot": 1,
+      "values": [
+       1725.86,
+       1847.57,
+       1991.06
+      ]
+     }
+    ],
+    "method": "Total energy used inside the organisation as printed, in million gigajoules.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "gj"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "gj",
+        "text": "1,991.1 million GJ in 2025.",
+        "n": 1
+       }
+      ],
+      "reading": "From 2023 to 2025, energy consumption rose 15.4%."
+     },
+     "investor": {
+      "emph": [
+       "gj"
+      ],
+      "pins": [],
+      "reading": "Energy use rose 15.4% between 2023 and 2025. Renewable energy consumed in 2025: 82,752,201 GJ."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 6, 117",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=6"
+     }
+    ]
+   },
+   {
+    "id": "reductions",
+    "title": "Emission reductions the company reports",
+    "kind": "bars",
+    "unit": "Thousand tCO2e",
+    "x": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "red",
+      "label": "Reduction reported for the year",
+      "slot": 2,
+      "values": [
+       41901.5,
+       44099.5,
+       51051.7
+      ]
+     }
+    ],
+    "method": "The total the company reports for its emission reduction programmes in each year, as printed. A reduction measured against a business-as-usual projection is the gap between projected and actual emissions; it is not a fall in emissions from the year before.",
+    "lenses": {
+     "sustainability": {
+      "emph": [
+       "red"
+      ],
+      "pins": [
+       {
+        "x": "2025",
+        "series": "red",
+        "text": "51,052 thousand tCO2e reported for 2025.",
+        "n": 1
+       }
+      ],
+      "reading": "Over 2023 to 2025, Scope 1 and 2 emissions rose 9.5%."
+     },
+     "investor": {
+      "emph": [
+       "red"
+      ],
+      "pins": [],
+      "reading": "No interim reduction target was located."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 6",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=6"
+     }
+    ]
+   },
+   {
+    "id": "targets",
+    "title": "What the company states about targets",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each answer is taken from a sentence or figure in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "sustainability": {
+      "emph": [],
+      "pins": [],
+      "reading": "Targets are shown as stated, with the sentence they come from."
+     },
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "What the net-zero commitment covers and what the interim target is measured against."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 22, 55, 109",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=22"
+     }
+    ],
+    "rows": [
+     {
+      "id": "TR01",
+      "name": "Net-zero target year",
+      "answer": "2060 (national target). Also stated: 2060 (SR 2025 p. 55)",
+      "quote": "The 2025-2034 PLN RUPTL also serves as an important foundation in supporting Indonesia’s efforts to achieve the Net Zero Emissions (NZE) target by 2060.",
+      "ref": "SR 2025 p. 22"
+     },
+     {
+      "id": "TR02",
+      "name": "Net-zero target coverage",
+      "answer": "Not stated",
+      "quote": "PLN continues to drive a gradual and measured energy transition by accelerating the development of new and renewable energy (NRE), in line with the agenda to achieve Net Zero Emissions (NZE) by 2060.",
+      "ref": "SR 2025 p. 109"
+     },
+     {
+      "id": "TR03",
+      "name": "Interim emission reduction target",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR04",
+      "name": "What the reduction target is measured against",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR09",
+      "name": "Offsets or sequestration counted toward the target",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR06",
+      "name": "Business-as-usual emissions",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     }
+    ]
+   },
+   {
+    "id": "transition",
+    "title": "The business beyond mining coal",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Single figures the reports print about the size of the coal business and what sits beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "Reserves, volumes, coal-fired power owned, and the business outside coal, as printed."
+     }
+    },
+    "caveat": null,
+    "sources": [],
+    "rows": [
+     {
+      "id": "OP05",
+      "name": "Coal reserves",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "OP01",
+      "name": "Coal production",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "OP02",
+      "name": "Coal sales volume",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR08",
+      "name": "Revenue from outside coal",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EN05",
+      "name": "Renewable power capacity installed",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EM10",
+      "name": "Fugitive methane from mining",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     }
+    ]
+   },
+   {
+    "id": "risk",
+    "title": "Climate risk and governance, as stated",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Each answer is taken from a sentence in the report, quoted beside it. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "investor": {
+      "emph": [],
+      "pins": [],
+      "reading": "Whether climate risk is overseen at board level, tested against scenarios and priced."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 96",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=96"
+     }
+    ],
+    "rows": [
+     {
+      "id": "CR01",
+      "name": "Board-level oversight of climate",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR02",
+      "name": "Climate scenario analysis performed",
+      "answer": "Y",
+      "quote": "Another measure is conducting an energy transition vulnerability study using two climate scenarios, namely Representative Concentration Pathway (RCP) 4.5 and RCP 8.5.",
+      "ref": "SR 2025 p. 96"
+     },
+     {
+      "id": "CR03",
+      "name": "Scenarios named",
+      "answer": "RCP 4.5, RCP 8.5",
+      "quote": "Another measure is conducting an energy transition vulnerability study using two climate scenarios, namely Representative Concentration Pathway (RCP) 4.5 and RCP 8.5.",
+      "ref": "SR 2025 p. 96"
+     },
+     {
+      "id": "CR04",
+      "name": "Physical climate risks identified",
+      "answer": "Read once only; held until confirmed",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR05",
+      "name": "Internal carbon price used",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR06",
+      "name": "Carbon price applied",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR08",
+      "name": "Covered by Indonesia's emission cap for power plants",
+      "answer": "Read once only; held until confirmed",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR09",
+      "name": "Financial effect of climate risk quantified",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     }
+    ]
+   },
+   {
+    "id": "method",
+    "title": "How the emissions figures are produced",
+    "kind": "table",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "The boundary, calculation standard and assurance the report states for its emissions data. 'Not located' means the documents read do not print it; it is not a finding that the company has no such policy, plan or figure.",
+    "lenses": {
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "Boundary, method and assurance as the report states them."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 69, 132",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=69"
+     }
+    ],
+    "rows": [
+     {
+      "id": "EM13",
+      "name": "Emissions boundary",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EM14",
+      "name": "Calculation standard",
+      "answer": "ISO 14064-1:2018",
+      "quote": "The methodology for GHG emission inventory and calculation at PLN is based on the ISO 14064-1:2018 standard.",
+      "ref": "SR 2025 p. 132"
+     },
+     {
+      "id": "EM15",
+      "name": "Emissions data independently assured",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EM16",
+      "name": "Assurance provider",
+      "answer": "Not located in the documents read",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "EM07",
+      "name": "Scope 3 categories reported",
+      "answer": "Read once only; held until confirmed",
+      "quote": null,
+      "ref": null
+     },
+     {
+      "id": "CR07",
+      "name": "Climate reporting frameworks claimed",
+      "answer": "IFRS S2",
+      "quote": "Climate-Related Disclosure Report based on IFRS S2 standards, as a corporate disclosure of climate-related opportunities and risks;",
+      "ref": "SR 2025 p. 69"
+     }
+    ]
+   },
+   {
+    "id": "checks",
+    "title": "Where the reports agree and disagree with themselves",
+    "kind": "checks",
+    "unit": "",
+    "x": [],
+    "series": [],
+    "method": "Arithmetic checks compare printed components with printed totals, allowing for the precision each figure is printed to. A figure 'printed two ways' appears with different values in one report or in two reports of the same year. 'Restated' means a later report prints a different figure for the same year in a table.",
+    "lenses": {
+     "disclosure": {
+      "emph": [],
+      "pins": [],
+      "reading": "0 of 0 arithmetic checks do not tie; 9 figures are printed two ways; 0 figures were restated between reports."
+     }
+    },
+    "caveat": null,
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 6, 133, 134, 135, 136",
+      "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf#page=6"
+     }
+    ],
+    "arith": [],
+    "conflicts": [
+     {
+      "name": "Scope 1 emissions",
+      "year": 2023,
+      "detail": "primary 150,68 Million Tons of CO2eq (SR 2025 p. 133); also 148,75 Million Tons of CO2eq (SR 2025 p. 135)"
+     },
+     {
+      "name": "Scope 1 emissions",
+      "year": 2024,
+      "detail": "primary 156,31 Million Tons of CO2eq (SR 2025 p. 133); also 155,37 Million Tons of CO2eq (SR 2025 p. 135)"
+     },
+     {
+      "name": "Scope 1 emissions",
+      "year": 2025,
+      "detail": "primary 162,88 Million Tons of CO2eq (SR 2025 p. 133); also 162,17 Million Tons of CO2eq (SR 2025 p. 135)"
+     },
+     {
+      "name": "Scope 2 emissions",
+      "year": 2023,
+      "detail": "primary 8,79 Million Tons of CO2eq (SR 2025 p. 134); also 8,50 Million Tons of CO2eq (SR 2025 p. 136)"
+     },
+     {
+      "name": "Scope 2 emissions",
+      "year": 2024,
+      "detail": "primary 13,59 Million Tons of CO2eq (SR 2025 p. 134); also 9,39 Million Tons of CO2eq (SR 2025 p. 136)"
+     },
+     {
+      "name": "Scope 2 emissions",
+      "year": 2025,
+      "detail": "primary 11,75 Million Tons of CO2eq (SR 2025 p. 134); also 9,71 Million Tons of CO2eq (SR 2025 p. 136)"
+     },
+     {
+      "name": "Emission intensity per revenue",
+      "year": 2023,
+      "detail": "primary 0,471 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,305 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135); 0,511 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)"
+     },
+     {
+      "name": "Emission intensity per revenue",
+      "year": 2024,
+      "detail": "primary 0,448 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,285 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135); 0,488 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)"
+     },
+     {
+      "name": "Emission intensity per revenue",
+      "year": 2025,
+      "detail": "primary 0,478 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,278 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135)"
+     }
+    ],
+    "restated": [],
+    "figUnit": "tCO2e",
+    "notes": []
+   }
+  ],
+  "bonds": [],
+  "heldBack": [
+   {
+    "item": "Estimated emissions from burning the coal sold",
+    "why": "The reports read so far do not print a company-wide coal sales or production volume that both readings agreed on, so the estimate is not calculated."
+   }
+  ],
+  "documents": [
+   {
+    "label": "Sustainability Report 2025",
+    "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/SR-PLN-2025-Final-LowResver1.pdf",
+    "pages": 25
+   }
+  ]
+ },
  "PTRO": {
   "company": {
    "ticker": "PTRO",
@@ -12689,7 +13334,7 @@
    2020,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -13480,7 +14125,7 @@
    2023,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {
@@ -14146,7 +14791,7 @@
    2021,
    2025
   ],
-  "updated": "3 December 2026",
+  "updated": "9 December 2026",
   "definitions": "0.3",
   "lenses": [
    {

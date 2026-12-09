@@ -1,7 +1,7 @@
 {
  "PTBA": {
   "run": {
-   "combined": "2026-12-03T02:06:49Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 3.67,
    "pagesRead": 232,
@@ -5400,7 +5400,7 @@
  },
  "AADI": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 2,
    "cost": 0.73,
    "pagesRead": 55,
@@ -7152,7 +7152,7 @@
  },
  "ADMR": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 1.37,
    "pagesRead": 101,
@@ -9278,7 +9278,7 @@
  },
  "ADRO": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 2.4,
    "pagesRead": 188,
@@ -12135,7 +12135,7 @@
  },
  "BUMI": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 2.28,
    "pagesRead": 149,
@@ -15549,7 +15549,7 @@
  },
  "BYAN": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 3,
    "cost": 0.83,
    "pagesRead": 52,
@@ -17789,7 +17789,7 @@
  },
  "CUAN": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 0.57,
    "pagesRead": 33,
@@ -19389,7 +19389,7 @@
  },
  "DOID": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 3,
    "cost": 1.33,
    "pagesRead": 83,
@@ -22540,7 +22540,7 @@
  },
  "DSSA": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:08Z",
    "docs": 4,
    "cost": 2.96,
    "pagesRead": 174,
@@ -27446,7 +27446,7 @@
  },
  "GEMS": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 3,
    "cost": 1.71,
    "pagesRead": 102,
@@ -31032,7 +31032,7 @@
  },
  "HRUM": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 4,
    "cost": 1.01,
    "pagesRead": 70,
@@ -33701,7 +33701,7 @@
  },
  "INDY": {
   "run": {
-   "combined": "2026-12-03T02:06:50Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 3,
    "cost": 1.7,
    "pagesRead": 106,
@@ -35891,7 +35891,7 @@
  },
  "ITMG": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 2,
    "cost": 1.37,
    "pagesRead": 81,
@@ -39486,7 +39486,7 @@
  },
  "KKGI": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 4,
    "cost": 0.59,
    "pagesRead": 34,
@@ -41416,7 +41416,7 @@
  },
  "MBAP": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 3,
    "cost": 0.86,
    "pagesRead": 60,
@@ -43625,7 +43625,7 @@
  },
  "MYOH": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 4,
    "cost": 0.77,
    "pagesRead": 46,
@@ -46361,9 +46361,1358 @@
    }
   ]
  },
+ "PLN": {
+  "run": {
+   "combined": "2026-12-09T16:13:09Z",
+   "docs": 1,
+   "cost": 0.43,
+   "pagesRead": 25,
+   "pagesChosen": 25,
+   "model": "claude-sonnet-5-5",
+   "prompt": "c1.0",
+   "definitions": "0.3",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "ce_20261209T161300_ca15d5",
+    "doc": "reports/PLN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-09T16:13:08Z",
+    "pagesChosen": 25,
+    "pagesRead": 25,
+    "pagesFailed": [],
+    "cost": 0.43,
+    "budget": 3.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 50,
+   "agree": 49,
+   "differ": 0,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 23,
+   "held": 1,
+   "datapointsWithValue": 14
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "A",
+    "name": "Operating base",
+    "rows": [
+     {
+      "id": "OP01",
+      "name": "Coal production",
+      "unit": "Million tonnes",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "OP02",
+      "name": "Coal sales volume",
+      "unit": "Million tonnes",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "OP03",
+      "name": "Overburden removed",
+      "unit": "Million bcm",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "OP04",
+      "name": "Stripping ratio",
+      "unit": "bcm per tonne",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "OP05",
+      "name": "Coal reserves",
+      "unit": "Million tonnes",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "OP06",
+      "name": "Revenue",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "582,68",
+        "unit": "Trillion Rupiah",
+        "ref": "SR 2025 p. 135",
+        "kind": "table",
+        "label": "Total Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136",
+         "SR 2025 p. 22"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "545,38",
+        "unit": "Trillion Rupiah",
+        "ref": "SR 2025 p. 135",
+        "kind": "table",
+        "label": "Total Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "487,38",
+        "unit": "Trillion Rupiah",
+        "ref": "SR 2025 p. 135",
+        "kind": "table",
+        "label": "Total Revenue",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "letter": "B",
+    "name": "Greenhouse gas emissions",
+    "rows": [
+     {
+      "id": "EM01",
+      "name": "Scope 1 emissions",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "162,88",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 133",
+        "kind": "table",
+        "label": "Total Scope 1 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "162,17 Million Tons of CO2eq (SR 2025 p. 135)"
+        ],
+        "refs": [
+         "SR 2025 p. 133",
+         "SR 2025 p. 135"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "156,31",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 133",
+        "kind": "table",
+        "label": "Total Scope 1 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "155,37 Million Tons of CO2eq (SR 2025 p. 135)"
+        ],
+        "refs": [
+         "SR 2025 p. 133",
+         "SR 2025 p. 135"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "150,68",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 133",
+        "kind": "table",
+        "label": "Total Scope 1 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "148,75 Million Tons of CO2eq (SR 2025 p. 135)"
+        ],
+        "refs": [
+         "SR 2025 p. 133",
+         "SR 2025 p. 135"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EM02",
+      "name": "Scope 2 emissions",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "11,75",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 134",
+        "kind": "table",
+        "label": "Scope 2 - Total Scope 2 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "9,71 Million Tons of CO2eq (SR 2025 p. 136)"
+        ],
+        "refs": [
+         "SR 2025 p. 134",
+         "SR 2025 p. 136"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "13,59",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 134",
+        "kind": "table",
+        "label": "Scope 2 - Total Scope 2 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "9,39 Million Tons of CO2eq (SR 2025 p. 136)"
+        ],
+        "refs": [
+         "SR 2025 p. 134",
+         "SR 2025 p. 136"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "8,79",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 134",
+        "kind": "table",
+        "label": "Scope 2 - Total Scope 2 Emissions",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [
+         "8,50 Million Tons of CO2eq (SR 2025 p. 136)"
+        ],
+        "refs": [
+         "SR 2025 p. 134",
+         "SR 2025 p. 136"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EM03",
+      "name": "Scope 2 emissions, market-based",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM04",
+      "name": "Scope 1 and 2 emissions, printed total",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM05",
+      "name": "Scope 3 emissions, printed total",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "285,48 million metric tons of CO2e (SR 2025 p. 132)"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "106,66",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 134",
+        "kind": "table",
+        "label": "Scope 3 - Total Scope 3 Emissions",
+        "dash": false,
+        "flags": [
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 134"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "98,57",
+        "unit": "Million Tons of CO2eq",
+        "ref": "SR 2025 p. 134",
+        "kind": "table",
+        "label": "Scope 3 - Total Scope 3 Emissions",
+        "dash": false,
+        "flags": [
+         "unit as printed: Million Tons of CO2eq"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 134"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EM06",
+      "name": "Scope 3: use of sold products",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM07",
+      "name": "Scope 3 categories reported",
+      "unit": "—",
+      "type": "Text",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "EM08",
+      "name": "Land-use change emissions",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM09",
+      "name": "Direct emissions including land-use change, printed total",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM10",
+      "name": "Fugitive methane from mining",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM11",
+      "name": "Emission intensity per tonne of coal",
+      "unit": "tCO2e per tonne",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EM12",
+      "name": "Emission intensity per revenue",
+      "unit": "tCO2e per IDR million",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "0,478",
+        "unit": "Million Tons of CO2eq/Rp Trillion",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Intensity (per Rp trillion)",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "0,278 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135)"
+        ],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136",
+         "SR 2025 p. 6"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "0,448",
+        "unit": "Million Tons of CO2eq/Rp Trillion",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Intensity (per Rp trillion)",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "0,285 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135)",
+         "0,488 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)"
+        ],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136",
+         "SR 2025 p. 6"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "0,471",
+        "unit": "Million Tons of CO2eq/Rp Trillion",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Intensity (per Rp trillion)",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "0,305 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135)",
+         "0,511 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)"
+        ],
+        "refs": [
+         "SR 2025 p. 135",
+         "SR 2025 p. 136",
+         "SR 2025 p. 6"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EM13",
+      "name": "Emissions boundary",
+      "unit": "—",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "EM14",
+      "name": "Calculation standard",
+      "unit": "—",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "ISO 14064-1:2018",
+       "quote": "The methodology for GHG emission inventory and calculation at PLN is based on the ISO 14064-1:2018 standard.",
+       "ref": "SR 2025 p. 132",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "EM15",
+      "name": "Emissions data independently assured",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "EM16",
+      "name": "Assurance provider",
+      "unit": "—",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   },
+   {
+    "letter": "C",
+    "name": "Energy",
+    "rows": [
+     {
+      "id": "EN01",
+      "name": "Total energy consumption",
+      "unit": "GJ",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1.991.063.933",
+        "unit": "GJ",
+        "ref": "SR 2025 p. 117",
+        "kind": "table",
+        "label": "Total Energy Consumption (Excluding Hydro and Geothermal)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 117"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "1.847.568.299",
+        "unit": "GJ",
+        "ref": "SR 2025 p. 117",
+        "kind": "table",
+        "label": "Total Energy Consumption (Excluding Hydro and Geothermal)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 117"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "1.725.855.642",
+        "unit": "GJ",
+        "ref": "SR 2025 p. 117",
+        "kind": "table",
+        "label": "Total Energy Consumption (Excluding Hydro and Geothermal)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 117"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EN02",
+      "name": "Diesel and biodiesel consumption",
+      "unit": "Kilolitres",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EN03",
+      "name": "Electricity consumption",
+      "unit": "MWh",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EN04",
+      "name": "Energy intensity per tonne of coal",
+      "unit": "GJ per tonne",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EN05",
+      "name": "Renewable power capacity installed",
+      "unit": "MWp",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "EN06",
+      "name": "Renewable energy consumed",
+      "unit": "GJ",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "82.752.201",
+        "unit": "GigaJoule (GJ)",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "Renewable Energy Use",
+        "dash": false,
+        "flags": [
+         "unit as printed: GigaJoule (GJ)"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "64.793.688",
+        "unit": "GigaJoule (GJ)",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "Renewable Energy Use",
+        "dash": false,
+        "flags": [
+         "unit as printed: GigaJoule (GJ)"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "48.787.114",
+        "unit": "GigaJoule (GJ)",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "Renewable Energy Use",
+        "dash": false,
+        "flags": [
+         "unit as printed: GigaJoule (GJ)"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       }
+      }
+     },
+     {
+      "id": "EN07",
+      "name": "Energy intensity per revenue",
+      "unit": "GJ per IDR million",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   },
+   {
+    "letter": "D",
+    "name": "Targets and transition",
+    "rows": [
+     {
+      "id": "TR01",
+      "name": "Net-zero target year",
+      "unit": "Year",
+      "type": "Number",
+      "statement": {
+       "state": "ok",
+       "answer": "2060 (national target)",
+       "quote": "The 2025-2034 PLN RUPTL also serves as an important foundation in supporting Indonesia’s efforts to achieve the Net Zero Emissions (NZE) target by 2060.",
+       "ref": "SR 2025 p. 22",
+       "more": [
+        {
+         "answer": "2060",
+         "quote": "To achieve NZE 2060, PLN implements a phased decarbonization strategy that relies on financing, internal capabilities and technology mastery, supported by innovation and policy.",
+         "ref": "SR 2025 p. 55"
+        }
+       ],
+       "conflict": true
+      }
+     },
+     {
+      "id": "TR02",
+      "name": "Net-zero target coverage",
+      "unit": "—",
+      "type": "Category",
+      "statement": {
+       "state": "ok",
+       "answer": "Not stated",
+       "quote": "PLN continues to drive a gradual and measured energy transition by accelerating the development of new and renewable energy (NRE), in line with the agenda to achieve Net Zero Emissions (NZE) by 2060.",
+       "ref": "SR 2025 p. 109",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "TR03",
+      "name": "Interim emission reduction target",
+      "unit": "—",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "TR04",
+      "name": "What the reduction target is measured against",
+      "unit": "—",
+      "type": "Category",
+      "statement": null
+     },
+     {
+      "id": "TR05",
+      "name": "Emission reduction claimed",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "51.051.671",
+        "unit": "Ton CO2eq",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Reduction*",
+        "dash": false,
+        "flags": [
+         "unit as printed: Ton CO2eq"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "44.099.541",
+        "unit": "Ton CO2eq",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Reduction*",
+        "dash": false,
+        "flags": [
+         "unit as printed: Ton CO2eq"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "41.901.516",
+        "unit": "Ton CO2eq",
+        "ref": "SR 2025 p. 6",
+        "kind": "table",
+        "label": "GHG Emissions Reduction*",
+        "dash": false,
+        "flags": [
+         "unit as printed: Ton CO2eq"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 6"
+        ]
+       }
+      }
+     },
+     {
+      "id": "TR06",
+      "name": "Business-as-usual emissions",
+      "unit": "tCO2e",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR07",
+      "name": "Coal-fired power capacity owned",
+      "unit": "MW",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR08",
+      "name": "Revenue from outside coal",
+      "unit": "% of revenue",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "TR09",
+      "name": "Offsets or sequestration counted toward the target",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "TR10",
+      "name": "Low-carbon capital expenditure",
+      "unit": "IDR billion",
+      "type": "Number",
+      "years": {}
+     }
+    ]
+   },
+   {
+    "letter": "E",
+    "name": "Climate risk and governance",
+    "rows": [
+     {
+      "id": "CR01",
+      "name": "Board-level oversight of climate",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "CR02",
+      "name": "Climate scenario analysis performed",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": {
+       "state": "ok",
+       "answer": "Y",
+       "quote": "Another measure is conducting an energy transition vulnerability study using two climate scenarios, namely Representative Concentration Pathway (RCP) 4.5 and RCP 8.5.",
+       "ref": "SR 2025 p. 96",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "CR03",
+      "name": "Scenarios named",
+      "unit": "—",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "RCP 4.5, RCP 8.5",
+       "quote": "Another measure is conducting an energy transition vulnerability study using two climate scenarios, namely Representative Concentration Pathway (RCP) 4.5 and RCP 8.5.",
+       "ref": "SR 2025 p. 96",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "CR04",
+      "name": "Physical climate risks identified",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "CR05",
+      "name": "Internal carbon price used",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": null
+     },
+     {
+      "id": "CR06",
+      "name": "Carbon price applied",
+      "unit": "—",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "CR07",
+      "name": "Climate reporting frameworks claimed",
+      "unit": "—",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "IFRS S2",
+       "quote": "Climate-Related Disclosure Report based on IFRS S2 standards, as a corporate disclosure of climate-related opportunities and risks;",
+       "ref": "SR 2025 p. 69",
+       "more": [],
+       "conflict": false
+      }
+     },
+     {
+      "id": "CR08",
+      "name": "Covered by Indonesia's emission cap for power plants",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "CR09",
+      "name": "Financial effect of climate risk quantified",
+      "unit": "—",
+      "type": "Y/N",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2023,
+    "ok": false,
+    "detail": "EM01: primary 150,68 Million Tons of CO2eq (SR 2025 p. 133); also 148,75 Million Tons of CO2eq (SR 2025 p. 135)",
+    "cells": [
+     "EM01"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2024,
+    "ok": false,
+    "detail": "EM01: primary 156,31 Million Tons of CO2eq (SR 2025 p. 133); also 155,37 Million Tons of CO2eq (SR 2025 p. 135)",
+    "cells": [
+     "EM01"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2025,
+    "ok": false,
+    "detail": "EM01: primary 162,88 Million Tons of CO2eq (SR 2025 p. 133); also 162,17 Million Tons of CO2eq (SR 2025 p. 135)",
+    "cells": [
+     "EM01"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2023,
+    "ok": false,
+    "detail": "EM02: primary 8,79 Million Tons of CO2eq (SR 2025 p. 134); also 8,50 Million Tons of CO2eq (SR 2025 p. 136)",
+    "cells": [
+     "EM02"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2024,
+    "ok": false,
+    "detail": "EM02: primary 13,59 Million Tons of CO2eq (SR 2025 p. 134); also 9,39 Million Tons of CO2eq (SR 2025 p. 136)",
+    "cells": [
+     "EM02"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2025,
+    "ok": false,
+    "detail": "EM02: primary 11,75 Million Tons of CO2eq (SR 2025 p. 134); also 9,71 Million Tons of CO2eq (SR 2025 p. 136)",
+    "cells": [
+     "EM02"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2023,
+    "ok": false,
+    "detail": "EM12: primary 0,471 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,305 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135); 0,511 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)",
+    "cells": [
+     "EM12"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2024,
+    "ok": false,
+    "detail": "EM12: primary 0,448 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,285 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135); 0,488 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 136)",
+    "cells": [
+     "EM12"
+    ]
+   },
+   {
+    "id": "C3",
+    "name": "One figure, printed differently in the same report or a report of the same year",
+    "year": 2025,
+    "ok": false,
+    "detail": "EM12: primary 0,478 Million Tons of CO2eq/Rp Trillion (SR 2025 p. 6); also 0,278 Million Tons of CO2eq per Trillion Rupiah (SR 2025 p. 135)",
+    "cells": [
+     "EM12"
+    ]
+   }
+  ],
+  "unmapped": [
+   {
+    "page": 6,
+    "table": "Energy Utilization Performance",
+    "label": "Non-Renewable Energy Use",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Energy Utilization Performance",
+    "label": "Energy Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Greenhouse Gas Emissions Control and Reduction Performance",
+    "label": "GHG Emissions Intensity (per MWh)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Other Emissions Control Performance",
+    "label": "SO2 Emissions Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Other Emissions Control Performance",
+    "label": "H2S Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Other Emissions Control Performance",
+    "label": "NH3 Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 6,
+    "table": "Other Emissions Control Performance",
+    "label": "Particulate Matter Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 6"
+   },
+   {
+    "page": 117,
+    "table": "Energy Intensity Calculation",
+    "label": "Electricity Generation (Excluding Hydro and Geothermal)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 117"
+   },
+   {
+    "page": 117,
+    "table": "Energy Intensity Calculation",
+    "label": "Energy Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 117"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Generation Activities - Oil Fuel",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Generation Activities - Gas",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Generation Activities - Coal",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Total Scope 1 Emission of Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - SF6",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from Fire Extinguisher",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from AC in Vehicles",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from AC in Rooms",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from Refrigerators",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from Water Treatment Plants (WTP)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Fugitive Emissions from Wastewater Treatment Plants (WWTP)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Scope 1 - Non-Generation Activities - Vehicle and Generator Fuel",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 133,
+    "table": "Scope 1 emissions by source",
+    "label": "Total Scope 1 Emission of Non-Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 133"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 2 - Generation Activities - Electricity Energy Losses",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 2 - Non-Generation Activities - Energy Imports",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 2 - Non-Generation Activities - Office Electricity Consumption",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 2 - Total Scope 2 Emission of Non-Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Generation Activities - IPP Electric Energy Distributed to Customers",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Non-Generation Activities - Fuel Purchases",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Non-Generation Activities - Employee’s Business Trips",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Non-Generation Activities - Asset Purchases",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Non-Generation Activities - Purchase of Goods and Services",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Non-Generation Activities - Solid Waste Management",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Scope 3 - Total Scope 3 Emission of Non-Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Total Emissions Scope 1, 2, and 3 Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Total Emissions Scope 1, 2, and 3 Non-Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 134,
+    "table": "Emissions by scope and source",
+    "label": "Total Scope 1, 2 and 3 Emissions Generation and Non-Generation Activities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 134"
+   },
+   {
+    "page": 136,
+    "table": "GHG Emission Intensity from Scope 2 Power Generation Activities",
+    "label": "GHG Emissions Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 136"
+   },
+   {
+    "page": 136,
+    "table": "GHG Emission Intensity from Electricity Generation Activities, Scope 3",
+    "label": "GHG Emissions Intensity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 136"
+   },
+   {
+    "page": 136,
+    "table": "GHG Emission Intensity from Electricity Generation Activities in Scopes 1, 2, and 3",
+    "label": "Total GHG Emissions",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "ce_20261209T161300_ca15d5",
+    "ref": "SR 2025 p. 136"
+   }
+  ]
+ },
  "PTRO": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 4,
    "cost": 1.16,
    "pagesRead": 67,
@@ -49128,7 +50477,7 @@
  },
  "SMMT": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 1,
    "cost": 0.39,
    "pagesRead": 31,
@@ -50150,7 +51499,7 @@
  },
  "UNTR": {
   "run": {
-   "combined": "2026-12-03T02:06:51Z",
+   "combined": "2026-12-09T16:13:09Z",
    "docs": 3,
    "cost": 1.92,
    "pagesRead": 134,
