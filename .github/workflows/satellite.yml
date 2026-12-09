@@ -12,6 +12,9 @@ on:
       outlines: { description: "Redraw outlines (yes/no)", required: false, default: "yes" }
   schedule:
     - cron: "41 7 5 * *"   # 5th of each month
+  push:                    # first run from the branch, before the workflow is on main
+    branches: [satellite-land]
+    paths: [pipeline/satellite_aoi.py, pipeline/satellite_land.py, .github/workflows/satellite.yml]
 
 concurrency: { group: satellite, cancel-in-progress: false }
 
@@ -24,7 +27,7 @@ jobs:
     env:
       TICKERS: ${{ inputs.tickers || 'ITMG,GEMS' }}
       YEARS: ${{ inputs.years || '2019-2025' }}
-      OUTLINES: ${{ inputs.outlines || 'no' }}
+      OUTLINES: ${{ inputs.outlines || (github.event_name == 'push' && 'yes') || 'no' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
