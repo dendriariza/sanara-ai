@@ -6064,6 +6064,14 @@
        "value": "Purwakarta Indorama power station (textiles): 60 MW, operating",
        "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)",
        "flag": true
+      },
+      {
+       "id": "GEM-JAWA7",
+       "name": "Coal held through its renewables subsidiary (GEM ownership data)",
+       "source": "outside",
+       "disclosed": true,
+       "value": "GEM records PLN Nusantara Renewables, the renewables subsidiary of PLN Nusantara Power, as the direct parent of PT Shenhua Guohua Pembangkitan Jawa Bali, owner of the 1,982 MW Jawa-7 coal plant (PLN 30%, China Shenhua 70%). The holding may date from the former PJB investment portfolio.",
+       "ref": "Global Energy Monitor, Global Energy Ownership Tracker (November 2026, CC BY 4.0)"
       }
      ]
     },

@@ -113,6 +113,13 @@ PAGE_READ = {"PLN": {
 NAMES = {"PLN": "PLN (Perusahaan Listrik Negara)"}
 
 
+# outside facts worth showing beside a company's own figures, from GEM's ownership data (not counted)
+OUTSIDE_EXTRA = {"PLN": {"builds": [("GEM-JAWA7", "Coal held through its renewables subsidiary (GEM ownership data)",
+    "GEM records PLN Nusantara Renewables, the renewables subsidiary of PLN Nusantara Power, as the direct parent of PT Shenhua Guohua Pembangkitan Jawa Bali, "
+    "owner of the 1,982 MW Jawa-7 coal plant (PLN 30%, China Shenhua 70%). The holding may date from the former PJB investment portfolio.",
+    "Global Energy Monitor, Global Energy Ownership Tracker (November 2026, CC BY 4.0)")]}}
+
+
 def applies(t, src, i):
     if t not in UTILITIES: return True
     # mining-only questions: coal output, mine closure, mining provinces, mine methane, non-coal revenue and capex (a utility's whole business is power)
@@ -244,6 +251,8 @@ def main():
                         top = ds[0]
                         rows.append({"id": "EXPOSURE", "name": "Most coal-dependent district where it mines", "source": "outside", "disclosed": True,
                                      "value": f"{top['name']}: coal mines are {top['share']}% of district employment", "ref": SRC["reg"]})
+            for i, nm, v, ref in OUTSIDE_EXTRA.get(t, {}).get(key, []):
+                rows.append({"id": i, "name": nm, "source": "outside", "disclosed": True, "value": v, "ref": ref})
             for i, nm, v, ref in PAGE_READ.get(t, {}).get(key, []):
                 row = {"id": i, "name": nm, "source": "report", "disclosed": True, "value": v, "ref": ref, "checked": True}
                 hit = next((k for k, r in enumerate(rows) if r["id"] == i), None)
