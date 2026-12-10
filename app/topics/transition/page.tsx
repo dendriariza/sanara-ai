@@ -65,8 +65,8 @@ export default function TransitionTopic() {
         <h3 className="ds-h">Mining jobs in the coal provinces are still growing</h3>
         <p className="ds-note" style={{ marginTop: -6 }}><span className="an-label an-label-pending">Context</span> Workers in mining and quarrying in the five provinces where the companies mine, August of each year. A sector count, so it cannot separate coal from other mining or green jobs from the rest; it shows whether these economies are leaning more or less on mining. Electricity and gas employ far fewer people and the province figures swing from year to year because of survey sampling, so they are given in the table only.</p>
         <div className="an-charts" style={{ marginTop: 14 }}>
-          <ChartCard lensKey="all" c={chart("mining-jobs", "Workers in mining and quarrying, by coal province", "line", "Workers", PJ_YEARS,
-            PJ_PROV.map((n, i) => ({ key: `p${i}`, label: n, values: PJ_YEARS.map((y) => pj(n, y, "B")) })),
+          <ChartCard lensKey="all" c={chart("mining-jobs", "Workers in mining and quarrying, by coal province", "line", "Thousand workers", PJ_YEARS,
+            PJ_PROV.map((n, i) => ({ key: `p${i}`, label: n, values: PJ_YEARS.map((y) => { const v = pj(n, y, "B"); return v == null ? null : Math.round(v / 100) / 10; }) })),
             "BPS Sakernas, August round, workers aged 15+ by province and sector (lapangan usaha). Cells BPS suppresses for sampling error stay empty.",
             [{ label: "BPS, Sakernas (WebAPI table 2333)", url: "https://www.bps.go.id/" }],
             PJ_READING)} />

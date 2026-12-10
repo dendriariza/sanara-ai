@@ -72,6 +72,14 @@ export default async function Methodology() {
           the likely reason and not judged, since Climate TRACE’s mine figures are modelled.
         </p>
         <p>
+          Hires carries two outside lines. One estimates the jobs a company’s own power projects imply: its share of each plant’s capacity in
+          Global Energy Monitor’s trackers, times published jobs per megawatt (construction job-years for plants under construction or
+          planned, permanent operating jobs for plants running), using the Institute for Sustainable Futures factors with the Non-OECD Asia
+          multiplier. It is shown as a calculation, never counted, and split clean versus coal. The other, on the Transition topic, is BPS
+          labour-force data on mining jobs in the coal provinces: a sector count that cannot separate coal from other mining, read only for
+          the direction of dependence. Headcount by business unit, new hires and contractors’ commodity mix are read from the reports where printed.
+        </p>
+        <p>
           Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether
           the report discloses the coal plant that powers the company’s smelter, and its size. Proposed mines: whether the report mentions
           the new mines GEM lists as proposed. Licence and closure: where most of a company’s mine workers are at mines whose licence or
