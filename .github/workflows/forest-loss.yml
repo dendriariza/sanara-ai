@@ -1,0 +1,32 @@
+name: forest-loss
+
+# Tree cover lost per year inside each watched mine outline (Hansen Global Forest Change, CC BY 4.0), windowed reads over HTTP.
+on:
+  workflow_dispatch:
+  push:                    # first run from the branch, before the workflow is on main; removed before merge
+    branches: [satellite-land]
+    paths: [pipeline/forest_loss.py, .github/workflows/forest-loss.yml]
+
+concurrency: { group: satellite, cancel-in-progress: false }
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Measure
+        run: |
+          pip install -q rasterio shapely numpy
+          python3 -I pipeline/forest_loss.py
+      - name: Commit
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add lib/forest_loss.json
+          git diff --cached --quiet && exit 0
+          git commit -m "forest loss inside mine outlines (Hansen GFC v1.13)"
+          git pull --rebase && git push
