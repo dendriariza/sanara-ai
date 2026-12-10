@@ -34,7 +34,8 @@ gets used later. Newest decisions first within each section.
 - Transition and mine land readings on the 2022-2024 reports, so each stage shows a trend.
 - **Hires stage without job postings** (postings dropped Dec 2026: company career pages list jobs for 5 of 20; Karirhub job pages sit
   behind Cloudflare's bot check and its search does not filter by employer; LinkedIn/JobStreet terms and paid feeds ruled out).
-  Ideas, preferred first: (1) headcount by business segment 2022-2025 from the reports; (3) jobs implied by each company's own
+  Status (Dec 2026): (3) jobs implied and (5) BPS province mining jobs built in PR 'hires-evidence'; (1)+(4) reading 'hr' ready on
+  climate-batch-run, waiting for the run. Ideas, preferred first: (1) headcount by business segment 2022-2025 from the reports; (3) jobs implied by each company's own
   renewables pipeline (GEM power x IRENA/ILO jobs-per-MW, modelled outside estimate); (4) contractors' commodity mix (UNTR/Pama,
   DOID/BUMA, PTRO) as where coal jobs go; (2) employees per subsidiary from annual reports; (5) BPS labour-force green occupations
   by coal province via ESCO; (6) transition leadership appointments.
