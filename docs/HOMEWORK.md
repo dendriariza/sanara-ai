@@ -3,9 +3,9 @@
 Work agreed but parked. Nothing here is deleted: every dataset and chart gathered so far is kept, and these items are where it
 gets used later. Newest decisions first within each section.
 
-## Waiting on Dendri
-- Merge PR #11 (17 reports carried over from PR #2).
-- Review and merge PR #10 (restructured site: Transition, Checks, coal power, coal finance, PLN).
+## Decided against
+- Lens questions and lens chart paths: superseded by the seven-stage ladder; each lens's reading stays under its charts. A reader
+  filter ("show charts for: workforce / investor") is the fallback if a guided route is needed later.
 
 ## Companies to add
 - **Nickel companies** (NCKL Harita Nickel, MBMA Merdeka Battery Materials, INCO Vale Indonesia, ANTM): the chain coal miner ->
@@ -20,15 +20,33 @@ gets used later. Newest decisions first within each section.
 
 ## Checks to add
 - Reserves and licence end years against the annual reports (GEM reserves, R/P, closing year). Needs the annual reports.
-- Satellite land check of reclamation, starting with ITMG and GEMS (mine boundaries from GEM are on disk).
+- **Satellite land check (PR #13).** Closed out Dec 2026: pictures and yearly figures for 22 sites of ITMG, GEMS, BUMI, PTBA,
+  AADI, HRUM, BYAN; each site labelled isolated or crowded; tree cover loss (Hansen) for isolated sites. No company comparison:
+  it switches on when isolated sites carry 90% of a company's GEM output (best: BYAN 81%, ITMG 79%). What would unlock it:
+  licence boundaries (MOMI needs a ministry token; Global Forest Watch concessions untested).
 - Ember electricity data (CC BY 4.0): national generation by fuel, to check PLN's renewable share and back the fleet charts.
+
+## Outside checks, next
+- **PROPER ratings** (official, 2024-2025): Decree 1581/2026 and amendment 2026/2026, linked from proper.kemenlh.go.id
+  (announcement 402) through ppkl.link and Google Drive; needs the PDFs downloaded in a browser, then parsing and matching to
+  company sites. Candidate lists for 2025-2026 (SK 51, SK 52/2026) are direct PDFs on the same site.
+- **SBTi** target status: public files.sciencebasedtargets.org/production/files/companies-excel.xlsx; terms allow citing with
+  credit and link, not republishing the file. Likely shows no commitments for our coal companies.
+- **Licence decision for non-commercial data**: UNEP Eye on Methane (CC BY-NC-SA 4.0), Net Zero Tracker (CC BY-NC 4.0),
+  Carbon Mapper (non-commercial research). Usable only if SANARA counts as non-commercial.
+- **HEESI 2025** plant-level captive power data from the energy ministry, once the file is found.
 
 ## Data to deepen
 - Transition and mine land readings on the 2022-2024 reports, so each stage shows a trend.
-- Job postings for the Hires stage: decide the source (licensed feed or a public portal).
+- **Hires stage without job postings** (postings dropped Dec 2026: company career pages list jobs for 5 of 20; Karirhub job pages sit
+  behind Cloudflare's bot check and its search does not filter by employer; LinkedIn/JobStreet terms and paid feeds ruled out).
+  Status (Dec 2026): (3) jobs implied and (5) BPS province mining jobs built in PR 'hires-evidence'; (1)+(4) reading 'hr' ready on
+  climate-batch-run, waiting for the run. Ideas, preferred first: (1) headcount by business segment 2022-2025 from the reports; (3) jobs implied by each company's own
+  renewables pipeline (GEM power x IRENA/ILO jobs-per-MW, modelled outside estimate); (4) contractors' commodity mix (UNTR/Pama,
+  DOID/BUMA, PTRO) as where coal jobs go; (2) employees per subsidiary from annual reports; (5) BPS labour-force green occupations
+  by coal province via ESCO; (6) transition leadership appointments.
 - ESCO green-skill wordings into the keyword screen.
 - GEM methane emitters, steel and cement trackers (lower priority). Coal terminals skipped (data from 2024).
-- Lens questions: each chart now keeps every lens's reading; the lens-level questions are not shown yet.
 
 ## Infrastructure
 - Workload identity federation test for the Anthropic key.
