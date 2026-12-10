@@ -8,7 +8,7 @@ const STATE: Record<string, string> = { reviewed: "Reviewed", machine: "Not revi
 type Sort = "default" | "name" | "disclosed";
 
 /** Companies: one filtered list, shown as a table or as the datapoint matrix. */
-export default function CompanyDirectory({ rows, inds, initial }: { rows: CompanyRow[]; inds: MxInd[]; initial: number }) {
+export default function CompanyDirectory({ rows, inds, initial, pages = [] }: { rows: CompanyRow[]; inds: MxInd[]; initial: number; pages?: string[] }) {
   const [q, setQ] = useState("");
   const [industry, setIndustry] = useState("");
   const [status, setStatus] = useState("all");
@@ -81,7 +81,7 @@ export default function CompanyDirectory({ rows, inds, initial }: { rows: Compan
               </>
             );
             return open
-              ? <Link className="cd-row" href={`/issuers/${r.ticker}/`} key={r.ticker}>{inner}</Link>
+              ? <Link className="cd-row" href={pages.includes(r.ticker) ? `/companies/${r.ticker.toLowerCase()}/` : `/issuers/${r.ticker}/`} key={r.ticker}>{inner}</Link>
               : <div className="cd-row off" key={r.ticker}>{inner}</div>;
           })}
           {filtered.length === 0 && <div className="cd-empty">No company matches these filters.</div>}

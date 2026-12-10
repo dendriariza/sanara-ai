@@ -48,6 +48,39 @@ export default async function Methodology() {
           coverage page. Restated figures are preserved as superseded rows, never overwritten.
         </p>
 
+        <h2 id="checks">Evidence labels and outside checks</h2>
+        <p>
+          Every figure on a company page carries one label. <b>Reported</b>: printed in the company’s own report, linked to its page.
+          <b> Checked</b> or <b>Differs</b>: compared with a source that does not come from the company, for the same thing and the same
+          calendar year. <b>Outside estimate</b>: an independent figure that is not like for like, shown beside the report without a
+          verdict. <b>Context</b>: outside data that describes a place or a sector, not the company.
+        </p>
+        <p>
+          Coal production is compared with Global Energy Monitor’s annual output of the mines the company holds 50% or more of, and
+          counts as checked within 5%; a year is compared only when mines without a GEM figure make up at most 10% of the company’s GEM
+          output. GEM compiles output from company filings and government data, so agreement shows consistency rather than independent
+          proof. Fugitive methane is compared with GEM’s emission-factor estimate and counts as checked within 25%. The workforce a report
+          counts is set beside GEM’s mine workforce, which covers mine sites only and is partly modelled; it is flagged only when one is
+          more than twice the other. A difference carries its cause where one is known (a change of boundary, a demerger, contractor
+          volumes); a difference with no known cause is marked for review. Mining contractors are not compared on production, since
+          the volume they report is moved for clients.
+        </p>
+        <p>
+          Climate TRACE’s asset-level estimates are set beside the report in two ways. Fugitive methane from the mines the company holds
+          50% or more of counts as checked within 25%, as with GEM. Scope 1 is compared with Climate TRACE’s figure for the same mines and
+          the power plants the company holds 50% or more of; that figure covers only part of Scope 1, so a report below it is shown with
+          the likely reason and not judged, since Climate TRACE’s mine figures are modelled.
+        </p>
+        <p>
+          Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether
+          the report discloses the coal plant that powers the company’s smelter, and its size. Proposed mines: whether the report mentions
+          the new mines GEM lists as proposed. Licence and closure: where most of a company’s mine workers are at mines whose licence or
+          contract ends by 2031, whether the report publishes a closure plan; GEM’s closing year is usually the licence end and licences
+          are often extended, so the gap marked is the missing plan, not a closure. For banks, the coal policy stated in the bank’s own
+          report is set beside the coal-plant finance GEM records since 2021: a policy that sets conditions is not contradicted by new
+          deals; a stated exit followed by new deals is marked as differing.
+        </p>
+
         <h2>Tiers and the NR state</h2>
         <p>
           Tiers A–D are assigned per layer only once the evidence threshold for that layer is met (minimum document set

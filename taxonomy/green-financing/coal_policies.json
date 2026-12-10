@@ -1,0 +1,15 @@
+{
+ "_note": "What each bank's own sustainability report says about financing coal, page-checked, set against GEM's Global Coal Project Finance Tracker on the Who finances coal power page and, for banks with a page here, on their Checks tab. kind: conditions = financing allowed subject to criteria; exit = the bank says it stops; none_found = no coal financing policy found in the report read.",
+ "banks": {
+  "Bank Mandiri": {"ticker": "BMRI", "report": "SR 2025 p. 187", "kind": "conditions",
+    "says": "Coal mining and coal power are financed subject to criteria: no financing for mines at exploration stage; for new coal-fired plants selling to PLN, and for mines supplying them, the loan term must fit the coal phase-out in PLN's electricity plan (RUPTL)."},
+  "Bank Negara Indonesia (BNI)": {"ticker": "BBNI", "report": "SR 2025 p. 41, 76, 161", "kind": "conditions",
+    "says": "Coal-fired power financing gives priority to clients with an energy-transition, emission-reduction or impact-reduction strategy; coal mining and coal power are named as sectors under specific ESG criteria."},
+  "Bank Rakyat Indonesia (BRI)": {"ticker": "BBRI", "report": "SR 2025 p. 64", "kind": "conditions",
+    "says": "Power financing: loan term aligned with the government's coal phase-out plan and an emission-reduction effort required. Coal mining: business licence, mine closure plan, emission-reduction effort and energy-management evidence required."},
+  "Bank Tabungan Negara": {"ticker": "BBTN", "report": "SR 2024 p. 181, 183", "kind": "conditions",
+    "says": "Did not lend to coal and mining in 2024; sector terms exist, including that new coal-fired plant financing must fit the coal phase-out strategy."},
+  "OCBC NISP": {"ticker": "NISP", "report": "SR 2024 p. 13", "kind": "exit",
+    "says": "Its timeline states that OCBC Group became the first bank to cease financing coal-fired power plants."}
+ }
+}

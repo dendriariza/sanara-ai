@@ -1,0 +1,87 @@
+[
+ {
+  "domain_id": "1601",
+  "domain_name": "Ogan Komering Ulu",
+  "domain_url": "https://okukab.bps.go.id"
+ },
+ {
+  "domain_id": "1602",
+  "domain_name": "Ogan Komering Ilir",
+  "domain_url": "https://okikab.bps.go.id"
+ },
+ {
+  "domain_id": "1603",
+  "domain_name": "Muara Enim",
+  "domain_url": "https://muaraenimkab.bps.go.id"
+ },
+ {
+  "domain_id": "1604",
+  "domain_name": "Lahat",
+  "domain_url": "https://lahatkab.bps.go.id"
+ },
+ {
+  "domain_id": "1605",
+  "domain_name": "Musi Rawas",
+  "domain_url": "https://musirawaskab.bps.go.id"
+ },
+ {
+  "domain_id": "1606",
+  "domain_name": "Musi Banyuasin",
+  "domain_url": "https://musibanyuasinkab.bps.go.id"
+ },
+ {
+  "domain_id": "1607",
+  "domain_name": "Banyu Asin",
+  "domain_url": "https://banyuasinkab.bps.go.id"
+ },
+ {
+  "domain_id": "1608",
+  "domain_name": "Ogan Komering Ulu Selatan",
+  "domain_url": "https://okuselatankab.bps.go.id"
+ },
+ {
+  "domain_id": "1609",
+  "domain_name": "Ogan Komering Ulu Timur",
+  "domain_url": "https://okutimurkab.bps.go.id"
+ },
+ {
+  "domain_id": "1610",
+  "domain_name": "Ogan Ilir",
+  "domain_url": "https://oganilirkab.bps.go.id"
+ },
+ {
+  "domain_id": "1611",
+  "domain_name": "Empat Lawang",
+  "domain_url": "https://empatlawangkab.bps.go.id"
+ },
+ {
+  "domain_id": "1612",
+  "domain_name": "Penukal Abab Lematang Ilir",
+  "domain_url": "https://palikab.bps.go.id"
+ },
+ {
+  "domain_id": "1613",
+  "domain_name": "Musi Rawas Utara",
+  "domain_url": "https://muratarakab.bps.go.id"
+ },
+ {
+  "domain_id": "1671",
+  "domain_name": "Palembang",
+  "domain_url": "https://palembangkota.bps.go.id"
+ },
+ {
+  "domain_id": "1672",
+  "domain_name": "Prabumulih",
+  "domain_url": "https://prabumulihkota.bps.go.id"
+ },
+ {
+  "domain_id": "1673",
+  "domain_name": "Pagar Alam",
+  "domain_url": "https://pagaralamkota.bps.go.id"
+ },
+ {
+  "domain_id": "1674",
+  "domain_name": "Lubuklinggau",
+  "domain_url": "https://lubuklinggaukota.bps.go.id"
+ }
+]

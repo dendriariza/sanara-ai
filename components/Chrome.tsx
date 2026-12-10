@@ -6,12 +6,12 @@ import MobileNav from "./MobileNav";
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/companies/", label: "Companies" },
-  { href: "/datasets/", label: "Datasets" },
-  { href: "/analysis/", label: "Analysis" },
-  { href: "/ask/", label: "Sanara.AI" },
+  { href: "/topics/", label: "Topics" },
+  { href: "/sources/", label: "Sources" },
   { href: "/methodology/", label: "Method" },
+  { href: "/ask/", label: "Sanara.AI" },
 ];
-const ALIAS: Record<string, string> = { Compare: "Companies", Banks: "Companies", Coverage: "Companies", Datapoints: "Datasets", Indicators: "Datasets", Ask: "Sanara.AI", Methodology: "Method", Governance: "Method" };
+const ALIAS: Record<string, string> = { Compare: "Companies", Banks: "Companies", Coverage: "Companies", Datapoints: "Topics", Indicators: "Topics", Datasets: "Topics", Analysis: "Topics", Ask: "Sanara.AI", Methodology: "Method", Governance: "Method" };
 
 export function TopBar({ active, sampleMode }: { active: string; sampleMode?: boolean }) {
   return (
@@ -84,7 +84,7 @@ export function BrandPage({ active, kicker, title, lede, meta, wide, children }:
       <section className={`b-sec b-inner${wide ? " wide" : ""}`}>{children}</section>
       <div className="b-foot">
         <div>Counts of disclosed datapoints, not a rating. Based on published reports; companies were not consulted.</div>
-        <div><Link href="/companies/">Companies</Link> · <Link href="/datasets/">Datasets</Link> · <Link href="/analysis/">Analysis</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
+        <div><Link href="/companies/">Companies</Link> · <Link href="/topics/">Topics</Link> · <Link href="/sources/">Sources</Link> · <Link href="/methodology/">Method</Link> · <Link href="/ask/">Sanara.AI</Link></div>
       </div>
     </>
   );

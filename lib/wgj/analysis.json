@@ -9,7 +9,7 @@
    2024,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -23,7 +23,9 @@
      "peer_disclosure",
      "ts_workers",
      "ts_outsourced",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -41,7 +43,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -84,7 +88,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -151,7 +155,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -165,6 +170,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -181,13 +187,13 @@
         "n": 1,
         "x": "Adaro Andalan Indonesia",
         "series": null,
-        "text": "Adaro Andalan Indonesia: 32.5%, number 4 of the 6 companies that print the figure."
+        "text": "Adaro Andalan Indonesia: 32.5%, number 5 of the 7 companies that print the figure."
        }
       ],
-      "reading": "Adaro Andalan Indonesia: 32.5%, number 4 of the 6 companies that print the figure."
+      "reading": "Adaro Andalan Indonesia: 32.5%, number 5 of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -213,6 +219,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -523,7 +533,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -563,7 +573,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -581,7 +591,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Energy Manager; Technical Energy Auditor",
       "quote": "energy management teams at several subsidiaries and led by certified energy managers.",
       "ref": "Sustainability Report 2025, p. 64"
@@ -624,10 +634,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -844,7 +854,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "Outsourced and contractor workers: 1,705 in 2025, against 1,830 in 2024; permanent employees: 2,911 in 2025, against 2,838 in 2024.",
@@ -1115,19 +1129,103 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "23 in 2025 against 23 in 2024. Green-jobs datapoints: 1 in 2025."
+      "reading": "23 in 2025 against 23 in 2024. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       3534.0,
+       1705.0,
+       4574
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 4,574 people at the 6 operating mines Adaro Andalan Indonesia has a stake in (3,869 at its equity share); the report counts 5,239 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 4,574 people at the 6 operating mines Adaro Andalan Indonesia has a stake in (3,869 at its equity share); the report counts 5,239 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 4 of 6 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tabalong (Kalimantan Selatan)",
+     "Balangan (Kalimantan Selatan)",
+     "Muara Enim (Sumatera Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       3.26,
+       1.95,
+       1.59
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tabalong employ about 3.3% of everyone working in the district; Adaro Andalan Indonesia's mines there account for 3,248 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tabalong employ about 3.3% of everyone working in the district; Adaro Andalan Indonesia's mines there account for 3,248 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -1167,7 +1265,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -1179,7 +1277,9 @@
      "peer_outsourced",
      "safety",
      "peer_disclosure",
-     "ts_workers"
+     "ts_workers",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -1196,7 +1296,9 @@
      "greenjobs",
      "ts_workers",
      "ts_women",
-     "ts_training"
+     "ts_training",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -1239,7 +1341,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -1296,7 +1398,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -1310,6 +1413,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -1324,7 +1428,7 @@
       "reading": "Bayan Resources's report does not print this figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -1350,6 +1454,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -1660,7 +1768,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -1700,7 +1808,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -1718,7 +1826,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "HSE & CD-CSR Department",
       "quote": "HSE & CD-CSR Department",
       "ref": "Sustainability Report 2025, p. 59"
@@ -1761,10 +1869,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -1985,7 +2093,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 3,592 in 2025, against 2,586 in 2022.",
@@ -2195,19 +2307,101 @@
       "slot": 3,
       "values": [
        0,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "17 in 2025 against 15 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "17 in 2025 against 15 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       4302.0,
+       6525
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 6,525 people at the 11 operating mines Bayan Resources has a stake in (5,958 at its equity share); the report counts 4,302 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 6,525 people at the 11 operating mines Bayan Resources has a stake in (5,958 at its equity share); the report counts 4,302 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 11 operating mines carry a GEM model estimate rather than a reported figure; 6 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Kutai Barat (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       8.21,
+       7.11,
+       5.26
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Bayan Resources's mines there account for 5,316 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Bayan Resources's mines there account for 5,316 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -2252,7 +2446,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -2265,8 +2459,11 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
+     "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -2285,7 +2482,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -2328,7 +2527,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -2385,7 +2584,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -2399,6 +2599,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -2413,7 +2614,7 @@
       "reading": "Golden Energy Mines's report does not print this figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -2439,6 +2640,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -2741,7 +2946,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -2781,7 +2986,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -2799,7 +3004,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -2842,10 +3047,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -3055,22 +3260,26 @@
       "label": "Outsourced and contractor workers",
       "slot": 3,
       "values": [
-       null,
+       13079.0,
        16192.0,
        null
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
-      "reading": "permanent employees: 579 in 2025, against 461 in 2022.",
+      "reading": "Outsourced and contractor workers: 16,192 in 2023, against 13,079 in 2022; permanent employees: 579 in 2025, against 461 in 2022.",
       "emph": [
        "out"
       ]
      },
      "workforce": {
-      "reading": "permanent employees: 579 in 2025, against 461 in 2022.",
+      "reading": "Outsourced and contractor workers: 16,192 in 2023, against 13,079 in 2022; permanent employees: 579 in 2025, against 461 in 2022.",
       "emph": [
        "perm",
        "fixed"
@@ -3088,8 +3297,53 @@
       "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=98"
      },
      {
-      "label": "Sustainability Report 2022, p. 94",
+      "label": "Sustainability Report 2022, p. 94, 95",
       "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=94"
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       95.6,
+       96.3,
+       null
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "96.3% in 2023, against 95.6% in 2022."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 173",
+      "url": "https://www.goldenenergymines.com/wp-content/files/8._SR_GEMs_260426_final_IMPROVED.pdf#page=173"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 97, 125",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2023.pdf#page=97"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 4, 95",
+      "url": "https://www.goldenenergymines.com/wp-content/files/Sustainability_Report_GEMS_2022.pdf#page=4"
      }
     ]
    },
@@ -3372,7 +3626,7 @@
       "label": "All datapoints",
       "slot": 1,
       "values": [
-       22,
+       23,
        25,
        22
       ]
@@ -3383,7 +3637,7 @@
       "slot": 3,
       "values": [
        0,
-       1,
+       0,
        0
       ]
      }
@@ -3391,11 +3645,95 @@
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "22 in 2025 against 22 in 2022. Green-jobs datapoints: 0 in 2025."
+      "reading": "22 in 2025 against 23 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       674.0,
+       2614
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,614 people at the 4 operating mines Golden Energy Mines has a stake in (2,577 at its equity share); the report counts 674 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,614 people at the 4 operating mines Golden Energy Mines has a stake in (2,577 at its equity share); the report counts 674 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 3 of 4 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Musi Banyuasin (Sumatera Selatan)",
+     "Bungo (Jambi)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.11,
+       6.9,
+       0.7,
+       0.54
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Golden Energy Mines's mines there account for 1,957 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Golden Energy Mines's mines there account for 1,957 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -3440,7 +3778,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -3453,8 +3791,11 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
+     "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -3473,7 +3814,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -3516,7 +3859,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -3583,7 +3926,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -3597,6 +3941,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -3613,13 +3958,13 @@
         "n": 1,
         "x": "Harum Energy",
         "series": null,
-        "text": "Harum Energy: 43.9%, number 2 of the 6 companies that print the figure."
+        "text": "Harum Energy: 43.9%, number 3 of the 7 companies that print the figure."
        }
       ],
-      "reading": "Harum Energy: 43.9%, number 2 of the 6 companies that print the figure."
+      "reading": "Harum Energy: 43.9%, number 3 of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -3645,6 +3990,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -3955,7 +4304,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -3995,7 +4344,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -4013,7 +4362,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Sustainability Officer",
       "quote": "Sustainability Officers in each Subsidiary facilitate coordination with relevant divisions, enabling the integration of sustainability aspects into all the Company's activities.",
       "ref": "Sustainability Report 2025, p. 60"
@@ -4056,10 +4405,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -4277,25 +4626,80 @@
       "values": [
        null,
        null,
-       null,
+       5344.0,
        2927.0
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
-      "reading": "permanent employees: 2,202 in 2025, against 421 in 2022.",
+      "reading": "Outsourced and contractor workers: 2,927 in 2025, against 5,344 in 2024; permanent employees: 2,202 in 2025, against 421 in 2022.",
       "emph": [
        "out"
       ]
      },
      "workforce": {
-      "reading": "permanent employees: 2,202 in 2025, against 421 in 2022.",
+      "reading": "Outsourced and contractor workers: 2,927 in 2025, against 5,344 in 2024; permanent employees: 2,202 in 2025, against 421 in 2022.",
       "emph": [
        "perm",
        "fixed"
       ]
+     }
+    },
+    "caveat": "2023 and earlier exclude the nickel subsidiaries IMI, WMI and BSE (SR 2025 p. 20, note 3); from 2024 they are included, so the rise from 785 to 3,667 employees is a change in what is counted, not hiring. Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 91, 95",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=91"
+     },
+     {
+      "label": "Sustainability Report 2024, p. 64, 67",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=64"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 56",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sr_hrum_2023_compressed.pdf#page=56"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 52",
+      "url": "https://www.harumenergy.com/cfind/source/files/sustainability/sustainability_report_pt_harum_energy_2022.pdf#page=52"
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       null,
+       null,
+       59.3,
+       43.9
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "43.9% in 2025, against 59.3% in 2024."
      }
     },
     "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
@@ -4305,8 +4709,8 @@
       "url": "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_sr-2025.pdf#page=91"
      },
      {
-      "label": "Sustainability Report 2024, p. 64",
-      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=64"
+      "label": "Sustainability Report 2024, p. 66, 67",
+      "url": "https://www.harumenergy.com/cfind/source/files/annual-report/sr-hrum_2024_e-reporting.pdf#page=66"
      },
      {
       "label": "Sustainability Report 2023, p. 56",
@@ -4639,7 +5043,7 @@
       "values": [
        14,
        17,
-       22,
+       23,
        25
       ]
      },
@@ -4650,19 +5054,101 @@
       "values": [
        0,
        1,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "25 in 2025 against 14 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "25 in 2025 against 14 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       3742.0,
+       2927.0,
+       1690
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,690 people at the 4 operating mines Harum Energy has a stake in (1,338 at its equity share); the report counts 6,669 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,690 people at the 4 operating mines Harum Energy has a stake in (1,338 at its equity share); the report counts 6,669 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 4 of 4 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Barito Utara (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       8.21,
+       6.9
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Harum Energy's mines there account for 1,470 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Kartanegara employ about 8.2% of everyone working in the district; Harum Energy's mines there account for 1,470 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -4712,7 +5198,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -4726,7 +5212,9 @@
      "trend_turnover",
      "solar",
      "fatalities",
-     "peer_disclosure"
+     "peer_disclosure",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -4743,7 +5231,9 @@
      "peer_training",
      "fatalities",
      "transition",
-     "greenjobs"
+     "greenjobs",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -4787,7 +5277,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -4854,7 +5344,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -4868,6 +5359,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -4884,13 +5376,13 @@
         "n": 1,
         "x": "Indika Energy",
         "series": null,
-        "text": "Indika Energy: 38.3%, number 3 of the 6 companies that print the figure."
+        "text": "Indika Energy: 38.3%, number 4 of the 7 companies that print the figure."
        }
       ],
-      "reading": "Indika Energy: 38.3%, number 3 of the 6 companies that print the figure."
+      "reading": "Indika Energy: 38.3%, number 4 of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -4916,6 +5408,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -5226,7 +5722,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -5266,7 +5762,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -5284,7 +5780,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -5327,10 +5823,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -6137,7 +6633,7 @@
       "slot": 3,
       "values": [
        0,
-       3,
+       2,
        1
       ]
      }
@@ -6150,6 +6646,86 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       4306.0,
+       2668.0,
+       1627
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,627 people at the 1 operating mines Indika Energy has a stake in (1,468 at its equity share); the report counts 6,974 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,627 people at the 1 operating mines Indika Energy has a stake in (1,468 at its equity share); the report counts 6,974 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Paser (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       3.63
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Paser employ about 3.6% of everyone working in the district; Indika Energy's mines there account for 1,627 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Paser employ about 3.6% of everyone working in the district; Indika Energy's mines there account for 1,627 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -6190,7 +6766,7 @@
    2023,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -6205,7 +6781,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -6224,7 +6802,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -6267,7 +6847,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "2 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -6334,7 +6914,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -6348,6 +6929,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -6364,13 +6946,13 @@
         "n": 1,
         "x": "Indo Tambangraya Megah",
         "series": null,
-        "text": "Indo Tambangraya Megah: 28.8%, number 5 of the 6 companies that print the figure."
+        "text": "Indo Tambangraya Megah: 28.8%, number 6 of the 7 companies that print the figure."
        }
       ],
-      "reading": "Indo Tambangraya Megah: 28.8%, number 5 of the 6 companies that print the figure."
+      "reading": "Indo Tambangraya Megah: 28.8%, number 6 of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -6396,6 +6978,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -6706,7 +7292,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -6746,7 +7332,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -6764,7 +7350,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Environmental Supervisor; Wastewater Treatment Operational Officer (POPAL)",
       "quote": "Environmental Supervisor Certification",
       "ref": "Sustainability Report 2025, p. 174"
@@ -6807,10 +7393,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -7029,7 +7615,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "Outsourced and contractor workers: 671 in 2025, against 672 in 2023; permanent employees: 1,518 in 2025, against 1,883 in 2023.",
@@ -7346,18 +7936,106 @@
       "slot": 3,
       "values": [
        0,
-       2
+       1
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "31 in 2025 against 26 in 2023. Green-jobs datapoints: 2 in 2025."
+      "reading": "31 in 2025 against 26 in 2023. Green-jobs datapoints: 1 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1661.0,
+       671.0,
+       3816
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 3,816 people at the 6 operating mines Indo Tambangraya Megah has a stake in (3,701 at its equity share); the report counts 2,332 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 3,816 people at the 6 operating mines Indo Tambangraya Megah has a stake in (3,701 at its equity share); the report counts 2,332 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 6 of 6 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Timur (Kalimantan Timur)",
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Kutai Barat (Kalimantan Timur)",
+     "Tanah Laut (Kalimantan Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       11.55,
+       8.21,
+       6.9,
+       5.26,
+       2.53
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Indo Tambangraya Megah's mines there account for 452 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Indo Tambangraya Megah's mines there account for 452 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -7397,7 +8075,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -7410,7 +8088,9 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -7428,7 +8108,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_turnover"
+     "ts_turnover",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -7471,7 +8153,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -7528,7 +8210,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -7542,6 +8225,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -7556,7 +8240,7 @@
       "reading": "Resource Alam Indonesia's report does not print this figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -7582,6 +8266,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -7892,7 +8580,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -7932,7 +8620,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -7950,7 +8638,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -7993,10 +8681,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -8211,7 +8899,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 327 in 2025, against 360 in 2022.",
@@ -8529,6 +9221,88 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       732.0,
+       1190
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,190 people at the 3 operating mines Resource Alam Indonesia has a stake in (1,094 at its equity share); the report counts 732 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,190 people at the 3 operating mines Resource Alam Indonesia has a stake in (1,094 at its equity share); the report counts 732 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 3 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Timur (Kalimantan Timur)",
+     "Kutai Kartanegara (Kalimantan Timur)",
+     "Murung Raya (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       11.55,
+       8.21,
+       3.47
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Resource Alam Indonesia's mines there account for 0 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Timur employ about 11.6% of everyone working in the district; Resource Alam Indonesia's mines there account for 0 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -8578,7 +9352,7 @@
    2023,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -8591,7 +9365,9 @@
      "safety",
      "peer_disclosure",
      "ts_workers",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -8609,7 +9385,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -8652,7 +9430,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -8711,7 +9489,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -8725,6 +9504,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -8741,13 +9521,13 @@
         "n": 1,
         "x": "Mitrabara Adiperdana",
         "series": null,
-        "text": "Mitrabara Adiperdana: 0.0%, the lowest of the 6 companies that print the figure."
+        "text": "Mitrabara Adiperdana: 0.0%, the lowest of the 7 companies that print the figure."
        }
       ],
-      "reading": "Mitrabara Adiperdana: 0.0%, the lowest of the 6 companies that print the figure."
+      "reading": "Mitrabara Adiperdana: 0.0%, the lowest of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -8773,6 +9553,10 @@
      {
       "label": "Bukit Asam: Sustainability Report 2025, p. 277, 279",
       "url": "https://www.ptba.co.id/api/storage/1777867322717-3e552c5e-ca4f-467a-aa1f-d4ad6d1bcc72.pdf#page=277"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -9083,7 +9867,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -9123,7 +9907,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -9141,7 +9925,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -9184,10 +9968,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -9403,7 +10187,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 573 in 2025, against 441 in 2023.",
@@ -9685,6 +10473,84 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1217.0,
+       739
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 739 people at the 1 operating mines Mitrabara Adiperdana has a stake in (739 at its equity share); the report counts 1,217 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 739 people at the 1 operating mines Mitrabara Adiperdana has a stake in (739 at its equity share); the report counts 1,217 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Malinau (Kalimantan Utara)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       2.31
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Malinau employ about 2.3% of everyone working in the district; Mitrabara Adiperdana's mines there account for 739 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Malinau employ about 2.3% of everyone working in the district; Mitrabara Adiperdana's mines there account for 739 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -9729,7 +10595,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -9744,7 +10610,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -9763,7 +10631,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -9806,7 +10676,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -9873,7 +10743,8 @@
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -9887,6 +10758,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -9901,15 +10773,15 @@
       "pins": [
        {
         "n": 1,
-        "x": "Bukit Asam",
+        "x": "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
         "series": null,
-        "text": "Bukit Asam: 78.7%, the highest of the 6 companies that print the figure."
+        "text": "Bukit Asam: 78.7%, the highest of the 7 companies that print the figure."
        }
       ],
-      "reading": "Bukit Asam: 78.7%, the highest of the 6 companies that print the figure."
+      "reading": "Bukit Asam: 78.7%, the highest of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
      {
@@ -9935,6 +10807,10 @@
      {
       "label": "Mitrabara Adiperdana: Sustainability Report 2025, p. 56, 57",
       "url": "https://cms.mitrabaraadiperdana.co.id/storage/files/FINAL%20MITRABARA%20SR%202025%20LAYOUT%20WEB-2.pdf#page=56"
+     },
+     {
+      "label": "Golden Eagle Energy: Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
      }
     ]
    },
@@ -10245,7 +11121,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -10285,7 +11161,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -10303,7 +11179,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "East Block Environment Quality Control Sub-Section Head",
       "quote": "East Block Environment Quality Control Sub-Section Head",
       "ref": "Sustainability Report 2025, p. 426"
@@ -10346,10 +11222,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -10572,7 +11448,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "Outsourced and contractor workers: 6,498 in 2025, against 12,458 in 2022; permanent employees: 1,679 in 2025, against 1,599 in 2022.",
@@ -10996,21 +11876,103 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1,
-       1,
-       1
+       0,
+       0,
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "29 in 2025 against 27 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "29 in 2025 against 27 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1759.0,
+       6498.0,
+       2184
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,184 people at the 2 operating mines Bukit Asam has a stake in (1,958 at its equity share); the report counts 8,257 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,184 people at the 2 operating mines Bukit Asam has a stake in (1,958 at its equity share); the report counts 8,257 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 2 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Muara Enim (Sumatera Selatan)",
+     "Kota Samarinda (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       1.59,
+       0.92
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Muara Enim employ about 1.6% of everyone working in the district; Bukit Asam's mines there account for 1,722 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Muara Enim employ about 1.6% of everyone working in the district; Bukit Asam's mines there account for 1,722 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -11060,7 +12022,7 @@
    2023,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -11072,7 +12034,9 @@
      "safety",
      "ts_workers",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -11088,7 +12052,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -11130,7 +12096,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -11188,7 +12154,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -11206,7 +12172,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -11249,10 +12215,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -11468,7 +12434,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 27,043 in 2025, against 27,125 in 2024.",
@@ -11522,7 +12492,7 @@
       "label": "Women, % of management",
       "slot": 2,
       "values": [
-       20.0,
+       null,
        8.99,
        9.45
       ]
@@ -11531,7 +12501,7 @@
     "method": "As printed, or calculated from the report's own table of employees by gender and level. Mid-level and above counts as management.",
     "lenses": {
      "workforce": {
-      "reading": "Women: 3.6% in 2025, against 3.3% in 2024; in management: 9.4% in 2025, against 20.0% in 2023."
+      "reading": "Women: 3.6% in 2025, against 3.3% in 2024; in management: 9.4% in 2025, against 9.0% in 2024."
      }
     },
     "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
@@ -11543,10 +12513,6 @@
      {
       "label": "Sustainability Report 2024, p. 224",
       "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
-     },
-     {
-      "label": "Sustainability Report 2023, p. 206",
-      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
      }
     ]
    },
@@ -11717,11 +12683,6 @@
     "conflicts": [],
     "restated": [
      {
-      "name": "Women, % of management",
-      "year": 2024,
-      "detail": "8.99 in 2024 against 20 in 2023: a change of -55%. A change this large often means the report counted differently."
-     },
-     {
       "name": "Employee turnover",
       "year": 2025,
       "detail": "7.09 in 2025 against 2.2 in 2023: a change of 222%. A change this large often means the report counted differently."
@@ -11736,7 +12697,7 @@
     "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
     "lenses": {
      "disclosure": {
-      "reading": "2 of 2 yearly totals tie. 3 year-on-year moves of half or more."
+      "reading": "2 of 2 yearly totals tie. 2 year-on-year moves of half or more."
      }
     },
     "sources": [
@@ -11749,8 +12710,8 @@
       "url": "https://www.unitedtractors.com/wp-content/uploads/2025/04/SRUnitedTractors2024.pdf#page=224"
      },
      {
-      "label": "Sustainability Report 2023, p. 206, 217",
-      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=206"
+      "label": "Sustainability Report 2023, p. 217",
+      "url": "https://unitedtractors.com/wp-content/uploads/2024/08/SR-UnitedTractors-2023-Final.pdf#page=217"
      }
     ],
     "caveat": null
@@ -11771,7 +12732,7 @@
       "label": "All datapoints",
       "slot": 1,
       "values": [
-       16,
+       15,
        16,
        19
       ]
@@ -11781,8 +12742,8 @@
       "label": "Green-jobs datapoints",
       "slot": 3,
       "values": [
-       1,
-       1,
+       0,
+       0,
        0
       ]
      }
@@ -11790,11 +12751,93 @@
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "19 in 2025 against 16 in 2023. Green-jobs datapoints: 0 in 2025."
+      "reading": "19 in 2025 against 15 in 2023. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       38775.0,
+       2468
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,468 people at the 8 operating mines United Tractors has a stake in (2,130 at its equity share); the report counts 38,775 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,468 people at the 8 operating mines United Tractors has a stake in (2,130 at its equity share); the report counts 38,775 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 8 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Kapuas (Kalimantan Tengah)",
+     "Banjar (Kalimantan Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       0.81,
+       0.7
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; United Tractors's mines there account for 563 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; United Tractors's mines there account for 563 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -11839,7 +12882,7 @@
    2022,
    2024
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -11850,6 +12893,7 @@
      "structure",
      "safety",
      "ts_workers",
+     "ts_outsourced",
      "ts_turnover",
      "ts_fatal"
     ]
@@ -11884,8 +12928,8 @@
   "headline": [
    {
     "label": "Outsourced and contractor workers",
-    "value": "Not printed",
-    "note": "2024 report",
+    "value": "0%",
+    "note": "of all workers, 2024 · 0 people",
     "lens": "investor"
    },
    {
@@ -11902,13 +12946,13 @@
    },
    {
     "label": "Datapoints disclosed",
-    "value": "22 of 48",
+    "value": "23 of 48",
     "note": "2024 report",
     "lens": "disclosure"
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "2 of 8",
+    "value": "1 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -11921,7 +12965,8 @@
     "unit": "People",
     "x": [
      "Permanent employees",
-     "Fixed-term employees"
+     "Fixed-term employees",
+     "Outsourced and contractor workers"
     ],
     "series": [
      {
@@ -11930,14 +12975,15 @@
       "slot": 1,
       "values": [
        15263.0,
-       274.0
+       274.0,
+       0.0
       ]
      }
     ],
     "method": "Permanent employees, fixed-term employees and workers who are not employees (outsourced, subcontractor or third-party workers), as the report prints them at year end. The shares in the marks are calculated from these figures.",
     "lenses": {
      "investor": {
-      "reading": "The report does not print how many outsourced or contractor workers the company uses."
+      "reading": "The report prints no outsourced or contractor workers."
      },
      "workforce": {
       "pins": [
@@ -11966,7 +13012,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -11984,7 +13030,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Deputy Director ESG; General Manager ESG; General Manager ESG Financing Development; ESG PMO and Business Portfolios Manager",
       "quote": "Achmad Zulfikar Khomaini Manajer PMO ESG dan Portfolio Bisnis ESG PMO and Business Portfolios Manager",
       "ref": "Sustainability Report 2024, p. 57"
@@ -12027,10 +13073,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "2 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "1 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -12192,10 +13238,10 @@
       "label": "Datapoints",
       "slot": 1,
       "values": [
-       17,
+       18,
        1,
        2,
-       24,
+       23,
        4
       ]
      }
@@ -12203,7 +13249,7 @@
     "method": "Each report is read twice, once from the page text and once from the page image, and each figure is then checked against the page: the quote must be on the page and the year column must be the reporting year. A reviewer has not yet looked at any of these rows.",
     "lenses": {
      "disclosure": {
-      "reading": "17 of 48 datapoints were read the same way twice; 24 were not found."
+      "reading": "18 of 48 datapoints were read the same way twice; 23 were not found."
      }
     },
     "sources": [],
@@ -12246,21 +13292,25 @@
       "slot": 3,
       "values": [
        null,
-       null,
-       null
+       0.0,
+       0.0
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
-      "reading": "permanent employees: 15,263 in 2024, against 15,069 in 2022.",
+      "reading": "Outsourced and contractor workers: 0 in 2024, against 0 in 2023; permanent employees: 15,263 in 2024, against 15,069 in 2022.",
       "emph": [
        "out"
       ]
      },
      "workforce": {
-      "reading": "permanent employees: 15,263 in 2024, against 15,069 in 2022.",
+      "reading": "Outsourced and contractor workers: 0 in 2024, against 0 in 2023; permanent employees: 15,263 in 2024, against 15,069 in 2022.",
       "emph": [
        "perm",
        "fixed"
@@ -12274,8 +13324,53 @@
       "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=29"
      },
      {
-      "label": "Sustainability Report 2023, p. 31",
+      "label": "Sustainability Report 2023, p. 31, 32",
       "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=31"
+     },
+     {
+      "label": "Sustainability Report 2022, p. 100",
+      "url": "https://bumainternational.com/attachment/NQFrdIA2QA3.pdf#page=100"
+     }
+    ]
+   },
+   {
+    "id": "ts_outsourced",
+    "title": "Outsourced and contractor workers as a share of all workers",
+    "kind": "line",
+    "unit": "% of all workers",
+    "x": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "key": "s",
+      "label": "% of all workers",
+      "slot": 3,
+      "values": [
+       null,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "Workers who are not employees divided by employees plus those workers, each as printed in the same year's report. Not calculated for a year missing either figure.",
+    "lenses": {
+     "investor": {
+      "reading": "0.0% in 2024, against 0.0% in 2023."
+     }
+    },
+    "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
+    "sources": [
+     {
+      "label": "Sustainability Report 2024, p. 29, 121",
+      "url": "https://bumainternational.com/attachment/1tJdojuubCEGNXr5B1Jy6.pdf#page=29"
+     },
+     {
+      "label": "Sustainability Report 2023, p. 32, 204",
+      "url": "https://bumainternational.com/attachment/HltcGtUcA7TcyrV9j.pdf#page=32"
      },
      {
       "label": "Sustainability Report 2022, p. 100",
@@ -12529,8 +13624,8 @@
       "slot": 1,
       "values": [
        25,
-       23,
-       22
+       24,
+       23
       ]
      },
      {
@@ -12540,14 +13635,14 @@
       "values": [
        0,
        0,
-       2
+       1
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "22 in 2024 against 25 in 2022. Green-jobs datapoints: 2 in 2024."
+      "reading": "23 in 2024 against 25 in 2022. Green-jobs datapoints: 1 in 2024."
      }
     },
     "sources": [],
@@ -12596,7 +13691,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -12609,7 +13704,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -12625,7 +13722,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -12667,7 +13766,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -12735,7 +13834,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -12753,7 +13852,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Energy Manager; Technical Energy Auditor",
       "quote": "personnel of AlamTri and its subsidiaries have obtained certification as energy managers. At MC and MSW, designated personnel have also been certified as technical energy auditors",
       "ref": "Sustainability Report 2025, p. 123"
@@ -12796,10 +13895,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -13026,7 +14125,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "Outsourced and contractor workers: 2,299 in 2025, against 1,718 in 2022; permanent employees: 11,030 in 2025, against 14,189 in 2023.",
@@ -13441,20 +14544,104 @@
       "slot": 3,
       "values": [
        0,
-       1,
-       1,
-       1
+       0,
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "23 in 2025 against 21 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "23 in 2025 against 21 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       12721.0,
+       2299.0,
+       1069
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Resources Indonesia has a stake in (896 at its equity share); the report counts 15,020 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Resources Indonesia has a stake in (896 at its equity share); the report counts 15,020 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 5 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Mahakam Ulu (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       3.47,
+       0.52
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Resources Indonesia's mines there account for 104 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Resources Indonesia's mines there account for 104 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -13504,7 +14691,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -13516,7 +14703,9 @@
      "safety",
      "ts_workers",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -13532,7 +14721,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -13574,7 +14765,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -13642,7 +14833,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -13660,7 +14851,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Department Head - Environment; Section Head - Rehabilitation & Reclamation",
       "quote": "Kepala Seksi Rehabilitation & Reclamation",
       "ref": "Sustainability Report 2025, p. 171"
@@ -13703,10 +14894,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": null,
@@ -13933,7 +15124,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 609 in 2025, against 293 in 2022.",
@@ -14296,19 +15491,103 @@
       "values": [
        0,
        0,
-       1,
-       1
+       0,
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "22 in 2025 against 8 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "22 in 2025 against 8 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       1743.0,
+       808.0,
+       1069
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Minerals Indonesia has a stake in (1,069 at its equity share); the report counts 2,551 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 1,069 people at the 5 operating mines Alamtri Minerals Indonesia has a stake in (1,069 at its equity share); the report counts 2,551 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 2 of 5 operating mines carry a GEM model estimate rather than a reported figure; 3 mines with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Mahakam Ulu (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       6.9,
+       3.47,
+       0.52
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Minerals Indonesia's mines there account for 104 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Utara employ about 6.9% of everyone working in the district; Alamtri Minerals Indonesia's mines there account for 104 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -14358,7 +15637,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -14371,7 +15650,9 @@
      "ts_workers",
      "ts_outsourced",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -14387,7 +15668,9 @@
      "ts_women",
      "ts_training",
      "ts_turnover",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -14429,7 +15712,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -14487,7 +15770,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -14505,7 +15788,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -14548,10 +15831,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -14771,7 +16054,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "Outsourced and contractor workers: 905 in 2024, against 1,512 in 2023; permanent employees: 4,717 in 2025, against 3,246 in 2022.",
@@ -15209,6 +16496,84 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       11271.0,
+       226
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 226 people at the 1 operating mines Petrosea has a stake in (226 at its equity share); the report counts 11,271 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 226 people at the 1 operating mines Petrosea has a stake in (226 at its equity share); the report counts 11,271 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Kutai Barat (Kalimantan Timur)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       5.26
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Kutai Barat employ about 5.3% of everyone working in the district; Petrosea's mines there account for 226 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Kutai Barat employ about 5.3% of everyone working in the district; Petrosea's mines there account for 226 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -15258,7 +16623,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -15324,7 +16689,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "1 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -15382,7 +16747,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -15400,7 +16765,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Sustainability Officer",
       "quote": "The Company continues to broaden the knowledge of its sustainability officers to foster best practices in implementing",
       "ref": "Sustainability Report 2025, p. 42"
@@ -15443,10 +16808,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      },
      "disclosure": {
-      "reading": "1 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. SANARA matched roles the report names to the national list of green occupations; the company does not call them green."
      }
     },
     "caveat": "The two readings did not agree on the roles named; treat the match as provisional.",
@@ -15865,14 +17230,14 @@
        0,
        0,
        0,
-       1
+       0
       ]
      }
     ],
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "17 in 2025 against 6 in 2022. Green-jobs datapoints: 1 in 2025."
+      "reading": "17 in 2025 against 6 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
@@ -15926,7 +17291,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -15935,7 +17300,9 @@
     "question": "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?",
     "charts": [
      "safety",
-     "ts_workers"
+     "ts_workers",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -15948,7 +17315,9 @@
      "greenjobs",
      "ts_workers",
      "ts_women",
-     "ts_training"
+     "ts_training",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -15990,7 +17359,7 @@
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -16003,7 +17372,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -16021,7 +17390,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -16064,10 +17433,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -16285,7 +17654,11 @@
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 3,565 in 2024, against 47 in 2022.",
@@ -16549,6 +17922,90 @@
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       11641.0,
+       335
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 335 people at the 2 operating mines Petrindo Jaya Kreasi has a stake in (335 at its equity share); the report counts 11,641 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 335 people at the 2 operating mines Petrindo Jaya Kreasi has a stake in (335 at its equity share); the report counts 11,641 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 2 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Barito Timur (Kalimantan Tengah)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Murung Raya (Kalimantan Tengah)",
+     "Barito Selatan (Kalimantan Tengah)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.51,
+       6.9,
+       3.47,
+       2.84
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Barito Timur employ about 7.5% of everyone working in the district; Petrindo Jaya Kreasi's mines there account for 112 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Barito Timur employ about 7.5% of everyone working in the district; Petrindo Jaya Kreasi's mines there account for 112 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -16598,7 +18055,7 @@
    2022,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -16609,7 +18066,9 @@
      "structure",
      "safety",
      "ts_workers",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -16624,7 +18083,9 @@
      "ts_workers",
      "ts_women",
      "ts_training",
-     "ts_fatal"
+     "ts_fatal",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -16642,8 +18103,8 @@
   "headline": [
    {
     "label": "Outsourced and contractor workers",
-    "value": "Not printed",
-    "note": "2025 report",
+    "value": "55%",
+    "note": "of all workers, 2025 · 2,491 people",
     "lens": "investor"
    },
    {
@@ -16660,13 +18121,13 @@
    },
    {
     "label": "Datapoints disclosed",
-    "value": "24 of 48",
+    "value": "25 of 48",
     "note": "2025 report",
     "lens": "disclosure"
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
@@ -16679,7 +18140,8 @@
     "unit": "People",
     "x": [
      "Permanent employees",
-     "Fixed-term employees"
+     "Fixed-term employees",
+     "Outsourced and contractor workers"
     ],
     "series": [
      {
@@ -16688,14 +18150,23 @@
       "slot": 1,
       "values": [
        1427.0,
-       589.0
+       589.0,
+       2491.0
       ]
      }
     ],
     "method": "Permanent employees, fixed-term employees and workers who are not employees (outsourced, subcontractor or third-party workers), as the report prints them at year end. The shares in the marks are calculated from these figures.",
     "lenses": {
      "investor": {
-      "reading": "The report does not print how many outsourced or contractor workers the company uses."
+      "pins": [
+       {
+        "n": 1,
+        "x": "Outsourced and contractor workers",
+        "series": null,
+        "text": "2,491 outsourced and contractor workers against 2,016 employees: 55.3% of everyone the report counts."
+       }
+      ],
+      "reading": "Outsourced and contractor workers are 55.3% of all workers in 2025."
      },
      "workforce": {
       "pins": [
@@ -16711,7 +18182,7 @@
     },
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 84",
+      "label": "Sustainability Report 2025, p. 84, 89",
       "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2025.pdf#page=84"
      }
     ],
@@ -16724,7 +18195,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -16742,7 +18213,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -16785,10 +18256,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -16945,10 +18416,10 @@
       "label": "Datapoints",
       "slot": 1,
       "values": [
-       18,
+       19,
        1,
        3,
-       22,
+       21,
        4
       ]
      }
@@ -16956,7 +18427,7 @@
     "method": "Each report is read twice, once from the page text and once from the page image, and each figure is then checked against the page: the quote must be on the page and the year column must be the reporting year. A reviewer has not yet looked at any of these rows.",
     "lenses": {
      "disclosure": {
-      "reading": "18 of 48 datapoints were read the same way twice; 22 were not found."
+      "reading": "19 of 48 datapoints were read the same way twice; 21 were not found."
      }
     },
     "sources": [],
@@ -16981,7 +18452,7 @@
       "values": [
        2484.0,
        1840.0,
-       29.0,
+       null,
        1427.0
       ]
      },
@@ -16992,7 +18463,7 @@
       "values": [
        488.0,
        528.0,
-       8.0,
+       null,
        589.0
       ]
      },
@@ -17004,11 +18475,15 @@
        null,
        null,
        null,
-       null
+       2491.0
       ]
      }
     ],
-    "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
+    "totalOf": [
+     "perm",
+     "fixed"
+    ],
+    "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
     "lenses": {
      "investor": {
       "reading": "permanent employees: 1,427 in 2025, against 2,484 in 2022.",
@@ -17027,12 +18502,8 @@
     "caveat": "Each year as that year's report prints it. A report can change what it counts from one year to the next (all employees or permanent employees only, the group or the parent company); the figures table shows each value with its page.",
     "sources": [
      {
-      "label": "Sustainability Report 2025, p. 84",
+      "label": "Sustainability Report 2025, p. 84, 89",
       "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2025.pdf#page=84"
-     },
-     {
-      "label": "Sustainability Report 2024, p. 92",
-      "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2024.pdf#page=92"
      },
      {
       "label": "Sustainability Report 2023, p. 73",
@@ -17240,12 +18711,6 @@
      },
      {
       "name": "Permanent plus fixed-term, against total employees",
-      "year": 2024,
-      "result": "Does not tie",
-      "detail": "29 + 8 = 37; total printed 2,013"
-     },
-     {
-      "name": "Permanent plus fixed-term, against total employees",
       "year": 2025,
       "result": "Ties",
       "detail": "1,427 + 589 = 2,016; total printed 2,016"
@@ -17263,7 +18728,7 @@
     "method": "Arithmetic: permanent plus fixed-term employees set against the printed total for the same year. Large moves: a figure that changes by half or more from one report to the next, listed under restated. Neither says which figure is right.",
     "lenses": {
      "disclosure": {
-      "reading": "3 of 4 yearly totals tie. 1 year-on-year moves of half or more."
+      "reading": "3 of 3 yearly totals tie. 1 year-on-year moves of half or more."
      }
     },
     "sources": [
@@ -17272,7 +18737,7 @@
       "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2025.pdf#page=84"
      },
      {
-      "label": "Sustainability Report 2024, p. 87, 92, 471",
+      "label": "Sustainability Report 2024, p. 87",
       "url": "https://dssa.co.id/documents/Annual_Report_DSSA_2024.pdf#page=87"
      },
      {
@@ -17305,8 +18770,8 @@
       "values": [
        17,
        20,
-       22,
-       24
+       20,
+       25
       ]
      },
      {
@@ -17324,11 +18789,99 @@
     "method": "For each year's report, the number of datapoints for which the reading found a figure, a yes or no, or a described policy. Not found is not the same as absent.",
     "lenses": {
      "disclosure": {
-      "reading": "24 in 2025 against 17 in 2022. Green-jobs datapoints: 0 in 2025."
+      "reading": "25 in 2025 against 17 in 2022. Green-jobs datapoints: 0 in 2025."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       2016.0,
+       2491.0,
+       2994
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 2,994 people at the 6 operating mines Dian Swastatika Sentosa has a stake in (1,830 at its equity share); the report counts 4,507 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 2,994 people at the 6 operating mines Dian Swastatika Sentosa has a stake in (1,830 at its equity share); the report counts 4,507 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 5 of 6 operating mines carry a GEM model estimate rather than a reported figure; 1 mine with no figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Tanah Bumbu (Kalimantan Selatan)",
+     "Barito Utara (Kalimantan Tengah)",
+     "Gunung Mas (Kalimantan Tengah)",
+     "Musi Banyuasin (Sumatera Selatan)",
+     "Bungo (Jambi)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       7.11,
+       6.9,
+       2.43,
+       0.7,
+       0.54
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Dian Swastatika Sentosa's mines there account for 1,957 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Tanah Bumbu employ about 7.1% of everyone working in the district; Dian Swastatika Sentosa's mines there account for 1,957 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [
@@ -17378,7 +18931,7 @@
    2025,
    2025
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "definitions": "2.1 draft",
   "lenses": [
    {
@@ -17386,9 +18939,12 @@
     "name": "Investor",
     "question": "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?",
     "charts": [
+     "structure",
      "peer_outsourced",
      "safety",
-     "peer_disclosure"
+     "peer_disclosure",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -17396,12 +18952,15 @@
     "name": "Workforce",
     "question": "Who does the work, on what terms, and how are they being prepared for change?",
     "charts": [
+     "structure",
      "terms",
      "peer_women",
      "peer_women_mgmt",
      "peer_training",
      "safety",
-     "greenjobs"
+     "greenjobs",
+     "gem_workforce",
+     "district_exposure"
     ]
    },
    {
@@ -17418,8 +18977,8 @@
   "headline": [
    {
     "label": "Outsourced and contractor workers",
-    "value": "Not printed",
-    "note": "2025 report",
+    "value": "72%",
+    "note": "of all workers, 2025 · 390 people",
     "lens": "investor"
    },
    {
@@ -17436,25 +18995,67 @@
    },
    {
     "label": "Datapoints disclosed",
-    "value": "16 of 48",
+    "value": "17 of 48",
     "note": "median of 10 coal companies: 22.5",
     "lens": "disclosure"
    },
    {
     "label": "Green-jobs datapoints disclosed",
-    "value": "0 of 8",
+    "value": "0 of 7",
     "note": "no job is labelled green",
     "lens": "disclosure"
    }
   ],
   "charts": [
    {
+    "id": "structure",
+    "title": "Who the work depends on, 2025",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Outsourced and contractor workers"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       390.0
+      ]
+     }
+    ],
+    "method": "Permanent employees, fixed-term employees and workers who are not employees (outsourced, subcontractor or third-party workers), as the report prints them at year end. The shares in the marks are calculated from these figures.",
+    "lenses": {
+     "investor": {
+      "pins": [
+       {
+        "n": 1,
+        "x": "Outsourced and contractor workers",
+        "series": null,
+        "text": "390 outsourced and contractor workers against 153 employees: 71.8% of everyone the report counts."
+       }
+      ],
+      "reading": "Outsourced and contractor workers are 71.8% of all workers in 2025."
+     },
+     "workforce": {}
+    },
+    "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 199",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
+     }
+    ],
+    "caveat": null
+   },
+   {
     "id": "peer_outsourced",
     "title": "Outsourced and contractor workers as a share of all workers, 2025",
     "kind": "hbars",
     "unit": "% of all workers",
     "x": [
-     "Bukit Asam",
+     "Bukit Asam (the 2025 report restates 2024 outsourced workers to 5,333 (the 2024 report printed 15,351))",
+     "Golden Eagle Energy (includes interns)",
      "Harum Energy",
      "Indika Energy",
      "Adaro Andalan Indonesia",
@@ -17468,6 +19069,7 @@
       "slot": 1,
       "values": [
        78.7,
+       71.82,
        43.89,
        38.26,
        32.54,
@@ -17479,12 +19081,24 @@
     "method": "Workers who are not employees divided by employees plus those workers, each as printed in the company's own report. The categories counted as not employees differ between reports (outsourced staff, subcontractors, business partners).",
     "lenses": {
      "investor": {
-      "reading": "Golden Eagle Energy's report does not print this figure."
+      "pins": [
+       {
+        "n": 1,
+        "x": "Golden Eagle Energy (includes interns)",
+        "series": null,
+        "text": "Golden Eagle Energy: 71.8%, number 2 of the 7 companies that print the figure."
+       }
+      ],
+      "reading": "Golden Eagle Energy: 71.8%, number 2 of the 7 companies that print the figure."
      }
     },
-    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia, Golden Eagle Energy. Bumi Resources is held out until its mining subsidiaries are read.",
+    "caveat": "Not printed by: Bayan Resources, Golden Energy Mines, Resource Alam Indonesia. Bumi Resources is held out until its mining subsidiaries are read.",
     "badge": "Calculated",
     "sources": [
+     {
+      "label": "Sustainability Report 2025, p. 199, 237",
+      "url": "https://www.go-eagle.co.id/cfind/source/files/laporan-tahunan/smmt---annual-report-2025.pdf#page=199"
+     },
      {
       "label": "Adaro Andalan Indonesia: Sustainability Report 2025, p. 101, 103",
       "url": "https://adaroindonesia.com/app/webroot/upload/files/laporan_keberlanjutan/AADI%20Sustainability%20Report%202025.pdf#page=101"
@@ -17818,7 +19432,7 @@
        22.0,
        22.0,
        17.0,
-       16.0,
+       17.0,
        13.0
       ]
      }
@@ -17831,10 +19445,10 @@
         "n": 1,
         "x": "Golden Eagle Energy",
         "series": null,
-        "text": "Golden Eagle Energy: 16 of 48. The median of the 10 companies is 22.5."
+        "text": "Golden Eagle Energy: 17 of 48. The median of the 10 companies is 22.5."
        }
       ],
-      "reading": "Golden Eagle Energy: 16 of 48. The median of the 10 companies is 22.5."
+      "reading": "Golden Eagle Energy: 17 of 48. The median of the 10 companies is 22.5."
      },
      "disclosure": {
       "pins": [
@@ -17842,10 +19456,10 @@
         "n": 1,
         "x": "Golden Eagle Energy",
         "series": null,
-        "text": "Golden Eagle Energy: 16 of 48. The median of the 10 companies is 22.5."
+        "text": "Golden Eagle Energy: 17 of 48. The median of the 10 companies is 22.5."
        }
       ],
-      "reading": "Golden Eagle Energy: 16 of 48. The median of the 10 companies is 22.5."
+      "reading": "Golden Eagle Energy: 17 of 48. The median of the 10 companies is 22.5."
      }
     },
     "caveat": "The count for Indika Energy includes datapoints added from a longer reading of the report; the others rest on the first reading alone. Bumi Resources is held out until its mining subsidiaries are read.",
@@ -17858,7 +19472,7 @@
     "unit": "",
     "x": [],
     "series": [],
-    "method": "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+    "method": "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
     "rows": [
      {
       "id": "G05",
@@ -17876,7 +19490,7 @@
      },
      {
       "id": "G07",
-      "name": "Green job titles named",
+      "name": "Roles matching green occupations (SANARA's match; not labelled green by the company)",
       "answer": "Not found in the report",
       "quote": null,
       "ref": null
@@ -17919,10 +19533,10 @@
     ],
     "lenses": {
      "workforce": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      },
      "disclosure": {
-      "reading": "0 of 8 green-jobs datapoints are disclosed. The report labels no job or headcount as green."
+      "reading": "0 of 7 green-jobs datapoints are disclosed by the company. The report labels no job or headcount as green. No role the report names matches the national list of green occupations."
      }
     },
     "caveat": null,
@@ -18079,10 +19693,10 @@
       "label": "Datapoints",
       "slot": 1,
       "values": [
-       11,
+       12,
        1,
        2,
-       30,
+       29,
        4
       ]
      }
@@ -18090,11 +19704,91 @@
     "method": "Each report is read twice, once from the page text and once from the page image, and each figure is then checked against the page: the quote must be on the page and the year column must be the reporting year. A reviewer has not yet looked at any of these rows.",
     "lenses": {
      "disclosure": {
-      "reading": "11 of 48 datapoints were read the same way twice; 30 were not found."
+      "reading": "12 of 48 datapoints were read the same way twice; 29 were not found."
      }
     },
     "sources": [],
     "caveat": null
+   },
+   {
+    "id": "gem_workforce",
+    "title": "The report's workforce against an outside estimate of the workforce at its mines",
+    "kind": "hbars",
+    "unit": "People",
+    "x": [
+     "Employees, 2025 report",
+     "Contractor workers, 2025 report",
+     "Workers at its mines, GEM estimate"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "People",
+      "slot": 1,
+      "values": [
+       153.0,
+       390.0,
+       239
+      ]
+     }
+    ],
+    "badge": "Outside estimate",
+    "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+    "lenses": {
+     "investor": {
+      "reading": "GEM puts 239 people at the 1 operating mines Golden Eagle Energy has a stake in (201 at its equity share); the report counts 543 employees and contractor workers."
+     },
+     "workforce": {
+      "reading": "GEM puts 239 people at the 1 operating mines Golden Eagle Energy has a stake in (201 at its equity share); the report counts 543 employees and contractor workers."
+     }
+    },
+    "caveat": "Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures 1 of 1 operating mines carry a GEM model estimate rather than a reported figure.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     }
+    ]
+   },
+   {
+    "id": "district_exposure",
+    "title": "How much of the work in each district comes from coal mines",
+    "kind": "hbars",
+    "unit": "% of district employment",
+    "x": [
+     "Musi Rawas (Sumatera Selatan)"
+    ],
+    "series": [
+     {
+      "key": "x",
+      "label": "% of district employment",
+      "slot": 1,
+      "values": [
+       0.58
+      ]
+     }
+    ],
+    "badge": "Calculated",
+    "method": "For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas (2025). A mine listed in several districts is split evenly between them.",
+    "lenses": {
+     "investor": {
+      "reading": "Coal mines in Musi Rawas employ about 0.6% of everyone working in the district; Golden Eagle Energy's mines there account for 239 of those workers."
+     },
+     "workforce": {
+      "reading": "Coal mines in Musi Rawas employ about 0.6% of everyone working in the district; Golden Eagle Energy's mines there account for 239 of those workers."
+     }
+    },
+    "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs.",
+    "sources": [
+     {
+      "label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+      "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"
+     },
+     {
+      "label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)",
+      "url": "https://webapi.bps.go.id/developer/"
+     }
+    ]
    }
   ],
   "heldBack": [

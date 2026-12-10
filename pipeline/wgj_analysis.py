@@ -21,6 +21,10 @@ OUT = ROOT / "lib" / "wgj" / "analysis.json"
 PEER_YEAR = 2025                                       # the year every company in the peer group has a report for
 NOT_APPLICABLE = {"G14a", "G14b"}                       # banks only
 GREEN = ["G05", "G06", "G07", "G08", "G09", "G12", "G15", "G16"]
+# G07 is SANARA's match of roles the report names against the national green-occupation list, not something the company
+# labels green, so it is shown in the table but not counted as a green-jobs datapoint the company discloses
+GREEN_OWN = [k for k in GREEN if k != "G07"]
+G07_NAME = "Roles matching green occupations (SANARA's match; not labelled green by the company)"
 LENSES = [("investor", "Investor", "How far does the company depend on contract and outsourced labour, and how far has its shift away from coal gone?"),
           ("workforce", "Workforce", "Who does the work, on what terms, and how are they being prepared for change?"),
           ("disclosure", "Disclosure quality", "What do the reports print about jobs, and what do they leave out?")]
@@ -52,6 +56,13 @@ def load_all():
                 "disclosed": str(d["Disclosure Status"] or "").startswith("Disclosed")}
         for (t, y), rows_ in byyear.items():
             out.setdefault(t, {})[y] = rows_; files.setdefault(t, {})[y] = pathlib.Path(f).name
+    # values a page check found to be misread: kept out of every chart, with the reason (companies.json "rejected")
+    C = json.loads((TAX / "companies.json").read_text())
+    for t, years in C.get("rejected", {}).items():
+        for y, ids in years.items():
+            for k, why in ids.items():
+                r = out.get(t, {}).get(int(y), {}).get(k)
+                if r: r.update(disclosed=False, status="Rejected on page check", note=why)
     return out, files
 
 
@@ -115,14 +126,14 @@ def build_company(t, qc, C, peers, reading, allyears):
         if k == "G07" and quote:                        # the role, not the person: a quote from an organisation chart starts with the holder's name
             first = clean(r["value"]).split(";")[0].strip(); i = quote.rfind(first)
             if i > 0: quote = quote[i:]
-        return {"id": k, "name": r["name"], "answer": answer(k, r), "quote": quote,
+        return {"id": k, "name": G07_NAME if k == "G07" else r["name"], "answer": answer(k, r), "quote": quote,
                 "ref": f"{doc}, p. {r['page']}" if r["disclosed"] and r["page"] else None}
 
     emp, perm, fixed, outs = num(q, "G10"), num(q, "J01"), num(q, "J02"), num(q, "J03")
     women, wmgmt, train = num(q, "I01"), num(q, "I02"), num(q, "T01")
     applicable = [k for k in q if k not in NOT_APPLICABLE]
     disclosed = sum(1 for k in applicable if q[k]["disclosed"])
-    green = sum(1 for k in GREEN if q[k]["disclosed"])
+    green = sum(1 for k in GREEN_OWN if q[k]["disclosed"])
     def dcount(tk, y=None):
         rows_ = allyears[tk][y or PEER_YEAR]; return sum(1 for k in rows_ if k not in NOT_APPLICABLE and rows_[k]["disclosed"])
     med = statistics.median(dcount(p) for p in peers)
@@ -192,8 +203,9 @@ def build_company(t, qc, C, peers, reading, allyears):
         add({"id": cid, "title": title, "kind": "table", "unit": "", "x": [], "series": [], "method": method, "rows": [row(cid, k) for k in keys], "lenses": lenses, "caveat": caveat})
     g7 = q["G07"]
     table("greenjobs", "What the report says about green jobs", GREEN,
-          "The eight datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term. Roles under 'Green job titles named' are SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
-          {k: {"reading": f"{green} of 8 green-jobs datapoints are disclosed. " + ("The report labels no job or headcount as green." if not q["G08"]["disclosed"] else "")} for k in ("workforce", "disclosure")},
+          "The datapoints that ask about green jobs directly. A job counts as labelled green only when the report itself uses the term (green jobs, green skills, green workforce, or the Indonesian equivalents). The row of matching roles is SANARA's match of roles the report names against the national list of green occupations (Peta Okupasi Nasional Green Jobs, KKNI, 2022); a role named only as a training or certification topic is not a job the company has.",
+          {k: {"reading": f"{green} of {len(GREEN_OWN)} green-jobs datapoints are disclosed by the company. " + ("The report labels no job or headcount as green. " if not q["G08"]["disclosed"] else "")
+                           + ("SANARA matched roles the report names to the national list of green occupations; the company does not call them green." if g7["disclosed"] else "No role the report names matches the national list of green occupations.")} for k in ("workforce", "disclosure")},
           caveat=("The two readings did not agree on the roles named; treat the match as provisional." if g7["disclosed"] and g7["check"] in ("DISAGREE", "AUDITOR ONLY") else None))
     table("terms", "Pay, security and progression, as printed", ["C01", "C02", "C03", "J07", "P01", "P02", "P04", "F03"],
           "Each row is one datapoint as the report prints it, with the sentence or table row it was read from. Reports print wage ratios and turnover on different bases, so these are shown company by company and not ranked.",
@@ -219,7 +231,7 @@ def build_company(t, qc, C, peers, reading, allyears):
         {"label": "Employees on fixed-term contracts", "value": pc(fixed / emp * 100, 0) if fixed is not None and emp else "Not printed", "note": f"{n0(fixed)} of {n0(emp)}, {YEAR}" if fixed is not None and emp else f"{YEAR} report", "lens": "workforce"},
         {"label": "Women in the workforce", "value": pc(women) if women is not None else "Not printed", "note": (f"{YEAR} · {pc(wmgmt)} of management" if wmgmt is not None else f"{YEAR}"), "lens": "workforce"},
         {"label": "Datapoints disclosed", "value": f"{disclosed} of {len(applicable)}", "note": (f"median of {len(peers)} coal companies: {med:g}" if in_peers else f"{Y} report"), "lens": "disclosure"},
-        {"label": "Green-jobs datapoints disclosed", "value": f"{green} of 8", "note": "no job is labelled green" if not q["G08"]["disclosed"] else "", "lens": "disclosure"},
+        {"label": "Green-jobs datapoints disclosed", "value": f"{green} of {len(GREEN_OWN)}", "note": "no job is labelled green" if not q["G08"]["disclosed"] else "", "lens": "disclosure"},
     ]
     held = [{"item": "Injury rates, wage ratios and turnover ranked across companies", "why": "The reports print these on different bases: injury rates per 1,000,000 or 200,000 hours, entry wages as a ratio or a percentage by region, turnover with or without contracts that ended. They are shown company by company until each is put on one basis."},
             {"item": "Green workforce by tier", "why": "Counting workers in coal, in non-coal businesses and in roles on the national green occupation list needs headcount by business or site. Where a report does not print it, no tier is estimated."}]
@@ -319,14 +331,59 @@ def build_company(t, qc, C, peers, reading, allyears):
         held.append({"item": "The transition module" if len(yrs) > 1 else "Trends over several years and the transition module", "why": "Closure plans, non-coal revenue, renewable capacity, collective agreements and local hiring have been read for Indika Energy only." if len(yrs) > 1 else
                      f"Only the {Y} report has been read for this company. The transition datapoints (closure plans, non-coal revenue, renewable capacity, collective agreements, local hiring) have been read for Indika Energy only."})
 
-    trends(t, series, yrs, bool(reading), add, used, lens_charts)
+    trends(t, series, yrs, bool(reading), add, used, lens_charts, C)
+    regional(t, name, emp, outs, YEAR, add, charts, lens_charts)
     ids = {c["id"] for c in charts}
     today = datetime.date.today()
     return {"company": {"ticker": t, "name": name, "industry": C["companies"][t].get("industry", "Coal mining")}, "years": years, "updated": f"{today.day} {MONTHS[today.month - 1]} {today.year}", "definitions": "2.1 draft",
             "lenses": [{"key": k, "name": n, "question": qn, "charts": [c for c in lens_charts[k] if c in ids]} for k, n, qn in LENSES],
             "headline": headline, "charts": charts, "heldBack": held, "documents": documents}
 
-def trends(t, series, yrs, has_reading, add, used, lens_charts):
+REGIONAL = pathlib.Path("lib/wgj/regional.json")
+GEM_SRC = {"label": "Global Energy Monitor, Global Coal Mine Tracker (August 2026) and Global Energy Ownership Tracker (November 2026), CC BY 4.0",
+           "url": "https://globalenergymonitor.org/projects/global-coal-mine-tracker/"}
+BPS_SRC = {"label": "BPS-Statistics Indonesia, Sakernas: employed population by district and by province and sector (WebAPI)", "url": "https://webapi.bps.go.id/developer/"}
+
+
+def regional(t, name, emp, outs, YEAR, add, charts, lens_charts):
+    """Two charts from outside the report: GEM's estimate of the workforce at the company's mines, and how much of the
+    work in each district those mines account for (GEM workforce over BPS employment)."""
+    if not REGIONAL.exists(): return
+    R = json.loads(REGIONAL.read_text()); c = R["companies"].get(t)
+    if not c or not c["operatingMines"]:
+        return
+    gross, eq = c["workforceGross"], c["workforceEquity"]
+    x, vals = [], []
+    if emp: x.append(f"Employees, {YEAR} report"); vals.append(emp)
+    if outs: x.append(f"Contractor workers, {YEAR} report"); vals.append(outs)
+    x.append("Workers at its mines, GEM estimate"); vals.append(gross)
+    est = f"{c['estimatedMines']} of {c['operatingMines']} operating mines carry a GEM model estimate rather than a reported figure" if c["estimatedMines"] else "every mine's figure is reported, not modelled"
+    miss = f"; {c['missingWorkforce']} mine{'s' if c['missingWorkforce'] > 1 else ''} with no figure" if c["missingWorkforce"] else ""
+    reported = (emp or 0) + (outs or 0)
+    txt = (f"GEM puts {n0(gross)} people at the {c['operatingMines']} operating mines {name} has a stake in ({n0(eq)} at its equity share); "
+           f"the report counts {n0(reported)} employees and contractor workers.") if reported else f"GEM puts {n0(gross)} people at the {c['operatingMines']} operating mines {name} has a stake in ({n0(eq)} at its equity share)."
+    add({"id": "gem_workforce", "title": "The report's workforce against an outside estimate of the workforce at its mines", "kind": "hbars", "unit": "People",
+         "x": x, "series": [{"key": "x", "label": "People", "slot": 1, "values": vals}], "badge": "Outside estimate",
+         "method": "GEM's Global Coal Mine Tracker gives a workforce size for each mine: everyone working at the mine, whoever employs them, reported where a source exists and otherwise estimated by GEM's model. Mines are linked to the company through GEM's ownership paths; the GEM bar is the total for operating mines the company holds any share of. The report's figures are its own year-end employees and workers who are not employees.",
+         "lenses": {"investor": {"reading": txt}, "workforce": {"reading": txt}},
+         "caveat": f"Not like for like: GEM counts people at mine sites only, the report counts its whole group (offices, logistics, non-coal businesses) and may count contractor workers on another basis. In GEM's figures {est}{miss}."})
+    charts[-1]["sources"] = [GEM_SRC]
+    ds = sorted([d for d in c["districts"] if d["share"] is not None], key=lambda d: -d["share"])[:8]
+    if ds:
+        top = ds[0]
+        txt2 = f"Coal mines in {top['name']} employ about {pc(top['share'], 1)} of everyone working in the district; {name}'s mines there account for {n0(top['workforce'])} of those workers."
+        add({"id": "district_exposure", "title": "How much of the work in each district comes from coal mines", "kind": "hbars", "unit": "% of district employment",
+             "x": [f"{d['name']} ({d['province'].title()})" for d in ds], "series": [{"key": "x", "label": "% of district employment", "slot": 1, "values": [d["share"] for d in ds]}],
+             "badge": "Calculated",
+             "method": f"For each district where the company has an operating mine: the GEM workforce of all operating coal mines in the district (any owner) divided by everyone employed in the district in BPS's Sakernas ({R['source']['bps']['employedYear']}). A mine listed in several districts is split evenly between them.",
+             "lenses": {"investor": {"reading": txt2}, "workforce": {"reading": txt2}},
+             "caveat": "GEM's mine workforce is partly modelled, and some mine workers live outside the district, so the share is an indication of dependence, not a count of local jobs."})
+        charts[-1]["sources"] = [GEM_SRC, BPS_SRC]
+    for k in ("investor", "workforce"):
+        lens_charts[k] += [i for i in ("gem_workforce", "district_exposure") if i not in lens_charts[k]]
+
+
+def trends(t, series, yrs, has_reading, add, used, lens_charts, C):
     """Time series from the 50-datapoint readings of each year's report. Nothing is filled in between years: a year whose report
     does not print a figure is left empty. A company with a longer reading keeps its own series and gets the disclosure count only."""
     if len(yrs) < 2: return
@@ -359,9 +416,10 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
             add({"id": "ts_workers", "title": "Employees by contract, and workers who are not employees", "kind": "stack", "unit": "People", "x": X,
                  "series": [{"key": "perm", "label": "Permanent employees", "slot": 1, "values": perm},
                             {"key": "fixed", "label": "Fixed-term employees", "slot": 2, "values": fixed},
-                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}],
-                 "method": "Year-end headcount as printed in each year's report. A year with no bar for a group means the report does not print it.",
-                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])}, "caveat": BASIS})
+                            {"key": "out", "label": "Outsourced and contractor workers", "slot": 3, "values": outs}], "totalOf": ["perm", "fixed"],
+                 "method": "Year-end headcount as printed in each year's report. The number beside the bar is employees (permanent plus fixed-term); workers who are not employees are shown on top as +n and are not employees. A year with no bar for a group means the report does not print it.",
+                 "lenses": {"investor": dict(r, emph=["out"]), "workforce": dict(r, emph=["perm", "fixed"])},
+                 "caveat": " ".join(filter(None, [C.get("breaks", {}).get(t, {}).get("ts_workers"), BASIS]))})
             put("ts_workers", ["investor", "workforce"])
         emp = col("ts_outsourced", "G10")
         share = [round(o / (e + o) * 100, 1) if o is not None and e else None for e, o in zip(emp, outs)]
@@ -436,7 +494,7 @@ def trends(t, series, yrs, has_reading, add, used, lens_charts):
             put("ts_checks", ["disclosure"])
 
     counts = [sum(1 for k in series[y] if k not in NOT_APPLICABLE and series[y][k]["disclosed"]) for y in yrs]
-    green = [sum(1 for k in GREEN if k in series[y] and series[y][k]["disclosed"]) for y in yrs]
+    green = [sum(1 for k in GREEN_OWN if k in series[y] and series[y][k]["disclosed"]) for y in yrs]
     applicable = len([k for k in series[yrs[-1]] if k not in NOT_APPLICABLE])
     add({"id": "ts_disclosure", "title": f"Datapoints each year's report discloses, of {applicable}", "kind": "bars", "unit": "Datapoints", "x": X,
          "series": [{"key": "all", "label": "All datapoints", "slot": 1, "values": counts}, {"key": "green", "label": "Green-jobs datapoints", "slot": 3, "values": green}],

@@ -876,3 +876,30 @@ a.cd-row:hover { background: #f6f8f2; padding-left: 10px; padding-right: 10px; t
 .ax-list .cd-row { grid-template-columns: 62px minmax(0, 1.3fr) minmax(0, 1.1fr) minmax(190px, 1.2fr) 116px 20px; } .ax-list .nm small { display: block; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
 .ax-list .cd-row .ds { white-space: normal; }
 @media (max-width: 760px) { .ax-list .cd-row { grid-template-columns: minmax(0, 1fr) auto; } }
+
+/* Evidence labels on checks (same shape as the chart badge) */
+.an-label { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; background: #eef1eb; color: var(--ink-2); }
+.an-label-checked { background: #dcefe3; color: var(--tier-a); }
+.an-label-differs { background: #fbe7d0; color: #8a4a00; }
+.an-label-outside_estimate { background: #e6e9f5; color: #2f3f7a; }
+.an-label-pending { background: #eef1eb; color: var(--ink-3); }
+
+/* transition ladder */
+.tx-score { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin: 8px 0 4px; }
+.tx-score a, .tx-cell { display: block; border-radius: 12px; padding: 10px 12px; font-size: 13px; text-decoration: none; color: var(--ink-2); background: #eef1eb; }
+.tx-score a b, .tx-cell b { display: block; font-weight: 500; color: var(--ink); }
+.tx-evidence { background: #dcefe3 !important; }
+.tx-partial { background: #f1f4d8 !important; }
+.tx-none { background: #f4f5f2 !important; color: var(--ink-3) !important; }
+.tx-items { list-style: none; margin: 0; padding: 0; }
+.tx-items li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding: 10px 0; border-top: 1px solid #eef1eb; font-size: 14px; }
+.tx-items li:first-child { border-top: 0; }
+.tx-items .dim { color: var(--ink-3); font-size: 12px; }
+.tx-grid td.tx-g { text-align: center; font-size: 12px; padding: 6px; }
+@media (max-width: 720px) { .tx-score { grid-template-columns: repeat(4, minmax(0, 1fr)); } .tx-items li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* other lenses on a chart: each lens's reading kept under the chart it reads */
+.an-others { border-top: 1px solid #eef1eb; margin-top: 12px; padding-top: 10px; display: grid; gap: 10px; }
+.an-others h4 { margin: 0; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); }
+.an-others p { margin: 2px 0 0; font-size: 14px; color: var(--ink-2); }
+.an-others ul { margin: 4px 0 0; padding-left: 18px; font-size: 13px; color: var(--ink-2); }

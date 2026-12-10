@@ -1,0 +1,4911 @@
+{
+ "source": {
+  "gem": {
+   "tracker": "Global Coal Mine Tracker, August 2026.xlsx",
+   "ownership": "Global-Energy-Ownership-Tracker-November-2026-V2.xlsx",
+   "country": "Indonesia",
+   "license": "CC BY 4.0",
+   "attribution": "Global Energy Monitor, Global Coal Mine Tracker and Global Energy Ownership Tracker"
+  },
+  "bps": {
+   "employedYear": "2025",
+   "provinceYear": "2025"
+  }
+ },
+ "horizon": 2035,
+ "districts": [
+  {
+   "code": 6404,
+   "name": "Kutai Timur",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 225831,
+   "unemploymentRate": 6.2,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 26090,
+   "employedYear": "2025",
+   "share": 11.55,
+   "workforceLicenceEnding": 21532,
+   "shareLicenceEnding": 9.53,
+   "minesEstimated": 8,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0678",
+     "name": "KPC Operation Coal Mine",
+     "workforce": 20000,
+     "accuracy": "Exact",
+     "closingYear": 2031,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M0672",
+     "name": "Indexim Coalindo Coal Mine",
+     "workforce": 2080,
+     "accuracy": "Estimate",
+     "closingYear": 2040,
+     "companies": []
+    },
+    {
+     "id": "M0670",
+     "name": "GAM Coal Mine",
+     "workforce": 1079,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M6758",
+     "name": "Tekno Orbit Persada Mine",
+     "workforce": 654,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": []
+    },
+    {
+     "id": "M0690",
+     "name": "PIK Coal Mine",
+     "workforce": 500,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0700",
+     "name": "Tambang Damai Coal Mine",
+     "workforce": 480,
+     "accuracy": "Estimate",
+     "closingYear": 2042,
+     "companies": []
+    },
+    {
+     "id": "M0673",
+     "name": "Indominco Mandiri Coal Mine",
+     "workforce": 452,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M0701",
+     "name": "Arkara Prathama Energi Mine",
+     "workforce": 422,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4210",
+     "name": "TMR Coal Mine",
+     "workforce": 422,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": []
+    },
+    {
+     "id": "M4021",
+     "name": "Damanka Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M6732",
+     "name": "Kaltim Mineral Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2034,
+     "companies": [
+      "KKGI"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 6403,
+   "name": "Kutai Kartanegara",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 382520,
+   "unemploymentRate": 4.4,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 31407,
+   "employedYear": "2025",
+   "share": 8.21,
+   "workforceLicenceEnding": 26835,
+   "shareLicenceEnding": 7.02,
+   "minesEstimated": 72,
+   "minesSplit": 2,
+   "mines": [
+    {
+     "id": "M7209",
+     "name": "Bara Tabang Coal Mine",
+     "workforce": 3733,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M6730",
+     "name": "FSP Coal Mine",
+     "workforce": 1583,
+     "accuracy": "Estimate",
+     "closingYear": 2035,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M4060",
+     "name": "IKJ Coal Mine",
+     "workforce": 1405,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M0682",
+     "name": "MHU Coal Mine",
+     "workforce": 1106,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M0651",
+     "name": "ABK Coal Mines",
+     "workforce": 1012,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0671",
+     "name": "IBP Coal Mine",
+     "workforce": 951,
+     "accuracy": "Estimate",
+     "closingYear": 2036,
+     "companies": [
+      "KKGI"
+     ]
+    },
+    {
+     "id": "M3243",
+     "name": "BSSR Coal Mine",
+     "workforce": 889,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M0711",
+     "name": "MSJ Coal Mine",
+     "workforce": 810,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": [
+      "HRUM"
+     ]
+    },
+    {
+     "id": "M0675",
+     "name": "Jembayan Coal Mine",
+     "workforce": 750,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3253",
+     "name": "Kutai Coal Mine",
+     "workforce": 744,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0699",
+     "name": "Singlurus Pratama Coal Mine",
+     "workforce": 700,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": []
+    },
+    {
+     "id": "M0709",
+     "name": "Lanna Harita Coal Mine",
+     "workforce": 648,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3924",
+     "name": "APT Coal Mine",
+     "workforce": 629,
+     "accuracy": "Exact",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M0652",
+     "name": "ABN Coal Mine",
+     "workforce": 529,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3258",
+     "name": "MSA Coal Mine",
+     "workforce": 518,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3251",
+     "name": "KPB Coal Mine",
+     "workforce": 502,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3920",
+     "name": "Alhasanie Coal Mine",
+     "workforce": 491,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4211",
+     "name": "TMU Coal Mine",
+     "workforce": 456,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M0673",
+     "name": "Indominco Mandiri Coal Mine",
+     "workforce": 452,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M3685",
+     "name": "Indo Bara Pratama Coal Mine",
+     "workforce": 446,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4098",
+     "name": "KUP Coal Mine",
+     "workforce": 384,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": [
+      "HRUM"
+     ]
+    },
+    {
+     "id": "M1506",
+     "name": "ADP Coal Mine",
+     "workforce": 359,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M1490",
+     "name": "GPB Coal Mine",
+     "workforce": 349,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3265",
+     "name": "BEP Coal Mine",
+     "workforce": 336,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3250",
+     "name": "KMIA Coal Mine",
+     "workforce": 309,
+     "accuracy": "Estimate",
+     "closingYear": 2035,
+     "companies": []
+    },
+    {
+     "id": "M1509",
+     "name": "Indomining Coal Mine",
+     "workforce": 306,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M1499",
+     "name": "RKBM Coal Mine",
+     "workforce": 302,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M1501",
+     "name": "SKN Coal Mines",
+     "workforce": 298,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3234",
+     "name": "ABE Coal Mine",
+     "workforce": 277,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M3266",
+     "name": "BIC Coal Mine",
+     "workforce": 277,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4171",
+     "name": "SB Coal Mine",
+     "workforce": 276,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": [
+      "HRUM"
+     ]
+    },
+    {
+     "id": "M3268",
+     "name": "BKS Coal Mine",
+     "workforce": 267,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4095",
+     "name": "Komunitas Bangun Bersama Coal Mine",
+     "workforce": 264,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4077",
+     "name": "Kartika Selabumi Coal Mine",
+     "workforce": 256,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3928",
+     "name": "Arini Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4071",
+     "name": "JMS Coal Mine",
+     "workforce": 243,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3922",
+     "name": "Anggaraksa Adisarana Coal Mine",
+     "workforce": 241,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3953",
+     "name": "BEB Coal Mine",
+     "workforce": 241,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4092",
+     "name": "KKE Coal Mine",
+     "workforce": 241,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4050",
+     "name": "GDM Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4080",
+     "name": "KB Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4100",
+     "name": "Lembuswana Perkasa Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4084",
+     "name": "KD Coal Mine",
+     "workforce": 236,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4120",
+     "name": "Megaprima Persada Coal Mine",
+     "workforce": 233,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3955",
+     "name": "BEH Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4039",
+     "name": "Elynda Jaya Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3275",
+     "name": "Jongkang I Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4094",
+     "name": "Koetaindo Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M1513",
+     "name": "MMC Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4126",
+     "name": "MPK Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3971",
+     "name": "BML Coal Mine",
+     "workforce": 229,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4096",
+     "name": "KRA Coal Mine",
+     "workforce": 228,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4099",
+     "name": "La Tahzan Coal Mine",
+     "workforce": 228,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4161",
+     "name": "RMB Coal Mine",
+     "workforce": 228,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4005",
+     "name": "CBS Coal Mine",
+     "workforce": 227,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M0710",
+     "name": "MPP Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4142",
+     "name": "PHI Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4146",
+     "name": "PK Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4172",
+     "name": "SBA Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4049",
+     "name": "GIE Coal Mine",
+     "workforce": 224,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4105",
+     "name": "Madani Citra Mandiri Coal Mine",
+     "workforce": 224,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3967",
+     "name": "BJPE Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3986",
+     "name": "BRCM Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4073",
+     "name": "JP Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4010",
+     "name": "Citra Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M3923",
+     "name": "APC Coal Mine",
+     "workforce": 219,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3981",
+     "name": "BPEP Coal Mine",
+     "workforce": 219,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M3992",
+     "name": "BU Coal Mine",
+     "workforce": 219,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3982",
+     "name": "BPI Coal Mine",
+     "workforce": 218,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3938",
+     "name": "Bara Mahakam Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3963",
+     "name": "Betuah Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4025",
+     "name": "DPP Coal Mine",
+     "workforce": 207,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3945",
+     "name": "BBE Coal Mine",
+     "workforce": 132,
+     "accuracy": "Estimate",
+     "closingYear": 2035,
+     "companies": []
+    },
+    {
+     "id": "M4472",
+     "name": "Apira Utama Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2028,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M4478",
+     "name": "Brian Anjat Sentosa Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2038,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M6722",
+     "name": "Cahaya Alam Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2028,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M6749",
+     "name": "Silau Kencana Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2041,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M6757",
+     "name": "Tanur Jaya Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2040,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M6759",
+     "name": "Tiwa Abadi Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2038,
+     "companies": [
+      "BYAN"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 6212,
+   "name": "Barito Timur",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 69711,
+   "unemploymentRate": 3.15,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 5232,
+   "employedYear": "2025",
+   "share": 7.51,
+   "workforceLicenceEnding": 4899,
+   "shareLicenceEnding": 7.03,
+   "minesEstimated": 13,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M4109",
+     "name": "Mandiri Jaya Makmur Coal Mine",
+     "workforce": 1408,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4070",
+     "name": "JDM Coal Mine",
+     "workforce": 1357,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M0698",
+     "name": "SEM Coal Mine",
+     "workforce": 316,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M0694",
+     "name": "REM Coal Mine",
+     "workforce": 267,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M7210",
+     "name": "Batubara Kalimantan Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4503",
+     "name": "RTP Coal Mine",
+     "workforce": 228,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4114",
+     "name": "Maslapita Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3976",
+     "name": "BNJM Coal Mine",
+     "workforce": 222,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4341",
+     "name": "BBP Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4087",
+     "name": "KGLR Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4132",
+     "name": "Padang Mulia Coal Mine",
+     "workforce": 218,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M6745",
+     "name": "RBT Coal Mine",
+     "workforce": 207,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3259",
+     "name": "MTU Coal Mine",
+     "workforce": 112,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": [
+      "CUAN"
+     ]
+    },
+    {
+     "id": "M4504",
+     "name": "SPD Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2031,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6310,
+   "name": "Tanah Bumbu",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 161540,
+   "gemWorkforce": 11486,
+   "employedYear": "2025",
+   "share": 7.11,
+   "workforceLicenceEnding": 7659,
+   "shareLicenceEnding": 4.74,
+   "minesEstimated": 20,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0680",
+     "name": "LCP Coal Mine",
+     "workforce": 2129,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M0661",
+     "name": "Borneo Indobara Coal Mine",
+     "workforce": 1957,
+     "accuracy": "Estimate",
+     "closingYear": 2036,
+     "companies": [
+      "DSSA",
+      "GEMS"
+     ]
+    },
+    {
+     "id": "M3262",
+     "name": "TBR Coal Mine",
+     "workforce": 826,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M0657",
+     "name": "Asam-Asam Coal Mine",
+     "workforce": 824,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M1515",
+     "name": "SDJ Coal Mine",
+     "workforce": 669,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M0659",
+     "name": "Batulicin Coal Mine",
+     "workforce": 663,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M0702",
+     "name": "TIA Coal Mine",
+     "workforce": 544,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M1492",
+     "name": "Hasil Bumi Persada Coal Mine",
+     "workforce": 495,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0706",
+     "name": "WBM Coal Mine",
+     "workforce": 477,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M0693",
+     "name": "Putri Ahdadia Coal Mine",
+     "workforce": 388,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M0714",
+     "name": "Satui Coal Mine",
+     "workforce": 339,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M3235",
+     "name": "AJE Coal Mine",
+     "workforce": 314,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4217",
+     "name": "UBJ Coal Mine",
+     "workforce": 249,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4127",
+     "name": "MSTB Coal Mine",
+     "workforce": 238,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3939",
+     "name": "Baramega Berkah Utama Coal Mine",
+     "workforce": 235,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3960",
+     "name": "Berkat Bersujud Coal Mine",
+     "workforce": 233,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4124",
+     "name": "MJA Coal Mine",
+     "workforce": 229,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4003",
+     "name": "CAS Coal Mine",
+     "workforce": 228,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3910",
+     "name": "AAB Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4168",
+     "name": "Sarana Usaha Coal Mine",
+     "workforce": 224,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4152",
+     "name": "Praharana Muda Parama Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4508",
+     "name": "TCM Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2035,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6205,
+   "name": "Barito Utara",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 88495,
+   "unemploymentRate": 4.54,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 6106,
+   "employedYear": "2025",
+   "share": 6.9,
+   "workforceLicenceEnding": 4498,
+   "shareLicenceEnding": 5.08,
+   "minesEstimated": 19,
+   "minesSplit": 3,
+   "mines": [
+    {
+     "id": "M3961",
+     "name": "Berkat Bumi Persada Coal Mine",
+     "workforce": 1339,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M0660",
+     "name": "Bharinto Ekatama Coal Mine",
+     "workforce": 592,
+     "accuracy": "Estimate",
+     "closingYear": 2041,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M1502",
+     "name": "SMM Coal Mine",
+     "workforce": 563,
+     "accuracy": "Estimate",
+     "closingYear": 2044,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M4221",
+     "name": "UN Coal Mine",
+     "workforce": 265,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4143",
+     "name": "PI Coal Mine",
+     "workforce": 249,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4054",
+     "name": "Hamparan Mulya Coal Mine",
+     "workforce": 246,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4220",
+     "name": "UMP Coal Mine",
+     "workforce": 246,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3978",
+     "name": "Borneo Prima Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4118",
+     "name": "Mega Multi Energi Coal Mine",
+     "workforce": 239,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3951",
+     "name": "BDA Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2047,
+     "companies": []
+    },
+    {
+     "id": "M4222",
+     "name": "VDTM Coal Mine",
+     "workforce": 226,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M6719",
+     "name": "Arjuna Coal Mine",
+     "workforce": 222,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3969",
+     "name": "BKP Coal Mine",
+     "workforce": 220,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "HRUM"
+     ]
+    },
+    {
+     "id": "M4129",
+     "name": "NBL Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4001",
+     "name": "Bunda Kandung Coal Mine",
+     "workforce": 209,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4190",
+     "name": "SRE Coal Mine",
+     "workforce": 209,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4227",
+     "name": "Yastra Energy Coal Mine",
+     "workforce": 208,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4145",
+     "name": "PIS Coal Mine",
+     "workforce": 165,
+     "accuracy": "Exact",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M3259",
+     "name": "MTU Coal Mine",
+     "workforce": 112,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": [
+      "CUAN"
+     ]
+    },
+    {
+     "id": "M4494",
+     "name": "Lahai Coal Mine",
+     "workforce": 104,
+     "accuracy": "Estimate",
+     "closingYear": 2044,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M6725",
+     "name": "CSMP Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M6728",
+     "name": "Duta Sejahtera Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2028,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M4048",
+     "name": "GCM Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4131",
+     "name": "Padang Anugerah Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M6736",
+     "name": "Pagun Taka Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4154",
+     "name": "PTDN Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2026,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M4184",
+     "name": "Sinomast Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4207",
+     "name": "TKS Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2026,
+     "companies": [
+      "DSSA",
+      "GEMS"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 6405,
+   "name": "Berau",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 138610,
+   "unemploymentRate": 4.4,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 8518,
+   "employedYear": "2025",
+   "share": 6.15,
+   "workforceLicenceEnding": 3774,
+   "shareLicenceEnding": 2.72,
+   "minesEstimated": 16,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0662",
+     "name": "Binungan Coal Mine",
+     "workforce": 2005,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0679",
+     "name": "Lati Coal Mine",
+     "workforce": 928,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4489",
+     "name": "Gurimbang Coal Mine",
+     "workforce": 821,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0695",
+     "name": "Sambarata Coal Mine",
+     "workforce": 711,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3968",
+     "name": "BJU Coal Mine",
+     "workforce": 641,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4128",
+     "name": "NBC Coal Mine",
+     "workforce": 451,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3249",
+     "name": "Kaltim Jaya Bara Coal Mine",
+     "workforce": 412,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4476",
+     "name": "Berau Bara Energi Coal Mine",
+     "workforce": 350,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3943",
+     "name": "BBA Coal Mine",
+     "workforce": 342,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4342",
+     "name": "MAS Coal Mine",
+     "workforce": 342,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3931",
+     "name": "ATM Coal Mine",
+     "workforce": 279,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4174",
+     "name": "SBE Coal Mine",
+     "workforce": 279,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4053",
+     "name": "HAA Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3281",
+     "name": "RUB Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4173",
+     "name": "SBB Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M6742",
+     "name": "PSB Coal Mine",
+     "workforce": 222,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6305,
+   "name": "Tapin",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 101953,
+   "gemWorkforce": 5622,
+   "employedYear": "2025",
+   "share": 5.51,
+   "workforceLicenceEnding": 5118,
+   "shareLicenceEnding": 5.02,
+   "minesEstimated": 11,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0654",
+     "name": "AGM Coal Mine",
+     "workforce": 1235,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M0663",
+     "name": "BRE Coal Mine",
+     "workforce": 1196,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3269",
+     "name": "BMB Block 2 Coal Mine",
+     "workforce": 1031,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3244",
+     "name": "EBL Coal Mine",
+     "workforce": 499,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M1500",
+     "name": "SKB Coal Mine",
+     "workforce": 295,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4108",
+     "name": "Makmur Coal Mine",
+     "workforce": 272,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3271",
+     "name": "BMB Coal Mine",
+     "workforce": 243,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3973",
+     "name": "BMR Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4212",
+     "name": "TSB Coal Mine",
+     "workforce": 234,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4035",
+     "name": "EBT Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M1481",
+     "name": "BBPK Coal Mine",
+     "workforce": 148,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M7211",
+     "name": "BMB Block 3 Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2032,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6402,
+   "name": "Kutai Barat",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 95129,
+   "unemploymentRate": 5.21,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 5002,
+   "employedYear": "2025",
+   "share": 5.26,
+   "workforceLicenceEnding": 3452,
+   "shareLicenceEnding": 3.63,
+   "minesEstimated": 13,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M3267",
+     "name": "BISM Coal Mine",
+     "workforce": 743,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M0716",
+     "name": "Trubaindo Coal Mine",
+     "workforce": 634,
+     "accuracy": "Estimate",
+     "closingYear": 2035,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M0660",
+     "name": "Bharinto Ekatama Coal Mine",
+     "workforce": 592,
+     "accuracy": "Estimate",
+     "closingYear": 2041,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M3245",
+     "name": "FKP Coal Mine",
+     "workforce": 428,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M3246",
+     "name": "GBU Coal Mine",
+     "workforce": 359,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M7212",
+     "name": "TIS Coal Mine",
+     "workforce": 356,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M2451",
+     "name": "GPK Coal Mine",
+     "workforce": 344,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M3998",
+     "name": "Bumi Enggang Khatulistiwa Coal Mine",
+     "workforce": 306,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M1489",
+     "name": "GBP Coal Mine",
+     "workforce": 304,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": [
+      "BYAN"
+     ]
+    },
+    {
+     "id": "M4020",
+     "name": "DKB Coal Mine",
+     "workforce": 280,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4055",
+     "name": "Harindo Wahana Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M6723",
+     "name": "CEP Coal Mine",
+     "workforce": 226,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": [
+      "PTRO"
+     ]
+    },
+    {
+     "id": "M4500",
+     "name": "Pratama Bersama Coal Mine",
+     "workforce": 199,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M6763",
+     "name": "EAB Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M6752",
+     "name": "STT Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2032,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6503,
+   "name": "Tana Tidung",
+   "province": "KALIMANTAN UTARA",
+   "employed": 14855,
+   "unemploymentRate": 3.54,
+   "unemploymentYear": "2026",
+   "gemWorkforce": 728,
+   "employedYear": "2025",
+   "share": 4.9,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 1,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0685",
+     "name": "MIP Coal Mine",
+     "workforce": 728,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6502,
+   "name": "Bulungan",
+   "province": "KALIMANTAN UTARA",
+   "employed": 87169,
+   "unemploymentRate": 4.11,
+   "unemploymentYear": "2026",
+   "gemWorkforce": 4117,
+   "employedYear": "2025",
+   "share": 4.72,
+   "workforceLicenceEnding": 1562,
+   "shareLicenceEnding": 1.79,
+   "minesEstimated": 5,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3277",
+     "name": "LIM Coal Mine",
+     "workforce": 1500,
+     "accuracy": "Exact",
+     "closingYear": 2036,
+     "companies": []
+    },
+    {
+     "id": "M4499",
+     "name": "PKN Coal Mines",
+     "workforce": 1055,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": []
+    },
+    {
+     "id": "M4488",
+     "name": "GTB Coal Mine",
+     "workforce": 799,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M3989",
+     "name": "BSS Coal Mine",
+     "workforce": 279,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4139",
+     "name": "Perkasa Energi Coal Mine",
+     "workforce": 242,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4214",
+     "name": "Tubindo Coal Mine",
+     "workforce": 242,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1107,
+   "name": "Aceh Barat",
+   "province": "ACEH",
+   "employed": 90813,
+   "gemWorkforce": 3500,
+   "employedYear": "2025",
+   "share": 3.85,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 0,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0683",
+     "name": "Mifa Bersaudara Coal Mine",
+     "workforce": 3500,
+     "accuracy": "Exact",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4497",
+     "name": "Nirmala Coal Nusantara Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6401,
+   "name": "Paser",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 134978,
+   "unemploymentRate": 4.62,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 4895,
+   "employedYear": "2025",
+   "share": 3.63,
+   "workforceLicenceEnding": 3379,
+   "shareLicenceEnding": 2.5,
+   "minesEstimated": 14,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0688",
+     "name": "Pasir Coal Mine",
+     "workforce": 1627,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": [
+      "INDY"
+     ]
+    },
+    {
+     "id": "M4000",
+     "name": "Bumi Petangis Coal Mine",
+     "workforce": 483,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": []
+    },
+    {
+     "id": "M1512",
+     "name": "Kendilo Coal Indonesia Coal Mine",
+     "workforce": 346,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4479",
+     "name": "BSA Coal Mine",
+     "workforce": 246,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M1493",
+     "name": "ISR Coal Mine",
+     "workforce": 243,
+     "accuracy": "Estimate",
+     "closingYear": 2036,
+     "companies": []
+    },
+    {
+     "id": "M4208",
+     "name": "TMJ Coal Mine",
+     "workforce": 241,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4029",
+     "name": "DTKB Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4151",
+     "name": "PMT Coal Mine",
+     "workforce": 217,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4008",
+     "name": "CG Coal Mine",
+     "workforce": 214,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4079",
+     "name": "Karya Silvi Coal Mine",
+     "workforce": 214,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4106",
+     "name": "Madhucon Pasir Makmur Coal Mine",
+     "workforce": 214,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3987",
+     "name": "BSI Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4186",
+     "name": "SMG Coal Mine",
+     "workforce": 209,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M6721",
+     "name": "Batubara Selaras Sapta Mine",
+     "workforce": 203,
+     "accuracy": "Estimate",
+     "closingYear": 2049,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6213,
+   "name": "Murung Raya",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 58043,
+   "unemploymentRate": 2.52,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 2013,
+   "employedYear": "2025",
+   "share": 3.47,
+   "workforceLicenceEnding": 1153,
+   "shareLicenceEnding": 1.99,
+   "minesEstimated": 6,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M1339",
+     "name": "AMC Coal Mines",
+     "workforce": 756,
+     "accuracy": "Estimate",
+     "closingYear": 2047,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M3257",
+     "name": "MGM Coal Mine",
+     "workforce": 442,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M0664",
+     "name": "Bumi Barito Mineral Coal Mine",
+     "workforce": 262,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4495",
+     "name": "Loa Haur Coal Mine",
+     "workforce": 239,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": [
+      "KKGI"
+     ]
+    },
+    {
+     "id": "M3933",
+     "name": "AUJS Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4494",
+     "name": "Lahai Coal Mine",
+     "workforce": 104,
+     "accuracy": "Estimate",
+     "closingYear": 2044,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M3997",
+     "name": "Bumbun Coal Project",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2049,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M4017",
+     "name": "DBK Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": [
+      "CUAN"
+     ]
+    },
+    {
+     "id": "M4103",
+     "name": "Luon Coal Project",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2049,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M6754",
+     "name": "Sumber Barito Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2049,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    },
+    {
+     "id": "M6762",
+     "name": "Tuhup Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2032,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6309,
+   "name": "Tabalong",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 136508,
+   "gemWorkforce": 4444,
+   "employedYear": "2025",
+   "share": 3.26,
+   "workforceLicenceEnding": 4178,
+   "shareLicenceEnding": 3.06,
+   "minesEstimated": 7,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0704",
+     "name": "Tutupan Coal Mine",
+     "workforce": 2021,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": [
+      "AADI"
+     ]
+    },
+    {
+     "id": "M0705",
+     "name": "Wara Coal Mine",
+     "workforce": 1227,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": [
+      "AADI"
+     ]
+    },
+    {
+     "id": "M4486",
+     "name": "GME Coal Mine",
+     "workforce": 315,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4505",
+     "name": "SPK Coal Mine",
+     "workforce": 270,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M3979",
+     "name": "BPA Coal Mine",
+     "workforce": 266,
+     "accuracy": "Estimate",
+     "closingYear": 2047,
+     "companies": []
+    },
+    {
+     "id": "M4009",
+     "name": "Ciracap Sumber Prima Coal Mine",
+     "workforce": 209,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M0681",
+     "name": "Mantimin Coal Mine",
+     "workforce": 136,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M6755",
+     "name": "Suryaraya Pusaka Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6204,
+   "name": "Barito Selatan",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 66117,
+   "unemploymentRate": 4.3,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 1879,
+   "employedYear": "2025",
+   "share": 2.84,
+   "workforceLicenceEnding": 1767,
+   "shareLicenceEnding": 2.67,
+   "minesEstimated": 4,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M6694",
+     "name": "BPM Coal Mine",
+     "workforce": 948,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M0674",
+     "name": "Jangkar Prima Coal Mine",
+     "workforce": 599,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4144",
+     "name": "PIR Coal Mine",
+     "workforce": 220,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M3259",
+     "name": "MTU Coal Mine",
+     "workforce": 112,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": [
+      "CUAN"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 6301,
+   "name": "Tanah Laut",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 191093,
+   "gemWorkforce": 4839,
+   "employedYear": "2025",
+   "share": 2.53,
+   "workforceLicenceEnding": 2773,
+   "shareLicenceEnding": 1.45,
+   "minesEstimated": 15,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0667",
+     "name": "DGL Coal Mine",
+     "workforce": 648,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M1420",
+     "name": "EEI Coal Mine",
+     "workforce": 417,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M1368",
+     "name": "JBG Coal Mine",
+     "workforce": 394,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": [
+      "ITMG"
+     ]
+    },
+    {
+     "id": "M4192",
+     "name": "SSDK Coal Mine",
+     "workforce": 392,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M1476",
+     "name": "ADK Coal Mine",
+     "workforce": 286,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4119",
+     "name": "Megah Mulia Persada Jaya Coal Mine",
+     "workforce": 284,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3918",
+     "name": "Akbar Mitra Jaya Coal Mine",
+     "workforce": 278,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4031",
+     "name": "Dutadharma Utama Coal Mine",
+     "workforce": 265,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3991",
+     "name": "BTU Coal Mine",
+     "workforce": 250,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4223",
+     "name": "WBS Coal Mine",
+     "workforce": 250,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3919",
+     "name": "ALE Coal Mine",
+     "workforce": 245,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M3962",
+     "name": "Bersama Alam Sentosa Coal Mine",
+     "workforce": 235,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4157",
+     "name": "RDU Coal Mine",
+     "workforce": 233,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3995",
+     "name": "BUK Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4191",
+     "name": "SSDB Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M0656",
+     "name": "Anzawara Satria Coal Mine",
+     "workforce": 208,
+     "accuracy": "Exact",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M6717",
+     "name": "A3M Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6211,
+   "name": "Gunung Mas",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 71906,
+   "unemploymentRate": 3.31,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 1747,
+   "employedYear": "2025",
+   "share": 2.43,
+   "workforceLicenceEnding": 1747,
+   "shareLicenceEnding": 2.43,
+   "minesEstimated": 3,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4022",
+     "name": "DMP Coal Mine",
+     "workforce": 1310,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4185",
+     "name": "SKS Coal Mine",
+     "workforce": 226,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": [
+      "DSSA"
+     ]
+    },
+    {
+     "id": "M6756",
+     "name": "TAM Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6501,
+   "name": "Malinau",
+   "province": "KALIMANTAN UTARA",
+   "employed": 49044,
+   "unemploymentRate": 3.31,
+   "unemploymentYear": "2026",
+   "gemWorkforce": 1132,
+   "employedYear": "2025",
+   "share": 2.31,
+   "workforceLicenceEnding": 1132,
+   "shareLicenceEnding": 2.31,
+   "minesEstimated": 2,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3952",
+     "name": "BDMD Coal Mine",
+     "workforce": 739,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "MBAP"
+     ]
+    },
+    {
+     "id": "M3921",
+     "name": "AMNK Coal Mine",
+     "workforce": 393,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1373,
+   "name": "Kota Sawah Lunto",
+   "province": "SUMATERA BARAT",
+   "employed": 37286,
+   "gemWorkforce": 785,
+   "employedYear": "2025",
+   "share": 2.11,
+   "workforceLicenceEnding": 785,
+   "shareLicenceEnding": 2.11,
+   "minesEstimated": 3,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M1498",
+     "name": "Parambahan Coal Mine",
+     "workforce": 346,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4028",
+     "name": "DSAS Coal Mine",
+     "workforce": 222,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4153",
+     "name": "PSPN Coal Mine",
+     "workforce": 217,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6311,
+   "name": "Balangan",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 74847,
+   "gemWorkforce": 1462,
+   "employedYear": "2025",
+   "share": 1.95,
+   "workforceLicenceEnding": 1462,
+   "shareLicenceEnding": 1.95,
+   "minesEstimated": 3,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M3261",
+     "name": "SCM Coal Mine",
+     "workforce": 620,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": [
+      "AADI"
+     ]
+    },
+    {
+     "id": "M3254",
+     "name": "LSA Coal Mine",
+     "workforce": 562,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": [
+      "AADI"
+     ]
+    },
+    {
+     "id": "M0689",
+     "name": "PCS Coal Mine",
+     "workforce": 144,
+     "accuracy": "Exact",
+     "closingYear": 2029,
+     "companies": [
+      "AADI"
+     ]
+    },
+    {
+     "id": "M0681",
+     "name": "Mantimin Coal Mine",
+     "workforce": 136,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1604,
+   "name": "Lahat",
+   "province": "SUMATERA SELATAN",
+   "employed": 235275,
+   "gemWorkforce": 4237,
+   "employedYear": "2025",
+   "share": 1.8,
+   "workforceLicenceEnding": 4112,
+   "shareLicenceEnding": 1.75,
+   "minesEstimated": 17,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M3264",
+     "name": "BAU Coal Mine",
+     "workforce": 374,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3272",
+     "name": "Dizamatra Powerindo Coal Mine",
+     "workforce": 341,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3241",
+     "name": "BGG Coal Mine",
+     "workforce": 283,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M3237",
+     "name": "Banjarsari Pribumi Coal Mine",
+     "workforce": 272,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3247",
+     "name": "Golden Great Borneo Coal Mine",
+     "workforce": 267,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3980",
+     "name": "BPAC Coal Mine",
+     "workforce": 238,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4177",
+     "name": "SCG Coal Mine",
+     "workforce": 238,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3970",
+     "name": "BME Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4037",
+     "name": "EEM Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3942",
+     "name": "Batubara Lahat Coal Mine",
+     "workforce": 235,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3974",
+     "name": "BMS Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3996",
+     "name": "Bukit Telunjuk Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4027",
+     "name": "DRP Coal Mine",
+     "workforce": 224,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4209",
+     "name": "TMP Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4016",
+     "name": "DAS Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M1494",
+     "name": "Muara Alam Sejahtera Coal Mine",
+     "workforce": 159,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4474",
+     "name": "Batualam Selaras Coal Mine",
+     "workforce": 125,
+     "accuracy": "Exact",
+     "closingYear": 2038,
+     "companies": []
+    },
+    {
+     "id": "M4091",
+     "name": "KKA Coal Mine",
+     "workforce": 119,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1508,
+   "name": "Tebo",
+   "province": "JAMBI",
+   "employed": 170935,
+   "gemWorkforce": 3028,
+   "employedYear": "2025",
+   "share": 1.77,
+   "workforceLicenceEnding": 1964,
+   "shareLicenceEnding": 1.15,
+   "minesEstimated": 10,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4032",
+     "name": "Dwi Ghita Karya Mandiri Coal Mine",
+     "workforce": 1064,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4201",
+     "name": "Tebo Agung Internasional Coal Mine",
+     "workforce": 277,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3930",
+     "name": "Asia Multi Investama Coal Mine",
+     "workforce": 230,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3909",
+     "name": "AAAA Coal Mine",
+     "workforce": 217,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4203",
+     "name": "Tebo Prima Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4224",
+     "name": "Winner Prima Sekata Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4002",
+     "name": "BUP Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4202",
+     "name": "Tebo Batubara Investama Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4018",
+     "name": "DBS Coal Mine",
+     "workforce": 202,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M3274",
+     "name": "Haswi Kencana Indah Coal Mine",
+     "workforce": 189,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1503,
+   "name": "Sarolangun",
+   "province": "JAMBI",
+   "employed": 143602,
+   "gemWorkforce": 2490,
+   "employedYear": "2025",
+   "share": 1.73,
+   "workforceLicenceEnding": 1996,
+   "shareLicenceEnding": 1.39,
+   "minesEstimated": 11,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M1510",
+     "name": "KBB Coal Mine",
+     "workforce": 304,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M1486",
+     "name": "CTSP Coal Mine",
+     "workforce": 269,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3278",
+     "name": "Minemex Indonesia Coal Mine",
+     "workforce": 260,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4179",
+     "name": "Seluma Prima Coal Mine",
+     "workforce": 243,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4112",
+     "name": "Marga Perkasa Coal Mine",
+     "workforce": 217,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4169",
+     "name": "Sarolangun Bara Prima Coal Mine",
+     "workforce": 214,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4198",
+     "name": "Tamarona Mas International Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4113",
+     "name": "Marlin Serantau Alam Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4197",
+     "name": "Surya Global Makmur Coal Mine",
+     "workforce": 200,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M6760",
+     "name": "TMI Coal Mine",
+     "workforce": 191,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4506",
+     "name": "SSKB Coal Mine",
+     "workforce": 130,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3248",
+     "name": "Jambi Prima Coal Mine",
+     "workforce": 39,
+     "accuracy": "Exact",
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6302,
+   "name": "Kotabaru",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 157567,
+   "gemWorkforce": 2603,
+   "employedYear": "2025",
+   "share": 1.65,
+   "workforceLicenceEnding": 2603,
+   "shareLicenceEnding": 1.65,
+   "minesEstimated": 4,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4181",
+     "name": "Senakin Coal Mine",
+     "workforce": 1000,
+     "accuracy": "Exact",
+     "closingYear": 2030,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M3239",
+     "name": "BCMP Coal Mine",
+     "workforce": 637,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M0696",
+     "name": "Sebuku Coal Mine",
+     "workforce": 384,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M1419",
+     "name": "KEL Coal Mine",
+     "workforce": 359,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4188",
+     "name": "SPC Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4038",
+     "name": "Ekasatya Yanatama Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4086",
+     "name": "KGB Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": null,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1603,
+   "name": "Muara Enim",
+   "province": "SUMATERA SELATAN",
+   "employed": 321846,
+   "gemWorkforce": 5116,
+   "employedYear": "2025",
+   "share": 1.59,
+   "workforceLicenceEnding": 3354,
+   "shareLicenceEnding": 1.04,
+   "minesEstimated": 10,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0691",
+     "name": "PTBA Coal Mines",
+     "workforce": 1722,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "PTBA"
+     ]
+    },
+    {
+     "id": "M6739",
+     "name": "PEB Coal Mine",
+     "workforce": 1313,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": [
+      "BUMI"
+     ]
+    },
+    {
+     "id": "M1369",
+     "name": "MME Coal Mine",
+     "workforce": 449,
+     "accuracy": "Estimate",
+     "closingYear": 2038,
+     "companies": []
+    },
+    {
+     "id": "M4176",
+     "name": "SBP Coal Mine",
+     "workforce": 313,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3260",
+     "name": "Musi Prima Coal Mine",
+     "workforce": 273,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3238",
+     "name": "BAS Coal Mine",
+     "workforce": 244,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4150",
+     "name": "PMSS Coal Mine",
+     "workforce": 238,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4019",
+     "name": "DBU Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    },
+    {
+     "id": "M4141",
+     "name": "PGU Coal Mine",
+     "workforce": 222,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4091",
+     "name": "KKA Coal Mine",
+     "workforce": 119,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4480",
+     "name": "Bukit Enim Energi Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2031,
+     "companies": [
+      "AADI"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 1709,
+   "name": "Bengkulu Tengah",
+   "province": "BENGKULU",
+   "employed": 61121,
+   "gemWorkforce": 927,
+   "employedYear": "2025",
+   "share": 1.52,
+   "workforceLicenceEnding": 237,
+   "shareLicenceEnding": 0.39,
+   "minesEstimated": 3,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3276",
+     "name": "KRU Coal Mine",
+     "workforce": 380,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M3958",
+     "name": "Bencoolen Coal Mine",
+     "workforce": 310,
+     "accuracy": "Estimate",
+     "closingYear": 2036,
+     "companies": []
+    },
+    {
+     "id": "M4065",
+     "name": "Inti Bara Perdana Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1504,
+   "name": "Batang Hari",
+   "province": "JAMBI",
+   "employed": 152441,
+   "gemWorkforce": 1874,
+   "employedYear": "2025",
+   "share": 1.23,
+   "workforceLicenceEnding": 1658,
+   "shareLicenceEnding": 1.09,
+   "minesEstimated": 9,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M3280",
+     "name": "Nan Riang Coal Mine",
+     "workforce": 269,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3937",
+     "name": "Bara Batin Pratama Coal Mine",
+     "workforce": 216,
+     "accuracy": "Estimate",
+     "closingYear": 2036,
+     "companies": []
+    },
+    {
+     "id": "M4074",
+     "name": "KAI Coal Mine",
+     "workforce": 216,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4059",
+     "name": "IBN Coal Mine",
+     "workforce": 214,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3956",
+     "name": "BEI Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4199",
+     "name": "Tambang Bukit Tambi Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3947",
+     "name": "BBMM Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4183",
+     "name": "Sentosa Prima Coal Mine",
+     "workforce": 193,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4506",
+     "name": "SSKB Coal Mine",
+     "workforce": 130,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6472,
+   "name": "Kota Samarinda",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 405175,
+   "unemploymentRate": 5.31,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 3724,
+   "employedYear": "2025",
+   "share": 0.92,
+   "workforceLicenceEnding": 3492,
+   "shareLicenceEnding": 0.86,
+   "minesEstimated": 15,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M4066",
+     "name": "IPC Coal Mine",
+     "workforce": 462,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": [
+      "PTBA"
+     ]
+    },
+    {
+     "id": "M0666",
+     "name": "Cahaya Energi Mandiri Coal Mine",
+     "workforce": 354,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4117",
+     "name": "MEC Coal Mine",
+     "workforce": 254,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4030",
+     "name": "DUM Coal Mine",
+     "workforce": 244,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4093",
+     "name": "KMB Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4104",
+     "name": "Mada Perkasa Coal Mine",
+     "workforce": 233,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4149",
+     "name": "PMM Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4200",
+     "name": "TBB Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3957",
+     "name": "BEK Coal Mine",
+     "workforce": 231,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4135",
+     "name": "PBSM Coal Mine",
+     "workforce": 227,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M3932",
+     "name": "ATU Coal Mine",
+     "workforce": 224,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M1496",
+     "name": "NCI Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4175",
+     "name": "SBJ Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M3975",
+     "name": "BN Coal Mine",
+     "workforce": 220,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M3945",
+     "name": "BBE Coal Mine",
+     "workforce": 132,
+     "accuracy": "Estimate",
+     "closingYear": 2035,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6504,
+   "name": "Nunukan",
+   "province": "KALIMANTAN UTARA",
+   "employed": 115665,
+   "unemploymentRate": 2.52,
+   "unemploymentYear": "2026",
+   "gemWorkforce": 978,
+   "employedYear": "2025",
+   "share": 0.85,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 2,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M0685",
+     "name": "MIP Coal Mine",
+     "workforce": 728,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4483",
+     "name": "DTSA Coal Mine",
+     "workforce": 250,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6203,
+   "name": "Kapuas",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 219837,
+   "unemploymentRate": 3.51,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 1779,
+   "employedYear": "2025",
+   "share": 0.81,
+   "workforceLicenceEnding": 864,
+   "shareLicenceEnding": 0.39,
+   "minesEstimated": 4,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0650",
+     "name": "ABB Coal Mine",
+     "workforce": 915,
+     "accuracy": "Estimate",
+     "closingYear": 2042,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M0655",
+     "name": "Agung Bara Prima Coal Mine",
+     "workforce": 338,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M0703",
+     "name": "TOP Coal Mine",
+     "workforce": 300,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M4082",
+     "name": "KBU Coal Mine",
+     "workforce": 226,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M6740",
+     "name": "PJU Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2032,
+     "companies": [
+      "UNTR"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 1606,
+   "name": "Musi Banyuasin",
+   "province": "SUMATERA SELATAN",
+   "employed": 333946,
+   "gemWorkforce": 2332,
+   "employedYear": "2025",
+   "share": 0.7,
+   "workforceLicenceEnding": 1680,
+   "shareLicenceEnding": 0.5,
+   "minesEstimated": 12,
+   "minesSplit": 2,
+   "mines": [
+    {
+     "id": "M1480",
+     "name": "Baturona Adimulya Coal Mine",
+     "workforce": 325,
+     "accuracy": "Estimate",
+     "closingYear": 2039,
+     "companies": []
+    },
+    {
+     "id": "M4336",
+     "name": "Wahana Rimba Lestari Coal Mine",
+     "workforce": 263,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "DSSA",
+      "GEMS"
+     ]
+    },
+    {
+     "id": "M1422",
+     "name": "BMP Coal Mine",
+     "workforce": 225,
+     "accuracy": "Estimate",
+     "closingYear": 2044,
+     "companies": []
+    },
+    {
+     "id": "M3993",
+     "name": "Buana Bara Ekapratama Coal Mine",
+     "workforce": 213,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4206",
+     "name": "Tigadaya Minergy Coal Mine",
+     "workforce": 210,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4204",
+     "name": "TER Coal Mine",
+     "workforce": 202,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M4491",
+     "name": "IBPE Coal Mine",
+     "workforce": 177,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M4471",
+     "name": "APE Coal Mine",
+     "workforce": 163,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    },
+    {
+     "id": "M3988",
+     "name": "BSPC Coal Mine",
+     "workforce": 154,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4111",
+     "name": "Manggala Alam Lestari Coal Mine",
+     "workforce": 154,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": [
+      "DSSA"
+     ]
+    },
+    {
+     "id": "M4148",
+     "name": "PMC Coal Mine",
+     "workforce": 144,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M1508",
+     "name": "BSL Coal Mine",
+     "workforce": 101,
+     "accuracy": "Estimate",
+     "closingYear": 2041,
+     "companies": []
+    },
+    {
+     "id": "M6746",
+     "name": "SAS Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2047,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6303,
+   "name": "Banjar",
+   "province": "KALIMANTAN SELATAN",
+   "employed": 308738,
+   "gemWorkforce": 2168,
+   "employedYear": "2025",
+   "share": 0.7,
+   "workforceLicenceEnding": 1446,
+   "shareLicenceEnding": 0.47,
+   "minesEstimated": 8,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M1504",
+     "name": "TAJ Coal Mine",
+     "workforce": 371,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M1511",
+     "name": "KCM Coal Mine",
+     "workforce": 352,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": [
+      "UNTR"
+     ]
+    },
+    {
+     "id": "M4034",
+     "name": "EBJM Coal Mine",
+     "workforce": 326,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M1484",
+     "name": "BUMD Coal Mine",
+     "workforce": 289,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4013",
+     "name": "CPP Coal Mine",
+     "workforce": 232,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M4101",
+     "name": "Lestari Coal Mine",
+     "workforce": 227,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M4195",
+     "name": "Suraindo Bara Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    },
+    {
+     "id": "M1481",
+     "name": "BBPK Coal Mine",
+     "workforce": 148,
+     "accuracy": "Estimate",
+     "closingYear": 2034,
+     "companies": []
+    },
+    {
+     "id": "M1475",
+     "name": "MMI Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2030,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1605,
+   "name": "Musi Rawas",
+   "province": "SUMATERA SELATAN",
+   "employed": 220554,
+   "gemWorkforce": 1280,
+   "employedYear": "2025",
+   "share": 0.58,
+   "workforceLicenceEnding": 1179,
+   "shareLicenceEnding": 0.53,
+   "minesEstimated": 5,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M1491",
+     "name": "GPU Coal Mine",
+     "workforce": 398,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M3242",
+     "name": "BKL Coal Mine",
+     "workforce": 274,
+     "accuracy": "Estimate",
+     "closingYear": 2030,
+     "companies": []
+    },
+    {
+     "id": "M4487",
+     "name": "Gorby Energy Coal Mine",
+     "workforce": 268,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M1505",
+     "name": "Triaryani Coal Mine",
+     "workforce": 239,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": [
+      "SMMT"
+     ]
+    },
+    {
+     "id": "M1508",
+     "name": "BSL Coal Mine",
+     "workforce": 101,
+     "accuracy": "Estimate",
+     "closingYear": 2041,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1509,
+   "name": "Bungo",
+   "province": "JAMBI",
+   "employed": 193227,
+   "gemWorkforce": 1037,
+   "employedYear": "2025",
+   "share": 0.54,
+   "workforceLicenceEnding": 1037,
+   "shareLicenceEnding": 0.54,
+   "minesEstimated": 4,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4089",
+     "name": "KIM Coal Mine",
+     "workforce": 394,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": [
+      "DSSA",
+      "GEMS"
+     ]
+    },
+    {
+     "id": "M4196",
+     "name": "Surya Anugrah Sejahtera Coal Mine",
+     "workforce": 217,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    },
+    {
+     "id": "M3985",
+     "name": "BRASU Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4058",
+     "name": "IBAP Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6411,
+   "name": "Mahakam Ulu",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 20167,
+   "unemploymentRate": 2.84,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 104,
+   "employedYear": "2025",
+   "share": 0.52,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 1,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M4494",
+     "name": "Lahai Coal Mine",
+     "workforce": 104,
+     "accuracy": "Estimate",
+     "closingYear": 2044,
+     "companies": [
+      "ADMR",
+      "ADRO"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 1115,
+   "name": "Nagan Raya",
+   "province": "ACEH",
+   "employed": 82262,
+   "gemWorkforce": 404,
+   "employedYear": "2025",
+   "share": 0.49,
+   "workforceLicenceEnding": 404,
+   "shareLicenceEnding": 0.49,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3240",
+     "name": "BEL Coal Mine",
+     "workforce": 404,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1703,
+   "name": "Bengkulu Utara",
+   "province": "BENGKULU",
+   "employed": 156569,
+   "gemWorkforce": 649,
+   "employedYear": "2025",
+   "share": 0.41,
+   "workforceLicenceEnding": 434,
+   "shareLicenceEnding": 0.28,
+   "minesEstimated": 3,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4067",
+     "name": "IRS Coal Mine",
+     "workforce": 223,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4006",
+     "name": "CDE Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    },
+    {
+     "id": "M4075",
+     "name": "Kaltim Global Coal Mine",
+     "workforce": 211,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6209,
+   "name": "Katingan",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 83869,
+   "unemploymentRate": 4.59,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 332,
+   "employedYear": "2025",
+   "share": 0.4,
+   "workforceLicenceEnding": 332,
+   "shareLicenceEnding": 0.4,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M0692",
+     "name": "PTKR Coal Mine",
+     "workforce": 332,
+     "accuracy": "Estimate",
+     "closingYear": 2031,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1705,
+   "name": "Seluma",
+   "province": "BENGKULU",
+   "employed": 119639,
+   "gemWorkforce": 296,
+   "employedYear": "2025",
+   "share": 0.25,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M1482",
+     "name": "BIL Coal Mine",
+     "workforce": 296,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6571,
+   "name": "Kota Tarakan",
+   "province": "KALIMANTAN UTARA",
+   "employed": 113839,
+   "gemWorkforce": 235,
+   "employedYear": "2025",
+   "share": 0.21,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3282",
+     "name": "Sebakis Coal Mine",
+     "workforce": 235,
+     "accuracy": "Estimate",
+     "closingYear": null,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1505,
+   "name": "Muaro Jambi",
+   "province": "JAMBI",
+   "employed": 227168,
+   "gemWorkforce": 424,
+   "employedYear": "2025",
+   "share": 0.19,
+   "workforceLicenceEnding": 424,
+   "shareLicenceEnding": 0.19,
+   "minesEstimated": 2,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3966",
+     "name": "BJL Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4011",
+     "name": "CJP Coal Mine",
+     "workforce": 209,
+     "accuracy": "Estimate",
+     "closingYear": 2026,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6409,
+   "name": "Penajam Paser Utara",
+   "province": "KALIMANTAN TIMUR",
+   "employed": 114079,
+   "unemploymentRate": 4.26,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 218,
+   "employedYear": "2025",
+   "share": 0.19,
+   "workforceLicenceEnding": 218,
+   "shareLicenceEnding": 0.19,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4012",
+     "name": "CKT Coal Mine",
+     "workforce": 218,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1601,
+   "name": "Ogan Komering Ulu",
+   "province": "SUMATERA SELATAN",
+   "employed": 196972,
+   "gemWorkforce": 236,
+   "employedYear": "2025",
+   "share": 0.12,
+   "workforceLicenceEnding": 236,
+   "shareLicenceEnding": 0.12,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3977",
+     "name": "BNY Coal Mine",
+     "workforce": 236,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    },
+    {
+     "id": "M4490",
+     "name": "HEB Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2030,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 6202,
+   "name": "Kotawaringin Timur",
+   "province": "KALIMANTAN TENGAH",
+   "employed": 211662,
+   "unemploymentRate": 4.56,
+   "unemploymentYear": "2025",
+   "gemWorkforce": 237,
+   "employedYear": "2025",
+   "share": 0.11,
+   "workforceLicenceEnding": 237,
+   "shareLicenceEnding": 0.11,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M1503",
+     "name": "SRI Coal Mine",
+     "workforce": 237,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1613,
+   "name": "Musi Rawas Utara",
+   "province": "SUMATERA SELATAN",
+   "employed": 99706,
+   "gemWorkforce": 101,
+   "employedYear": "2025",
+   "share": 0.1,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 1,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M1508",
+     "name": "BSL Coal Mine",
+     "workforce": 101,
+     "accuracy": "Estimate",
+     "closingYear": 2041,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1402,
+   "name": "Indragiri Hulu",
+   "province": "RIAU",
+   "employed": 229467,
+   "gemWorkforce": 221,
+   "employedYear": "2025",
+   "share": 0.1,
+   "workforceLicenceEnding": 221,
+   "shareLicenceEnding": 0.1,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4138",
+     "name": "Pengembangan Investasi Riau Coal Mine",
+     "workforce": 221,
+     "accuracy": "Estimate",
+     "closingYear": 2032,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1607,
+   "name": "Banyu Asin",
+   "province": "SUMATERA SELATAN",
+   "employed": 427835,
+   "gemWorkforce": 410,
+   "employedYear": "2025",
+   "share": 0.1,
+   "workforceLicenceEnding": 410,
+   "shareLicenceEnding": 0.1,
+   "minesEstimated": 2,
+   "minesSplit": 1,
+   "mines": [
+    {
+     "id": "M4509",
+     "name": "Trimata Benua Coal Mine",
+     "workforce": 266,
+     "accuracy": "Estimate",
+     "closingYear": 2029,
+     "companies": []
+    },
+    {
+     "id": "M4148",
+     "name": "PMC Coal Mine",
+     "workforce": 144,
+     "accuracy": "Estimate",
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1403,
+   "name": "Indragiri Hilir",
+   "province": "RIAU",
+   "employed": 328351,
+   "gemWorkforce": 215,
+   "employedYear": "2025",
+   "share": 0.07,
+   "workforceLicenceEnding": 215,
+   "shareLicenceEnding": 0.07,
+   "minesEstimated": 1,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M3983",
+     "name": "BPP Coal Mine",
+     "workforce": 215,
+     "accuracy": "Estimate",
+     "closingYear": 2033,
+     "companies": []
+    }
+   ]
+  },
+  {
+   "code": 1302,
+   "name": "Pesisir Selatan",
+   "province": "SUMATERA BARAT",
+   "employed": 272268,
+   "gemWorkforce": 0,
+   "employedYear": "2025",
+   "share": 0.0,
+   "workforceLicenceEnding": 0,
+   "shareLicenceEnding": 0.0,
+   "minesEstimated": 0,
+   "minesSplit": 0,
+   "mines": [
+    {
+     "id": "M4496",
+     "name": "Lumpo Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2027,
+     "companies": []
+    },
+    {
+     "id": "M4501",
+     "name": "Prima Perkasa Abadi Coal Mine",
+     "workforce": null,
+     "accuracy": null,
+     "closingYear": 2028,
+     "companies": []
+    }
+   ]
+  }
+ ],
+ "provinces": [
+  {
+   "name": "KALIMANTAN TENGAH",
+   "year": "2025",
+   "miningEmployed": 151533,
+   "employed": 1417683,
+   "gemCoalWorkforce": 19325,
+   "miningShare": 10.69
+  },
+  {
+   "name": "KALIMANTAN TIMUR",
+   "year": "2025",
+   "miningEmployed": 169202,
+   "employed": 1969739,
+   "gemCoalWorkforce": 79958,
+   "miningShare": 8.59
+  },
+  {
+   "name": "KALIMANTAN SELATAN",
+   "year": "2025",
+   "miningEmployed": 94351,
+   "employed": 2153139,
+   "gemCoalWorkforce": 32624,
+   "miningShare": 4.38
+  },
+  {
+   "name": "KALIMANTAN UTARA",
+   "year": "2025",
+   "miningEmployed": 15421,
+   "employed": 380572,
+   "gemCoalWorkforce": 7190,
+   "miningShare": 4.05
+  },
+  {
+   "name": "JAMBI",
+   "year": "2025",
+   "miningEmployed": 72649,
+   "employed": 1851864,
+   "gemCoalWorkforce": 8853,
+   "miningShare": 3.92
+  },
+  {
+   "name": "SUMATERA SELATAN",
+   "year": "2025",
+   "miningEmployed": 89197,
+   "employed": 4492574,
+   "gemCoalWorkforce": 13712,
+   "miningShare": 1.99
+  },
+  {
+   "name": "SUMATERA BARAT",
+   "year": "2025",
+   "miningEmployed": 49927,
+   "employed": 3018582,
+   "gemCoalWorkforce": 785,
+   "miningShare": 1.65
+  },
+  {
+   "name": "RIAU",
+   "year": "2025",
+   "miningEmployed": 43330,
+   "employed": 3210929,
+   "gemCoalWorkforce": 436,
+   "miningShare": 1.35
+  },
+  {
+   "name": "ACEH",
+   "year": "2025",
+   "miningEmployed": 30091,
+   "employed": 2561329,
+   "gemCoalWorkforce": 3904,
+   "miningShare": 1.17
+  },
+  {
+   "name": "BENGKULU",
+   "year": "2025",
+   "miningEmployed": 9831,
+   "employed": 1115334,
+   "gemCoalWorkforce": 1872,
+   "miningShare": 0.88
+  }
+ ],
+ "companies": {
+  "AADI": {
+   "workforceGross": 4574,
+   "workforceEquity": 3869,
+   "operatingMines": 6,
+   "estimatedMines": 4,
+   "missingWorkforce": 1,
+   "districts": [
+    {
+     "code": 6309,
+     "name": "Tabalong",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 3248,
+     "workforceLicenceEnding": 3248,
+     "share": 3.26
+    },
+    {
+     "code": 6311,
+     "name": "Balangan",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 1326,
+     "workforceLicenceEnding": 1326,
+     "share": 1.95
+    },
+    {
+     "code": 1603,
+     "name": "Muara Enim",
+     "province": "SUMATERA SELATAN",
+     "workforce": 0,
+     "workforceLicenceEnding": 0,
+     "share": 1.59
+    }
+   ]
+  },
+  "ADRO": {
+   "workforceGross": 1069,
+   "workforceEquity": 896,
+   "operatingMines": 5,
+   "estimatedMines": 2,
+   "missingWorkforce": 3,
+   "districts": [
+    {
+     "code": 6213,
+     "name": "Murung Raya",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 860,
+     "workforceLicenceEnding": 0,
+     "share": 3.47
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 104,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    },
+    {
+     "code": 6411,
+     "name": "Mahakam Ulu",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 104,
+     "workforceLicenceEnding": 0,
+     "share": 0.52
+    }
+   ]
+  },
+  "ADMR": {
+   "workforceGross": 1069,
+   "workforceEquity": 1069,
+   "operatingMines": 5,
+   "estimatedMines": 2,
+   "missingWorkforce": 3,
+   "districts": [
+    {
+     "code": 6213,
+     "name": "Murung Raya",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 860,
+     "workforceLicenceEnding": 0,
+     "share": 3.47
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 104,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    },
+    {
+     "code": 6411,
+     "name": "Mahakam Ulu",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 104,
+     "workforceLicenceEnding": 0,
+     "share": 0.52
+    }
+   ]
+  },
+  "BUMI": {
+   "workforceGross": 24139,
+   "workforceEquity": 13489,
+   "operatingMines": 6,
+   "estimatedMines": 4,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6404,
+     "name": "Kutai Timur",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 20000,
+     "workforceLicenceEnding": 20000,
+     "share": 11.55
+    },
+    {
+     "code": 6310,
+     "name": "Tanah Bumbu",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 1826,
+     "workforceLicenceEnding": 1163,
+     "share": 7.11
+    },
+    {
+     "code": 1603,
+     "name": "Muara Enim",
+     "province": "SUMATERA SELATAN",
+     "workforce": 1313,
+     "workforceLicenceEnding": 0,
+     "share": 1.59
+    },
+    {
+     "code": 6302,
+     "name": "Kotabaru",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 1000,
+     "workforceLicenceEnding": 1000,
+     "share": 1.65
+    }
+   ]
+  },
+  "BYAN": {
+   "workforceGross": 6525,
+   "workforceEquity": 5958,
+   "operatingMines": 11,
+   "estimatedMines": 5,
+   "missingWorkforce": 6,
+   "districts": [
+    {
+     "code": 6403,
+     "name": "Kutai Kartanegara",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 5316,
+     "workforceLicenceEnding": 5316,
+     "share": 8.21
+    },
+    {
+     "code": 6402,
+     "name": "Kutai Barat",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 732,
+     "workforceLicenceEnding": 0,
+     "share": 5.26
+    },
+    {
+     "code": 6310,
+     "name": "Tanah Bumbu",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 477,
+     "workforceLicenceEnding": 0,
+     "share": 7.11
+    }
+   ]
+  },
+  "DSSA": {
+   "workforceGross": 2994,
+   "workforceEquity": 1830,
+   "operatingMines": 6,
+   "estimatedMines": 5,
+   "missingWorkforce": 1,
+   "districts": [
+    {
+     "code": 6310,
+     "name": "Tanah Bumbu",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 1957,
+     "workforceLicenceEnding": 0,
+     "share": 7.11
+    },
+    {
+     "code": 1606,
+     "name": "Musi Banyuasin",
+     "province": "SUMATERA SELATAN",
+     "workforce": 417,
+     "workforceLicenceEnding": 417,
+     "share": 0.7
+    },
+    {
+     "code": 1509,
+     "name": "Bungo",
+     "province": "JAMBI",
+     "workforce": 394,
+     "workforceLicenceEnding": 394,
+     "share": 0.54
+    },
+    {
+     "code": 6211,
+     "name": "Gunung Mas",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 226,
+     "workforceLicenceEnding": 226,
+     "share": 2.43
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 0,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    }
+   ]
+  },
+  "GEMS": {
+   "workforceGross": 2614,
+   "workforceEquity": 2577,
+   "operatingMines": 4,
+   "estimatedMines": 3,
+   "missingWorkforce": 1,
+   "districts": [
+    {
+     "code": 6310,
+     "name": "Tanah Bumbu",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 1957,
+     "workforceLicenceEnding": 0,
+     "share": 7.11
+    },
+    {
+     "code": 1509,
+     "name": "Bungo",
+     "province": "JAMBI",
+     "workforce": 394,
+     "workforceLicenceEnding": 394,
+     "share": 0.54
+    },
+    {
+     "code": 1606,
+     "name": "Musi Banyuasin",
+     "province": "SUMATERA SELATAN",
+     "workforce": 263,
+     "workforceLicenceEnding": 263,
+     "share": 0.7
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 0,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    }
+   ]
+  },
+  "HRUM": {
+   "workforceGross": 1690,
+   "workforceEquity": 1338,
+   "operatingMines": 4,
+   "estimatedMines": 4,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6403,
+     "name": "Kutai Kartanegara",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 1470,
+     "workforceLicenceEnding": 1194,
+     "share": 8.21
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 220,
+     "workforceLicenceEnding": 220,
+     "share": 6.9
+    }
+   ]
+  },
+  "INDY": {
+   "workforceGross": 1627,
+   "workforceEquity": 1468,
+   "operatingMines": 1,
+   "estimatedMines": 1,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6401,
+     "name": "Paser",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 1627,
+     "workforceLicenceEnding": 1627,
+     "share": 3.63
+    }
+   ]
+  },
+  "ITMG": {
+   "workforceGross": 3816,
+   "workforceEquity": 3701,
+   "operatingMines": 6,
+   "estimatedMines": 6,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6402,
+     "name": "Kutai Barat",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 1926,
+     "workforceLicenceEnding": 1334,
+     "share": 5.26
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 592,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    },
+    {
+     "code": 6404,
+     "name": "Kutai Timur",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 452,
+     "workforceLicenceEnding": 452,
+     "share": 11.55
+    },
+    {
+     "code": 6403,
+     "name": "Kutai Kartanegara",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 452,
+     "workforceLicenceEnding": 452,
+     "share": 8.21
+    },
+    {
+     "code": 6301,
+     "name": "Tanah Laut",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 394,
+     "workforceLicenceEnding": 394,
+     "share": 2.53
+    }
+   ]
+  },
+  "KKGI": {
+   "workforceGross": 1190,
+   "workforceEquity": 1094,
+   "operatingMines": 3,
+   "estimatedMines": 2,
+   "missingWorkforce": 1,
+   "districts": [
+    {
+     "code": 6403,
+     "name": "Kutai Kartanegara",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 951,
+     "workforceLicenceEnding": 0,
+     "share": 8.21
+    },
+    {
+     "code": 6213,
+     "name": "Murung Raya",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 239,
+     "workforceLicenceEnding": 239,
+     "share": 3.47
+    },
+    {
+     "code": 6404,
+     "name": "Kutai Timur",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 0,
+     "workforceLicenceEnding": 0,
+     "share": 11.55
+    }
+   ]
+  },
+  "MBAP": {
+   "workforceGross": 739,
+   "workforceEquity": 739,
+   "operatingMines": 1,
+   "estimatedMines": 1,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6501,
+     "name": "Malinau",
+     "province": "KALIMANTAN UTARA",
+     "workforce": 739,
+     "workforceLicenceEnding": 739,
+     "share": 2.31
+    }
+   ]
+  },
+  "PTBA": {
+   "workforceGross": 2184,
+   "workforceEquity": 1958,
+   "operatingMines": 2,
+   "estimatedMines": 2,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 1603,
+     "name": "Muara Enim",
+     "province": "SUMATERA SELATAN",
+     "workforce": 1722,
+     "workforceLicenceEnding": 1722,
+     "share": 1.59
+    },
+    {
+     "code": 6472,
+     "name": "Kota Samarinda",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 462,
+     "workforceLicenceEnding": 462,
+     "share": 0.92
+    }
+   ]
+  },
+  "UNTR": {
+   "workforceGross": 2468,
+   "workforceEquity": 2130,
+   "operatingMines": 8,
+   "estimatedMines": 5,
+   "missingWorkforce": 3,
+   "districts": [
+    {
+     "code": 6203,
+     "name": "Kapuas",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 1553,
+     "workforceLicenceEnding": 638,
+     "share": 0.81
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 563,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    },
+    {
+     "code": 6303,
+     "name": "Banjar",
+     "province": "KALIMANTAN SELATAN",
+     "workforce": 352,
+     "workforceLicenceEnding": 0,
+     "share": 0.7
+    }
+   ]
+  },
+  "DOID": {
+   "workforceGross": 0,
+   "workforceEquity": 0,
+   "operatingMines": 0,
+   "estimatedMines": 0,
+   "missingWorkforce": 0,
+   "districts": []
+  },
+  "PTRO": {
+   "workforceGross": 226,
+   "workforceEquity": 226,
+   "operatingMines": 1,
+   "estimatedMines": 1,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 6402,
+     "name": "Kutai Barat",
+     "province": "KALIMANTAN TIMUR",
+     "workforce": 226,
+     "workforceLicenceEnding": 0,
+     "share": 5.26
+    }
+   ]
+  },
+  "MYOH": {
+   "workforceGross": 0,
+   "workforceEquity": 0,
+   "operatingMines": 0,
+   "estimatedMines": 0,
+   "missingWorkforce": 0,
+   "districts": []
+  },
+  "CUAN": {
+   "workforceGross": 335,
+   "workforceEquity": 335,
+   "operatingMines": 2,
+   "estimatedMines": 1,
+   "missingWorkforce": 1,
+   "districts": [
+    {
+     "code": 6212,
+     "name": "Barito Timur",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 112,
+     "workforceLicenceEnding": 0,
+     "share": 7.51
+    },
+    {
+     "code": 6205,
+     "name": "Barito Utara",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 112,
+     "workforceLicenceEnding": 0,
+     "share": 6.9
+    },
+    {
+     "code": 6204,
+     "name": "Barito Selatan",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 112,
+     "workforceLicenceEnding": 0,
+     "share": 2.84
+    },
+    {
+     "code": 6213,
+     "name": "Murung Raya",
+     "province": "KALIMANTAN TENGAH",
+     "workforce": 0,
+     "workforceLicenceEnding": 0,
+     "share": 3.47
+    }
+   ]
+  },
+  "SMMT": {
+   "workforceGross": 239,
+   "workforceEquity": 201,
+   "operatingMines": 1,
+   "estimatedMines": 1,
+   "missingWorkforce": 0,
+   "districts": [
+    {
+     "code": 1605,
+     "name": "Musi Rawas",
+     "province": "SUMATERA SELATAN",
+     "workforce": 239,
+     "workforceLicenceEnding": 239,
+     "share": 0.58
+    }
+   ]
+  }
+ },
+ "unmatched": {
+  "Pusat": 1,
+  "West Sumatra": 1
+ }
+}

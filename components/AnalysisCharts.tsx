@@ -10,7 +10,7 @@ export type Series = { key: string; label: string; slot: number; values: (number
 export type Chart = {
   id: string; title: string; kind: string; unit: string; x: string[]; series: Series[]; method: string; caveat?: string | null;
   sources: { label: string; url: string | null }[]; badge?: string; figUnit?: string; lenses: Record<string, Lens>;
-  stats?: { label: string; value: string; note: string }[];
+  stats?: { label: string; value: string; note: string }[]; totalOf?: string[];
   rows?: { id: string; name: string; answer: string; quote: string | null; ref: string | null }[];
   arith?: { name: string; year: number; result: string; detail: string }[];
   conflicts?: { name: string; year: number; detail: string }[];
@@ -137,7 +137,16 @@ function StackChart({ c, lens, share = false }: { c: Chart; lens: Lens; share?: 
         return (
           <g key={lab}>
             {segs}
-            {!share && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12.5} fill={INK}>{fmt(totals[i])}</text>}
+            {!share && !c.totalOf && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12.5} fill={INK}>{fmt(totals[i])}</text>}
+            {!share && c.totalOf && (() => {
+              // label only the series that make one total (employees), and show the rest (contractors) as their own "+n"
+              const inT = c.series.filter((s) => c.totalOf!.includes(s.key)), rest = c.series.filter((s) => !c.totalOf!.includes(s.key));
+              const sub = inT.reduce((a, s) => a + (s.values[i] ?? 0), 0), extra = rest.reduce((a, s) => a + (s.values[i] ?? 0), 0);
+              return <>
+                {sub > 0 && <text x={X(i) + (extra > 0 ? bw / 2 + 6 : 0)} y={extra > 0 ? Yv(sub) + 4 : Yv(sub) - 8} textAnchor={extra > 0 ? "start" : "middle"} fontSize={12.5} fill={INK}>{fmt(sub)}</text>}
+                {extra > 0 && <text x={X(i)} y={Yv(totals[i]) - 8} textAnchor="middle" fontSize={12} fill={INK3}>{`+${fmt(extra)}`}</text>}
+              </>;
+            })()}
             <text x={X(i)} y={h - 8} textAnchor="middle" fontSize={12} fill={INK3}>{lab}</text>
           </g>
         );
@@ -215,7 +224,10 @@ function HBarChart({ c, lens }: { c: Chart; lens: Lens }) {
 }
 
 /* ------------------------------------------------------------------ the chart card */
-export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
+/** Other angles on the same chart: the reading and points each further lens draws attention to (marks are drawn for the first only). */
+export type OtherLens = { name: string; reading?: string; pins?: Pin[] };
+
+export function ChartCard({ c, lensKey, others = [] }: { c: Chart; lensKey: string; others?: OtherLens[] }) {
   const lens = c.lenses[lensKey] ?? {};
   const pins = lens.pins ?? [];
   return (
@@ -280,6 +292,17 @@ export function ChartCard({ c, lensKey }: { c: Chart; lensKey: string }) {
       )}
       {pins.length > 0 && c.kind === "ladder" && <ol className="an-pins">{pins.map((p) => <li key={p.n}><b className="an-pin">{p.n}</b>{p.text}</li>)}</ol>}
       {c.caveat && <p className="an-caveat">{c.caveat}</p>}
+      {others.length > 0 && (
+        <div className="an-others">
+          {others.map((o) => (
+            <div key={o.name}>
+              <h4>{o.name}</h4>
+              {o.reading && <p>{o.reading}</p>}
+              {(o.pins ?? []).length > 0 && <ul>{o.pins!.map((p) => <li key={p.n}>{p.text}</li>)}</ul>}
+            </div>
+          ))}
+        </div>
+      )}
       <footer>
         {c.series.length > 0 && !["ladder"].includes(c.kind) && (
           <details>

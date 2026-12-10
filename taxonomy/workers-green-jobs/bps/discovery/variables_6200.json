@@ -1,0 +1,112 @@
+[
+ {
+  "var_id": 549,
+  "title": "Jumlah Angkatan Kerja Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "Jumlah Angkatan Kerja Menurut Kabupaten/Kota",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Agustus)",
+  "vertical": 1
+ },
+ {
+  "var_id": 548,
+  "title": "Jumlah Penduduk Bekerja Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 1
+ },
+ {
+  "var_id": 85,
+  "title": "Jumlah Penduduk Bekerja Menurut Lapangan Pekerjaan Utama di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 16
+ },
+ {
+  "var_id": 86,
+  "title": "Jumlah Penduduk Bekerja Menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 14
+ },
+ {
+  "var_id": 1045,
+  "title": "Jumlah Penduduk Bekerja Menurut Status Pekerjaan Utama di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 110
+ },
+ {
+  "var_id": 550,
+  "title": "Jumlah Pengangguran Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 1
+ },
+ {
+  "var_id": 78,
+  "title": "Penduduk Angkatan Kerja Menurut Kelompok Umur di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang ",
+  "def": "",
+  "notes": "Sumber  : Survei Angkatan Kerja Nasional",
+  "vertical": 13
+ },
+ {
+  "var_id": 79,
+  "title": "Penduduk Angkatan Kerja menurut Tingkat Pendidikan Tertinggi di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "orang ",
+  "def": "",
+  "notes": "Sumber : Badan Pusat Statistik Provinsi Kalimantan Tengah",
+  "vertical": 14
+ },
+ {
+  "var_id": 838,
+  "title": "Persentase Penduduk Miskin Usia 15 Tahun ke Atas Menurut Kabupaten/Kota Menurut Status Bekerja Provinsi Kalimantan Tengah",
+  "sub_id": 23,
+  "sub_name": "Kemiskinan dan Ketimpangan",
+  "unit": "persen",
+  "def": "",
+  "notes": "Sumber : BPS, Data dan Informasi Kemiskinan Kabupaten/Kota",
+  "vertical": 60
+ },
+ {
+  "var_id": 551,
+  "title": "Tingkat Partisipasi Angkatan Kerja Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "persen",
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 60
+ },
+ {
+  "var_id": 389,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Angka 2011-2013 merupakan hasil Backcasting penimbang Proyeksi SP2010 <br />\nAngka 2018-2019 merupakan hasil Backcasting penimbang SUPAS 2015 <br />\nSakernas 2016 Tidak Untuk Estimasi Level Kabupaten/Kota <br />\nSumber:  <br />\nBadan Pusat Statistik Provinsi Kalimantan Tengah, Survei Angkatan Kerja Nasional Agustus ",
+  "vertical": 60
+ }
+]

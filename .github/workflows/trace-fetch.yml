@@ -1,0 +1,37 @@
+name: trace-fetch
+
+# Climate TRACE: download the latest monthly release from Zenodo, keep the Indonesian coal-mining and power-plant assets
+# (emissions, confidence, ownership) and commit them under taxonomy/climate-emissions/trace/. Runs monthly and on demand.
+on:
+  workflow_dispatch:
+    inputs:
+      country: { description: "ISO3 country code", required: false, default: "IDN" }
+  schedule:
+    - cron: "17 6 3 * *"   # 3rd of each month; releases land in the last week of the month before
+
+concurrency: { group: trace-fetch, cancel-in-progress: false }
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    env:
+      COUNTRY: ${{ inputs.country || 'IDN' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch
+        run: |
+          pip install -q pyarrow
+          case "$COUNTRY" in [A-Z][A-Z][A-Z]) ;; *) echo "country must be an ISO3 code"; exit 1;; esac
+          python3 -I pipeline/trace_fetch.py --country "$COUNTRY"
+      - name: Commit
+        run: |
+          git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
+          git add taxonomy/climate-emissions/trace
+          git diff --cached --quiet && exit 0
+          git commit -m "trace: Climate TRACE release for $COUNTRY"
+          git pull --rebase && git push

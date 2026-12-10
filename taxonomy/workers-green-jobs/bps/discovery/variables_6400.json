@@ -1,0 +1,252 @@
+[
+ {
+  "var_id": 711,
+  "title": "Banyaknya Desa/Kelurahan yang Sebagian Besar Penduduknya Bekerja Pada Sektor Pertanian Menurut Sub Sektor",
+  "sub_id": 161,
+  "sub_name": "Potensi Desa",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber: Potensi Desa",
+  "vertical": 1
+ },
+ {
+  "var_id": 37,
+  "title": "Jumlah Penduduk Angkatan Kerja Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 1
+ },
+ {
+  "var_id": 254,
+  "title": "Jumlah Penduduk Angkatan Kerja Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Data Kutai Barat termasuk Mahakam Ulu.</br>Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 312,
+  "title": "Jumlah Penduduk Berumur 15 Tahun Keatas yang Bekerja Menurut Kelompok Umur dan Jenis Kelamin",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 33
+ },
+ {
+  "var_id": 258,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Bekerja Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 1
+ },
+ {
+  "var_id": 259,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Bekerja Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Data dengan setrip (-) menunjukkan data masih tergabung dengan kabupaten induknya</br>\nKab. Mahakam Ulu dimekarkan dari Kab. Kutai Barat<br/>\nKab. Tana Tidung dimekarkan dari Kab. Bulungan<br/>\nKab. Penajam Paser Utara dimekarkan dari Kab. Paser<br/>\nSumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 968,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Bekerja Menurut Sektor Formal/Informal dan Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 1
+ },
+ {
+  "var_id": 969,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Bekerja menurut Status Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas)",
+  "vertical": 110
+ },
+ {
+  "var_id": 260,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Menganggur (Pengangguran) Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 1
+ },
+ {
+  "var_id": 261,
+  "title": "Jumlah Penduduk Berusia 15 Tahun Keatas yang Menganggur (Pengangguran) Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Data Kutai Barat termasuk Mahakam Ulu.</br>Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 71,
+  "title": "Jumlah Penduduk Bukan Angkatan Kerja Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 1
+ },
+ {
+  "var_id": 255,
+  "title": "Jumlah Penduduk Bukan Angkatan Kerja Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Data Kutai Barat termasuk Mahakam Ulu.</br>Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 529,
+  "title": "Jumlah Penduduk Laki-Laki Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Semester, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 66
+ },
+ {
+  "var_id": 530,
+  "title": "Jumlah Penduduk Laki-Laki Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Tahunan, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 66
+ },
+ {
+  "var_id": 533,
+  "title": "Jumlah Penduduk Laki-Laki dan Perempuan Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Semester, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 66
+ },
+ {
+  "var_id": 535,
+  "title": "Jumlah Penduduk Laki-Laki dan Perempuan Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Tahunan, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "",
+  "vertical": 66
+ },
+ {
+  "var_id": 532,
+  "title": "Jumlah Penduduk Perempuan Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Semester, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 66
+ },
+ {
+  "var_id": 534,
+  "title": "Jumlah Penduduk Perempuan Berusia 15 Tahun Ke Atas yang Bekerja Menurut Lapangan Pekerjaan Utama (Angka Tahunan, 9 Sektor)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Jiwa",
+  "def": "",
+  "notes": "Sumber : Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 66
+ },
+ {
+  "var_id": 313,
+  "title": "Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu yang Lalu Menurut Kelompok Umur dan Jumlah Jam Kerja",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber  Survei Angkatan Kerja Nasional, Badan Pusat Statistik",
+  "vertical": 33
+ },
+ {
+  "var_id": 311,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Pekerja Formal Menurut Kelompok Umur dan Lapangan Pekerjaan Utama",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "1: Pertanian, Kehutanan, Perikanan\n<br> \n2: Pertambangan dan Penggalian; Industri Pengolahan; Pengadaan Listrik dan Gas; Pengadaan Air; Pengelolaan Sampah, Limbah, dan Daur Ulang; Konstruksi \n<br>\n3: Perdagangan Besar dan Eceran; Reparasi Mobil dan Sepeda Motor; Transportasi dan Pergudangan; Penyediaan Akomodasi dan Makan Minum; Informasi dan Komunikasi; Jasa Keuangan dan Asuransi; Real Estat; Jasa Perusahaan; Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib; Jasa Pendidikan; Jasa Kesehatan dan Kegiatan Sosial; Jasa Lainnya\n<br>\nSumber : BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 33
+ },
+ {
+  "var_id": 38,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus</br>\n\nData 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015",
+  "vertical": 1
+ },
+ {
+  "var_id": 256,
+  "title": "Tingkat Partisipasi Angkatan Kerja (TPAK) Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Data Kutai Barat termasuk Mahakam Ulu.</br>Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 59,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus </br>\n\nData 2018-2020 menggunakan Backcast dari Penimbang berbasis SUPAS 2015",
+  "vertical": 1
+ },
+ {
+  "var_id": 257,
+  "title": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota (Termasuk Kalimantan Utara)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Data Kutai Barat termasuk Mahakam Ulu.</br>Sumber : BPS, Survei Angkatan Kerja Nasional (Sakernas), Agustus",
+  "vertical": 13
+ },
+ {
+  "var_id": 191,
+  "title": "Tingkat Pengangguran Terbuka (TPT) dan Tingkat Partisipasi Angkatan Kerja (TPAK)",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Persen",
+  "def": "",
+  "notes": "Data sebelum tahun 2015 adalah gabungan Kalimantan Timur dan Kalimantan Utara.\n<br/>\nSumber : Survei Angkatan Kerja Nasional",
+  "vertical": 23
+ }
+]
