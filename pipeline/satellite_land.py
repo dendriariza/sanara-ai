@@ -18,6 +18,10 @@ Oil palm Plantation replanting also reads as bare then vegetated. Cells inside t
 Speed    Only the scene classification is read first; passes that see less than MIN_CLEAR of the outline are dropped before any band
          is read. Red and near-infrared come from the kept passes; blue and green only from the clearest TOP_RGB. Each year's classes
          are cached per site, so a rerun or a new dry season reads only the years not cached.
+Growth   Footprint polygons date from about 2019, so pits that grew since can run past the outline. Within the site's growth limit
+         (its Voronoi cell, up to 4 km beyond the polygons' reach), ground bare in at least two dry seasons is added when it connects to
+         the outline, after an opening that cuts features narrower than about 100 m (haul roads), so roads do not drag in villages or
+         plantation blocks; oil palm is never added. Figures are measured on the grown outline.
 Output   One site per call: <out>/<site>.json, public/satellite/<site>_*.png, cache/<site>/<year>.npz. satellite_merge.py joins
          the sites into lib/satellite.json.
 
@@ -34,7 +38,7 @@ AOI = Path("taxonomy/climate-emissions/satellite/aoi.geojson")
 OUT = Path("lib/satellite.json"); PNG = Path("public/satellite")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
 BARE, VEG, MIN_OBS, RES = 0.30, 0.50, 2, 20
-MIN_CLEAR, TOP_RGB = 0.20, 6
+MIN_CLEAR, TOP_RGB, GROW_YEARS, OPEN_IT = 0.20, 6, 2, 2
 CACHE, PALM = Path("taxonomy/climate-emissions/satellite/cache"), Path("taxonomy/climate-emissions/satellite/oilpalm")
 CLEAR = [2, 4, 5, 6, 7]           # scene classes kept: dark area (exposed coal, wet pits), vegetation, bare soil, water, unclassified; cloud, shadow, cirrus dropped
 CREDIT = "Contains modified Copernicus Sentinel data"
@@ -155,71 +159,124 @@ def overlay_png(base, masks, path):
     Image.fromarray(im).save(path, optimize=True)
 
 
-def latest_picture(cat, geom, epsg, site, days=150, want=0.85):
+def latest_picture(cat, geom, epsg, site, days=150, want=0.85, inside_override=None):
     """Most recent pass in the last `days` that sees at least `want` of the outline clear (judged on the scene classification
     inside the outline, not the tile's cloud cover), else the clearest one found. Reads SCL first, colour for one pass only."""
     import odc.stac
     today = date.today(); bbox = geom.bounds
-    items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{date.fromordinal(today.toordinal() - days)}/{today}",
+    if inside_override is not None: inside, outline, gb0 = inside_override; bbox = None
+    items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox or gb0.extent.to_crs(4326).boundingbox, datetime=f"{date.fromordinal(today.toordinal() - days)}/{today}",
                             query={"eo:cloud_cover": {"lt": 70}}, max_items=40).items())
     if not items: return None
-    ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, groupby="solar_day",
-                       chunks={"x": 2048, "y": 2048})
-    inside, outline = grid_masks(geom, epsg, ds.odc.geobox)
+    if inside_override is not None:
+        ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], geobox=gb0, groupby="solar_day", chunks={"x": 2048, "y": 2048})
+    else:
+        ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, groupby="solar_day",
+                           chunks={"x": 2048, "y": 2048})
+        inside, outline = grid_masks(geom, epsg, ds.odc.geobox)
     scl = ds.SCL.values
     clear = [float((np.isin(scl[i], CLEAR) & inside).sum() / max(inside.sum(), 1)) for i in range(scl.shape[0])]
     order = sorted(range(len(clear)), key=lambda i: ds.time.values[i], reverse=True)
     pick = next((i for i in order if clear[i] >= want), max(range(len(clear)), key=clear.__getitem__))
     one = ds.isel(time=pick)
     rgb = np.dstack([one.B04.values, one.B03.values, one.B02.values]).astype("float32")
-    to_png(rgb, outline, PNG / f"{site}_latest.png")
+    cf = CACHE / site / "crop.json"
+    cj = json.loads(cf.read_text()) if cf.exists() else None
+    sl = (slice(*cj["r"]), slice(*cj["c"])) if cj and cj.get("shape") == [int(x) for x in inside.shape] else crop_of(inside)
+    to_png(rgb[sl], outline[sl], PNG / f"{site}_latest.png")
     return {"date": str(ds.time.values[pick])[:10], "clear": round(clear[pick], 2)}
+
+
+def grow(core, raw_years, palm, limit):
+    """Add bare ground connected to the outline: bare in GROW_YEARS or more seasons, opened to drop thin features, within the limit."""
+    from scipy import ndimage
+    bare_n = sum((c == 1).astype(np.int16) for c in raw_years)
+    cand = (bare_n >= GROW_YEARS) & limit & ~core
+    if palm is not None: cand &= ~palm
+    cand = ndimage.binary_opening(cand, structure=np.ones((3, 3)), iterations=OPEN_IT)
+    lab, n = ndimage.label(cand, structure=np.ones((3, 3)))
+    if not n: return core, 0
+    touch = np.unique(lab[ndimage.binary_dilation(core, iterations=3) & (lab > 0)])
+    add = np.isin(lab, touch[touch > 0])
+    return core | add, int(add.sum())
+
+
+def crop_of(mask, margin=0.08):
+    """Slices framing the outline with a small margin, so pictures show the mine rather than the whole growth box."""
+    r, c = np.where(mask)
+    if not len(r): return (slice(None), slice(None))
+    h, w = mask.shape; mr, mc = int((r.max() - r.min()) * margin) + 5, int((c.max() - c.min()) * margin) + 5
+    return (slice(max(r.min() - mr, 0), min(r.max() + mr + 1, h)), slice(max(c.min() - mc, 0), min(c.max() + mc + 1, w)))
+
+
+def edge(mask):
+    from scipy import ndimage
+    return mask & ~ndimage.binary_erosion(mask, iterations=2)
 
 
 def measure(cat, f, years):
     import odc.stac
     from shapely.geometry import shape
-    p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]; bbox = geom.bounds
-    gb = None
-    # the grid: same bbox, crs and resolution every year, so take it from a one-item load
+    p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]
+    lim_geom = shape(p["limit"]) if p.get("limit") else geom
+    bbox = lim_geom.bounds
     first = next(iter(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{years[-1]}-06-01/{years[-1]}-10-31", max_items=1).items()))
     gb = odc.stac.load([first], bands=["SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, chunks={}).odc.geobox
-    inside, outline = grid_masks(geom, epsg, gb)
+    core, _ = grid_masks(geom, epsg, gb)
+    limit, _ = grid_masks(lim_geom, epsg, gb)
     palm = palm_mask(site, epsg, gb)
     ha = (RES * RES) / 1e4
     cdir = CACHE / site; cdir.mkdir(parents=True, exist_ok=True)
-    yrs, raw, carry, prev = {}, {}, None, None
-    for y in years:
-        c = cdir / f"{y}.npz"; got = None
+    meta, raw, rgbs = {}, {}, {}
+    for y in years:                                    # 1. classes per season over the whole growth limit (cached)
+        c = cdir / f"{y}.npz"
         if c.exists():
             z = np.load(c)
-            if tuple(z["shape"]) == inside.shape: raw[y] = z["cls"]; yrs[y] = json.loads(str(z["meta"])); print(f"   {y}: cached", flush=True)
-        if y not in raw:
-            got = load_season(cat, bbox, epsg, inside, y)
-            if not got or "cls" not in got: yrs[y] = {"scenes": (got or {}).get("scenes", 0)}; print(f"   {y}: nothing usable", flush=True); continue
-            raw[y] = got["cls"]; yrs[y] = {"scenes": got["scenes"], "used": got["used"]}
-            to_png(got["rgb"], outline, PNG / f"{site}_{y}.png")
-            np.savez_compressed(c, cls=raw[y], shape=np.array(inside.shape), meta=json.dumps(yrs[y]))
+            if tuple(z["shape"]) == limit.shape: raw[y] = z["cls"]; meta[y] = json.loads(str(z["meta"])); print(f"   {y}: cached", flush=True); continue
+        got = load_season(cat, bbox, epsg, limit, y)
+        if not got or "cls" not in got: meta[y] = {"scenes": (got or {}).get("scenes", 0)}; print(f"   {y}: nothing usable", flush=True); continue
+        raw[y] = got["cls"]; meta[y] = {"scenes": got["scenes"], "used": got["used"]}; rgbs[y] = got["rgb"]
+        np.savez_compressed(c, cls=raw[y], shape=np.array(limit.shape), meta=json.dumps(meta[y]))
+        print(f"   {y}: {got['used']} of {got['scenes']} passes used", flush=True)
+    inside, added = grow(core, list(raw.values()), palm, limit)   # 2. outline grown with the pit
+    outline = edge(inside)
+    cf = cdir / "crop.json"   # fixed per outline, so pictures of cached years stay aligned with new ones
+    cj = json.loads(cf.read_text()) if cf.exists() else None
+    if not cj or cj.get("shape") != [int(x) for x in inside.shape]:
+        sl = crop_of(inside); cj = {"shape": [int(x) for x in inside.shape], "r": [int(sl[0].start), int(sl[0].stop)], "c": [int(sl[1].start), int(sl[1].stop)]}
+        cf.write_text(json.dumps(cj))
+        missing = [y for y in raw if y not in rgbs]
+        if missing: print(f"   crop changed: pictures for cached years {missing} are redrawn", flush=True)
+        for y in missing:
+            got = load_season(cat, bbox, epsg, limit, y)
+            if got and "rgb" in got: rgbs[y] = got["rgb"]
+    sl = (slice(*cj["r"]), slice(*cj["c"]))
+    np.savez_compressed(cdir / "inside.npz", inside=inside, shape=np.array(inside.shape))
+    for y, rgb in rgbs.items(): to_png(rgb[sl], outline[sl], PNG / f"{site}_{y}.png")
+    yrs, carry, prev = {}, None, None                   # 3. figures on the grown outline
+    for y in years:
+        yrs[y] = dict(meta.get(y, {"scenes": 0}))
+        if y not in raw: continue
         seen = raw[y] > 0
         cls = np.where(seen, raw[y], carry) if carry is not None else raw[y]
         yrs[y].update({"bareHa": round(float(((cls == 1) & inside).sum() * ha)), "vegetatedHa": round(float(((cls == 2) & inside).sum() * ha)),
                        "clearShare": round(float((seen & inside).sum() / max(inside.sum(), 1)), 2)})
         if prev is not None: yrs[y].update(transitions(prev, cls, inside, palm))
-        print(f"   {y}: bare {yrs[y]['bareHa']:,} ha, clear {yrs[y]['clearShare']:.0%}" + (f", newly bare {yrs[y]['newlyBareHa']:,}, newly green {yrs[y]['newlyGreenHa']:,}" if prev is not None else ""), flush=True)
-        prev = carry = cls
-        raw[y] = cls     # keep the carried class for the change map
+        prev = carry = cls; raw[y] = cls
     done = [y for y in years if y in raw]
     change = None
     if len(done) >= 2 and (PNG / f"{site}_{done[-1]}.png").exists():
         a, b = raw[done[0]], raw[done[-1]]; both = inside & (a > 0) & (b > 0)
         green = both & (a == 1) & (b == 2)
         if palm is not None: green &= ~palm
-        overlay_png(PNG / f"{site}_{done[-1]}.png", [(both & (a == 2) & (b == 1), (230, 60, 50)), (green, (60, 200, 90))], PNG / f"{site}_change.png")
+        overlay_png(PNG / f"{site}_{done[-1]}.png", [((both & (a == 2) & (b == 1))[sl], (230, 60, 50)), (green[sl], (60, 200, 90))], PNG / f"{site}_change.png")
         change = f"{site}_change.png"
-    out = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": p["areaHa"], "outline": p["how"], "fallback": p["fallback"],
+    area = round(float(inside.sum() * ha)); grown = round(added * ha)
+    how = p["how"] + (f"; grown by {grown:,} ha of connected bare ground the polygons missed" if grown else "")
+    out = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": area, "outline": how, "fallback": p["fallback"], "grownHa": grown,
            "masked": palm is not None, "palmHa": round(float((palm & inside).sum() * ha)) if palm is not None else None,
            "years": {str(k): v for k, v in yrs.items()}, "reading": reading(site, yrs, None),
-           "images": {"years": done, "change": change}, "latest": latest_picture(cat, geom, epsg, site)}
+           "images": {"years": done, "change": change}, "latest": latest_picture(cat, geom, epsg, site, inside_override=(inside, outline, gb))}
     if palm is not None and out["palmHa"]:
         pg = sum(v.get("palmGreenHa") or 0 for v in yrs.values())
         out["reading"] += f" About {out['palmHa']:,} ha inside the outline is oil palm (2021 map); {pg:,} ha of greening there is left out as plantation replanting."
@@ -238,7 +295,14 @@ def main():
     Path(a.out).mkdir(parents=True, exist_ok=True)
     if a.latest_only:
         from shapely.geometry import shape
-        res = {"latest": latest_picture(cat, shape(f["geometry"]), f["properties"]["epsg"], a.site)}
+        p = f["properties"]; ov = None; z = CACHE / a.site / "inside.npz"
+        if z.exists() and p.get("limit"):
+            lim = shape(p["limit"])
+            first = next(iter(cat.search(collections=["sentinel-2-l2a"], bbox=lim.bounds, max_items=1).items()))
+            gb = odc.stac.load([first], bands=["SCL"], bbox=lim.bounds, crs=f"EPSG:{p['epsg']}", resolution=RES, chunks={}).odc.geobox
+            ins = np.load(z)["inside"]
+            if ins.shape == gb.shape: ov = (ins, edge(ins), gb)
+        res = {"latest": latest_picture(cat, shape(f["geometry"]), p["epsg"], a.site, inside_override=ov)}
     else:
         print(f"== {f['properties']['ticker']} {a.site} ({f['properties']['areaHa']:,} ha)", flush=True)
         res = measure(cat, f, list(range(y0, y1 + 1)))

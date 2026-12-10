@@ -3,7 +3,7 @@ import file from "@/lib/satellite.json";
 /** Land opened and land turned green at each mine, measured from Sentinel-2 (pipeline/satellite_land.py). Outside estimate. */
 export type SatYear = { scenes: number; bareHa?: number; vegetatedHa?: number; clearShare?: number; newlyBareHa?: number; newlyGreenHa?: number; comparedHa?: number };
 export type SatSite = {
-  ticker: string; mines: { id: string; name: string; share: number; productionMt: number | null }[]; areaHa: number; outline: string; fallback: boolean;
+  ticker: string; mines: { id: string; name: string; share: number; productionMt: number | null }[]; areaHa: number; outline: string; fallback: boolean; masked?: boolean; palmHa?: number | null;
   years: Record<string, SatYear>; latest: { date: string; clear: number } | string | null; reading: string; images: { years: number[]; change: string | null };
 };
 export const SAT = file as unknown as { credit: string; method: { res: number; bare: number; veg: number; minObs: number; season: string; imagery: string }; sites: Record<string, SatSite> };

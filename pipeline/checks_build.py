@@ -157,37 +157,51 @@ def note(t, check, year):
 
 
 # ---- satellite: land the report says it opened and reclaimed each year, against Sentinel-2 change inside the mine outlines
-LAND_REPORTED = {   # (opened ha, reclaimed ha) per year, from the report's own pages
-    "ITMG": {"ref": "SR 2025 p. 64", "years": {2023: (691.07, 630.40), 2024: (863.75, 551.28), 2025: (1283.31, 475.82)}},
-    "GEMS": {"ref": "SR 2025 p. 154 (opened = growth in total disturbed area)", "years": {2024: (1069.00, 218.93), 2025: (1030.62, 177.72)}},
+LAND_REPORTED = {   # per company, one entry per unit the report splits out: (opened ha, reclaimed ha) per year, None where not printed
+    "ITMG": [{"ref": "SR 2025 p. 64", "years": {2023: (691.07, 630.40), 2024: (863.75, 551.28), 2025: (1283.31, 475.82)}}],
+    "GEMS": [{"ref": "SR 2025 p. 154 (opened = growth in total disturbed area)", "years": {2024: (1069.00, 218.93), 2025: (1030.62, 177.72)}}],
+    "BUMI": [{"group": "KPC", "mines": {"M0678"}, "ref": "SR 2025 p. 174", "years": {2025: (1310.30, 1277.29)}},
+             {"group": "Arutmin", "mines": {"M0657", "M0659", "M0714", "M4181"}, "ref": "SR 2025 p. 174", "years": {2025: (202.96, 328.97)}}],
+    "PTBA": [{"ref": "SR 2025 p. 124 (opened = growth in total disturbed area)", "years": {2024: (758.95, None), 2025: (419.95, None)}}],
+    "AADI": [{"ref": "SR 2025 p. 12", "years": {2023: (None, 475.24), 2024: (None, 533.98), 2025: (None, 622.15)}}],
+    "HRUM": [{"ref": "SR 2025 p. 23", "years": {2023: (None, 232.3), 2024: (None, 240.0), 2025: (None, 295.9)}}],
+    "BYAN": [{"ref": "SR 2025 p. 21", "years": {2023: (None, 528.50), 2024: (None, 597.64), 2025: (None, 486.19)}}],
 }
-SAT_SRC = {"label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+SAT_SRC = {"label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
            "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"}
 
 
 def land_rows(t):
     sat = Path("lib/satellite.json")
     if t not in LAND_REPORTED or not sat.exists(): return []
-    sites = [s for s in json.loads(sat.read_text())["sites"].values() if s["ticker"] == t]
-    if not sites: return []
-    rep = LAND_REPORTED[t]; rows = []
-    for y, (opened, recl) in sorted(rep["years"].items(), reverse=True):
-        ys = [s["years"].get(str(y), {}) for s in sites]
-        if not all(v.get("newlyBareHa") is not None for v in ys): continue
-        nb, ng = sum(v["newlyBareHa"] for v in ys), sum(v["newlyGreenHa"] for v in ys)
-        clear = min(v.get("clearShare", 0) for v in ys)
-        base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}"
-                + (f"; cloud left only {clear:.0%} of one outline measurable" if clear < 0.6 else ""))
-        rows.append({"topic": "transition", "check": "land_opened", "item": "Land opened in the year against satellite: newly bare", "year": y, "unit": "ha",
-                     "report": opened, "reportRef": rep["ref"], "outside": nb, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
-                     "gap": round(100 * (opened - nb) / nb, 1) if nb else None,
-                     "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; "
-                               "land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."})
-        rows.append({"topic": "transition", "check": "land_greened", "item": "Land reclaimed in the year against satellite: newly green", "year": y, "unit": "ha",
-                     "report": recl, "reportRef": rep["ref"], "outside": ng, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
-                     "gap": round(100 * (recl - ng) / ng, 1) if ng else None,
-                     "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; "
-                               "natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."})
+    every = [s for s in json.loads(sat.read_text())["sites"].values() if s["ticker"] == t]
+    rows = []
+    for e in LAND_REPORTED[t]:
+        sites = [s for s in every if not e.get("mines") or {m["id"] for m in s["mines"]} & e["mines"]]
+        if not sites: continue
+        g = e.get("group"); lab = f" ({g})" if g else ""
+        masked = all(s.get("masked") for s in sites)
+        for y, (opened, recl) in sorted(e["years"].items(), reverse=True):
+            ys = [s["years"].get(str(y), {}) for s in sites]
+            if not all(v.get("newlyBareHa") is not None for v in ys): continue
+            nb, ng = sum(v["newlyBareHa"] for v in ys), sum(v["newlyGreenHa"] for v in ys)
+            clear = min(v.get("clearShare", 0) for v in ys)
+            base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}"
+                    + (f"; cloud left only {clear:.0%} of one outline measurable" if clear < 0.6 else ""))
+            if opened is not None:
+                rows.append({"topic": "transition", "check": "land_opened", "group": g, "satBare": nb, "satGreen": ng, "item": f"Land opened in the year against satellite: newly bare{lab}", "year": y, "unit": "ha",
+                             "report": opened, "reportRef": e["ref"], "outside": nb, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
+                             "gap": round(100 * (opened - nb) / nb, 1) if nb else None,
+                             "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; "
+                                       "land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."})
+            if recl is not None:
+                rows.append({"topic": "transition", "check": "land_greened", "group": g, "satBare": nb, "satGreen": ng, "item": f"Land reclaimed in the year against satellite: newly green{lab}", "year": y, "unit": "ha",
+                             "report": recl, "reportRef": e["ref"], "outside": ng, "outsideBasis": base + ("; oil palm left out" if masked else ""), "source": SAT_SRC, "label": "outside_estimate",
+                             "gap": round(100 * (recl - ng) / ng, 1) if ng else None,
+                             "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; "
+                                       + ("land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. "
+                                          if masked else "natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. ")
+                                       + "Shown beside the report, not judged against it."})
     return rows
 
 

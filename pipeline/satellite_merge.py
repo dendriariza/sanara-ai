@@ -20,6 +20,16 @@ def main():
             else:
                 d["sites"][site] = res
             print(site, "merged", file=sys.stderr)
+    # drop sites no longer watched (skipped or redrawn under another id), with their pictures and cache
+    aoi = Path("taxonomy/climate-emissions/satellite/aoi.geojson")
+    if aoi.exists():
+        import shutil
+        live = {f["properties"]["site"] for f in json.loads(aoi.read_text())["features"]}
+        for site in [k for k in d["sites"] if k not in live]:
+            del d["sites"][site]; print(site, "dropped", file=sys.stderr)
+            for png in Path("public/satellite").glob(f"{site}_*.png"): png.unlink()
+            shutil.rmtree(Path("taxonomy/climate-emissions/satellite/cache") / site, ignore_errors=True)
+        d["skipped"] = json.loads(aoi.read_text()).get("skipped", [])
     OUT.write_text(json.dumps(d, indent=1))
 
 

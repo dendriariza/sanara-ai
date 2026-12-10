@@ -132,17 +132,22 @@ const ha = (v?: number | null) => v == null ? "–" : `${Math.round(v).toLocaleS
 export function SatelliteLand({ ticker }: { ticker: string }) {
   const sites = satFor(ticker); if (!sites.length) return null;
   const rep = checksFor(ticker, "transition").filter((c) => c.check === "land_opened" || c.check === "land_greened");
-  const yrs = [...new Set(rep.map((c) => c.year as number))].sort();
-  const get = (k: string, y: number) => rep.find((c) => c.check === k && c.year === y);
+  const keys = [...new Map(rep.map((c) => [`${(c as { group?: string }).group ?? ""}|${c.year}`, { g: (c as { group?: string }).group ?? "", y: c.year as number }])).values()]
+    .sort((a, b) => a.g.localeCompare(b.g) || a.y - b.y);
+  const grouped = keys.some((k) => k.g);
+  const get = (k: string, g: string, y: number) => rep.find((c) => c.check === k && c.year === y && ((c as { group?: string }).group ?? "") === g);
+  const anyMasked = sites.some(([, s]) => s.masked);
   return (
     <div className="b-card sat">
       <h4 className="ds-h" style={{ marginTop: 0 }}>Seen from space: land opened and land turned green <span className="an-label an-label-outside_estimate" style={{ verticalAlign: "middle" }}>Outside estimate</span></h4>
-      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure.</p>
-      {yrs.length > 0 && (
+      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. {anyMasked
+        ? "Land the 2021 oil-palm map shows as plantation is left out of newly green, so plantation replanting does not count as reclamation; it stays in newly bare, because mines also expand into old plantations."
+        : "The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure."}</p>
+      {keys.length > 0 && (
         <table className="data sat-table">
-          <thead><tr><th>Year</th><th>Report: opened</th><th>Satellite: newly bare</th><th>Report: reclaimed</th><th>Satellite: newly green</th></tr></thead>
-          <tbody>{yrs.map((y) => { const o = get("land_opened", y), g = get("land_greened", y); return (
-            <tr key={y}><td>{y}</td><td>{ha(o?.report as number)}</td><td>{ha(o?.outside as number)}</td><td>{ha(g?.report as number)}</td><td>{ha(g?.outside as number)}</td></tr>); })}</tbody>
+          <thead><tr>{grouped && <th>Unit</th>}<th>Year</th><th>Report: opened</th><th>Satellite: newly bare</th><th>Report: reclaimed</th><th>Satellite: newly green</th></tr></thead>
+          <tbody>{keys.map(({ g, y }) => { const o = get("land_opened", g, y), r = get("land_greened", g, y); const x = (o ?? r) as unknown as { satBare?: number; satGreen?: number }; return (
+            <tr key={`${g}${y}`}>{grouped && <td>{g}</td>}<td>{y}</td><td>{o ? ha(o.report as number) : <span className="dim">not printed</span>}</td><td>{ha(x.satBare)}</td><td>{r ? ha(r.report as number) : <span className="dim">not printed</span>}</td><td>{ha(x.satGreen)}</td></tr>); })}</tbody>
         </table>
       )}
       {sites.map(([id, s]) => {
@@ -160,7 +165,7 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
             <table className="data sat-table"><thead><tr><th>Dry season</th><th>Bare</th><th>Vegetated</th><th>Newly bare</th><th>Newly green</th><th>Measurable</th></tr></thead>
               <tbody>{Object.entries(s.years).filter(([, v]) => v.bareHa != null).map(([y, v]) => (
                 <tr key={y}><td>{y}</td><td>{ha(v.bareHa)}</td><td>{ha(v.vegetatedHa)}</td><td>{ha(v.newlyBareHa)}</td><td>{ha(v.newlyGreenHa)}</td><td>{Math.round((v.clearShare ?? 0) * 100)}%</td></tr>))}</tbody></table>
-            <p className="dim" style={{ fontSize: 12 }}>Outline: {s.outline}{s.fallback ? " (approximate)" : ""}.</p>
+            <p className="dim" style={{ fontSize: 12 }}>Outline: {s.outline}{s.fallback ? " (approximate)" : ""}.{s.masked ? ` Oil palm inside the outline (2021 map): ${ha(s.palmHa)}, left out of newly green.` : " Oil palm not masked at this site."}</p>
           </div>
         );
       })}

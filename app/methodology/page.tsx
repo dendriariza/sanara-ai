@@ -78,7 +78,10 @@ export default async function Methodology() {
           and cells seen clear fewer than twice are left out. A cell that is vegetated one season and bare the next counts as newly bare,
           set beside the land the company says it opened; one that is bare and then vegetated counts as newly green, set beside the land it
           says it reclaimed. These are outside estimates and never counted in the stages: replanting takes one to three years to read as
-          vegetated, natural regrowth and scrub clearing also count, and an outline can take in a neighbour’s ground.
+          vegetated, natural regrowth and scrub clearing also count, and an outline can take in a neighbour’s ground. Where a site carries
+          the oil-palm map (Descals et al. 2024, plantations as of 2021), plantation land is left out of newly green so replanting is not
+          read as reclamation; it stays in newly bare, because mines also expand into old plantations. Within one company, ground two
+          outlines share is counted once, for the larger mine.
         </p>
         <p>
           Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether

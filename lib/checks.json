@@ -1082,6 +1082,9 @@
   {
    "topic": "transition",
    "check": "land_opened",
+   "group": null,
+   "satBare": 960,
+   "satGreen": 449,
    "item": "Land opened in the year against satellite: newly bare",
    "year": 2025,
    "unit": "ha",
@@ -1090,7 +1093,7 @@
    "outside": 960,
    "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1100,6 +1103,9 @@
   {
    "topic": "transition",
    "check": "land_opened",
+   "group": null,
+   "satBare": 878,
+   "satGreen": 422,
    "item": "Land opened in the year against satellite: newly bare",
    "year": 2024,
    "unit": "ha",
@@ -1108,7 +1114,7 @@
    "outside": 878,
    "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2023 to 2024",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1118,6 +1124,9 @@
   {
    "topic": "transition",
    "check": "land_greened",
+   "group": null,
+   "satBare": 960,
+   "satGreen": 449,
    "item": "Land reclaimed in the year against satellite: newly green",
    "year": 2025,
    "unit": "ha",
@@ -1126,7 +1135,7 @@
    "outside": 449,
    "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1136,6 +1145,9 @@
   {
    "topic": "transition",
    "check": "land_greened",
+   "group": null,
+   "satBare": 878,
+   "satGreen": 422,
    "item": "Land reclaimed in the year against satellite: newly green",
    "year": 2024,
    "unit": "ha",
@@ -1144,7 +1156,7 @@
    "outside": 422,
    "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2023 to 2024",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1651,6 +1663,9 @@
   {
    "topic": "transition",
    "check": "land_opened",
+   "group": null,
+   "satBare": 1137,
+   "satGreen": 716,
    "item": "Land opened in the year against satellite: newly bare",
    "year": 2025,
    "unit": "ha",
@@ -1659,7 +1674,7 @@
    "outside": 1137,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2024 to 2025; cloud left only 59% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1669,6 +1684,9 @@
   {
    "topic": "transition",
    "check": "land_opened",
+   "group": null,
+   "satBare": 989,
+   "satGreen": 502,
    "item": "Land opened in the year against satellite: newly bare",
    "year": 2024,
    "unit": "ha",
@@ -1677,7 +1695,7 @@
    "outside": 989,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2023 to 2024; cloud left only 47% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1687,6 +1705,9 @@
   {
    "topic": "transition",
    "check": "land_opened",
+   "group": null,
+   "satBare": 1772,
+   "satGreen": 272,
    "item": "Land opened in the year against satellite: newly bare",
    "year": 2023,
    "unit": "ha",
@@ -1695,7 +1716,7 @@
    "outside": 1772,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2022 to 2023; cloud left only 51% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1705,6 +1726,9 @@
   {
    "topic": "transition",
    "check": "land_greened",
+   "group": null,
+   "satBare": 1137,
+   "satGreen": 716,
    "item": "Land reclaimed in the year against satellite: newly green",
    "year": 2025,
    "unit": "ha",
@@ -1713,7 +1737,7 @@
    "outside": 716,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2024 to 2025; cloud left only 59% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1723,6 +1747,9 @@
   {
    "topic": "transition",
    "check": "land_greened",
+   "group": null,
+   "satBare": 989,
+   "satGreen": 502,
    "item": "Land reclaimed in the year against satellite: newly green",
    "year": 2024,
    "unit": "ha",
@@ -1731,7 +1758,7 @@
    "outside": 502,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2023 to 2024; cloud left only 47% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -1741,6 +1768,9 @@
   {
    "topic": "transition",
    "check": "land_greened",
+   "group": null,
+   "satBare": 1772,
+   "satGreen": 272,
    "item": "Land reclaimed in the year against satellite: newly green",
    "year": 2023,
    "unit": "ha",
@@ -1749,7 +1779,7 @@
    "outside": 272,
    "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2022 to 2023; cloud left only 51% of one outline measurable",
    "source": {
-    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
     "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
    },
    "label": "outside_estimate",
@@ -2992,7 +3022,7 @@
    "unit": "",
    "report": "No retirement schedule; a study on ending coal plants' operating period early is being prepared, and existing plants are being retrofitted to extend their economic life",
    "reportRef": "SR 2025 p. 138, 260",
-   "outside": "1,650 MW of its operating coal units carry a planned retirement year by 2040: Ombilin power station (2030); PLN Paiton power station (2030); Pelabuhan Ratu power station (2037)",
+   "outside": "1,650 MW of its operating coal units carry a planned retirement year by 2040: PLN Paiton power station (2030); Ombilin power station (2030); Pelabuhan Ratu power station (2037)",
    "outsideBasis": "GEM, planned retirement year on PLN's operating coal units",
    "source": {
     "label": "Global Energy Monitor, Global Integrated Power Tracker (September 2026)",

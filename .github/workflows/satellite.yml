@@ -49,7 +49,12 @@ jobs:
           if [ "$LATEST" = "yes" ]; then python3 -c "import json;print(json.dumps(sorted(json.load(open('lib/satellite.json'))['sites'])))" > sites.json; fi
           echo "sites=$(cat sites.json)" >> "$GITHUB_OUTPUT"; cat sites.json
       - uses: actions/upload-artifact@v4
-        with: { name: outlines, path: taxonomy/climate-emissions/satellite, retention-days: 3 }
+        with:
+          name: outlines
+          retention-days: 3
+          path: |
+            taxonomy/climate-emissions/satellite
+            !taxonomy/climate-emissions/satellite/cache
 
   measure:
     needs: outlines
@@ -70,7 +75,7 @@ jobs:
         env: { SITE: "${{ matrix.site }}" }
         run: |
           [[ "$SITE" =~ ^M[0-9]{4}(_M[0-9]{4})*$ ]] || { echo "bad site id"; exit 1; }
-          pip install -q geopandas shapely pyogrio pystac-client planetary-computer odc-stac rasterio dask pillow
+          pip install -q geopandas shapely pyogrio pystac-client planetary-computer odc-stac rasterio dask pillow scipy
           if [ "$LATEST" = "yes" ]; then python3 -I pipeline/satellite_land.py --site "$SITE" --latest-only --out out
           else python3 -I pipeline/satellite_land.py --site "$SITE" --years "$YEARS" --out out; fi
           mkdir -p art/public art/cache && cp out/*.json art/
@@ -105,7 +110,7 @@ jobs:
       - name: Commit
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
-          git add taxonomy/climate-emissions/satellite lib/satellite.json public/satellite
+          git add -A taxonomy/climate-emissions/satellite lib/satellite.json public/satellite
           git diff --cached --quiet && exit 0
           git commit -m "satellite: $([ "$LATEST" = yes ] && echo 'latest pictures' || echo "land opened and greened ($TICKERS, $YEARS)")"
           git pull --rebase && git push

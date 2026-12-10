@@ -5,9 +5,11 @@ Sources Tang, L. and Werner, T.T. (2023), global mining footprint, Communication
         Descals, A. et al. (2024), global oil palm extent 2021 (10 m) and planting year, ESSD 16:5111; Zenodo 13379129, CC BY 4.0.
 Method  For each operating GEM mine of the companies asked for, keep the footprint polygons whose edge comes within RADIUS_KM of
         the GEM mine point, merge them and widen by BUFFER_KM so that land opened since the polygons were drawn is inside. Mines
-        sharing one GEM point are watched once. No polygon nearby: a circle of FALLBACK_KM, flagged. Within one company, ground two
-        outlines share goes to the larger mine, so a company's sites never count the same hectare twice; overlap with another
-        company's outline is flagged, not removed. The outline says where to look; attribution comes from GEM's mine ownership.
+        sharing one GEM point are watched once. A site with no mapped footprint nearby is not measured (GEM points are sometimes an
+        office, not the mine); --allow-fallback restores the old circle. Ground claimed by more than one site, of any company, goes
+        to the site whose GEM point is nearest (each outline is cut to its Voronoi cell among all watched sites), so no hectare is
+        counted twice. Each site also gets a growth limit (its cell, within RADIUS_KM + GROW_KM of the point) inside which the
+        measurement step may add bare ground connected to the outline, for pits that have grown since the polygons were drawn.
         The oil-palm extent (industrial and smallholder, as of 2021) is cut to each outline's box and saved, so the measurement step
         can leave plantation replanting out of "newly green".
 Output  taxonomy/climate-emissions/satellite/aoi.geojson, oilpalm/<site>.tif, footprint_idn.gpkg (cached subset of the polygons)
@@ -20,7 +22,7 @@ from pathlib import Path
 FOOT_REC, PALM_REC = "https://zenodo.org/api/records/7894216", "https://zenodo.org/api/records/13379129"
 DIR = Path("taxonomy/climate-emissions/satellite")
 OUT, FOOT, PALM = DIR / "aoi.geojson", DIR / "footprint_idn.gpkg", DIR / "oilpalm"
-RADIUS_KM, BUFFER_KM, FALLBACK_KM = 10.0, 1.5, 6.0
+RADIUS_KM, BUFFER_KM, FALLBACK_KM, GROW_KM = 10.0, 1.5, 6.0, 4.0
 
 
 def utm_of(lat, lon):
@@ -51,7 +53,7 @@ def palm_crops(feats):
     import rasterio
     from rasterio.windows import from_bounds
     from rasterio.warp import transform_bounds
-    todo = [f for f in feats if not (PALM / f"{f['properties']['site']}.tif").exists()]
+    todo = feats   # always recut: the growth limit can be larger than an earlier outline
     if not todo: return
     PALM.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
@@ -61,7 +63,7 @@ def palm_crops(feats):
         tifs = [n for n in zipfile.ZipFile(z).namelist() if n.lower().endswith(".tif")]
         from shapely.geometry import shape, box
         for f in todo:
-            b = shape(f["geometry"]).bounds; site = f["properties"]["site"]; parts = []
+            b = shape(f["properties"].get("limit") or f["geometry"]).bounds; site = f["properties"]["site"]; parts = []
             for n in tifs:
                 with rasterio.open(f"/vsizip/{z}/{n}") as src:
                     tb = transform_bounds(src.crs, 4326, *src.bounds)
@@ -80,53 +82,72 @@ def palm_crops(feats):
             print(f"  oil palm cut for {site} from {len(parts)} tile(s)", file=sys.stderr)
 
 
+def site_point(f, gem_pts):
+    p = f["properties"]
+    if "lat" in p: return p["lon"], p["lat"]
+    return gem_pts[p["mines"][0]["id"]]
+
+
 def main():
     import geopandas as gpd
-    from shapely.geometry import Point
-    from shapely.ops import unary_union
+    from shapely.geometry import Point, shape, MultiPoint, box
+    from shapely.ops import unary_union, voronoi_diagram
     ap = argparse.ArgumentParser(); ap.add_argument("--tickers", required=True); ap.add_argument("--sites-out", default="")
-    a = ap.parse_args()
+    ap.add_argument("--allow-fallback", action="store_true"); a = ap.parse_args()
     gem = json.loads(Path("lib/wgj/gem.json").read_text())["companies"]
+    gem_pts = {m["id"]: (m["lon"], m["lat"]) for c in gem.values() for m in c.get("mines", []) if m.get("lat") is not None}
     poly = footprints(gem)
-    old = json.loads(OUT.read_text())["features"] if OUT.exists() else []
-    feats = []
-    for t in [x.strip() for x in a.tickers.split(",")]:
+    tickers = [x.strip() for x in a.tickers.split(",")]
+    old = [f for f in (json.loads(OUT.read_text())["features"] if OUT.exists() else []) if f["properties"]["ticker"] not in tickers]
+    raw, skipped = [], []
+    for t in tickers:
         sites = {}
         for m in gem.get(t, {}).get("mines", []):
             if m["status"] != "Operating" or m.get("lat") is None: continue
             s = sites.setdefault((round(m["lat"], 4), round(m["lon"], 4)), {"mines": [], "lat": m["lat"], "lon": m["lon"]})
             s["mines"].append({"id": m["id"], "name": m["name"], "share": m["share"], "productionMt": m.get("production")})
-        taken = []   # outlines already given to this company's larger mines, in each site's UTM zone
-        for (lat, lon), s in sorted(sites.items(), key=lambda kv: -sum(m["productionMt"] or 0 for m in kv[1]["mines"])):
+        for (lat, lon), s in sites.items():
             utm = utm_of(lat, lon)
             pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(utm).iloc[0]
             d = (RADIUS_KM + 30) / 111
             near = poly.cx[lon - d:lon + d, lat - d:lat + d].to_crs(utm)
             near = near.set_geometry(near.geometry.make_valid().buffer(0))
             near = near[near.geometry.distance(pt) <= RADIUS_KM * 1000]
+            site = "_".join(m["id"] for m in s["mines"])
             if len(near):
                 geom = unary_union(list(near.geometry)).buffer(BUFFER_KM * 1000); how = f"{len(near)} footprint polygons within {RADIUS_KM:g} km, widened by {BUFFER_KM:g} km"
-            else:
+            elif a.allow_fallback:
                 geom = pt.buffer(FALLBACK_KM * 1000); how = f"no footprint polygon nearby: circle of {FALLBACK_KM:g} km around GEM's mine point"
-            for g0 in taken:
-                g0u = gpd.GeoSeries([g0], crs=4326).to_crs(utm).iloc[0]
-                if geom.intersects(g0u):
-                    geom = geom.difference(g0u); how += "; ground shared with a larger mine of the same company left to that mine"
-            others = [f for f in old + feats if f["properties"]["ticker"] != t]
-            from shapely.geometry import shape
-            ov = sum(geom.intersection(gpd.GeoSeries([shape(f["geometry"])], crs=4326).to_crs(utm).iloc[0]).area for f in others) / 1e4
-            if ov > 50: how += f"; overlaps another company's outline by about {ov:,.0f} ha"
-            g4326 = gpd.GeoSeries([geom], crs=utm).to_crs(4326).iloc[0]; taken.append(g4326)
-            feats.append({"type": "Feature", "geometry": g4326.__geo_interface__,
-                          "properties": {"site": "_".join(m["id"] for m in s["mines"]), "ticker": t, "mines": s["mines"],
-                                         "areaHa": round(geom.area / 1e4), "how": how, "fallback": not len(near), "epsg": utm}})
-            print(f"  {t} {[m['name'] for m in s['mines']]}: {round(geom.area / 1e4):,} ha ({how})", file=sys.stderr)
+            else:
+                skipped.append({"site": site, "ticker": t, "mines": s["mines"], "why": "no mapped mine footprint within 10 km of GEM's point"})
+                print(f"  {t} {[m['name'] for m in s['mines']]}: skipped, no mapped footprint nearby", file=sys.stderr); continue
+            raw.append({"site": site, "ticker": t, "mines": s["mines"], "lat": lat, "lon": lon, "utm": utm, "geom": geom, "how": how, "fallback": not len(near)})
+    # Voronoi cells among every watched site, old and new, in degrees (fine at this scale for a nearest-point split)
+    pts = [(r["lon"], r["lat"]) for r in raw] + [site_point(f, gem_pts) for f in old]
+    cells = voronoi_diagram(MultiPoint(pts), envelope=box(90, -15, 145, 10))
+    def cell_of(lon, lat):
+        q = Point(lon, lat); return next(c for c in cells.geoms if c.contains(q) or c.touches(q))
+    feats = []
+    for r in raw:
+        c = gpd.GeoSeries([cell_of(r["lon"], r["lat"])], crs=4326).to_crs(r["utm"]).iloc[0]
+        g = r["geom"].intersection(c); how = r["how"]
+        if g.area < r["geom"].area * 0.98: how += f"; {(r['geom'].area - g.area) / 1e4:,.0f} ha nearer another site's mine left to it"
+        if g.area < 50 * 1e4:
+            skipped.append({"site": r["site"], "ticker": r["ticker"], "mines": r["mines"], "why": "outline almost entirely nearer another mine"}); continue
+        pt = gpd.GeoSeries([Point(r["lon"], r["lat"])], crs=4326).to_crs(r["utm"]).iloc[0]
+        limit = c.intersection(pt.buffer((RADIUS_KM + GROW_KM) * 1000)).union(g)
+        g4, l4 = (gpd.GeoSeries([x], crs=r["utm"]).to_crs(4326).iloc[0] for x in (g, limit))
+        feats.append({"type": "Feature", "geometry": g4.__geo_interface__,
+                      "properties": {"site": r["site"], "ticker": r["ticker"], "mines": r["mines"], "lat": r["lat"], "lon": r["lon"],
+                                     "areaHa": round(g.area / 1e4), "how": how, "fallback": r["fallback"], "epsg": r["utm"], "limit": l4.__geo_interface__}})
+        print(f"  {r['ticker']} {[m['name'] for m in r['mines']]}: {round(g.area / 1e4):,} ha ({how})", file=sys.stderr)
     palm_crops(feats)
-    new = {x["properties"]["site"] for x in feats}
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    prev = json.loads(OUT.read_text()) if OUT.exists() else {}
     OUT.write_text(json.dumps({"type": "FeatureCollection", "source": "Tang and Werner (2023), Zenodo 7894216, CC BY 4.0; GEM Global Coal Mine Tracker",
-                               "features": [f for f in old if f["properties"]["site"] not in new] + feats}))
-    if a.sites_out: Path(a.sites_out).write_text(json.dumps(sorted(new)))
+                               "skipped": [x for x in prev.get("skipped", []) if x["ticker"] not in tickers] + skipped,
+                               "features": old + feats}))
+    if a.sites_out: Path(a.sites_out).write_text(json.dumps(sorted(f["properties"]["site"] for f in feats)))
 
 
 if __name__ == "__main__":
