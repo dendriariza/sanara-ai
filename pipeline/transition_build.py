@@ -10,7 +10,7 @@ A stage's status counts only report items: disclosed = the report gives it. Outs
 Inputs: lib/tx/run.json, lib/ce/run_full.json, lib/wgj/gem.json, lib/wgj/regional.json, lib/wgj/esco_roles.json and the
 Workers and Green Jobs readings (pipeline/wgj_analysis.load_all).
 """
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -94,6 +94,33 @@ def run_item(run, t, i):
     return None
 
 
+HR_UNITS = Path("lib/hr/units.json")
+HR_NOTE = {("CUAN", "HR03"): "Petrosea's hires, CUAN's subsidiary, as printed in CUAN's report; Petrosea's own report prints 7,836"}
+
+
+def people(v):
+    """Headcounts as printed use Indonesian thousands points (7.836 = 7,836 people); show them with commas, units in lower case."""
+    v = re.sub(r"\b(\d{1,3})\.(\d{3})\b(?!\.\d)", r"\1,\2", str(v))
+    return re.sub(r"\b(People|Employees)\b", lambda m: m.group(1).lower(), v)
+
+
+def hr_units_item(t):
+    """Headcount by business unit: agreed table rows with year or total columns (pipeline/hr_units.py), plus statements as printed."""
+    if not HR_UNITS.exists(): return None
+    u = json.loads(HR_UNITS.read_text()).get(t)
+    if not u: return None
+    parts, refs = [], []
+    for x in u["units"][:8]:
+        ys = sorted(x["years"]); last = ys[-1]
+        trend = f" ({x['years'][ys[0]]:,} in {ys[0]})" if len(ys) > 1 else ""
+        parts.append(f"{x['name']}: {x['years'][last]:,} in {last}{trend}"); refs.append(x["ref"])
+    for n in u["notes"]:
+        parts.append(n["text"]); refs.append(n["ref"])
+    if not parts: return None
+    return {"name": "Employees by business unit, segment or subsidiary", "disclosed": True, "value": "; ".join(parts)[:600],
+            "ref": "; ".join(dict.fromkeys(refs))}
+
+
 LENDERS = {}
 
 # PLN, the state electricity utility, runs on the same ladder without the coal-mining datapoints: no mines, no mine land, and
@@ -124,7 +151,6 @@ CONTRACTORS = {"UNTR", "DOID", "PTRO", "MYOH"}   # mining contractors: where coa
 
 
 def applies(t, src, i):
-    if i == "HR04" and t not in CONTRACTORS: return False
     if t not in UTILITIES: return True
     # mining-only questions: coal output, mine closure, mining provinces, mine methane, non-coal revenue and capex (a utility's whole business is power)
     return not (src in ("wgj", "rc", "gem", "reg", "esco") or i in ("OP01", "X01", "X12", "EM10", "X04a", "X04b", "X07", "TR08", "X05"))
@@ -261,6 +287,10 @@ def main():
                 if not applies(t, src, i): continue
                 if src in ("tx", "ce", "rc", "hr"):
                     it = run_item({"tx": tx, "ce": ce, "rc": rc, "hr": hr}[src], t, i)
+                    if src == "hr" and i == "HR01": it = hr_units_item(t) or it
+                    if src == "hr" and i == "HR04" and t not in CONTRACTORS and not (it and it.get("disclosed")): continue
+                    if src == "hr" and it and it.get("value"): it = dict(it, value=people(it["value"]), series=[dict(x, value=people(x["value"])) for x in it["series"]] if it.get("series") else it.get("series"))
+                    if src == "hr" and it and (t, i) in HR_NOTE: it = dict(it, value=f"{it.get('value')} ({HR_NOTE[(t, i)]})")
                     if src == "rc" and (t, i) in FIX:
                         f = FIX[(t, i)]
                         it = {"name": (it or {}).get("name") or i, "disclosed": False} if f is None else {"name": (it or {}).get("name") or i, "disclosed": True, "checked": True, "series": None, **f}
@@ -312,7 +342,8 @@ def main():
             groups = {}
             for src, i in items:
                 if not applies(t, src, i): continue
-                if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None) or (src == "hr" and hr is not None): groups.setdefault(SAME.get(i, i), False)
+                if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None) or (src == "hr" and hr is not None and not (i == "HR04" and t not in CONTRACTORS)):
+                    groups.setdefault(SAME.get(i, i), False)
             for r in rows:
                 if r["source"] == "report" and r["disclosed"]: groups[SAME.get(r["id"], r["id"])] = True
             n, of = sum(groups.values()), len(groups)
