@@ -1,0 +1,5770 @@
+{
+ "AADI": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.29,
+   "pagesRead": 29,
+   "pagesChosen": 29,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175415_fe2bd0",
+    "doc": "reports/AADI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:54:20Z",
+    "pagesChosen": 29,
+    "pagesRead": 29,
+    "pagesFailed": [],
+    "cost": 0.29,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "469",
+        "unit": "people",
+        "ref": "SR 2025 p. 104",
+        "kind": "table",
+        "label": "Number of New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 104"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "597",
+        "unit": "people",
+        "ref": "SR 2025 p. 104",
+        "kind": "table",
+        "label": "Number of New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 104"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "569",
+        "unit": "people",
+        "ref": "SR 2025 p. 104",
+        "kind": "table",
+        "label": "Number of New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 104"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Age - <30",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Age - 30-50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Age - >50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Region - Jakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Based on Region - Site",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   },
+   {
+    "page": 104,
+    "table": "Recruitment of New Employees Based on Gender, Age, and Region",
+    "label": "Percentage of New Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175415_fe2bd0",
+    "ref": "SR 2025 p. 104"
+   }
+  ]
+ },
+ "ADMR": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.37,
+   "pagesRead": 37,
+   "pagesChosen": 37,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175422_fef364",
+    "doc": "reports/ADMR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:54:29Z",
+    "pagesChosen": 37,
+    "pagesRead": 37,
+    "pagesFailed": [],
+    "cost": 0.37,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "74",
+        "unit": "people",
+        "ref": "SR 2025 p. 158",
+        "kind": "table",
+        "label": "Age - Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 158"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "171",
+        "unit": "people",
+        "ref": "SR 2025 p. 158",
+        "kind": "table",
+        "label": "Age - Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 158"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "30",
+        "unit": "people",
+        "ref": "SR 2025 p. 158",
+        "kind": "table",
+        "label": "Age - Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 158"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Age - <30",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Age - 30-50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Age - >50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Gender - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Operational Area - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Operational Area - Jakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   },
+   {
+    "page": 158,
+    "table": "New Employee Recruitment and Employee Turnover",
+    "label": "Operational Area - Site: Kalimantan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175422_fef364",
+    "ref": "SR 2025 p. 158"
+   }
+  ]
+ },
+ "ADRO": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.37,
+   "pagesRead": 38,
+   "pagesChosen": 38,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175431_944649",
+    "doc": "reports/ADRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:54:37Z",
+    "pagesChosen": 38,
+    "pagesRead": 38,
+    "pagesFailed": [],
+    "cost": 0.37,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 3,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "2,341",
+        "unit": "people",
+        "ref": "SR 2025 p. 178",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 178"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "1,415",
+        "unit": "people",
+        "ref": "SR 2025 p. 178",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 178"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "2,247",
+        "unit": "people",
+        "ref": "SR 2025 p. 178",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 178"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Age - <30",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Age - 30-50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Age - >50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Operational Area - Jakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   },
+   {
+    "page": 178,
+    "table": "Employee Recruitment by Age, Level, and Operational Area",
+    "label": "Operational Area - Site: Kalimantan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175431_944649",
+    "ref": "SR 2025 p. 178"
+   }
+  ]
+ },
+ "BUMI": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.48,
+   "pagesRead": 47,
+   "pagesChosen": 47,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175438_2a00d5",
+    "doc": "reports/BUMI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:54:46Z",
+    "pagesChosen": 47,
+    "pagesRead": 47,
+    "pagesFailed": [],
+    "cost": 0.48,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 20,
+   "agree": 18,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Bumi Resources - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Bumi Resources - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Kaltim Prima Coal - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Kaltim Prima Coal - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Arutmin Indonesia - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 92,
+    "table": "Number of employees composition and percentage of women in workforce in 2025",
+    "label": "Arutmin Indonesia - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Bumi Resources (Jakarta) - Permanent",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Bumi Resources (Jakarta) - Contract",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Kaltim Prima Coal (East Kalimantan) - Permanent",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Kaltim Prima Coal (East Kalimantan) - Contract",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Arutmin Indonesia (South Kalimantan) - Permanent",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 93,
+    "table": "Number of temporary employees and permanent employees based on area of operation in 2025 (2-7) (S-04)",
+    "label": "Arutmin Indonesia (South Kalimantan) - Contract",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 93"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "BUMI - 20 - 30 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "BUMI - 31 - 40 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "BUMI - 41 - 55 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "BUMI - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "Arutmin - 20 - 30 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "Arutmin - 31 - 40 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "Arutmin - 41 - 55 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by age group, 2025",
+    "label": "Arutmin - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by gender, 2025",
+    "label": "BUMI",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by gender, 2025",
+    "label": "BUMI - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by gender, 2025",
+    "label": "Arutmin",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by gender, 2025",
+    "label": "Arutmin - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 100,
+    "table": "Employee recruitment by region, 2025",
+    "label": "BUMI - Jakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 100"
+   },
+   {
+    "page": 103,
+    "table": "Employee Turnover Rate (S-03)",
+    "label": "Number of Employees Resigning/Terminating Employment - Kaltim Prima Coal (KPC)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 103"
+   },
+   {
+    "page": 103,
+    "table": "Employee Turnover Rate (S-03)",
+    "label": "Number of Employees Resigning/Terminating Employment - Arutmin",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 103"
+   },
+   {
+    "page": 103,
+    "table": "Employee Turnover Rate (S-03)",
+    "label": "Number of New/Replacement Employees - Arutmin",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175438_2a00d5",
+    "ref": "SR 2025 p. 103"
+   }
+  ]
+ },
+ "BYAN": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.35,
+   "pagesRead": 34,
+   "pagesChosen": 34,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175448_9ed9b4",
+    "doc": "reports/BYAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:54:54Z",
+    "pagesChosen": 34,
+    "pagesRead": 34,
+    "pagesFailed": [],
+    "cost": 0.35,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": {
+       "state": "held",
+       "why": [
+        "one reading only"
+       ]
+      }
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "582",
+        "unit": "people",
+        "ref": "SR 2025 p. 102",
+        "kind": "figure",
+        "label": "During 2025, the HR Department recruited 582 new employees.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 102"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "CUAN": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.36,
+   "pagesRead": 34,
+   "pagesChosen": 34,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175455_6d381d",
+    "doc": "reports/CUAN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:02Z",
+    "pagesChosen": 34,
+    "pagesRead": 34,
+    "pagesFailed": [],
+    "cost": 0.36,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 1,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "7,936",
+        "unit": "people",
+        "ref": "SR 2025 p. 54",
+        "kind": "figure",
+        "label": "In 2025, Petrosea recorded an employee turnover rate of 16.22%, with a total of 7,936 newly recruited employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 54"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "DOID": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.49,
+   "pagesRead": 37,
+   "pagesChosen": 37,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175504_28240d",
+    "doc": "reports/DOID_SR_2024.pdf",
+    "label": "SR 2024",
+    "fy": 2024,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:11Z",
+    "pagesChosen": 37,
+    "pagesRead": 37,
+    "pagesFailed": [],
+    "cost": 0.49,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 12,
+   "agree": 9,
+   "differ": 0,
+   "one": 3,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 3,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2024",
+   "2023",
+   "2022"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2024": {
+        "state": "ok",
+        "value": "1.668",
+        "unit": "employees",
+        "ref": "SR 2024 p. 125",
+        "kind": "table",
+        "label": "Gender - Total",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: employees"
+        ],
+        "others": [
+         "1.147 employees (SR 2024 p. 124)"
+        ],
+        "refs": [
+         "SR 2024 p. 124",
+         "SR 2024 p. 125",
+         "SR 2024 p. 129"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "2.319",
+        "unit": "employees",
+        "ref": "SR 2024 p. 125",
+        "kind": "table",
+        "label": "Gender - Total",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere",
+         "unit as printed: employees"
+        ],
+        "others": [
+         "1.518 employees (SR 2024 p. 124)"
+        ],
+        "refs": [
+         "SR 2024 p. 124",
+         "SR 2024 p. 125",
+         "SR 2024 p. 129"
+        ]
+       },
+       "2022": {
+        "state": "ok",
+        "value": "3.098",
+        "unit": "employees",
+        "ref": "SR 2024 p. 124",
+        "kind": "table",
+        "label": "Gender - Total",
+        "dash": false,
+        "flags": [
+         "unit as printed: employees"
+        ],
+        "others": [],
+        "refs": [
+         "SR 2024 p. 124",
+         "SR 2024 p. 125",
+         "SR 2024 p. 129"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 29,
+    "table": "Number of employees based on gender and employment status in each entity for 2024",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 29"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Indonesia operations",
+    "label": "Senior Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Indonesia operations",
+    "label": "Middle Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Indonesia operations",
+    "label": "Staff",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Indonesia operations",
+    "label": "Blue-Collar",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Indonesia operations",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Australia operations",
+    "label": "Senior Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Australia operations",
+    "label": "Middle Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Australia operations",
+    "label": "Staff",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Australia operations",
+    "label": "Blue-Collar",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, Australia operations",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, consolidated",
+    "label": "Senior Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, consolidated",
+    "label": "Middle Management",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, consolidated",
+    "label": "Staff",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, consolidated",
+    "label": "Blue-Collar",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 123,
+    "table": "Number of employees based on employee category, consolidated",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 123"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Gender - Male",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Gender - Female",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Age - <30",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Age - 30-50",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Age - >50",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 124,
+    "table": "Employee recruitment based on gender and age, Indonesia operations",
+    "label": "Age - Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 124"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Gender - Male",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Gender - Female",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Age - <30",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Age - 30-50",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Age - >50",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 125,
+    "table": "Employee recruitment based on gender and age, consolidated (excludes USA Business Unit (ACG); 2022 is Indonesia data only)",
+    "label": "Age - Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 125"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "HO (BRISBANE)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Blackwater",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Goonyella Riverside",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Broadmeadow East and Burton",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Commodore",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Meandu",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Saraji",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 126,
+    "table": "Employee recruitment based on operating area, Australia operations",
+    "label": "Total",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 126"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Indonesia operating area",
+    "label": "Total Employee Recruitment (a)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Indonesia operating area",
+    "label": "Total Employee Turnover (b)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Indonesia operating area",
+    "label": "Total Employees at the end of the year (c)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Indonesia operating area",
+    "label": "Employee Recruitment Rate (a/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Indonesia operating area",
+    "label": "Employee Turnover Ratio (b/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Australia operating area",
+    "label": "Total Employee Recruitment (a)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Australia operating area",
+    "label": "Total Employee Turnover (b)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Australia operating area",
+    "label": "Total Employees at the end of the year (c)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Australia operating area",
+    "label": "Employee Recruitment Rate (a/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate for Australia operating area",
+    "label": "Employee Turnover Ratio (b/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate (consolidated)",
+    "label": "Total Employee Turnover (b)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate (consolidated)",
+    "label": "Total Employees at the end of the year (c)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate (consolidated)",
+    "label": "Employee Recruitment Rate (a/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   },
+   {
+    "page": 129,
+    "table": "Employee turnover rate (consolidated)",
+    "label": "Employee Turnover Ratio (b/c*100)",
+    "src": "SR 2024",
+    "fy": 2024,
+    "run_id": "hr_20261210T175504_28240d",
+    "ref": "SR 2024 p. 129"
+   }
+  ]
+ },
+ "DSSA": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.81,
+   "pagesRead": 70,
+   "pagesChosen": 70,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175518_aae55f",
+    "doc": "reports/DSSA_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:31Z",
+    "pagesChosen": 70,
+    "pagesRead": 70,
+    "pagesFailed": [],
+    "cost": 0.81,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 8,
+   "agree": 0,
+   "differ": 0,
+   "one": 8,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 3,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 84,
+    "table": "Profile of Employees by Company",
+    "label": "Total",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 84"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Jabodetabek",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Java (Non-Jabodetabek)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Sumatra",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Kalimantan",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Sulawesi",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Bali",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Papua",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Others",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Hiring Profile by Region [GRI 2-7]",
+    "label": "Total (2025: 2 columns, not attributed to HR03)",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Turnover Rate Profile [GRI 401-1] (employees under the Company only)",
+    "label": "New Hire",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Turnover Rate Profile [GRI 401-1] (employees under the Company only)",
+    "label": "Resignation / Termination",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   },
+   {
+    "page": 88,
+    "table": "Employee Turnover Rate Profile [GRI 401-1] (employees under the Company only)",
+    "label": "Retirement",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175518_aae55f",
+    "ref": "AR 2025 p. 88"
+   }
+  ]
+ },
+ "GEMS": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.55,
+   "pagesRead": 54,
+   "pagesChosen": 54,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175534_9fc930",
+    "doc": "reports/GEMS_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:44Z",
+    "pagesChosen": 54,
+    "pagesRead": 54,
+    "pagesFailed": [],
+    "cost": 0.55,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 1,
+   "agree": 0,
+   "differ": 0,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 1,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "held",
+        "why": [
+         "one reading only"
+        ],
+        "tried": [
+         "30 employees (SR 2025 p. 175)"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Kalimantan (BIB) (2025: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Kalimantan (BIB) (2024: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Kalimantan (BIB) (2023: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - Jambi (KIM) (2025: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - Jambi (KIM) (2024: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - Jambi (KIM) (2023: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Sumatera (BSL) (2025: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Sumatera (BSL) (2024: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Permanent Employees by Area - South Sumatera (BSL) (2023: 3 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Contract Employees by Area - South Kalimantan (BIB)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Contract Employees by Area - Jambi (KIM)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 173,
+    "table": "Employee Composition by Area and Employment Status",
+    "label": "Number of Contract Employees by Area - South Sumatera (BSL)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 173"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "Gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "Gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "Gender - Total (2025: 2 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "Gender - Total (2024: 2 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "Gender - Total (2023: 2 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "By Age - Under 30 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "By Age - Between 30-50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "By Age - Above 50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   },
+   {
+    "page": 175,
+    "table": "Employee Recruitment By Gender, Age Group, and Area",
+    "label": "By Age - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175534_9fc930",
+    "ref": "SR 2025 p. 175"
+   }
+  ]
+ },
+ "HRUM": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.38,
+   "pagesRead": 33,
+   "pagesChosen": 33,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175545_105b42",
+    "doc": "reports/HRUM_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:52Z",
+    "pagesChosen": 33,
+    "pagesRead": 33,
+    "pagesFailed": [],
+    "cost": 0.38,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": {
+       "state": "ok",
+       "answer": "Nickel approximately 57% of consolidated revenue (2024); nickel 69% of consolidated revenue (2025)",
+       "quote": "In 2024, the nickel segment contributed approximately 57% of our consolidated revenue. By the end of 2025, this figure had increased to 69%",
+       "ref": "SR 2025 p. 11",
+       "more": [],
+       "conflict": false
+      }
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 90,
+    "table": "Employee Recruitment based on Operational Area",
+    "label": "Head Office",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 90"
+   },
+   {
+    "page": 90,
+    "table": "Employee Recruitment based on Operational Area",
+    "label": "Mining Area/ Nickel Processing Plant",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 90"
+   },
+   {
+    "page": 90,
+    "table": "Employee Recruitment based on Operational Area",
+    "label": "Total (2025: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 90"
+   },
+   {
+    "page": 90,
+    "table": "Employee Recruitment based on Operational Area",
+    "label": "Total (2024: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 90"
+   },
+   {
+    "page": 90,
+    "table": "Employee Recruitment based on Operational Area",
+    "label": "Total (2023: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 90"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": ">55 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "46–55 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "36–45 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "26–35 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "18–25 Years Old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "Total (2025: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "Total (2024: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   },
+   {
+    "page": 91,
+    "table": "Employee Recruitment based on Age",
+    "label": "Total (2023: 4 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175545_105b42",
+    "ref": "SR 2025 p. 91"
+   }
+  ]
+ },
+ "INDY": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.29,
+   "pagesRead": 28,
+   "pagesChosen": 28,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175553_2b45da",
+    "doc": "reports/INDY_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:55:58Z",
+    "pagesChosen": 28,
+    "pagesRead": 28,
+    "pagesFailed": [],
+    "cost": 0.29,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 108,
+    "table": "Figure 47. Number of new hires (GRI 401-1)",
+    "label": "By gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175553_2b45da",
+    "ref": "SR 2025 p. 108"
+   },
+   {
+    "page": 108,
+    "table": "Figure 47. Number of new hires (GRI 401-1)",
+    "label": "By gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175553_2b45da",
+    "ref": "SR 2025 p. 108"
+   },
+   {
+    "page": 108,
+    "table": "Figure 47. Number of new hires (GRI 401-1)",
+    "label": "By age group - <30 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175553_2b45da",
+    "ref": "SR 2025 p. 108"
+   },
+   {
+    "page": 108,
+    "table": "Figure 47. Number of new hires (GRI 401-1)",
+    "label": "By age group - 30-50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175553_2b45da",
+    "ref": "SR 2025 p. 108"
+   },
+   {
+    "page": 108,
+    "table": "Figure 47. Number of new hires (GRI 401-1)",
+    "label": "By age group - >50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175553_2b45da",
+    "ref": "SR 2025 p. 108"
+   }
+  ]
+ },
+ "ITMG": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.53,
+   "pagesRead": 42,
+   "pagesChosen": 42,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175601_d98705",
+    "doc": "reports/ITMG_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:56:09Z",
+    "pagesChosen": 42,
+    "pagesRead": 42,
+    "pagesFailed": [],
+    "cost": 0.53,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 7,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 0,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "45",
+        "unit": "people",
+        "ref": "SR 2025 p. 162",
+        "kind": "table",
+        "label": "Total new employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 100",
+         "SR 2025 p. 162",
+         "SR 2025 p. 163"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "301",
+        "unit": "people",
+        "ref": "SR 2025 p. 162",
+        "kind": "table",
+        "label": "Total new employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 162",
+         "SR 2025 p. 163"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "201",
+        "unit": "people",
+        "ref": "SR 2025 p. 162",
+        "kind": "table",
+        "label": "Total new employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 162",
+         "SR 2025 p. 163"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indo Tambangraya Megah (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indo Tambangraya Megah (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indo Tambangraya Megah (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indominco Mandiri (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indominco Mandiri (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Indominco Mandiri (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Trubaindo Coal Mining (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Trubaindo Coal Mining (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Trubaindo Coal Mining (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Bharinto Ekatama (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Bharinto Ekatama (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Bharinto Ekatama (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Kitadin (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Kitadin (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Kitadin (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Jorong Barutama Greston (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Jorong Barutama Greston (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Jorong Barutama Greston (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tambang Raya Usaha Tama (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tambang Raya Usaha Tama (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tambang Raya Usaha Tama (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Gas Emas (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Gas Emas (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Gas Emas (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Nusa Persada Resources (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Nusa Persada Resources (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Nusa Persada Resources (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT ITM Bhinneka Power (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT ITM Bhinneka Power (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT ITM Bhinneka Power (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tepian Indah Sukses (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tepian Indah Sukses (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Tepian Indah Sukses (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Energi Batubara Perkasa (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Energi Batubara Perkasa (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Energi Batubara Perkasa (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Graha Panca Karsa (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Graha Panca Karsa (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Graha Panca Karsa (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Cahaya Power Indonesia (2025: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Cahaya Power Indonesia (2024: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "PT Cahaya Power Indonesia (2023: 4 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "Total - by citizenship",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 159,
+    "table": "Number of Employees Based on Citizenship and Gender - ITM and Subsidiaries",
+    "label": "Total - all employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 159"
+   },
+   {
+    "page": 162,
+    "table": "Number of Employees in 2025 Based on Working Period",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "18 - 25",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "26 - 35",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "36 - 45",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "46 - 55",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "56 and Up",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 162,
+    "table": "New Employee Recruitment by Age Group and Gender",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "BEK - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "BEK - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "CPI - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "EBP - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "GPK - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "GPK - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "IBP - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "IMM - BONTANG SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "ITM - BPN OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "ITM - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "JBG - JORONG SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "KTD - EMBALUT SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "NPR - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "TCM - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "TIS - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "TRUST - MELAK SITE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "TCM - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "IMM - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "JBG - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "KTD - JKT OFFICE",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   },
+   {
+    "page": 163,
+    "table": "New Employee Recruitment by Gender and Region",
+    "label": "Total by gender",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175601_d98705",
+    "ref": "SR 2025 p. 163"
+   }
+  ]
+ },
+ "KKGI": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.27,
+   "pagesRead": 27,
+   "pagesChosen": 27,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175609_fe1d3a",
+    "doc": "reports/KKGI_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:56:17Z",
+    "pagesChosen": 27,
+    "pagesRead": 27,
+    "pagesFailed": [],
+    "cost": 0.27,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 23,
+    "table": "Employee Turnover Composition Table",
+    "label": "New Employees (2025: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175609_fe1d3a",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Employee Turnover Composition Table",
+    "label": "New Employees (2024: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175609_fe1d3a",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Employee Turnover Composition Table",
+    "label": "New Employees (2023: 2 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175609_fe1d3a",
+    "ref": "SR 2025 p. 23"
+   },
+   {
+    "page": 23,
+    "table": "Employee Turnover Composition Table",
+    "label": "Resigned Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175609_fe1d3a",
+    "ref": "SR 2025 p. 23"
+   }
+  ]
+ },
+ "MBAP": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.56,
+   "pagesRead": 51,
+   "pagesChosen": 51,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175620_748738",
+    "doc": "reports/MBAP_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:56:35Z",
+    "pagesChosen": 51,
+    "pagesRead": 51,
+    "pagesFailed": [],
+    "cost": 0.56,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Executive",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Manager",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Department/Section Head",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Supervisor",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Staff",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Skill",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Non-Skill",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Total (2025: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Total (2024: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Organizational Level",
+    "label": "Total (2023: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Master's Degree",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Bachelor's Degree",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Diploma 3",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Diploma 2",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Diploma 1",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Senior High School",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Junior High School",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Primary School",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 131,
+    "table": "Employees Recruitment based on Education",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 131"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Employment Status",
+    "label": "Permanent",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Employment Status",
+    "label": "Non-permanent",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Employment Status",
+    "label": "Total (2025: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Employment Status",
+    "label": "Total (2024: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Employment Status",
+    "label": "Total (2023: 3 columns, not attributed to HR03)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employee Recruitment based on Age",
+    "label": "Below 30 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employee Recruitment based on Age",
+    "label": "30-50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employee Recruitment based on Age",
+    "label": "Over 50 years old",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employee Recruitment based on Age",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Jakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Loreh",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Tarakan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Malinau",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Pali",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Bima",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Kutai",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Lahat",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Kandangan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 132,
+    "table": "Employees Recruitment based on Region",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 132"
+   },
+   {
+    "page": 135,
+    "table": "Employee Turnover Rate",
+    "label": "Number of Employees Resigned/Terminated",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 135"
+   },
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Local Hiring",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 135"
+   },
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Non-local",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 135"
+   },
+   {
+    "page": 135,
+    "table": "Employment of Workers based on Community Groups",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175620_748738",
+    "ref": "SR 2025 p. 135"
+   }
+  ]
+ },
+ "MYOH": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.21,
+   "pagesRead": 20,
+   "pagesChosen": 20,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175636_7d6d28",
+    "doc": "reports/MYOH_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:56:39Z",
+    "pagesChosen": 20,
+    "pagesRead": 20,
+    "pagesFailed": [],
+    "cost": 0.21,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 0,
+   "agree": 0,
+   "differ": 0,
+   "one": 0,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 0,
+   "held": 0,
+   "datapointsWithValue": 0
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": []
+ },
+ "PLN": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.49,
+   "pagesRead": 41,
+   "pagesChosen": 41,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175733_c2d67c",
+    "doc": "reports/PLN_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:57:47Z",
+    "pagesChosen": 41,
+    "pagesRead": 41,
+    "pagesFailed": [],
+    "cost": 0.49,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 8,
+   "agree": 2,
+   "differ": 0,
+   "one": 6,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 3,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "76",
+        "unit": "people",
+        "ref": "SR 2025 p. 203",
+        "kind": "figure",
+        "label": "In 2025, PLN recruited 76 new employees, consisting of",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 203",
+         "SR 2025 p. 209"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Total Employees - Outsourced Employees",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Production Volume - Electricity Generation",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Production Volume - Electricity Sales",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Revenue - Total Revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Revenue - Net Profit for the Year",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Total Capitalization - Total Liabilities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Total Capitalization - Total Equity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 32,
+    "table": "Business Scale",
+    "label": "Total Assets",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 32"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "Jakarta Head Office",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "P3B Sumatera",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "Load Management Center",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "PUSDIKLAT",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "PUSERTIF",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "PUSHARLIS",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 36,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "PUSLITBANG",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 36"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "PUSMANPRO",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID Bali",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID Banten",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID Jakarta Raya",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID West Java",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID Central Java & DI Yogyakarta",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID East Java",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UID Lampung",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIK Tanjung Jati B",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIKL Kalimantan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIKL Sulawesi",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Western Java",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Central Java",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Eastern Java and Bali",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Western Kalimantan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Central Kalimantan",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Maluku dan Papua",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Nusa Tenggara",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Sulawesi",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Southern Sumatera",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 37,
+    "table": "PLN Employees by Placement Unit and Gender",
+    "label": "UIP Central Sumatera",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 37"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Power (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Power (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Power (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusantara Power (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusantara Power (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusantara Power (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Energi Primer Indonesia (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Energi Primer Indonesia (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Energi Primer Indonesia (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Comnets Plus (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Comnets Plus (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Indonesia Comnets Plus (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Batam (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Batam (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Batam (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusa Daya (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusa Daya (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Nusa Daya (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Electricity Services (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Electricity Services (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Electricity Services (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Enjiniring (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Enjiniring (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Enjiniring (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT Energy Management Indonesia (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT Energy Management Indonesia (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT Energy Management Indonesia (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Mandau Cipta Tenaga Nusantara (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Mandau Cipta Tenaga Nusantara (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "PT PLN Mandau Cipta Tenaga Nusantara (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "Majapahit Holding BV (2023: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "Majapahit Holding BV (2024: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "Majapahit Holding BV (2025: 2 columns, not attributed to HR01)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   },
+   {
+    "page": 40,
+    "table": "Subsidiary Employees by Gender",
+    "label": "Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175733_c2d67c",
+    "ref": "SR 2025 p. 40"
+   }
+  ]
+ },
+ "PTBA": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.85,
+   "pagesRead": 70,
+   "pagesChosen": 70,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175645_92287e",
+    "doc": "reports/PTBA_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:56:59Z",
+    "pagesChosen": 70,
+    "pagesRead": 70,
+    "pagesFailed": [],
+    "cost": 0.85,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 6,
+   "differ": 0,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 1,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "40",
+        "unit": "people",
+        "ref": "SR 2025 p. 281",
+        "kind": "table",
+        "label": "Total New Employee Recruitment (A)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 281",
+         "SR 2025 p. 283"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "188",
+        "unit": "people",
+        "ref": "SR 2025 p. 281",
+        "kind": "table",
+        "label": "Total New Employee Recruitment (A)",
+        "dash": false,
+        "flags": [
+         "printed differently elsewhere"
+        ],
+        "others": [
+         "190 People (SR 2025 p. 283)"
+        ],
+        "refs": [
+         "SR 2025 p. 281",
+         "SR 2025 p. 283"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "60",
+        "unit": "people",
+        "ref": "SR 2025 p. 281",
+        "kind": "table",
+        "label": "Total New Employee Recruitment (A)",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 281",
+         "SR 2025 p. 283"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 281,
+    "table": "Table of Permanent Employee (PKWTT) Recruitment by Age Group and Gender in 2023–2025",
+    "label": "<30 Years",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 281"
+   },
+   {
+    "page": 281,
+    "table": "Table of Permanent Employee (PKWTT) Recruitment by Age Group and Gender in 2023–2025",
+    "label": "30 – 50 Years",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 281"
+   },
+   {
+    "page": 283,
+    "table": "Table of PKWTT Employee Turnover Rate in 2023–2025",
+    "label": "Total Employee Turnover (B)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 283"
+   },
+   {
+    "page": 283,
+    "table": "Table of PKWTT Employee Turnover Rate in 2023–2025",
+    "label": "Total Employees (C)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 283"
+   },
+   {
+    "page": 283,
+    "table": "Table of PKWTT Employee Turnover Rate in 2023–2025",
+    "label": "New Employee Recruitment Ratio (A/C*100)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 283"
+   },
+   {
+    "page": 283,
+    "table": "Table of PKWTT Employee Turnover Rate in 2023–2025",
+    "label": "Employee Turnover Ratio (B/C*100)",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175645_92287e",
+    "ref": "SR 2025 p. 283"
+   }
+  ]
+ },
+ "PTRO": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.44,
+   "pagesRead": 38,
+   "pagesChosen": 38,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175701_96ce34",
+    "doc": "reports/PTRO_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:57:09Z",
+    "pagesChosen": 38,
+    "pagesRead": 38,
+    "pagesFailed": [],
+    "cost": 0.44,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 7,
+   "agree": 4,
+   "differ": 2,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 3,
+   "held": 1,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "7.836",
+        "unit": "People",
+        "ref": "SR 2025 p. 66",
+        "kind": "table",
+        "label": "Total New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 65",
+         "SR 2025 p. 66"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "4.202",
+        "unit": "People",
+        "ref": "SR 2025 p. 66",
+        "kind": "table",
+        "label": "Total New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 66"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "2.416",
+        "unit": "People",
+        "ref": "SR 2025 p. 66",
+        "kind": "table",
+        "label": "Total New Employees",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 66"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Type - Staff",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Type - Non-staff",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Gender - Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Gender - Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - <20",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - 20-30",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - 31-40",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - 41-50",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - 51-55",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   },
+   {
+    "page": 66,
+    "table": "Number of New Employees [401-1]",
+    "label": "Total New Recruited Employees by Age - >55",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175701_96ce34",
+    "ref": "SR 2025 p. 66"
+   }
+  ]
+ },
+ "SMMT": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.52,
+   "pagesRead": 49,
+   "pagesChosen": 49,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175711_6919ce",
+    "doc": "reports/SMMT_AR_2025.pdf",
+    "label": "AR 2025",
+    "fy": 2025,
+    "type": "AR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:57:20Z",
+    "pagesChosen": 49,
+    "pagesRead": 49,
+    "pagesFailed": [],
+    "cost": 0.52,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 3,
+   "agree": 1,
+   "differ": 0,
+   "one": 2,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 1,
+   "held": 2,
+   "datapointsWithValue": 1
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "42",
+        "unit": "people",
+        "ref": "AR 2025 p. 200",
+        "kind": "figure",
+        "label": "In 2025, 42 new hires joined The Company, as shown in the table below.",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "AR 2025 p. 200"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Gender",
+    "label": "Number of new hires",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   },
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Gender",
+    "label": "Number of employees",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   },
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Gender",
+    "label": "New hire rate",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   },
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Age Group",
+    "label": "Number of new hires",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   },
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Age Group",
+    "label": "Number of employees",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   },
+   {
+    "page": 201,
+    "table": "Total Employee Hires, By Age Group",
+    "label": "New hire rate",
+    "src": "AR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175711_6919ce",
+    "ref": "AR 2025 p. 201"
+   }
+  ]
+ },
+ "UNTR": {
+  "run": {
+   "combined": "2026-12-10T17:57:47Z",
+   "docs": 1,
+   "cost": 0.35,
+   "pagesRead": 35,
+   "pagesChosen": 35,
+   "model": "claude-sonnet-5-5",
+   "prompt": "h0.1",
+   "definitions": "h0.1",
+   "status": "complete"
+  },
+  "runs": [
+   {
+    "id": "hr_20261210T175723_9fc66c",
+    "doc": "reports/UNTR_SR_2025.pdf",
+    "label": "SR 2025",
+    "fy": 2025,
+    "type": "SR",
+    "model": "claude-sonnet-5-5",
+    "finished": "2026-12-10T17:57:29Z",
+    "pagesChosen": 35,
+    "pagesRead": 35,
+    "pagesFailed": [],
+    "cost": 0.35,
+    "budget": 4.0,
+    "status": "complete"
+   }
+  ],
+  "totals": {
+   "cells": 16,
+   "agree": 9,
+   "differ": 6,
+   "one": 1,
+   "notOnPage": 0,
+   "yearCheckFailed": 0,
+   "primary": 9,
+   "held": 0,
+   "datapointsWithValue": 2
+  },
+  "score": {
+   "hit": 0,
+   "not_chosen": 0,
+   "held": 0,
+   "wrong": 0,
+   "missing": 0,
+   "total": 0,
+   "items": []
+  },
+  "scoreAllocations": [],
+  "years": [
+   "2025",
+   "2024",
+   "2023",
+   "2022",
+   "2021",
+   "2020"
+  ],
+  "blocks": [
+   {
+    "letter": "HR",
+    "name": "Workforce by business",
+    "rows": [
+     {
+      "id": "HR01",
+      "name": "Employees by business unit, segment or subsidiary",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     },
+     {
+      "id": "HR02",
+      "name": "Employees in non-coal or renewable businesses",
+      "unit": "people",
+      "type": "Number",
+      "years": {}
+     },
+     {
+      "id": "HR03",
+      "name": "New employees hired in the year",
+      "unit": "people",
+      "type": "Number",
+      "years": {
+       "2025": {
+        "state": "ok",
+        "value": "1,687",
+        "unit": "People",
+        "ref": "SR 2025 p. 171",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 171"
+        ]
+       },
+       "2024": {
+        "state": "ok",
+        "value": "2,644",
+        "unit": "People",
+        "ref": "SR 2025 p. 171",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 171"
+        ]
+       },
+       "2023": {
+        "state": "ok",
+        "value": "2,536",
+        "unit": "People",
+        "ref": "SR 2025 p. 171",
+        "kind": "table",
+        "label": "Total",
+        "dash": false,
+        "flags": [],
+        "others": [],
+        "refs": [
+         "SR 2025 p. 171"
+        ]
+       }
+      }
+     },
+     {
+      "id": "HR04",
+      "name": "Revenue, volume or contracts by commodity (mining contractors)",
+      "unit": "",
+      "type": "Text",
+      "statement": null
+     }
+    ]
+   }
+  ],
+  "instruments": [],
+  "allocations": [],
+  "checks": [],
+  "unmapped": [
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Total Employees - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Number of Operations - Parent Company",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Number of Operations - Subsidiaries and/or Associate Entities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Number of Operations - Total",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Revenue - Net Revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Revenue - Cost of Revenue",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Capitalization - Total Assets",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Capitalization - Total Liabilities",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 41,
+    "table": "Organizational Scale",
+    "label": "Capitalization - Total Equity",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 41"
+   },
+   {
+    "page": 171,
+    "table": "Number of New Employees (GRI 401-1)",
+    "label": "Male",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Number of New Employees (GRI 401-1)",
+    "label": "Female",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 171"
+   },
+   {
+    "page": 171,
+    "table": "Number of New Employees (GRI 401-1)",
+    "label": "Total - percentage",
+    "src": "SR 2025",
+    "fy": 2025,
+    "run_id": "hr_20261210T175723_9fc66c",
+    "ref": "SR 2025 p. 171"
+   }
+  ]
+ }
+}
