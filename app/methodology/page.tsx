@@ -72,6 +72,25 @@ export default async function Methodology() {
           the likely reason and not judged, since Climate TRACE’s mine figures are modelled.
         </p>
         <p>
+          Land opened and reclaimed is checked from space. Each mine is outlined from published mining-footprint polygons, widened by
+          1.5 km so newer pits fall inside. For every dry season (June to October) the Sentinel-2 passes are combined into one cloud-free
+          picture at 20 m. A cell is bare when its vegetation index (NDVI) is below 0.30 and vegetated from 0.50; cells in between, water,
+          and cells seen clear fewer than twice are left out. A cell that is vegetated one season and bare the next counts as newly bare,
+          set beside the land the company says it opened; one that is bare and then vegetated counts as newly green, set beside the land it
+          says it reclaimed. These are outside estimates and never counted in the stages: replanting takes one to three years to read as
+          vegetated, natural regrowth and scrub clearing also count, and an outline can take in a neighbour’s ground. Where a site carries
+          the oil-palm map (Descals et al. 2024, plantations as of 2021), plantation land is left out of newly green so replanting is not
+          read as reclamation; it stays in newly bare, because mines also expand into old plantations. Within one company, ground two
+          outlines share is counted once, for the nearer site. Mapped mine footprints do not say whose pit is whose, and splitting
+          ground among neighbouring mines by distance or by the mine sizes GEM lists was tried and does not hold up, so each site is
+          labelled instead: isolated when under a quarter of its outline lies nearer some other mine GEM lists, crowded otherwise.
+          The satellite’s hectares are set beside a company’s own reclamation figures only when isolated sites carry 90% or more of
+          its output; for now none do, and the figures describe the land around each mine. Sites with no mapped footprint near GEM’s
+          point are not measured, and outlines grow to take in bare ground connected to the pit that the footprints missed.
+          Tree cover lost inside isolated outlines comes from Global Forest Change (Hansen/UMD/Google/USGS/NASA): canopy of 30% or
+          more in 2000, lost in a given year from any cause.
+        </p>
+        <p>
           Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether
           the report discloses the coal plant that powers the company’s smelter, and its size. Proposed mines: whether the report mentions
           the new mines GEM lists as proposed. Licence and closure: where most of a company’s mine workers are at mines whose licence or
