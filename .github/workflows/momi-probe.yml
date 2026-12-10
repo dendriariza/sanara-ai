@@ -1,6 +1,6 @@
 name: momi-probe
 
-# One-off, read-only: what licence layers does MOMI publish, and can they be queried with holder names and geometry?
+# One-off, read-only: which MOMI portal items are public, and does any public one hold licence polygons?
 on:
   push:
     branches: [satellite-land]
@@ -13,11 +13,13 @@ jobs:
     steps:
       - name: Probe
         run: |
-          B="https://momi.minerba.esdm.go.id/gisserver/rest/services"
-          for f in Pusat Daerah FS Hosted KaltimPrimaCoal EDW; do
-            echo "=== folder $f"; curl -sS -m 30 "$B/$f?f=json" | head -c 2500; echo
+          P="https://momi.minerba.esdm.go.id/gisportal/sharing/rest/search"
+          for q in WIUP IUP PKP2B batubara "Wilayah Izin"; do
+            echo "=== search $q"
+            curl -sS -m 30 -G "$P" --data-urlencode "q=$q" --data-urlencode "f=json" --data-urlencode "num=50" \
+              | python3 -c "import sys,json;d=json.load(sys.stdin);print('total',d.get('total'));[print(' -',r['title'],'|',r['type'],'|',r.get('access'),'|',r.get('url')) for r in d.get('results',[])]"
           done
-          # first MapServer/FeatureServer in Pusat: list its layers
-          for s in $(curl -sS -m 30 "$B/Pusat?f=json" | python3 -c "import sys,json;d=json.load(sys.stdin);print(' '.join(x['name']+'/'+x['type'] for x in d.get('services',[])[:12]))"); do
-            echo "=== layers $s"; curl -sS -m 30 "$B/$s?f=json" | python3 -c "import sys,json;d=json.load(sys.stdin);print([(l['id'],l['name']) for l in d.get('layers',[])][:30]); print('capabilities:',d.get('capabilities'))" 2>&1 | head -c 2000; echo
-          done
+          echo "=== try the public services found"
+          curl -sS -m 30 -G "$P" --data-urlencode "q=IUP OR WIUP OR PKP2B" --data-urlencode "f=json" --data-urlencode "num=100" \
+            | python3 -c "import sys,json;[print(r['url']) for r in json.load(sys.stdin).get('results',[]) if r.get('url') and 'Server' in r.get('type','')]" | sort -u | head -15 > urls
+          while read u; do echo "--- $u"; curl -sS -m 30 "$u?f=json" | head -c 600; echo; done < urls
