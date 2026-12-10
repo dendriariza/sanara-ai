@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import wgj_analysis as W
 
-RC = Path("lib/rc/run.json"); TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
+RC = Path("lib/rc/run.json"); HR = Path("lib/hr/run.json"); TX = Path("lib/tx/run.json"); CE = Path("lib/ce/run_full.json"); GEM = Path("lib/wgj/gem.json")
 REG = Path("lib/wgj/regional.json"); POWER = Path("lib/power.json"); ESCO = Path("lib/wgj/esco_roles.json"); OUT = Path("lib/transition.json")
 
 STAGES = [
@@ -29,7 +29,7 @@ STAGES = [
     # coal power read from the reports (TR07) found 1 of 19 even with the plant pages read: reports describe plants in prose,
     # not as a capacity figure. Global Energy Monitor's ownership data is shown instead until the reading is reliable.
     ("hires", "Hires", "Are green roles created, and are they counted?",
-     [("wgj", "G08"), ("wgj", "G12"), ("tx", "X05"), ("esco", "roles")]),
+     [("wgj", "G08"), ("wgj", "G12"), ("tx", "X05"), ("hr", "HR01"), ("hr", "HR02"), ("hr", "HR03"), ("hr", "HR04"), ("esco", "roles"), ("power", "jobs")]),
     ("trains", "Trains", "Is it preparing its workforce?",
      [("tx", "X03"), ("wgj", "T01"), ("wgj", "T03"), ("wgj", "R01")]),
     ("where", "Where", "Where are its workers, and how much do those places depend on coal?",
@@ -120,7 +120,11 @@ OUTSIDE_EXTRA = {"PLN": {"builds": [("GEM-JAWA7", "Coal held through its renewab
     "Global Energy Monitor, Global Energy Ownership Tracker (November 2026, CC BY 4.0)")]}}
 
 
+CONTRACTORS = {"UNTR", "DOID", "PTRO", "MYOH"}   # mining contractors: where coal jobs sit when mine owners outsource the digging
+
+
 def applies(t, src, i):
+    if i == "HR04" and t not in CONTRACTORS: return False
     if t not in UTILITIES: return True
     # mining-only questions: coal output, mine closure, mining provinces, mine methane, non-coal revenue and capex (a utility's whole business is power)
     return not (src in ("wgj", "rc", "gem", "reg", "esco") or i in ("OP01", "X01", "X12", "EM10", "X04a", "X04b", "X07", "TR08", "X05"))
@@ -161,7 +165,44 @@ def power_rows(t, what, p):
                       + (f". Indonesian bank finance recorded by GEM: {', '.join(sorted(d['lenders']))}" if d["lenders"] else "") for (pl, ind), d in plants.items())
         return [{"id": "GEM-CAPTIVE", "name": "Coal plants powering its own industry, such as smelters (GEM)", "source": "outside", "disclosed": True,
                  "value": v, "ref": "Global Energy Monitor, Global Coal Plant Tracker (CC BY 4.0)", "flag": True}]
+    if what == "jobs":
+        return jobs_row(p)
     return []
+
+
+# Jobs per MW: Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs: 2015 methodology update, ISF/UTS,
+# Table 1 (OECD factors, p. 5) x the Non-OECD Asia regional multiplier for 2020 (Table 6, p. 15). Direct jobs only; the source calls
+# the factors indicative. Manufacturing is left out (panels, turbines and boilers are mostly made abroad). Large-hydro factors are
+# used for all hydro; oil uses the gas factors, as the source says. Batteries have no factor and are not counted.
+JOB_F = {"Coal": (11.2, 0.14), "Gas": (1.3, 0.14), "Oil": (1.3, 0.14), "Nuclear": (11.8, 0.6), "Bioenergy": (14.0, 1.5), "Hydro": (7.4, 0.2),
+         "Wind": (3.2, 0.3), "Solar": (13.0, 0.7), "Geothermal": (6.8, 0.4)}   # (construction job-years per MW, operation jobs per MW)
+JOB_MULT = 2.3
+CLEAN = {"Solar", "Wind", "Hydro", "Geothermal", "Bioenergy"}
+JOB_SRC = ("Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), "
+           "Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)")
+
+
+def jobs_row(p):
+    """Jobs its own power projects imply: construction job-years for plants in the pipeline, permanent operating jobs for plants running."""
+    if not p or not p["units"]:
+        return []
+    build = {"clean": 0.0, "coal": 0.0, "other": 0.0}; run = {"clean": 0.0, "coal": 0.0, "other": 0.0}
+    for f, st in p["fuels"].items():
+        if f not in JOB_F: continue
+        k = "clean" if f in CLEAN else "coal" if f == "Coal" else "other"
+        c, o = JOB_F[f]
+        build[k] += st.get("pipeline", {}).get("equity", 0) * c * JOB_MULT
+        run[k] += st.get("operating", {}).get("equity", 0) * o * JOB_MULT
+    if not any(build.values()) and not any(run.values()):
+        return []
+    def fmt(d, unit):
+        parts = [f"{lab} about {round(d[k], -1):,.0f}" for k, lab in (("clean", "clean power"), ("coal", "coal power"), ("other", "gas and other")) if d[k] >= 5]
+        return f"{unit}: " + ("; ".join(parts) if parts else "none")
+    v = (fmt(build, "Construction work its planned plants imply, in job-years") + ". " + fmt(run, "Permanent jobs its operating plants imply")
+         + ". Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only")
+    flag = build["coal"] > build["clean"]
+    return [{"id": "GEM-JOBS", "name": "Jobs its own power projects imply, clean versus coal (calculated)", "source": "derived", "disclosed": True,
+             "value": v, "ref": JOB_SRC, "flag": flag}]
 
 
 def gem_mines(t, what, gem, reg):
@@ -199,6 +240,7 @@ def gem_mines(t, what, gem, reg):
 
 def main():
     rc = json.loads(RC.read_text()) if RC.exists() else None   # mine land: added to Results once the reading has run
+    hr = json.loads(HR.read_text()) if HR.exists() else None   # workforce by business and contractors' commodity mix: added to Hires once read
     tx = json.loads(TX.read_text()); ce = json.loads(CE.read_text()); gem = json.loads(GEM.read_text())["companies"]
     reg = json.loads(REG.read_text()); pw = json.loads(POWER.read_text()); power = pw["companies"]
     global LENDERS
@@ -215,9 +257,10 @@ def main():
             rows = []
             for src, i in items:
                 if src == "rc" and rc is None: continue
+                if src == "hr" and hr is None: continue
                 if not applies(t, src, i): continue
-                if src in ("tx", "ce", "rc"):
-                    it = run_item({"tx": tx, "ce": ce, "rc": rc}[src], t, i)
+                if src in ("tx", "ce", "rc", "hr"):
+                    it = run_item({"tx": tx, "ce": ce, "rc": rc, "hr": hr}[src], t, i)
                     if src == "rc" and (t, i) in FIX:
                         f = FIX[(t, i)]
                         it = {"name": (it or {}).get("name") or i, "disclosed": False} if f is None else {"name": (it or {}).get("name") or i, "disclosed": True, "checked": True, "series": None, **f}
@@ -269,7 +312,7 @@ def main():
             groups = {}
             for src, i in items:
                 if not applies(t, src, i): continue
-                if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None): groups.setdefault(SAME.get(i, i), False)
+                if src in ("tx", "ce", "wgj") or (src == "rc" and rc is not None) or (src == "hr" and hr is not None): groups.setdefault(SAME.get(i, i), False)
             for r in rows:
                 if r["source"] == "report" and r["disclosed"]: groups[SAME.get(r["id"], r["id"])] = True
             n, of = sum(groups.values()), len(groups)

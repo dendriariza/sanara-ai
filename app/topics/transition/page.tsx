@@ -2,10 +2,26 @@ import { Link } from "next-view-transitions";
 import { BrandPage } from "@/components/Chrome";
 import { STATUS, TX } from "@/lib/transition";
 import { REGIONAL } from "@/lib/companyPages";
+import { ChartCard } from "@/components/AnalysisCharts";
+import { chart } from "@/lib/power";
+import PJ from "@/lib/wgj/province_jobs.json";
 
 export const metadata = { title: "Transition — Topics — Sanara Intelligence" };
 
 /** The transition grid: companies by stage, shaded by how much of each stage the company's own report gives. */
+type PJRow = Record<string, number | null>;
+const PJP = PJ.provinces as Record<string, { years: Record<string, PJRow>; miningShare: Record<string, number | null> }>;
+const PJ_PROV = ["East Kalimantan", "Central Kalimantan", "South Kalimantan", "South Sumatra", "North Kalimantan"];
+const PJ_YEARS = Object.keys(PJP["Indonesia"].years).sort();
+const pj = (n: string, y: string, k: string) => PJP[n]?.years[y]?.[k] ?? null;
+const fmtN = (v: number | null) => (v == null ? "–" : v.toLocaleString("en-US"));
+const PJ_READING = (() => {
+  const a = PJ_YEARS[0], b = PJ_YEARS[PJ_YEARS.length - 1];
+  const sum = (y: string) => PJ_PROV.reduce((t, n) => t + (pj(n, y, "B") ?? 0), 0);
+  const x = sum(a), z = sum(b);
+  return `Across the five provinces, mining and quarrying employed about ${Math.round(x / 1000)},000 people in August ${a} and ${Math.round(z / 1000)},000 in August ${b}, up ${Math.round((100 * (z - x)) / x)}%. Dependence on mining is rising, not falling.`;
+})();
+
 export default function TransitionTopic() {
   const rows = Object.entries(TX.companies).map(([t, c]) => ({ t, c, score: c.stages.reduce((a, s) => a + s.disclosed, 0) })).sort((a, b) => b.score - a.score || a.t.localeCompare(b.t));
   const ending = REGIONAL.districts.filter((d) => d.shareLicenceEnding != null && d.workforceLicenceEnding > 0).sort((a, b) => (b.shareLicenceEnding ?? 0) - (a.shareLicenceEnding ?? 0)).slice(0, 15);
@@ -42,6 +58,27 @@ export default function TransitionTopic() {
                 <td className="num">{d.workforceLicenceEnding.toLocaleString("en-US")}</td><td className="num">{d.shareLicenceEnding}%</td><td className="num">{d.share}%</td>
                 <td>{cos.length ? cos.map((t, i) => <span key={t}>{i > 0 && ", "}<Link href={`/companies/${t.toLowerCase()}/transition/#where`}>{t}</Link></span>) : <span className="dim">none covered here</span>}</td></tr>;
             })}</tbody>
+          </table>
+        </div>
+      </section>
+      <section id="province-jobs">
+        <h3 className="ds-h">Mining jobs in the coal provinces are still growing</h3>
+        <p className="ds-note" style={{ marginTop: -6 }}><span className="an-label an-label-pending">Context</span> Workers in mining and quarrying in the five provinces where the companies mine, August of each year. A sector count, so it cannot separate coal from other mining or green jobs from the rest; it shows whether these economies are leaning more or less on mining. Electricity and gas employ far fewer people and the province figures swing from year to year because of survey sampling, so they are given in the table only.</p>
+        <div className="an-charts" style={{ marginTop: 14 }}>
+          <ChartCard lensKey="all" c={chart("mining-jobs", "Workers in mining and quarrying, by coal province", "line", "Workers", PJ_YEARS,
+            PJ_PROV.map((n, i) => ({ key: `p${i}`, label: n, values: PJ_YEARS.map((y) => pj(n, y, "B")) })),
+            "BPS Sakernas, August round, workers aged 15+ by province and sector (lapangan usaha). Cells BPS suppresses for sampling error stay empty.",
+            [{ label: "BPS, Sakernas (WebAPI table 2333)", url: "https://www.bps.go.id/" }],
+            PJ_READING)} />
+          <ChartCard lensKey="all" c={chart("mining-share", "Mining's share of all workers, by coal province", "line", "% of workers", PJ_YEARS,
+            [...PJ_PROV, "Indonesia"].map((n, i) => ({ key: `s${i}`, label: n, values: PJ_YEARS.map((y) => (PJ.provinces as Record<string, { miningShare: Record<string, number | null> }>)[n]?.miningShare[y] ?? null) })),
+            "Mining and quarrying workers divided by all workers, same source and round.",
+            [{ label: "BPS, Sakernas (WebAPI table 2333)", url: "https://www.bps.go.id/" }])} />
+        </div>
+        <div className="b-card" style={{ overflowX: "auto", marginTop: 14 }}>
+          <table className="data">
+            <thead><tr><th>Province</th>{PJ_YEARS.map((y) => <th key={y} className="num">Mining {y}</th>)}<th className="num">Electricity and gas {PJ_YEARS[PJ_YEARS.length - 1]}</th></tr></thead>
+            <tbody>{[...PJ_PROV, "Indonesia"].map((n) => <tr key={n}><td>{n}</td>{PJ_YEARS.map((y) => <td key={y} className="num">{fmtN(pj(n, y, "B"))}</td>)}<td className="num">{fmtN(pj(n, PJ_YEARS[PJ_YEARS.length - 1], "D"))}</td></tr>)}</tbody>
           </table>
         </div>
       </section>
