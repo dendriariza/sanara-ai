@@ -60,6 +60,7 @@ jobs:
           if [ "$DATASET" = ce ]; then git add lib/ce taxonomy/climate-emissions/runs; fi
           if [ "$DATASET" = tx ]; then git add lib/tx taxonomy/transition/runs; fi
           if [ "$DATASET" = rc ]; then git add lib/rc taxonomy/reclamation/runs; fi
+          if [ "$DATASET" = hr ]; then git add lib/hr taxonomy/hires/runs; fi
           git diff --cached --quiet && exit 0
           git commit -m "$DATASET: pilot run on $DOC"
           git pull --rebase && git push
