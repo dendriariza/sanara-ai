@@ -1,0 +1,16 @@
+name: jobs-probe
+
+# One-off, read-only: which of the 20 companies post jobs on their own sites, where their career links lead, and whether Karirhub answers.
+on:
+  push:
+    branches: [satellite-land]
+    paths: [.github/workflows/jobs-probe.yml, pipeline/jobs_probe.py]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        run: python3 -I pipeline/jobs_probe.py
