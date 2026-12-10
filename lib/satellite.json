@@ -925,87 +925,88 @@
      "productionMt": 5.6
     }
    ],
-   "areaHa": 24670,
-   "outline": "11 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 10,423 ha",
+   "areaHa": 16757,
+   "outline": "11 footprint polygons within 10 km, widened by 1.5 km; 8,009 ha nearer another site's mine left to it; grown by 97 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 97,
    "masked": true,
-   "palmHa": 8374,
+   "palmHa": 5222,
    "years": {
     "2019": {
      "scenes": 50,
      "used": 20,
-     "bareHa": 5479,
-     "vegetatedHa": 14417,
+     "bareHa": 4058,
+     "vegetatedHa": 9552,
      "clearShare": 0.81
     },
     "2020": {
      "scenes": 44,
      "used": 14,
-     "bareHa": 5268,
-     "vegetatedHa": 18183,
+     "bareHa": 3942,
+     "vegetatedHa": 12049,
      "clearShare": 0.89,
-     "newlyBareHa": 76,
-     "comparedHa": 19880,
-     "palmGreenHa": 21,
-     "newlyGreenHa": 411
+     "newlyBareHa": 75,
+     "comparedHa": 13596,
+     "palmGreenHa": 15,
+     "newlyGreenHa": 277
     },
     "2021": {
      "scenes": 33,
-     "used": 11,
-     "bareHa": 4782,
-     "vegetatedHa": 19339,
-     "clearShare": 0.9,
-     "newlyBareHa": 165,
-     "comparedHa": 23366,
-     "palmGreenHa": 86,
-     "newlyGreenHa": 605
+     "used": 10,
+     "bareHa": 3548,
+     "vegetatedHa": 12854,
+     "clearShare": 0.91,
+     "newlyBareHa": 121,
+     "comparedHa": 15923,
+     "palmGreenHa": 62,
+     "newlyGreenHa": 461
     },
     "2022": {
      "scenes": 73,
-     "used": 13,
-     "bareHa": 5711,
-     "vegetatedHa": 18587,
+     "used": 14,
+     "bareHa": 4119,
+     "vegetatedHa": 12403,
      "clearShare": 0.63,
-     "newlyBareHa": 777,
-     "comparedHa": 24098,
+     "newlyBareHa": 470,
+     "comparedHa": 16393,
      "palmGreenHa": 2,
-     "newlyGreenHa": 18
+     "newlyGreenHa": 14
     },
     "2023": {
      "scenes": 80,
-     "used": 15,
-     "bareHa": 7242,
-     "vegetatedHa": 17253,
+     "used": 19,
+     "bareHa": 5180,
+     "vegetatedHa": 11469,
      "clearShare": 0.63,
-     "newlyBareHa": 1398,
-     "comparedHa": 24289,
-     "palmGreenHa": 17,
-     "newlyGreenHa": 43
+     "newlyBareHa": 982,
+     "comparedHa": 16514,
+     "palmGreenHa": 18,
+     "newlyGreenHa": 29
     },
     "2024": {
      "scenes": 41,
-     "used": 10,
-     "bareHa": 7380,
-     "vegetatedHa": 17141,
-     "clearShare": 0.64,
-     "newlyBareHa": 446,
-     "comparedHa": 24484,
-     "palmGreenHa": 55,
-     "newlyGreenHa": 266
+     "used": 13,
+     "bareHa": 5281,
+     "vegetatedHa": 11378,
+     "clearShare": 0.66,
+     "newlyBareHa": 332,
+     "comparedHa": 16639,
+     "palmGreenHa": 40,
+     "newlyGreenHa": 195
     },
     "2025": {
      "scenes": 56,
-     "used": 13,
-     "bareHa": 7698,
-     "vegetatedHa": 16840,
-     "clearShare": 0.68,
-     "newlyBareHa": 803,
-     "comparedHa": 24497,
-     "palmGreenHa": 161,
-     "newlyGreenHa": 326
+     "used": 14,
+     "bareHa": 5527,
+     "vegetatedHa": 11157,
+     "clearShare": 0.69,
+     "newlyBareHa": 577,
+     "comparedHa": 16656,
+     "palmGreenHa": 118,
+     "newlyGreenHa": 227
     }
    },
-   "reading": "Bare ground inside the outline grew, from 5,479 ha in 2019 to 7,698 ha in 2025. Over 2019\u20132025, about 3,665 ha turned from vegetated to bare and about 1,669 ha from bare to vegetated, so roughly 0.46 ha greened for every hectare opened. In 2025 alone: 803 ha newly bare, 326 ha newly vegetated. About 8,374 ha inside the outline is oil palm (2021 map); 342 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 4,058 ha in 2019 to 5,527 ha in 2025. Over 2019\u20132025, about 2,557 ha turned from vegetated to bare and about 1,203 ha from bare to vegetated, so roughly 0.47 ha greened for every hectare opened. In 2025 alone: 577 ha newly bare, 227 ha newly vegetated. About 5,222 ha inside the outline is oil palm (2021 map); 255 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1020,7 +1021,7 @@
    },
    "latest": {
     "date": "2026-10-08",
-    "clear": 0.75
+    "clear": 0.76
    }
   },
   "M0659": {
@@ -1033,87 +1034,88 @@
      "productionMt": 6.3
     }
    ],
-   "areaHa": 11086,
-   "outline": "16 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 11685,
+   "outline": "16 footprint polygons within 10 km, widened by 1.5 km; grown by 599 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 599,
    "masked": true,
-   "palmHa": 563,
+   "palmHa": 562,
    "years": {
     "2019": {
-     "scenes": 48,
-     "used": 34,
-     "bareHa": 1482,
-     "vegetatedHa": 6926,
-     "clearShare": 0.81
+     "scenes": 80,
+     "used": 33,
+     "bareHa": 1908,
+     "vegetatedHa": 6844,
+     "clearShare": 0.8
     },
     "2020": {
-     "scenes": 30,
-     "used": 23,
-     "bareHa": 1480,
-     "vegetatedHa": 8341,
-     "clearShare": 0.89,
-     "newlyBareHa": 25,
-     "comparedHa": 8397,
+     "scenes": 65,
+     "used": 26,
+     "bareHa": 1873,
+     "vegetatedHa": 8518,
+     "clearShare": 0.88,
+     "newlyBareHa": 24,
+     "comparedHa": 8734,
      "palmGreenHa": 1,
-     "newlyGreenHa": 82
+     "newlyGreenHa": 112
     },
     "2021": {
-     "scenes": 31,
-     "used": 28,
-     "bareHa": 1510,
-     "vegetatedHa": 8619,
+     "scenes": 63,
+     "used": 27,
+     "bareHa": 1893,
+     "vegetatedHa": 8835,
      "clearShare": 0.9,
-     "newlyBareHa": 63,
-     "comparedHa": 9801,
+     "newlyBareHa": 75,
+     "comparedHa": 10367,
      "palmGreenHa": 1,
-     "newlyGreenHa": 92
+     "newlyGreenHa": 115
     },
     "2022": {
-     "scenes": 39,
-     "used": 13,
-     "bareHa": 1889,
-     "vegetatedHa": 8395,
+     "scenes": 80,
+     "used": 12,
+     "bareHa": 2392,
+     "vegetatedHa": 8480,
      "clearShare": 0.58,
-     "newlyBareHa": 225,
-     "comparedHa": 10114,
+     "newlyBareHa": 357,
+     "comparedHa": 10702,
      "palmGreenHa": 0,
      "newlyGreenHa": 2
     },
     "2023": {
-     "scenes": 79,
-     "used": 32,
-     "bareHa": 2439,
-     "vegetatedHa": 7988,
-     "clearShare": 0.69,
-     "newlyBareHa": 422,
-     "comparedHa": 10274,
+     "scenes": 80,
+     "used": 19,
+     "bareHa": 3178,
+     "vegetatedHa": 7868,
+     "clearShare": 0.65,
+     "newlyBareHa": 626,
+     "comparedHa": 10866,
      "palmGreenHa": 0,
-     "newlyGreenHa": 15
+     "newlyGreenHa": 14
     },
     "2024": {
-     "scenes": 33,
-     "used": 19,
-     "bareHa": 2583,
-     "vegetatedHa": 7843,
+     "scenes": 68,
+     "used": 25,
+     "bareHa": 3292,
+     "vegetatedHa": 7741,
      "clearShare": 0.71,
      "newlyBareHa": 198,
-     "comparedHa": 10403,
+     "comparedHa": 11013,
      "palmGreenHa": 0,
-     "newlyGreenHa": 47
+     "newlyGreenHa": 66
     },
     "2025": {
-     "scenes": 42,
-     "used": 16,
-     "bareHa": 2695,
-     "vegetatedHa": 7755,
+     "scenes": 80,
+     "used": 23,
+     "bareHa": 3374,
+     "vegetatedHa": 7679,
      "clearShare": 0.71,
-     "newlyBareHa": 139,
-     "comparedHa": 10415,
+     "newlyBareHa": 126,
+     "comparedHa": 11020,
      "palmGreenHa": 0,
-     "newlyGreenHa": 46
+     "newlyGreenHa": 60
     }
    },
-   "reading": "Bare ground inside the outline grew, from 1,482 ha in 2019 to 2,695 ha in 2025. Over 2019\u20132025, about 1,072 ha turned from vegetated to bare and about 284 ha from bare to vegetated, so roughly 0.26 ha greened for every hectare opened. In 2025 alone: 139 ha newly bare, 46 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 563 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 1,908 ha in 2019 to 3,374 ha in 2025. Over 2019\u20132025, about 1,406 ha turned from vegetated to bare and about 369 ha from bare to vegetated, so roughly 0.26 ha greened for every hectare opened. In 2025 alone: 126 ha newly bare, 60 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 562 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1127,8 +1129,8 @@
     "change": "M0659_change.png"
    },
    "latest": {
-    "date": "2026-09-26",
-    "clear": 0.94
+    "date": "2026-10-08",
+    "clear": 0.79
    }
   },
   "M0678": {
@@ -1141,87 +1143,88 @@
      "productionMt": 53.5
     }
    ],
-   "areaHa": 18607,
-   "outline": "5 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 19978,
+   "outline": "5 footprint polygons within 10 km, widened by 1.5 km; grown by 1,371 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 1371,
    "masked": true,
-   "palmHa": 709,
+   "palmHa": 708,
    "years": {
     "2019": {
      "scenes": 41,
-     "used": 17,
-     "bareHa": 3461,
-     "vegetatedHa": 12800,
+     "used": 18,
+     "bareHa": 3637,
+     "vegetatedHa": 13852,
      "clearShare": 0.88
     },
     "2020": {
      "scenes": 27,
      "used": 14,
-     "bareHa": 3727,
-     "vegetatedHa": 14335,
-     "clearShare": 0.94,
-     "newlyBareHa": 342,
-     "comparedHa": 16179,
+     "bareHa": 4118,
+     "vegetatedHa": 15295,
+     "clearShare": 0.93,
+     "newlyBareHa": 502,
+     "comparedHa": 17407,
      "palmGreenHa": 25,
-     "newlyGreenHa": 157
+     "newlyGreenHa": 165
     },
     "2021": {
      "scenes": 34,
-     "used": 15,
-     "bareHa": 3693,
-     "vegetatedHa": 14696,
+     "used": 16,
+     "bareHa": 4309,
+     "vegetatedHa": 15441,
      "clearShare": 0.95,
-     "newlyBareHa": 363,
-     "comparedHa": 18029,
+     "newlyBareHa": 611,
+     "comparedHa": 19374,
      "palmGreenHa": 26,
-     "newlyGreenHa": 457
+     "newlyGreenHa": 486
     },
     "2022": {
      "scenes": 41,
      "used": 9,
-     "bareHa": 4009,
-     "vegetatedHa": 14333,
+     "bareHa": 4915,
+     "vegetatedHa": 14790,
      "clearShare": 0.78,
-     "newlyBareHa": 380,
-     "comparedHa": 18280,
+     "newlyBareHa": 674,
+     "comparedHa": 19635,
      "palmGreenHa": 1,
-     "newlyGreenHa": 16
+     "newlyGreenHa": 22
     },
     "2023": {
      "scenes": 64,
-     "used": 15,
-     "bareHa": 4501,
-     "vegetatedHa": 13969,
-     "clearShare": 0.6,
-     "newlyBareHa": 406,
-     "comparedHa": 18340,
+     "used": 17,
+     "bareHa": 5792,
+     "vegetatedHa": 14051,
+     "clearShare": 0.61,
+     "newlyBareHa": 782,
+     "comparedHa": 19703,
      "palmGreenHa": 1,
-     "newlyGreenHa": 40
+     "newlyGreenHa": 42
     },
     "2024": {
      "scenes": 28,
      "used": 11,
-     "bareHa": 4482,
-     "vegetatedHa": 13980,
+     "bareHa": 5805,
+     "vegetatedHa": 14028,
      "clearShare": 0.75,
-     "newlyBareHa": 230,
-     "comparedHa": 18442,
+     "newlyBareHa": 297,
+     "comparedHa": 19813,
      "palmGreenHa": 16,
-     "newlyGreenHa": 221
+     "newlyGreenHa": 254
     },
     "2025": {
      "scenes": 30,
-     "used": 8,
-     "bareHa": 4727,
-     "vegetatedHa": 13759,
-     "clearShare": 0.79,
-     "newlyBareHa": 421,
-     "comparedHa": 18432,
+     "used": 10,
+     "bareHa": 6040,
+     "vegetatedHa": 13817,
+     "clearShare": 0.8,
+     "newlyBareHa": 440,
+     "comparedHa": 19801,
      "palmGreenHa": 9,
-     "newlyGreenHa": 185
+     "newlyGreenHa": 213
     }
    },
-   "reading": "Bare ground inside the outline grew, from 3,461 ha in 2019 to 4,727 ha in 2025. Over 2019\u20132025, about 2,142 ha turned from vegetated to bare and about 1,076 ha from bare to vegetated, so roughly 0.50 ha greened for every hectare opened. In 2025 alone: 421 ha newly bare, 185 ha newly vegetated. About 709 ha inside the outline is oil palm (2021 map); 78 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 3,637 ha in 2019 to 6,040 ha in 2025. Over 2019\u20132025, about 3,306 ha turned from vegetated to bare and about 1,182 ha from bare to vegetated, so roughly 0.36 ha greened for every hectare opened. In 2025 alone: 440 ha newly bare, 213 ha newly vegetated. About 708 ha inside the outline is oil palm (2021 map); 78 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1239,108 +1242,6 @@
     "clear": 0.62
    }
   },
-  "M0689": {
-   "ticker": "AADI",
-   "mines": [
-    {
-     "id": "M0689",
-     "name": "PCS Coal Mine",
-     "share": 0.75,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 11292,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point",
-   "fallback": true,
-   "masked": false,
-   "palmHa": null,
-   "years": {
-    "2019": {
-     "scenes": 47,
-     "used": 24,
-     "bareHa": 10029,
-     "vegetatedHa": 152,
-     "clearShare": 0.91
-    },
-    "2020": {
-     "scenes": 47,
-     "used": 19,
-     "bareHa": 10109,
-     "vegetatedHa": 431,
-     "clearShare": 0.88,
-     "newlyBareHa": 6,
-     "comparedHa": 10175,
-     "newlyGreenHa": 31
-    },
-    "2021": {
-     "scenes": 37,
-     "used": 17,
-     "bareHa": 9950,
-     "vegetatedHa": 980,
-     "clearShare": 0.88,
-     "newlyBareHa": 17,
-     "comparedHa": 10534,
-     "newlyGreenHa": 236
-    },
-    "2022": {
-     "scenes": 51,
-     "used": 10,
-     "bareHa": 10452,
-     "vegetatedHa": 644,
-     "clearShare": 0.93,
-     "newlyBareHa": 338,
-     "comparedHa": 10920,
-     "newlyGreenHa": 2
-    },
-    "2023": {
-     "scenes": 80,
-     "used": 19,
-     "bareHa": 10687,
-     "vegetatedHa": 463,
-     "clearShare": 0.94,
-     "newlyBareHa": 180,
-     "comparedHa": 11090,
-     "newlyGreenHa": 1
-    },
-    "2024": {
-     "scenes": 49,
-     "used": 19,
-     "bareHa": 10706,
-     "vegetatedHa": 444,
-     "clearShare": 0.91,
-     "newlyBareHa": 38,
-     "comparedHa": 11135,
-     "newlyGreenHa": 19
-    },
-    "2025": {
-     "scenes": 60,
-     "used": 22,
-     "bareHa": 10705,
-     "vegetatedHa": 450,
-     "clearShare": 0.91,
-     "newlyBareHa": 35,
-     "comparedHa": 11144,
-     "newlyGreenHa": 40
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 10,029 ha in 2019 to 10,705 ha in 2025. Over 2019\u20132025, about 614 ha turned from vegetated to bare and about 329 ha from bare to vegetated, so roughly 0.54 ha greened for every hectare opened. In 2025 alone: 35 ha newly bare, 40 ha newly vegetated.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M0689_change.png"
-   },
-   "latest": {
-    "date": "2026-10-05",
-    "clear": 0.87
-   }
-  },
   "M0691": {
    "ticker": "PTBA",
    "mines": [
@@ -1351,87 +1252,88 @@
      "productionMt": 41.75
     }
    ],
-   "areaHa": 30035,
-   "outline": "29 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 27758,
+   "outline": "29 footprint polygons within 10 km, widened by 1.5 km; 3,484 ha nearer another site's mine left to it; grown by 1,207 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 1207,
    "masked": true,
-   "palmHa": 508,
+   "palmHa": 433,
    "years": {
     "2019": {
      "scenes": 46,
      "used": 21,
-     "bareHa": 7744,
-     "vegetatedHa": 17925,
+     "bareHa": 7386,
+     "vegetatedHa": 16375,
      "clearShare": 0.86
     },
     "2020": {
      "scenes": 44,
      "used": 17,
-     "bareHa": 8034,
-     "vegetatedHa": 20843,
+     "bareHa": 7540,
+     "vegetatedHa": 19158,
      "clearShare": 0.92,
-     "newlyBareHa": 379,
-     "comparedHa": 25598,
-     "palmGreenHa": 58,
-     "newlyGreenHa": 333
+     "newlyBareHa": 351,
+     "comparedHa": 23692,
+     "palmGreenHa": 59,
+     "newlyGreenHa": 401
     },
     "2021": {
      "scenes": 39,
      "used": 19,
-     "bareHa": 8711,
-     "vegetatedHa": 20751,
+     "bareHa": 8167,
+     "vegetatedHa": 19067,
      "clearShare": 0.91,
-     "newlyBareHa": 905,
-     "comparedHa": 28847,
+     "newlyBareHa": 843,
+     "comparedHa": 26669,
      "palmGreenHa": 2,
-     "newlyGreenHa": 393
+     "newlyGreenHa": 365
     },
     "2022": {
      "scenes": 43,
-     "used": 9,
-     "bareHa": 10658,
-     "vegetatedHa": 18946,
-     "clearShare": 0.54,
-     "newlyBareHa": 1803,
-     "comparedHa": 29387,
+     "used": 8,
+     "bareHa": 10249,
+     "vegetatedHa": 17119,
+     "clearShare": 0.55,
+     "newlyBareHa": 1943,
+     "comparedHa": 27160,
      "palmGreenHa": 0,
      "newlyGreenHa": 4
     },
     "2023": {
      "scenes": 80,
      "used": 21,
-     "bareHa": 14387,
-     "vegetatedHa": 15524,
-     "clearShare": 0.52,
-     "newlyBareHa": 3423,
-     "comparedHa": 29581,
+     "bareHa": 13880,
+     "vegetatedHa": 13770,
+     "clearShare": 0.54,
+     "newlyBareHa": 3349,
+     "comparedHa": 27348,
      "palmGreenHa": 0,
      "newlyGreenHa": 1
     },
     "2024": {
      "scenes": 43,
      "used": 19,
-     "bareHa": 15599,
-     "vegetatedHa": 14292,
-     "clearShare": 0.56,
-     "newlyBareHa": 1276,
-     "comparedHa": 29862,
+     "bareHa": 15022,
+     "vegetatedHa": 12607,
+     "clearShare": 0.59,
+     "newlyBareHa": 1204,
+     "comparedHa": 27603,
      "palmGreenHa": 0,
-     "newlyGreenHa": 43
+     "newlyGreenHa": 40
     },
     "2025": {
      "scenes": 52,
      "used": 24,
-     "bareHa": 15781,
-     "vegetatedHa": 13932,
-     "clearShare": 0.64,
-     "newlyBareHa": 805,
-     "comparedHa": 29689,
-     "palmGreenHa": 2,
-     "newlyGreenHa": 436
+     "bareHa": 15182,
+     "vegetatedHa": 12277,
+     "clearShare": 0.66,
+     "newlyBareHa": 713,
+     "comparedHa": 27436,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 374
     }
    },
-   "reading": "Bare ground inside the outline grew, from 7,744 ha in 2019 to 15,781 ha in 2025. Over 2019\u20132025, about 8,591 ha turned from vegetated to bare and about 1,210 ha from bare to vegetated, so roughly 0.14 ha greened for every hectare opened. In 2025 alone: 805 ha newly bare, 436 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 508 ha inside the outline is oil palm (2021 map); 62 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 7,386 ha in 2019 to 15,182 ha in 2025. Over 2019\u20132025, about 8,403 ha turned from vegetated to bare and about 1,185 ha from bare to vegetated, so roughly 0.14 ha greened for every hectare opened. In 2025 alone: 713 ha newly bare, 374 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 433 ha inside the outline is oil palm (2021 map); 62 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1465,87 +1367,88 @@
      "productionMt": 7.0
     }
    ],
-   "areaHa": 29391,
-   "outline": "18 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 29413,
+   "outline": "18 footprint polygons within 10 km, widened by 1.5 km; grown by 473 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 473,
    "masked": true,
-   "palmHa": 565,
+   "palmHa": 560,
    "years": {
     "2019": {
      "scenes": 23,
-     "used": 19,
-     "bareHa": 11993,
-     "vegetatedHa": 13268,
+     "used": 20,
+     "bareHa": 12138,
+     "vegetatedHa": 13121,
      "clearShare": 0.87
     },
     "2020": {
      "scenes": 14,
      "used": 13,
-     "bareHa": 12348,
-     "vegetatedHa": 15658,
+     "bareHa": 12591,
+     "vegetatedHa": 15448,
      "clearShare": 0.9,
-     "newlyBareHa": 547,
-     "comparedHa": 25041,
+     "newlyBareHa": 631,
+     "comparedHa": 25035,
      "palmGreenHa": 3,
-     "newlyGreenHa": 507
+     "newlyGreenHa": 518
     },
     "2021": {
      "scenes": 14,
      "used": 12,
-     "bareHa": 11963,
-     "vegetatedHa": 16446,
+     "bareHa": 12256,
+     "vegetatedHa": 16180,
      "clearShare": 0.9,
-     "newlyBareHa": 682,
-     "comparedHa": 27729,
+     "newlyBareHa": 740,
+     "comparedHa": 27761,
      "palmGreenHa": 4,
-     "newlyGreenHa": 1026
+     "newlyGreenHa": 1032
     },
     "2022": {
      "scenes": 30,
      "used": 11,
-     "bareHa": 13862,
-     "vegetatedHa": 14860,
+     "bareHa": 14247,
+     "vegetatedHa": 14498,
      "clearShare": 0.63,
-     "newlyBareHa": 1576,
-     "comparedHa": 28261,
+     "newlyBareHa": 1672,
+     "comparedHa": 28287,
      "palmGreenHa": 0,
      "newlyGreenHa": 5
     },
     "2023": {
      "scenes": 36,
-     "used": 20,
-     "bareHa": 15724,
-     "vegetatedHa": 13132,
-     "clearShare": 0.58,
-     "newlyBareHa": 1730,
-     "comparedHa": 28557,
+     "used": 19,
+     "bareHa": 16160,
+     "vegetatedHa": 12719,
+     "clearShare": 0.59,
+     "newlyBareHa": 1782,
+     "comparedHa": 28580,
      "palmGreenHa": 0,
-     "newlyGreenHa": 4
+     "newlyGreenHa": 3
     },
     "2024": {
      "scenes": 14,
-     "used": 7,
-     "bareHa": 16358,
-     "vegetatedHa": 12528,
-     "clearShare": 0.71,
-     "newlyBareHa": 863,
-     "comparedHa": 28718,
+     "used": 10,
+     "bareHa": 16815,
+     "vegetatedHa": 12108,
+     "clearShare": 0.7,
+     "newlyBareHa": 855,
+     "comparedHa": 28751,
      "palmGreenHa": 3,
-     "newlyGreenHa": 251
+     "newlyGreenHa": 237
     },
     "2025": {
      "scenes": 19,
-     "used": 13,
-     "bareHa": 16886,
-     "vegetatedHa": 12030,
-     "clearShare": 0.65,
-     "newlyBareHa": 606,
-     "comparedHa": 28754,
+     "used": 14,
+     "bareHa": 17314,
+     "vegetatedHa": 11623,
+     "clearShare": 0.66,
+     "newlyBareHa": 597,
+     "comparedHa": 28785,
      "palmGreenHa": 2,
-     "newlyGreenHa": 104
+     "newlyGreenHa": 108
     }
    },
-   "reading": "Bare ground inside the outline grew, from 11,993 ha in 2019 to 16,886 ha in 2025. Over 2019\u20132025, about 6,004 ha turned from vegetated to bare and about 1,897 ha from bare to vegetated, so roughly 0.32 ha greened for every hectare opened. In 2025 alone: 606 ha newly bare, 104 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 565 ha inside the outline is oil palm (2021 map); 12 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 12,138 ha in 2019 to 17,314 ha in 2025. Over 2019\u20132025, about 6,277 ha turned from vegetated to bare and about 1,903 ha from bare to vegetated, so roughly 0.30 ha greened for every hectare opened. In 2025 alone: 597 ha newly bare, 108 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 560 ha inside the outline is oil palm (2021 map); 12 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1573,87 +1476,88 @@
      "productionMt": 2.35
     }
    ],
-   "areaHa": 40860,
-   "outline": "23 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 33,411 ha",
+   "areaHa": 19025,
+   "outline": "23 footprint polygons within 10 km, widened by 1.5 km; 21,850 ha nearer another site's mine left to it; grown by 16 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 16,
    "masked": true,
-   "palmHa": 9842,
+   "palmHa": 2537,
    "years": {
     "2019": {
      "scenes": 80,
-     "used": 17,
-     "bareHa": 7863,
-     "vegetatedHa": 26864,
-     "clearShare": 0.85
+     "used": 18,
+     "bareHa": 2666,
+     "vegetatedHa": 13616,
+     "clearShare": 0.86
     },
     "2020": {
      "scenes": 78,
-     "used": 16,
-     "bareHa": 7728,
-     "vegetatedHa": 31708,
-     "clearShare": 0.91,
-     "newlyBareHa": 267,
-     "comparedHa": 34647,
-     "palmGreenHa": 81,
-     "newlyGreenHa": 592
+     "used": 14,
+     "bareHa": 2570,
+     "vegetatedHa": 15977,
+     "clearShare": 0.93,
+     "newlyBareHa": 113,
+     "comparedHa": 16256,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 310
     },
     "2021": {
      "scenes": 63,
-     "used": 10,
-     "bareHa": 6990,
-     "vegetatedHa": 32902,
-     "clearShare": 0.93,
-     "newlyBareHa": 411,
-     "comparedHa": 38986,
-     "palmGreenHa": 150,
-     "newlyGreenHa": 729
+     "used": 12,
+     "bareHa": 2285,
+     "vegetatedHa": 16509,
+     "clearShare": 0.96,
+     "newlyBareHa": 129,
+     "comparedHa": 18449,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 359
     },
     "2022": {
      "scenes": 80,
-     "used": 7,
-     "bareHa": 8702,
-     "vegetatedHa": 31565,
-     "clearShare": 0.56,
-     "newlyBareHa": 1386,
-     "comparedHa": 39874,
-     "palmGreenHa": 3,
-     "newlyGreenHa": 43
+     "used": 8,
+     "bareHa": 2760,
+     "vegetatedHa": 16129,
+     "clearShare": 0.63,
+     "newlyBareHa": 415,
+     "comparedHa": 18790,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 33
     },
     "2023": {
      "scenes": 80,
      "used": 9,
-     "bareHa": 11783,
-     "vegetatedHa": 28737,
-     "clearShare": 0.45,
-     "newlyBareHa": 2857,
-     "comparedHa": 40262,
-     "palmGreenHa": 3,
-     "newlyGreenHa": 25
+     "bareHa": 4040,
+     "vegetatedHa": 14928,
+     "clearShare": 0.41,
+     "newlyBareHa": 1213,
+     "comparedHa": 18887,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 11
     },
     "2024": {
      "scenes": 78,
      "used": 10,
-     "bareHa": 11964,
-     "vegetatedHa": 28614,
-     "clearShare": 0.67,
-     "newlyBareHa": 1188,
-     "comparedHa": 40448,
-     "palmGreenHa": 190,
-     "newlyGreenHa": 864
+     "bareHa": 3868,
+     "vegetatedHa": 15122,
+     "clearShare": 0.7,
+     "newlyBareHa": 359,
+     "comparedHa": 18964,
+     "palmGreenHa": 7,
+     "newlyGreenHa": 541
     },
     "2025": {
      "scenes": 80,
-     "used": 14,
-     "bareHa": 11927,
-     "vegetatedHa": 28655,
-     "clearShare": 0.73,
-     "newlyBareHa": 913,
-     "comparedHa": 40467,
-     "palmGreenHa": 280,
-     "newlyGreenHa": 663
+     "used": 15,
+     "bareHa": 3892,
+     "vegetatedHa": 15075,
+     "clearShare": 0.77,
+     "newlyBareHa": 415,
+     "comparedHa": 18951,
+     "palmGreenHa": 6,
+     "newlyGreenHa": 358
     }
    },
-   "reading": "Bare ground inside the outline grew, from 7,863 ha in 2019 to 11,927 ha in 2025. Over 2019\u20132025, about 7,022 ha turned from vegetated to bare and about 2,916 ha from bare to vegetated, so roughly 0.42 ha greened for every hectare opened. In 2025 alone: 913 ha newly bare, 663 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 9,842 ha inside the outline is oil palm (2021 map); 707 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 2,666 ha in 2019 to 3,892 ha in 2025. Over 2019\u20132025, about 2,644 ha turned from vegetated to bare and about 1,612 ha from bare to vegetated, so roughly 0.61 ha greened for every hectare opened. In 2025 alone: 415 ha newly bare, 358 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 2,537 ha inside the outline is oil palm (2021 map); 38 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1667,8 +1571,8 @@
     "change": "M0706_change.png"
    },
    "latest": {
-    "date": "2026-09-26",
-    "clear": 0.8
+    "date": "2026-12-07",
+    "clear": 0.87
    }
   },
   "M0711": {
@@ -1681,87 +1585,88 @@
      "productionMt": 5.8
     }
    ],
-   "areaHa": 32288,
-   "outline": "53 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 7,640 ha",
+   "areaHa": 28011,
+   "outline": "53 footprint polygons within 10 km, widened by 1.5 km; 4,431 ha nearer another site's mine left to it; grown by 154 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 154,
    "masked": true,
-   "palmHa": 1780,
+   "palmHa": 1758,
    "years": {
     "2019": {
      "scenes": 20,
      "used": 18,
-     "bareHa": 6046,
-     "vegetatedHa": 19439,
-     "clearShare": 0.8
+     "bareHa": 4994,
+     "vegetatedHa": 16771,
+     "clearShare": 0.78
     },
     "2020": {
      "scenes": 11,
-     "used": 8,
-     "bareHa": 6256,
-     "vegetatedHa": 23559,
+     "used": 9,
+     "bareHa": 5206,
+     "vegetatedHa": 20566,
      "clearShare": 0.85,
-     "newlyBareHa": 279,
-     "comparedHa": 25410,
+     "newlyBareHa": 248,
+     "comparedHa": 21705,
      "palmGreenHa": 2,
-     "newlyGreenHa": 312
+     "newlyGreenHa": 273
     },
     "2021": {
      "scenes": 15,
-     "used": 10,
-     "bareHa": 6118,
-     "vegetatedHa": 24906,
+     "used": 11,
+     "bareHa": 5218,
+     "vegetatedHa": 21643,
      "clearShare": 0.88,
-     "newlyBareHa": 505,
-     "comparedHa": 29705,
+     "newlyBareHa": 477,
+     "comparedHa": 25702,
      "palmGreenHa": 4,
-     "newlyGreenHa": 851
+     "newlyGreenHa": 691
     },
     "2022": {
      "scenes": 13,
      "used": 6,
-     "bareHa": 7409,
-     "vegetatedHa": 23883,
-     "clearShare": 0.38,
-     "newlyBareHa": 1044,
-     "comparedHa": 31008,
+     "bareHa": 6405,
+     "vegetatedHa": 20714,
+     "clearShare": 0.42,
+     "newlyBareHa": 947,
+     "comparedHa": 26845,
      "palmGreenHa": 0,
-     "newlyGreenHa": 17
+     "newlyGreenHa": 16
     },
     "2023": {
      "scenes": 32,
      "used": 13,
-     "bareHa": 9312,
-     "vegetatedHa": 22356,
+     "bareHa": 8112,
+     "vegetatedHa": 19337,
      "clearShare": 0.62,
-     "newlyBareHa": 1700,
-     "comparedHa": 31262,
+     "newlyBareHa": 1519,
+     "comparedHa": 27092,
      "palmGreenHa": 4,
-     "newlyGreenHa": 153
+     "newlyGreenHa": 121
     },
     "2024": {
      "scenes": 13,
-     "used": 7,
-     "bareHa": 9859,
-     "vegetatedHa": 21935,
-     "clearShare": 0.62,
-     "newlyBareHa": 825,
-     "comparedHa": 31660,
+     "used": 5,
+     "bareHa": 8575,
+     "vegetatedHa": 18979,
+     "clearShare": 0.61,
+     "newlyBareHa": 695,
+     "comparedHa": 27443,
      "palmGreenHa": 3,
-     "newlyGreenHa": 367
+     "newlyGreenHa": 303
     },
     "2025": {
      "scenes": 19,
      "used": 11,
-     "bareHa": 10003,
-     "vegetatedHa": 21859,
-     "clearShare": 0.71,
-     "newlyBareHa": 640,
-     "comparedHa": 31764,
+     "bareHa": 8749,
+     "vegetatedHa": 18870,
+     "clearShare": 0.7,
+     "newlyBareHa": 571,
+     "comparedHa": 27533,
      "palmGreenHa": 6,
-     "newlyGreenHa": 524
+     "newlyGreenHa": 427
     }
    },
-   "reading": "Bare ground inside the outline grew, from 6,046 ha in 2019 to 10,003 ha in 2025. Over 2019\u20132025, about 4,993 ha turned from vegetated to bare and about 2,224 ha from bare to vegetated, so roughly 0.45 ha greened for every hectare opened. In 2025 alone: 640 ha newly bare, 524 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 1,780 ha inside the outline is oil palm (2021 map); 19 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 4,994 ha in 2019 to 8,749 ha in 2025. Over 2019\u20132025, about 4,457 ha turned from vegetated to bare and about 1,831 ha from bare to vegetated, so roughly 0.41 ha greened for every hectare opened. In 2025 alone: 571 ha newly bare, 427 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 1,758 ha inside the outline is oil palm (2021 map); 19 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1776,7 +1681,7 @@
    },
    "latest": {
     "date": "2026-08-14",
-    "clear": 0.86
+    "clear": 0.84
    }
   },
   "M0714": {
@@ -1789,87 +1694,88 @@
      "productionMt": 1.18
     }
    ],
-   "areaHa": 42456,
-   "outline": "19 footprint polygons within 10 km, widened by 1.5 km; ground shared with a larger mine of the same company left to that mine; overlaps another company's outline by about 11,265 ha",
+   "areaHa": 15964,
+   "outline": "19 footprint polygons within 10 km, widened by 1.5 km; 27,139 ha nearer another site's mine left to it; grown by 39 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 39,
    "masked": true,
-   "palmHa": 13936,
+   "palmHa": 5223,
    "years": {
     "2019": {
-     "scenes": 80,
-     "used": 17,
-     "bareHa": 9486,
-     "vegetatedHa": 26341,
-     "clearShare": 0.85
+     "scenes": 49,
+     "used": 22,
+     "bareHa": 4014,
+     "vegetatedHa": 9161,
+     "clearShare": 0.83
     },
     "2020": {
-     "scenes": 78,
-     "used": 15,
-     "bareHa": 9276,
-     "vegetatedHa": 31387,
-     "clearShare": 0.9,
-     "newlyBareHa": 283,
-     "comparedHa": 35646,
-     "palmGreenHa": 86,
-     "newlyGreenHa": 611
+     "scenes": 36,
+     "used": 16,
+     "bareHa": 4108,
+     "vegetatedHa": 10918,
+     "clearShare": 0.89,
+     "newlyBareHa": 145,
+     "comparedHa": 13106,
+     "palmGreenHa": 39,
+     "newlyGreenHa": 156
     },
     "2021": {
-     "scenes": 63,
+     "scenes": 31,
      "used": 10,
-     "bareHa": 8582,
-     "vegetatedHa": 32512,
-     "clearShare": 0.91,
-     "newlyBareHa": 531,
-     "comparedHa": 40082,
-     "palmGreenHa": 159,
-     "newlyGreenHa": 775
+     "bareHa": 3952,
+     "vegetatedHa": 11300,
+     "clearShare": 0.89,
+     "newlyBareHa": 254,
+     "comparedHa": 14754,
+     "palmGreenHa": 76,
+     "newlyGreenHa": 251
     },
     "2022": {
-     "scenes": 80,
-     "used": 6,
-     "bareHa": 10551,
-     "vegetatedHa": 31085,
-     "clearShare": 0.56,
-     "newlyBareHa": 1481,
-     "comparedHa": 41051,
-     "palmGreenHa": 4,
-     "newlyGreenHa": 47
+     "scenes": 67,
+     "used": 12,
+     "bareHa": 4983,
+     "vegetatedHa": 10571,
+     "clearShare": 0.69,
+     "newlyBareHa": 738,
+     "comparedHa": 15199,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 7
     },
     "2023": {
      "scenes": 80,
-     "used": 9,
-     "bareHa": 14163,
-     "vegetatedHa": 27814,
-     "clearShare": 0.48,
-     "newlyBareHa": 3298,
-     "comparedHa": 41607,
+     "used": 18,
+     "bareHa": 5752,
+     "vegetatedHa": 9934,
+     "clearShare": 0.65,
+     "newlyBareHa": 658,
+     "comparedHa": 15506,
      "palmGreenHa": 3,
-     "newlyGreenHa": 22
+     "newlyGreenHa": 16
     },
     "2024": {
-     "scenes": 78,
+     "scenes": 40,
      "used": 10,
-     "bareHa": 14392,
-     "vegetatedHa": 27629,
-     "clearShare": 0.67,
-     "newlyBareHa": 1311,
-     "comparedHa": 41830,
-     "palmGreenHa": 312,
-     "newlyGreenHa": 802
+     "bareHa": 6019,
+     "vegetatedHa": 9722,
+     "clearShare": 0.66,
+     "newlyBareHa": 366,
+     "comparedHa": 15652,
+     "palmGreenHa": 39,
+     "newlyGreenHa": 108
     },
     "2025": {
-     "scenes": 80,
-     "used": 12,
-     "bareHa": 14076,
-     "vegetatedHa": 27946,
-     "clearShare": 0.71,
-     "newlyBareHa": 763,
-     "comparedHa": 41862,
-     "palmGreenHa": 348,
-     "newlyGreenHa": 712
+     "scenes": 51,
+     "used": 16,
+     "bareHa": 6043,
+     "vegetatedHa": 9737,
+     "clearShare": 0.73,
+     "newlyBareHa": 241,
+     "comparedHa": 15682,
+     "palmGreenHa": 79,
+     "newlyGreenHa": 167
     }
    },
-   "reading": "Bare ground inside the outline grew, from 9,486 ha in 2019 to 14,076 ha in 2025. Over 2019\u20132025, about 7,667 ha turned from vegetated to bare and about 2,969 ha from bare to vegetated, so roughly 0.39 ha greened for every hectare opened. In 2025 alone: 763 ha newly bare, 712 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 13,936 ha inside the outline is oil palm (2021 map); 912 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 4,014 ha in 2019 to 6,043 ha in 2025. Over 2019\u20132025, about 2,402 ha turned from vegetated to bare and about 705 ha from bare to vegetated, so roughly 0.29 ha greened for every hectare opened. In 2025 alone: 241 ha newly bare, 167 ha newly vegetated. About 5,223 ha inside the outline is oil palm (2021 map); 237 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -1884,7 +1790,7 @@
    },
    "latest": {
     "date": "2026-09-26",
-    "clear": 0.76
+    "clear": 0.78
    }
   },
   "M1489": {
@@ -1897,87 +1803,88 @@
      "productionMt": 0.3
     }
    ],
-   "areaHa": 15159,
-   "outline": "14 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 15303,
+   "outline": "14 footprint polygons within 10 km, widened by 1.5 km; grown by 144 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 144,
    "masked": true,
-   "palmHa": 582,
+   "palmHa": 576,
    "years": {
     "2019": {
-     "scenes": 17,
-     "used": 15,
-     "bareHa": 738,
-     "vegetatedHa": 13729,
-     "clearShare": 0.96
+     "scenes": 37,
+     "used": 16,
+     "bareHa": 793,
+     "vegetatedHa": 13792,
+     "clearShare": 0.95
     },
     "2020": {
-     "scenes": 16,
-     "used": 13,
-     "bareHa": 790,
-     "vegetatedHa": 13994,
+     "scenes": 30,
+     "used": 15,
+     "bareHa": 850,
+     "vegetatedHa": 14056,
      "clearShare": 0.93,
      "newlyBareHa": 15,
-     "comparedHa": 14453,
+     "comparedHa": 14570,
      "palmGreenHa": 0,
-     "newlyGreenHa": 18
+     "newlyGreenHa": 17
     },
     "2021": {
-     "scenes": 15,
+     "scenes": 29,
      "used": 12,
-     "bareHa": 772,
-     "vegetatedHa": 14185,
+     "bareHa": 817,
+     "vegetatedHa": 14263,
      "clearShare": 0.95,
-     "newlyBareHa": 35,
-     "comparedHa": 14746,
+     "newlyBareHa": 34,
+     "comparedHa": 14859,
      "palmGreenHa": 1,
-     "newlyGreenHa": 73
+     "newlyGreenHa": 77
     },
     "2022": {
-     "scenes": 23,
-     "used": 7,
-     "bareHa": 931,
-     "vegetatedHa": 14059,
-     "clearShare": 0.52,
-     "newlyBareHa": 128,
-     "comparedHa": 14948,
+     "scenes": 49,
+     "used": 8,
+     "bareHa": 985,
+     "vegetatedHa": 14134,
+     "clearShare": 0.54,
+     "newlyBareHa": 131,
+     "comparedHa": 15071,
      "palmGreenHa": 0,
      "newlyGreenHa": 2
     },
     "2023": {
-     "scenes": 33,
-     "used": 16,
-     "bareHa": 1249,
-     "vegetatedHa": 13851,
+     "scenes": 70,
+     "used": 17,
+     "bareHa": 1358,
+     "vegetatedHa": 13884,
      "clearShare": 0.7,
-     "newlyBareHa": 242,
-     "comparedHa": 14990,
+     "newlyBareHa": 286,
+     "comparedHa": 15119,
      "palmGreenHa": 0,
-     "newlyGreenHa": 32
+     "newlyGreenHa": 35
     },
     "2024": {
-     "scenes": 10,
-     "used": 6,
-     "bareHa": 1437,
-     "vegetatedHa": 13675,
-     "clearShare": 0.39,
-     "newlyBareHa": 217,
-     "comparedHa": 15100,
+     "scenes": 21,
+     "used": 7,
+     "bareHa": 1600,
+     "vegetatedHa": 13655,
+     "clearShare": 0.43,
+     "newlyBareHa": 271,
+     "comparedHa": 15242,
      "palmGreenHa": 0,
      "newlyGreenHa": 39
     },
     "2025": {
-     "scenes": 18,
-     "used": 12,
-     "bareHa": 1537,
-     "vegetatedHa": 13582,
-     "clearShare": 0.77,
-     "newlyBareHa": 247,
-     "comparedHa": 15107,
+     "scenes": 37,
+     "used": 14,
+     "bareHa": 1688,
+     "vegetatedHa": 13570,
+     "clearShare": 0.76,
+     "newlyBareHa": 239,
+     "comparedHa": 15246,
      "palmGreenHa": 1,
      "newlyGreenHa": 146
     }
    },
-   "reading": "Bare ground inside the outline grew, from 738 ha in 2019 to 1,537 ha in 2025. Over 2019\u20132025, about 884 ha turned from vegetated to bare and about 310 ha from bare to vegetated, so roughly 0.35 ha greened for every hectare opened. In 2025 alone: 247 ha newly bare, 146 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 582 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 793 ha in 2019 to 1,688 ha in 2025. Over 2019\u20132025, about 976 ha turned from vegetated to bare and about 316 ha from bare to vegetated, so roughly 0.32 ha greened for every hectare opened. In 2025 alone: 239 ha newly bare, 146 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 576 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2005,87 +1912,88 @@
      "productionMt": 2.2
     }
    ],
-   "areaHa": 4220,
-   "outline": "6 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 4,220 ha",
+   "areaHa": 249,
+   "outline": "6 footprint polygons within 10 km, widened by 1.5 km; 3,971 ha nearer another site's mine left to it",
    "fallback": false,
+   "grownHa": 0,
    "masked": true,
-   "palmHa": 13,
+   "palmHa": 0,
    "years": {
     "2019": {
      "scenes": 17,
-     "used": 16,
-     "bareHa": 243,
-     "vegetatedHa": 3541,
-     "clearShare": 0.91
+     "used": 15,
+     "bareHa": 14,
+     "vegetatedHa": 174,
+     "clearShare": 0.96
     },
     "2020": {
      "scenes": 16,
-     "used": 15,
-     "bareHa": 245,
-     "vegetatedHa": 3822,
-     "clearShare": 0.95,
-     "newlyBareHa": 7,
-     "comparedHa": 3782,
+     "used": 13,
+     "bareHa": 16,
+     "vegetatedHa": 173,
+     "clearShare": 0.96,
+     "newlyBareHa": 2,
+     "comparedHa": 185,
      "palmGreenHa": 0,
-     "newlyGreenHa": 11
+     "newlyGreenHa": 0
     },
     "2021": {
      "scenes": 15,
-     "used": 11,
-     "bareHa": 240,
-     "vegetatedHa": 3878,
-     "clearShare": 0.93,
-     "newlyBareHa": 13,
-     "comparedHa": 4063,
+     "used": 13,
+     "bareHa": 15,
+     "vegetatedHa": 175,
+     "clearShare": 0.96,
+     "newlyBareHa": 2,
+     "comparedHa": 186,
      "palmGreenHa": 0,
-     "newlyGreenHa": 24
+     "newlyGreenHa": 2
     },
     "2022": {
      "scenes": 23,
-     "used": 4,
-     "bareHa": 290,
-     "vegetatedHa": 3837,
-     "clearShare": 0.19,
-     "newlyBareHa": 40,
-     "comparedHa": 4117,
+     "used": 7,
+     "bareHa": 18,
+     "vegetatedHa": 172,
+     "clearShare": 0.33,
+     "newlyBareHa": 2,
+     "comparedHa": 189,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2023": {
      "scenes": 32,
-     "used": 15,
-     "bareHa": 361,
-     "vegetatedHa": 3785,
-     "clearShare": 0.52,
-     "newlyBareHa": 61,
-     "comparedHa": 4124,
+     "used": 17,
+     "bareHa": 22,
+     "vegetatedHa": 171,
+     "clearShare": 0.58,
+     "newlyBareHa": 2,
+     "comparedHa": 188,
      "palmGreenHa": 0,
-     "newlyGreenHa": 9
+     "newlyGreenHa": 1
     },
     "2024": {
      "scenes": 10,
      "used": 7,
-     "bareHa": 399,
-     "vegetatedHa": 3751,
-     "clearShare": 0.43,
-     "newlyBareHa": 39,
-     "comparedHa": 4145,
+     "bareHa": 27,
+     "vegetatedHa": 167,
+     "clearShare": 0.5,
+     "newlyBareHa": 4,
+     "comparedHa": 192,
      "palmGreenHa": 0,
-     "newlyGreenHa": 5
+     "newlyGreenHa": 1
     },
     "2025": {
      "scenes": 18,
-     "used": 13,
-     "bareHa": 426,
-     "vegetatedHa": 3723,
-     "clearShare": 0.52,
-     "newlyBareHa": 39,
-     "comparedHa": 4146,
+     "used": 11,
+     "bareHa": 30,
+     "vegetatedHa": 164,
+     "clearShare": 0.63,
+     "newlyBareHa": 4,
+     "comparedHa": 192,
      "palmGreenHa": 0,
-     "newlyGreenHa": 10
+     "newlyGreenHa": 1
     }
    },
-   "reading": "Bare ground inside the outline grew, from 243 ha in 2019 to 426 ha in 2025. Over 2019\u20132025, about 199 ha turned from vegetated to bare and about 59 ha from bare to vegetated, so roughly 0.30 ha greened for every hectare opened. In 2025 alone: 39 ha newly bare, 10 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024, 2025; hidden cells keep their last clear reading, so change there shows up a year late. About 13 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 14 ha in 2019 to 30 ha in 2025. Over 2019\u20132025, about 16 ha turned from vegetated to bare and about 5 ha from bare to vegetated, so roughly 0.31 ha greened for every hectare opened. In 2025 alone: 4 ha newly bare, 1 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
      2019,
@@ -2100,7 +2008,7 @@
    },
    "latest": {
     "date": "2026-11-30",
-    "clear": 0.87
+    "clear": 0.98
    }
   },
   "M3254_M3261": {
@@ -2119,87 +2027,88 @@
      "productionMt": 3.95
     }
    ],
-   "areaHa": 3831,
-   "outline": "6 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 3956,
+   "outline": "6 footprint polygons within 10 km, widened by 1.5 km; grown by 126 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 126,
    "masked": true,
-   "palmHa": 450,
+   "palmHa": 449,
    "years": {
     "2019": {
      "scenes": 23,
-     "used": 18,
+     "used": 19,
      "bareHa": 518,
-     "vegetatedHa": 3052,
+     "vegetatedHa": 3178,
      "clearShare": 0.93
     },
     "2020": {
      "scenes": 14,
      "used": 12,
-     "bareHa": 598,
-     "vegetatedHa": 3169,
+     "bareHa": 613,
+     "vegetatedHa": 3281,
      "clearShare": 0.96,
-     "newlyBareHa": 76,
-     "comparedHa": 3568,
+     "newlyBareHa": 91,
+     "comparedHa": 3694,
      "palmGreenHa": 4,
      "newlyGreenHa": 18
     },
     "2021": {
      "scenes": 14,
      "used": 11,
-     "bareHa": 585,
-     "vegetatedHa": 3220,
+     "bareHa": 604,
+     "vegetatedHa": 3327,
      "clearShare": 0.96,
-     "newlyBareHa": 30,
-     "comparedHa": 3763,
+     "newlyBareHa": 35,
+     "comparedHa": 3889,
      "palmGreenHa": 7,
-     "newlyGreenHa": 38
+     "newlyGreenHa": 39
     },
     "2022": {
      "scenes": 30,
-     "used": 12,
-     "bareHa": 796,
-     "vegetatedHa": 3018,
+     "used": 13,
+     "bareHa": 817,
+     "vegetatedHa": 3122,
      "clearShare": 0.7,
-     "newlyBareHa": 203,
-     "comparedHa": 3803,
+     "newlyBareHa": 205,
+     "comparedHa": 3928,
      "palmGreenHa": 0,
      "newlyGreenHa": 1
     },
     "2023": {
      "scenes": 36,
-     "used": 18,
-     "bareHa": 1140,
-     "vegetatedHa": 2681,
+     "used": 20,
+     "bareHa": 1192,
+     "vegetatedHa": 2755,
      "clearShare": 0.41,
-     "newlyBareHa": 335,
-     "comparedHa": 3807,
+     "newlyBareHa": 366,
+     "comparedHa": 3933,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2024": {
      "scenes": 14,
      "used": 10,
-     "bareHa": 1428,
-     "vegetatedHa": 2399,
-     "clearShare": 0.65,
-     "newlyBareHa": 304,
-     "comparedHa": 3821,
+     "bareHa": 1552,
+     "vegetatedHa": 2400,
+     "clearShare": 0.66,
+     "newlyBareHa": 378,
+     "comparedHa": 3947,
      "palmGreenHa": 4,
-     "newlyGreenHa": 18
+     "newlyGreenHa": 19
     },
     "2025": {
      "scenes": 19,
      "used": 16,
-     "bareHa": 1534,
+     "bareHa": 1658,
      "vegetatedHa": 2280,
-     "clearShare": 0.63,
+     "clearShare": 0.64,
      "newlyBareHa": 134,
-     "comparedHa": 3812,
+     "comparedHa": 3936,
      "palmGreenHa": 3,
      "newlyGreenHa": 15
     }
    },
-   "reading": "Bare ground inside the outline grew, from 518 ha in 2019 to 1,534 ha in 2025. Over 2019\u20132025, about 1,082 ha turned from vegetated to bare and about 90 ha from bare to vegetated, so roughly 0.08 ha greened for every hectare opened. In 2025 alone: 134 ha newly bare, 15 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 450 ha inside the outline is oil palm (2021 map); 18 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 518 ha in 2019 to 1,658 ha in 2025. Over 2019\u20132025, about 1,209 ha turned from vegetated to bare and about 92 ha from bare to vegetated, so roughly 0.08 ha greened for every hectare opened. In 2025 alone: 134 ha newly bare, 15 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 449 ha inside the outline is oil palm (2021 map); 18 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2227,87 +2136,88 @@
      "productionMt": 0.05
     }
    ],
-   "areaHa": 2851,
-   "outline": "2 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 2974,
+   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; grown by 122 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 122,
    "masked": true,
    "palmHa": 73,
    "years": {
     "2019": {
-     "scenes": 19,
-     "used": 15,
-     "bareHa": 194,
-     "vegetatedHa": 2522,
+     "scenes": 42,
+     "used": 16,
+     "bareHa": 210,
+     "vegetatedHa": 2618,
      "clearShare": 0.95
     },
     "2020": {
-     "scenes": 16,
-     "used": 11,
-     "bareHa": 193,
-     "vegetatedHa": 2611,
-     "clearShare": 0.96,
-     "newlyBareHa": 3,
-     "comparedHa": 2715,
+     "scenes": 30,
+     "used": 14,
+     "bareHa": 224,
+     "vegetatedHa": 2701,
+     "clearShare": 0.97,
+     "newlyBareHa": 15,
+     "comparedHa": 2826,
      "palmGreenHa": 0,
-     "newlyGreenHa": 4
+     "newlyGreenHa": 5
     },
     "2021": {
-     "scenes": 17,
+     "scenes": 34,
      "used": 14,
-     "bareHa": 198,
-     "vegetatedHa": 2630,
+     "bareHa": 268,
+     "vegetatedHa": 2683,
      "clearShare": 0.95,
-     "newlyBareHa": 9,
-     "comparedHa": 2804,
+     "newlyBareHa": 46,
+     "comparedHa": 2925,
      "palmGreenHa": 0,
-     "newlyGreenHa": 9
+     "newlyGreenHa": 10
     },
     "2022": {
-     "scenes": 29,
-     "used": 7,
-     "bareHa": 305,
-     "vegetatedHa": 2531,
+     "scenes": 59,
+     "used": 11,
+     "bareHa": 416,
+     "vegetatedHa": 2542,
      "clearShare": 0.56,
-     "newlyBareHa": 100,
-     "comparedHa": 2829,
+     "newlyBareHa": 141,
+     "comparedHa": 2951,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2023": {
-     "scenes": 33,
-     "used": 15,
-     "bareHa": 433,
-     "vegetatedHa": 2409,
-     "clearShare": 0.75,
-     "newlyBareHa": 134,
-     "comparedHa": 2836,
+     "scenes": 76,
+     "used": 16,
+     "bareHa": 556,
+     "vegetatedHa": 2410,
+     "clearShare": 0.76,
+     "newlyBareHa": 145,
+     "comparedHa": 2959,
      "palmGreenHa": 0,
      "newlyGreenHa": 12
     },
     "2024": {
-     "scenes": 12,
-     "used": 7,
-     "bareHa": 510,
-     "vegetatedHa": 2334,
-     "clearShare": 0.79,
-     "newlyBareHa": 98,
-     "comparedHa": 2843,
+     "scenes": 21,
+     "used": 6,
+     "bareHa": 627,
+     "vegetatedHa": 2340,
+     "clearShare": 0.77,
+     "newlyBareHa": 92,
+     "comparedHa": 2965,
      "palmGreenHa": 0,
      "newlyGreenHa": 22
     },
     "2025": {
-     "scenes": 21,
-     "used": 15,
-     "bareHa": 526,
-     "vegetatedHa": 2314,
-     "clearShare": 0.79,
-     "newlyBareHa": 43,
-     "comparedHa": 2839,
+     "scenes": 37,
+     "used": 16,
+     "bareHa": 649,
+     "vegetatedHa": 2313,
+     "clearShare": 0.8,
+     "newlyBareHa": 45,
+     "comparedHa": 2962,
      "palmGreenHa": 0,
-     "newlyGreenHa": 23
+     "newlyGreenHa": 18
     }
    },
-   "reading": "Bare ground inside the outline grew, from 194 ha in 2019 to 526 ha in 2025. Over 2019\u20132025, about 387 ha turned from vegetated to bare and about 70 ha from bare to vegetated, so roughly 0.18 ha greened for every hectare opened. In 2025 alone: 43 ha newly bare, 23 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 73 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 210 ha in 2019 to 649 ha in 2025. Over 2019\u20132025, about 484 ha turned from vegetated to bare and about 67 ha from bare to vegetated, so roughly 0.14 ha greened for every hectare opened. In 2025 alone: 45 ha newly bare, 18 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 73 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2322,7 +2232,7 @@
    },
    "latest": {
     "date": "2026-11-30",
-    "clear": 0.86
+    "clear": 0.85
    }
   },
   "M4066": {
@@ -2335,87 +2245,88 @@
      "productionMt": 0.87
     }
    ],
-   "areaHa": 48992,
-   "outline": "71 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 42043,
+   "outline": "71 footprint polygons within 10 km, widened by 1.5 km; 7,777 ha nearer another site's mine left to it; grown by 830 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 830,
    "masked": true,
-   "palmHa": 3262,
+   "palmHa": 3252,
    "years": {
     "2019": {
      "scenes": 41,
      "used": 18,
-     "bareHa": 11067,
-     "vegetatedHa": 28846,
-     "clearShare": 0.83
+     "bareHa": 9440,
+     "vegetatedHa": 25795,
+     "clearShare": 0.84
     },
     "2020": {
      "scenes": 26,
-     "used": 8,
-     "bareHa": 11638,
-     "vegetatedHa": 33542,
-     "clearShare": 0.84,
-     "newlyBareHa": 623,
-     "comparedHa": 39757,
-     "palmGreenHa": 11,
-     "newlyGreenHa": 529
+     "used": 9,
+     "bareHa": 10031,
+     "vegetatedHa": 29336,
+     "clearShare": 0.85,
+     "newlyBareHa": 558,
+     "comparedHa": 35125,
+     "palmGreenHa": 10,
+     "newlyGreenHa": 378
     },
     "2021": {
      "scenes": 27,
-     "used": 12,
-     "bareHa": 11053,
-     "vegetatedHa": 35984,
+     "used": 11,
+     "bareHa": 9602,
+     "vegetatedHa": 31178,
      "clearShare": 0.89,
-     "newlyBareHa": 817,
-     "comparedHa": 44928,
-     "palmGreenHa": 55,
-     "newlyGreenHa": 1553
+     "newlyBareHa": 731,
+     "comparedHa": 39129,
+     "palmGreenHa": 54,
+     "newlyGreenHa": 1223
     },
     "2022": {
      "scenes": 30,
      "used": 3,
-     "bareHa": 12676,
-     "vegetatedHa": 34591,
-     "clearShare": 0.26,
-     "newlyBareHa": 1429,
-     "comparedHa": 47015,
+     "bareHa": 11137,
+     "vegetatedHa": 29829,
+     "clearShare": 0.28,
+     "newlyBareHa": 1384,
+     "comparedHa": 40759,
      "palmGreenHa": 2,
-     "newlyGreenHa": 30
+     "newlyGreenHa": 29
     },
     "2023": {
      "scenes": 64,
      "used": 12,
-     "bareHa": 16185,
-     "vegetatedHa": 31565,
-     "clearShare": 0.62,
-     "newlyBareHa": 3351,
-     "comparedHa": 47179,
+     "bareHa": 14303,
+     "vegetatedHa": 27056,
+     "clearShare": 0.63,
+     "newlyBareHa": 3079,
+     "comparedHa": 40894,
      "palmGreenHa": 17,
-     "newlyGreenHa": 290
+     "newlyGreenHa": 275
     },
     "2024": {
      "scenes": 26,
-     "used": 8,
-     "bareHa": 17120,
-     "vegetatedHa": 30822,
-     "clearShare": 0.64,
-     "newlyBareHa": 1433,
-     "comparedHa": 47707,
-     "palmGreenHa": 31,
-     "newlyGreenHa": 604
+     "used": 9,
+     "bareHa": 15111,
+     "vegetatedHa": 26415,
+     "clearShare": 0.66,
+     "newlyBareHa": 1290,
+     "comparedHa": 41330,
+     "palmGreenHa": 32,
+     "newlyGreenHa": 572
     },
     "2025": {
      "scenes": 32,
      "used": 12,
-     "bareHa": 17358,
-     "vegetatedHa": 30619,
+     "bareHa": 15251,
+     "vegetatedHa": 26290,
      "clearShare": 0.72,
-     "newlyBareHa": 1246,
-     "comparedHa": 47825,
-     "palmGreenHa": 49,
-     "newlyGreenHa": 947
+     "newlyBareHa": 1022,
+     "comparedHa": 41420,
+     "palmGreenHa": 48,
+     "newlyGreenHa": 812
     }
    },
-   "reading": "Bare ground inside the outline grew, from 11,067 ha in 2019 to 17,358 ha in 2025. Over 2019\u20132025, about 8,899 ha turned from vegetated to bare and about 3,953 ha from bare to vegetated, so roughly 0.44 ha greened for every hectare opened. In 2025 alone: 1,246 ha newly bare, 947 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 3,262 ha inside the outline is oil palm (2021 map); 165 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 9,440 ha in 2019 to 15,251 ha in 2025. Over 2019\u20132025, about 8,064 ha turned from vegetated to bare and about 3,289 ha from bare to vegetated, so roughly 0.41 ha greened for every hectare opened. In 2025 alone: 1,022 ha newly bare, 812 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 3,252 ha inside the outline is oil palm (2021 map); 163 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2430,7 +2341,7 @@
    },
    "latest": {
     "date": "2026-08-29",
-    "clear": 0.69
+    "clear": 0.68
    }
   },
   "M4098": {
@@ -2443,87 +2354,88 @@
      "productionMt": 0.26
     }
    ],
-   "areaHa": 14606,
-   "outline": "12 footprint polygons within 10 km, widened by 1.5 km; ground shared with a larger mine of the same company left to that mine",
+   "areaHa": 20088,
+   "outline": "12 footprint polygons within 10 km, widened by 1.5 km; 1,792 ha nearer another site's mine left to it; grown by 8 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 8,
    "masked": true,
-   "palmHa": 70,
+   "palmHa": 78,
    "years": {
     "2019": {
      "scenes": 79,
      "used": 19,
-     "bareHa": 3545,
-     "vegetatedHa": 8933,
-     "clearShare": 0.86
+     "bareHa": 3700,
+     "vegetatedHa": 13899,
+     "clearShare": 0.88
     },
     "2020": {
      "scenes": 51,
-     "used": 7,
-     "bareHa": 3772,
-     "vegetatedHa": 10017,
-     "clearShare": 0.84,
-     "newlyBareHa": 233,
-     "comparedHa": 12446,
-     "palmGreenHa": 5,
+     "used": 8,
+     "bareHa": 3927,
+     "vegetatedHa": 15208,
+     "clearShare": 0.87,
+     "newlyBareHa": 236,
+     "comparedHa": 17550,
+     "palmGreenHa": 4,
      "newlyGreenHa": 153
     },
     "2021": {
      "scenes": 58,
-     "used": 10,
-     "bareHa": 3655,
-     "vegetatedHa": 10588,
-     "clearShare": 0.9,
-     "newlyBareHa": 272,
-     "comparedHa": 13713,
+     "used": 13,
+     "bareHa": 3813,
+     "vegetatedHa": 15810,
+     "clearShare": 0.92,
+     "newlyBareHa": 281,
+     "comparedHa": 19044,
      "palmGreenHa": 7,
-     "newlyGreenHa": 399
+     "newlyGreenHa": 408
     },
     "2022": {
      "scenes": 67,
-     "used": 3,
-     "bareHa": 3800,
-     "vegetatedHa": 10474,
-     "clearShare": 0.23,
-     "newlyBareHa": 138,
-     "comparedHa": 14236,
+     "used": 2,
+     "bareHa": 3899,
+     "vegetatedHa": 15742,
+     "clearShare": 0.17,
+     "newlyBareHa": 88,
+     "comparedHa": 19620,
      "palmGreenHa": 0,
-     "newlyGreenHa": 23
+     "newlyGreenHa": 20
     },
     "2023": {
      "scenes": 80,
      "used": 9,
-     "bareHa": 4687,
-     "vegetatedHa": 9701,
-     "clearShare": 0.67,
-     "newlyBareHa": 833,
-     "comparedHa": 14235,
+     "bareHa": 4985,
+     "vegetatedHa": 14795,
+     "clearShare": 0.7,
+     "newlyBareHa": 1006,
+     "comparedHa": 19602,
      "palmGreenHa": 1,
-     "newlyGreenHa": 56
+     "newlyGreenHa": 54
     },
     "2024": {
      "scenes": 47,
-     "used": 7,
-     "bareHa": 4794,
-     "vegetatedHa": 9542,
-     "clearShare": 0.74,
-     "newlyBareHa": 482,
-     "comparedHa": 14263,
+     "used": 6,
+     "bareHa": 5111,
+     "vegetatedHa": 14619,
+     "clearShare": 0.73,
+     "newlyBareHa": 543,
+     "comparedHa": 19655,
      "palmGreenHa": 6,
-     "newlyGreenHa": 304
+     "newlyGreenHa": 348
     },
     "2025": {
      "scenes": 59,
-     "used": 9,
-     "bareHa": 4653,
-     "vegetatedHa": 9585,
-     "clearShare": 0.81,
-     "newlyBareHa": 399,
-     "comparedHa": 14195,
-     "palmGreenHa": 9,
-     "newlyGreenHa": 422
+     "used": 12,
+     "bareHa": 4984,
+     "vegetatedHa": 14669,
+     "clearShare": 0.84,
+     "newlyBareHa": 457,
+     "comparedHa": 19576,
+     "palmGreenHa": 10,
+     "newlyGreenHa": 485
     }
    },
-   "reading": "Bare ground inside the outline grew, from 3,545 ha in 2019 to 4,653 ha in 2025. Over 2019\u20132025, about 2,357 ha turned from vegetated to bare and about 1,357 ha from bare to vegetated, so roughly 0.58 ha greened for every hectare opened. In 2025 alone: 399 ha newly bare, 422 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 70 ha inside the outline is oil palm (2021 map); 28 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 3,700 ha in 2019 to 4,984 ha in 2025. Over 2019\u20132025, about 2,611 ha turned from vegetated to bare and about 1,468 ha from bare to vegetated, so roughly 0.56 ha greened for every hectare opened. In 2025 alone: 457 ha newly bare, 485 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 78 ha inside the outline is oil palm (2021 map); 28 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2538,7 +2450,7 @@
    },
    "latest": {
     "date": "2026-11-24",
-    "clear": 0.82
+    "clear": 0.7
    }
   },
   "M4171": {
@@ -2551,87 +2463,88 @@
      "productionMt": 0.5
     }
    ],
-   "areaHa": 18479,
-   "outline": "14 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 5,538 ha",
+   "areaHa": 10164,
+   "outline": "14 footprint polygons within 10 km, widened by 1.5 km; 8,372 ha nearer another site's mine left to it; grown by 57 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 57,
    "masked": true,
-   "palmHa": 17,
+   "palmHa": 10,
    "years": {
     "2019": {
      "scenes": 40,
      "used": 19,
-     "bareHa": 2183,
-     "vegetatedHa": 14742,
+     "bareHa": 1594,
+     "vegetatedHa": 7674,
      "clearShare": 0.92
     },
     "2020": {
      "scenes": 24,
      "used": 11,
-     "bareHa": 2007,
-     "vegetatedHa": 15825,
+     "bareHa": 1496,
+     "vegetatedHa": 8347,
      "clearShare": 0.93,
-     "newlyBareHa": 43,
-     "comparedHa": 16777,
+     "newlyBareHa": 40,
+     "comparedHa": 9208,
      "palmGreenHa": 1,
-     "newlyGreenHa": 146
+     "newlyGreenHa": 121
     },
     "2021": {
      "scenes": 31,
      "used": 13,
-     "bareHa": 1870,
-     "vegetatedHa": 16188,
-     "clearShare": 0.97,
-     "newlyBareHa": 111,
-     "comparedHa": 17746,
+     "bareHa": 1408,
+     "vegetatedHa": 8593,
+     "clearShare": 0.96,
+     "newlyBareHa": 97,
+     "comparedHa": 9801,
      "palmGreenHa": 0,
-     "newlyGreenHa": 244
+     "newlyGreenHa": 195
     },
     "2022": {
      "scenes": 34,
      "used": 4,
-     "bareHa": 2052,
-     "vegetatedHa": 16039,
-     "clearShare": 0.39,
-     "newlyBareHa": 156,
-     "comparedHa": 18052,
+     "bareHa": 1559,
+     "vegetatedHa": 8451,
+     "clearShare": 0.41,
+     "newlyBareHa": 148,
+     "comparedHa": 9995,
      "palmGreenHa": 0,
-     "newlyGreenHa": 6
+     "newlyGreenHa": 5
     },
     "2023": {
      "scenes": 69,
      "used": 17,
-     "bareHa": 2351,
-     "vegetatedHa": 15729,
-     "clearShare": 0.88,
-     "newlyBareHa": 373,
-     "comparedHa": 17906,
+     "bareHa": 1694,
+     "vegetatedHa": 8254,
+     "clearShare": 0.87,
+     "newlyBareHa": 250,
+     "comparedHa": 9858,
      "palmGreenHa": 0,
-     "newlyGreenHa": 62
+     "newlyGreenHa": 52
     },
     "2024": {
      "scenes": 24,
-     "used": 8,
-     "bareHa": 2427,
-     "vegetatedHa": 15684,
-     "clearShare": 0.73,
-     "newlyBareHa": 197,
-     "comparedHa": 18059,
+     "used": 5,
+     "bareHa": 1694,
+     "vegetatedHa": 8264,
+     "clearShare": 0.7,
+     "newlyBareHa": 122,
+     "comparedHa": 9937,
      "palmGreenHa": 0,
-     "newlyGreenHa": 143
+     "newlyGreenHa": 123
     },
     "2025": {
      "scenes": 33,
-     "used": 11,
-     "bareHa": 2280,
-     "vegetatedHa": 15777,
+     "used": 10,
+     "bareHa": 1650,
+     "vegetatedHa": 8306,
      "clearShare": 0.91,
-     "newlyBareHa": 101,
-     "comparedHa": 18024,
+     "newlyBareHa": 84,
+     "comparedHa": 9933,
      "palmGreenHa": 0,
-     "newlyGreenHa": 184
+     "newlyGreenHa": 120
     }
    },
-   "reading": "Bare ground inside the outline stayed about the same, from 2,183 ha in 2019 to 2,280 ha in 2025. Over 2019\u20132025, about 981 ha turned from vegetated to bare and about 785 ha from bare to vegetated, so roughly 0.80 ha greened for every hectare opened. In 2025 alone: 101 ha newly bare, 184 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 17 ha inside the outline is oil palm (2021 map); 1 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline stayed about the same, from 1,594 ha in 2019 to 1,650 ha in 2025. Over 2019\u20132025, about 741 ha turned from vegetated to bare and about 616 ha from bare to vegetated, so roughly 0.83 ha greened for every hectare opened. In 2025 alone: 84 ha newly bare, 120 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 10 ha inside the outline is oil palm (2021 map); 1 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2646,7 +2559,7 @@
    },
    "latest": {
     "date": "2026-08-29",
-    "clear": 0.86
+    "clear": 0.85
    }
   },
   "M4181": {
@@ -2659,87 +2572,88 @@
      "productionMt": 0.55
     }
    ],
-   "areaHa": 3001,
-   "outline": "16 footprint polygons within 10 km, widened by 1.5 km; ground shared with a larger mine of the same company left to that mine; ground shared with a larger mine of the same company left to that mine",
+   "areaHa": 13122,
+   "outline": "16 footprint polygons within 10 km, widened by 1.5 km; 29,146 ha nearer another site's mine left to it",
    "fallback": false,
+   "grownHa": 0,
    "masked": true,
-   "palmHa": 1031,
+   "palmHa": 4391,
    "years": {
     "2019": {
-     "scenes": 80,
-     "used": 18,
-     "bareHa": 217,
-     "vegetatedHa": 1779,
-     "clearShare": 0.9
+     "scenes": 50,
+     "used": 21,
+     "bareHa": 2397,
+     "vegetatedHa": 8268,
+     "clearShare": 0.87
     },
     "2020": {
-     "scenes": 78,
-     "used": 14,
-     "bareHa": 191,
-     "vegetatedHa": 2052,
-     "clearShare": 0.95,
-     "newlyBareHa": 1,
-     "comparedHa": 1992,
-     "palmGreenHa": 2,
-     "newlyGreenHa": 24
+     "scenes": 44,
+     "used": 17,
+     "bareHa": 2319,
+     "vegetatedHa": 9528,
+     "clearShare": 0.9,
+     "newlyBareHa": 34,
+     "comparedHa": 10648,
+     "palmGreenHa": 31,
+     "newlyGreenHa": 133
     },
     "2021": {
-     "scenes": 63,
-     "used": 10,
-     "bareHa": 182,
-     "vegetatedHa": 2096,
-     "clearShare": 0.95,
-     "newlyBareHa": 16,
-     "comparedHa": 2242,
-     "palmGreenHa": 11,
-     "newlyGreenHa": 18
+     "scenes": 33,
+     "used": 11,
+     "bareHa": 2096,
+     "vegetatedHa": 9974,
+     "clearShare": 0.91,
+     "newlyBareHa": 110,
+     "comparedHa": 11738,
+     "palmGreenHa": 89,
+     "newlyGreenHa": 199
     },
     "2022": {
-     "scenes": 80,
-     "used": 7,
-     "bareHa": 278,
-     "vegetatedHa": 2014,
-     "clearShare": 0.57,
-     "newlyBareHa": 82,
-     "comparedHa": 2277,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
+     "scenes": 73,
+     "used": 14,
+     "bareHa": 2850,
+     "vegetatedHa": 9331,
+     "clearShare": 0.59,
+     "newlyBareHa": 648,
+     "comparedHa": 12040,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 4
     },
     "2023": {
      "scenes": 80,
-     "used": 8,
-     "bareHa": 430,
-     "vegetatedHa": 1877,
-     "clearShare": 0.6,
-     "newlyBareHa": 140,
-     "comparedHa": 2292,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
+     "used": 18,
+     "bareHa": 3730,
+     "vegetatedHa": 8558,
+     "clearShare": 0.65,
+     "newlyBareHa": 816,
+     "comparedHa": 12159,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 30
     },
     "2024": {
-     "scenes": 78,
+     "scenes": 41,
      "used": 13,
-     "bareHa": 455,
-     "vegetatedHa": 1844,
-     "clearShare": 0.63,
-     "newlyBareHa": 63,
-     "comparedHa": 2298,
-     "palmGreenHa": 18,
-     "newlyGreenHa": 12
+     "bareHa": 4002,
+     "vegetatedHa": 8303,
+     "clearShare": 0.61,
+     "newlyBareHa": 493,
+     "comparedHa": 12260,
+     "palmGreenHa": 122,
+     "newlyGreenHa": 113
     },
     "2025": {
-     "scenes": 80,
-     "used": 11,
-     "bareHa": 470,
-     "vegetatedHa": 1830,
-     "clearShare": 0.72,
-     "newlyBareHa": 42,
-     "comparedHa": 2299,
-     "palmGreenHa": 11,
-     "newlyGreenHa": 16
+     "scenes": 56,
+     "used": 16,
+     "bareHa": 4044,
+     "vegetatedHa": 8259,
+     "clearShare": 0.68,
+     "newlyBareHa": 350,
+     "comparedHa": 12257,
+     "palmGreenHa": 180,
+     "newlyGreenHa": 123
     }
    },
-   "reading": "Bare ground inside the outline grew, from 217 ha in 2019 to 470 ha in 2025. Over 2019\u20132025, about 344 ha turned from vegetated to bare and about 72 ha from bare to vegetated, so roughly 0.21 ha greened for every hectare opened. In 2025 alone: 42 ha newly bare, 16 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 1,031 ha inside the outline is oil palm (2021 map); 42 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 2,397 ha in 2019 to 4,044 ha in 2025. Over 2019\u20132025, about 2,451 ha turned from vegetated to bare and about 602 ha from bare to vegetated, so roughly 0.25 ha greened for every hectare opened. In 2025 alone: 350 ha newly bare, 123 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 4,391 ha inside the outline is oil palm (2021 map); 435 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2754,7 +2668,7 @@
    },
    "latest": {
     "date": "2026-09-26",
-    "clear": 0.85
+    "clear": 0.82
    }
   },
   "M4472": {
@@ -2767,135 +2681,88 @@
      "productionMt": null
     }
    ],
-   "areaHa": 0,
-   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; ground shared with a larger mine of the same company left to that mine",
+   "areaHa": 747,
+   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; 1,328 ha nearer another site's mine left to it",
    "fallback": false,
+   "grownHa": 0,
    "masked": true,
-   "palmHa": 0,
+   "palmHa": 116,
    "years": {
     "2019": {
-     "scenes": 36
+     "scenes": 36,
+     "used": 17,
+     "bareHa": 74,
+     "vegetatedHa": 587,
+     "clearShare": 0.92
     },
     "2020": {
-     "scenes": 32
+     "scenes": 32,
+     "used": 13,
+     "bareHa": 64,
+     "vegetatedHa": 619,
+     "clearShare": 0.95,
+     "newlyBareHa": 3,
+     "comparedHa": 643,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
     },
     "2021": {
-     "scenes": 38
-    },
-    "2022": {
-     "scenes": 50
-    },
-    "2023": {
-     "scenes": 51
-    },
-    "2024": {
-     "scenes": 21
-    },
-    "2025": {
-     "scenes": 35
-    }
-   },
-   "reading": "Too few clear dry-season composites to measure change.",
-   "images": {
-    "years": [],
-    "change": null
-   },
-   "latest": {
-    "date": "2026-07-13",
-    "clear": 0.0
-   }
-  },
-  "M4478": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M4478",
-     "name": "Brian Anjat Sentosa Coal Mine",
-     "share": 0.999,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 11292,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 8,
-   "years": {
-    "2019": {
-     "scenes": 18,
+     "scenes": 38,
      "used": 14,
-     "bareHa": 239,
-     "vegetatedHa": 10522,
-     "clearShare": 0.97
-    },
-    "2020": {
-     "scenes": 17,
-     "used": 15,
-     "bareHa": 228,
-     "vegetatedHa": 10749,
-     "clearShare": 0.98,
-     "newlyBareHa": 4,
-     "comparedHa": 10743,
+     "bareHa": 80,
+     "vegetatedHa": 626,
+     "clearShare": 0.95,
+     "newlyBareHa": 3,
+     "comparedHa": 682,
      "palmGreenHa": 0,
-     "newlyGreenHa": 10
-    },
-    "2021": {
-     "scenes": 19,
-     "used": 15,
-     "bareHa": 271,
-     "vegetatedHa": 10782,
-     "clearShare": 0.98,
-     "newlyBareHa": 19,
-     "comparedHa": 10973,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 11
+     "newlyGreenHa": 3
     },
     "2022": {
-     "scenes": 23,
-     "used": 9,
-     "bareHa": 345,
-     "vegetatedHa": 10696,
-     "clearShare": 0.93,
-     "newlyBareHa": 82,
-     "comparedHa": 11005,
+     "scenes": 50,
+     "used": 8,
+     "bareHa": 95,
+     "vegetatedHa": 613,
+     "clearShare": 0.77,
+     "newlyBareHa": 11,
+     "comparedHa": 703,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2023": {
-     "scenes": 26,
-     "used": 10,
-     "bareHa": 460,
-     "vegetatedHa": 10631,
-     "clearShare": 0.91,
-     "newlyBareHa": 90,
-     "comparedHa": 11036,
+     "scenes": 51,
+     "used": 13,
+     "bareHa": 105,
+     "vegetatedHa": 604,
+     "clearShare": 0.79,
+     "newlyBareHa": 10,
+     "comparedHa": 702,
      "palmGreenHa": 0,
-     "newlyGreenHa": 25
+     "newlyGreenHa": 1
     },
     "2024": {
-     "scenes": 11,
-     "used": 9,
-     "bareHa": 506,
-     "vegetatedHa": 10555,
-     "clearShare": 0.92,
-     "newlyBareHa": 117,
-     "comparedHa": 11054,
+     "scenes": 21,
+     "used": 6,
+     "bareHa": 110,
+     "vegetatedHa": 598,
+     "clearShare": 0.45,
+     "newlyBareHa": 8,
+     "comparedHa": 708,
      "palmGreenHa": 0,
-     "newlyGreenHa": 41
+     "newlyGreenHa": 2
     },
     "2025": {
-     "scenes": 18,
-     "used": 13,
-     "bareHa": 487,
-     "vegetatedHa": 10603,
-     "clearShare": 0.87,
-     "newlyBareHa": 32,
-     "comparedHa": 11056,
+     "scenes": 35,
+     "used": 12,
+     "bareHa": 110,
+     "vegetatedHa": 591,
+     "clearShare": 0.83,
+     "newlyBareHa": 11,
+     "comparedHa": 698,
      "palmGreenHa": 0,
-     "newlyGreenHa": 79
+     "newlyGreenHa": 2
     }
    },
-   "reading": "Bare ground inside the outline grew, from 239 ha in 2019 to 487 ha in 2025. Over 2019\u20132025, about 344 ha turned from vegetated to bare and about 166 ha from bare to vegetated, so roughly 0.48 ha greened for every hectare opened. In 2025 alone: 32 ha newly bare, 79 ha newly vegetated. About 8 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 74 ha in 2019 to 110 ha in 2025. Over 2019\u20132025, about 46 ha turned from vegetated to bare and about 11 ha from bare to vegetated, so roughly 0.24 ha greened for every hectare opened. In 2025 alone: 11 ha newly bare, 2 ha newly vegetated. Cloud hid more than 40% of the area all season in 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 116 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -2906,10 +2773,10 @@
      2024,
      2025
     ],
-    "change": "M4478_change.png"
+    "change": "M4472_change.png"
    },
    "latest": {
-    "date": "2026-12-07",
+    "date": "2026-09-21",
     "clear": 0.94
    }
   },
@@ -2923,87 +2790,88 @@
      "productionMt": null
     }
    ],
-   "areaHa": 15281,
-   "outline": "7 footprint polygons within 10 km, widened by 1.5 km; overlaps another company's outline by about 15,281 ha",
+   "areaHa": 3856,
+   "outline": "7 footprint polygons within 10 km, widened by 1.5 km; 11,797 ha nearer another site's mine left to it; grown by 373 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 373,
    "masked": true,
-   "palmHa": 98,
+   "palmHa": 73,
    "years": {
     "2019": {
      "scenes": 46,
-     "used": 21,
-     "bareHa": 4649,
-     "vegetatedHa": 7792,
-     "clearShare": 0.82
+     "used": 20,
+     "bareHa": 963,
+     "vegetatedHa": 2279,
+     "clearShare": 0.84
     },
     "2020": {
-     "scenes": 44,
-     "used": 17,
-     "bareHa": 4864,
-     "vegetatedHa": 9736,
-     "clearShare": 0.9,
-     "newlyBareHa": 218,
-     "comparedHa": 12382,
+     "scenes": 43,
+     "used": 16,
+     "bareHa": 1021,
+     "vegetatedHa": 2692,
+     "clearShare": 0.89,
+     "newlyBareHa": 55,
+     "comparedHa": 3239,
      "palmGreenHa": 0,
-     "newlyGreenHa": 183
+     "newlyGreenHa": 47
     },
     "2021": {
      "scenes": 39,
-     "used": 18,
-     "bareHa": 5379,
-     "vegetatedHa": 9559,
-     "clearShare": 0.89,
-     "newlyBareHa": 635,
-     "comparedHa": 14576,
+     "used": 19,
+     "bareHa": 1069,
+     "vegetatedHa": 2714,
+     "clearShare": 0.86,
+     "newlyBareHa": 84,
+     "comparedHa": 3713,
      "palmGreenHa": 0,
-     "newlyGreenHa": 226
+     "newlyGreenHa": 55
     },
     "2022": {
      "scenes": 43,
-     "used": 9,
-     "bareHa": 6454,
-     "vegetatedHa": 8573,
-     "clearShare": 0.51,
-     "newlyBareHa": 985,
-     "comparedHa": 14894,
+     "used": 8,
+     "bareHa": 1355,
+     "vegetatedHa": 2445,
+     "clearShare": 0.52,
+     "newlyBareHa": 268,
+     "comparedHa": 3770,
      "palmGreenHa": 0,
      "newlyGreenHa": 1
     },
     "2023": {
      "scenes": 80,
-     "used": 18,
-     "bareHa": 8672,
-     "vegetatedHa": 6539,
-     "clearShare": 0.56,
-     "newlyBareHa": 2032,
-     "comparedHa": 15005,
+     "used": 19,
+     "bareHa": 1980,
+     "vegetatedHa": 1859,
+     "clearShare": 0.51,
+     "newlyBareHa": 585,
+     "comparedHa": 3798,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2024": {
      "scenes": 43,
      "used": 18,
-     "bareHa": 9443,
-     "vegetatedHa": 5751,
-     "clearShare": 0.55,
-     "newlyBareHa": 796,
-     "comparedHa": 15174,
+     "bareHa": 2159,
+     "vegetatedHa": 1681,
+     "clearShare": 0.5,
+     "newlyBareHa": 182,
+     "comparedHa": 3839,
      "palmGreenHa": 0,
-     "newlyGreenHa": 8
+     "newlyGreenHa": 4
     },
     "2025": {
      "scenes": 52,
      "used": 23,
-     "bareHa": 9589,
-     "vegetatedHa": 5519,
-     "clearShare": 0.62,
-     "newlyBareHa": 477,
-     "comparedHa": 15091,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 240
+     "bareHa": 2173,
+     "vegetatedHa": 1654,
+     "clearShare": 0.59,
+     "newlyBareHa": 96,
+     "comparedHa": 3825,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 68
     }
    },
-   "reading": "Bare ground inside the outline grew, from 4,649 ha in 2019 to 9,589 ha in 2025. Over 2019\u20132025, about 5,143 ha turned from vegetated to bare and about 658 ha from bare to vegetated, so roughly 0.13 ha greened for every hectare opened. In 2025 alone: 477 ha newly bare, 240 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 98 ha inside the outline is oil palm (2021 map); 1 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 963 ha in 2019 to 2,173 ha in 2025. Over 2019\u20132025, about 1,270 ha turned from vegetated to bare and about 175 ha from bare to vegetated, so roughly 0.14 ha greened for every hectare opened. In 2025 alone: 96 ha newly bare, 68 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024, 2025; hidden cells keep their last clear reading, so change there shows up a year late. About 73 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -3018,115 +2886,7 @@
    },
    "latest": {
     "date": "2026-10-18",
-    "clear": 0.98
-   }
-  },
-  "M6722": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M6722",
-     "name": "Cahaya Alam Coal Mine",
-     "share": 0.9999,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 11292,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 6555,
-   "years": {
-    "2019": {
-     "scenes": 36,
-     "used": 14,
-     "bareHa": 116,
-     "vegetatedHa": 10472,
-     "clearShare": 0.94
-    },
-    "2020": {
-     "scenes": 32,
-     "used": 13,
-     "bareHa": 91,
-     "vegetatedHa": 11093,
-     "clearShare": 0.98,
-     "newlyBareHa": 0,
-     "comparedHa": 10588,
-     "palmGreenHa": 3,
-     "newlyGreenHa": 26
-    },
-    "2021": {
-     "scenes": 38,
-     "used": 13,
-     "bareHa": 90,
-     "vegetatedHa": 11166,
-     "clearShare": 0.99,
-     "newlyBareHa": 8,
-     "comparedHa": 11184,
-     "palmGreenHa": 2,
-     "newlyGreenHa": 20
-    },
-    "2022": {
-     "scenes": 50,
-     "used": 7,
-     "bareHa": 297,
-     "vegetatedHa": 10971,
-     "clearShare": 0.84,
-     "newlyBareHa": 196,
-     "comparedHa": 11255,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2023": {
-     "scenes": 51,
-     "used": 13,
-     "bareHa": 501,
-     "vegetatedHa": 10780,
-     "clearShare": 0.76,
-     "newlyBareHa": 223,
-     "comparedHa": 11268,
-     "palmGreenHa": 28,
-     "newlyGreenHa": 4
-    },
-    "2024": {
-     "scenes": 21,
-     "used": 7,
-     "bareHa": 593,
-     "vegetatedHa": 10691,
-     "clearShare": 0.77,
-     "newlyBareHa": 167,
-     "comparedHa": 11281,
-     "palmGreenHa": 59,
-     "newlyGreenHa": 19
-    },
-    "2025": {
-     "scenes": 35,
-     "used": 12,
-     "bareHa": 825,
-     "vegetatedHa": 10459,
-     "clearShare": 0.76,
-     "newlyBareHa": 314,
-     "comparedHa": 11281,
-     "palmGreenHa": 40,
-     "newlyGreenHa": 42
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 116 ha in 2019 to 825 ha in 2025. Over 2019\u20132025, about 908 ha turned from vegetated to bare and about 111 ha from bare to vegetated, so roughly 0.12 ha greened for every hectare opened. In 2025 alone: 314 ha newly bare, 42 ha newly vegetated. About 6,555 ha inside the outline is oil palm (2021 map); 132 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M6722_change.png"
-   },
-   "latest": {
-    "date": "2026-10-26",
-    "clear": 0.88
+    "clear": 0.96
    }
   },
   "M6730": {
@@ -3139,87 +2899,88 @@
      "productionMt": 9.96
     }
    ],
-   "areaHa": 2075,
-   "outline": "2 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 1328,
+   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; 747 ha nearer another site's mine left to it",
    "fallback": false,
+   "grownHa": 0,
    "masked": true,
-   "palmHa": 147,
+   "palmHa": 31,
    "years": {
     "2019": {
      "scenes": 36,
-     "used": 13,
-     "bareHa": 147,
-     "vegetatedHa": 1769,
-     "clearShare": 0.94
+     "used": 15,
+     "bareHa": 75,
+     "vegetatedHa": 1179,
+     "clearShare": 0.95
     },
     "2020": {
      "scenes": 32,
      "used": 15,
-     "bareHa": 164,
-     "vegetatedHa": 1828,
+     "bareHa": 100,
+     "vegetatedHa": 1211,
      "clearShare": 0.95,
-     "newlyBareHa": 19,
-     "comparedHa": 1901,
+     "newlyBareHa": 16,
+     "comparedHa": 1255,
      "palmGreenHa": 0,
-     "newlyGreenHa": 4
+     "newlyGreenHa": 1
     },
     "2021": {
      "scenes": 38,
-     "used": 12,
-     "bareHa": 181,
-     "vegetatedHa": 1849,
+     "used": 15,
+     "bareHa": 100,
+     "vegetatedHa": 1223,
      "clearShare": 0.96,
-     "newlyBareHa": 11,
-     "comparedHa": 1992,
+     "newlyBareHa": 7,
+     "comparedHa": 1311,
      "palmGreenHa": 0,
-     "newlyGreenHa": 12
+     "newlyGreenHa": 9
     },
     "2022": {
      "scenes": 50,
      "used": 10,
-     "bareHa": 243,
-     "vegetatedHa": 1789,
-     "clearShare": 0.76,
-     "newlyBareHa": 58,
-     "comparedHa": 2025,
+     "bareHa": 145,
+     "vegetatedHa": 1179,
+     "clearShare": 0.79,
+     "newlyBareHa": 44,
+     "comparedHa": 1323,
      "palmGreenHa": 0,
      "newlyGreenHa": 0
     },
     "2023": {
      "scenes": 51,
-     "used": 13,
-     "bareHa": 306,
-     "vegetatedHa": 1727,
-     "clearShare": 0.8,
-     "newlyBareHa": 67,
-     "comparedHa": 2023,
+     "used": 11,
+     "bareHa": 191,
+     "vegetatedHa": 1132,
+     "clearShare": 0.85,
+     "newlyBareHa": 50,
+     "comparedHa": 1321,
      "palmGreenHa": 0,
-     "newlyGreenHa": 5
+     "newlyGreenHa": 3
     },
     "2024": {
      "scenes": 21,
-     "used": 5,
-     "bareHa": 354,
-     "vegetatedHa": 1679,
-     "clearShare": 0.64,
+     "used": 7,
+     "bareHa": 249,
+     "vegetatedHa": 1076,
+     "clearShare": 0.73,
      "newlyBareHa": 60,
-     "comparedHa": 2030,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 11
+     "comparedHa": 1323,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 4
     },
     "2025": {
      "scenes": 35,
-     "used": 9,
-     "bareHa": 401,
-     "vegetatedHa": 1618,
-     "clearShare": 0.86,
-     "newlyBareHa": 85,
-     "comparedHa": 2016,
+     "used": 10,
+     "bareHa": 284,
+     "vegetatedHa": 1034,
+     "clearShare": 0.87,
+     "newlyBareHa": 64,
+     "comparedHa": 1318,
      "palmGreenHa": 1,
-     "newlyGreenHa": 22
+     "newlyGreenHa": 20
     }
    },
-   "reading": "Bare ground inside the outline grew, from 147 ha in 2019 to 401 ha in 2025. Over 2019\u20132025, about 300 ha turned from vegetated to bare and about 54 ha from bare to vegetated, so roughly 0.18 ha greened for every hectare opened. In 2025 alone: 85 ha newly bare, 22 ha newly vegetated. About 147 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 75 ha in 2019 to 284 ha in 2025. Over 2019\u20132025, about 241 ha turned from vegetated to bare and about 37 ha from bare to vegetated, so roughly 0.15 ha greened for every hectare opened. In 2025 alone: 64 ha newly bare, 20 ha newly vegetated. About 31 ha inside the outline is oil palm (2021 map); 1 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -3237,438 +2998,6 @@
     "clear": 1.0
    }
   },
-  "M6739": {
-   "ticker": "BUMI",
-   "mines": [
-    {
-     "id": "M6739",
-     "name": "PEB Coal Mine",
-     "share": 0.9998,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 11292,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 17,
-   "years": {
-    "2019": {
-     "scenes": 25,
-     "used": 20,
-     "bareHa": 76,
-     "vegetatedHa": 10359,
-     "clearShare": 0.92
-    },
-    "2020": {
-     "scenes": 22,
-     "used": 18,
-     "bareHa": 80,
-     "vegetatedHa": 10947,
-     "clearShare": 0.97,
-     "newlyBareHa": 5,
-     "comparedHa": 10435,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 9
-    },
-    "2021": {
-     "scenes": 21,
-     "used": 18,
-     "bareHa": 88,
-     "vegetatedHa": 11089,
-     "clearShare": 0.96,
-     "newlyBareHa": 15,
-     "comparedHa": 11027,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 17
-    },
-    "2022": {
-     "scenes": 19,
-     "used": 8,
-     "bareHa": 233,
-     "vegetatedHa": 10983,
-     "clearShare": 0.71,
-     "newlyBareHa": 107,
-     "comparedHa": 11176,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2023": {
-     "scenes": 41,
-     "used": 24,
-     "bareHa": 563,
-     "vegetatedHa": 10691,
-     "clearShare": 0.61,
-     "newlyBareHa": 294,
-     "comparedHa": 11216,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2024": {
-     "scenes": 24,
-     "used": 20,
-     "bareHa": 729,
-     "vegetatedHa": 10533,
-     "clearShare": 0.62,
-     "newlyBareHa": 170,
-     "comparedHa": 11254,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 10
-    },
-    "2025": {
-     "scenes": 26,
-     "used": 21,
-     "bareHa": 803,
-     "vegetatedHa": 10463,
-     "clearShare": 0.71,
-     "newlyBareHa": 124,
-     "comparedHa": 11261,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 51
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 76 ha in 2019 to 803 ha in 2025. Over 2019\u20132025, about 715 ha turned from vegetated to bare and about 89 ha from bare to vegetated, so roughly 0.12 ha greened for every hectare opened. In 2025 alone: 124 ha newly bare, 51 ha newly vegetated. About 17 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M6739_change.png"
-   },
-   "latest": {
-    "date": "2026-10-23",
-    "clear": 0.97
-   }
-  },
-  "M6749": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M6749",
-     "name": "Silau Kencana Coal Mine",
-     "share": 0.99,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 5614,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point; ground shared with a larger mine of the same company left to that mine",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 297,
-   "years": {
-    "2019": {
-     "scenes": 18,
-     "used": 15,
-     "bareHa": 118,
-     "vegetatedHa": 4750,
-     "clearShare": 0.87
-    },
-    "2020": {
-     "scenes": 17,
-     "used": 14,
-     "bareHa": 122,
-     "vegetatedHa": 5367,
-     "clearShare": 0.95,
-     "newlyBareHa": 37,
-     "comparedHa": 4869,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 40
-    },
-    "2021": {
-     "scenes": 19,
-     "used": 12,
-     "bareHa": 136,
-     "vegetatedHa": 5442,
-     "clearShare": 0.98,
-     "newlyBareHa": 59,
-     "comparedHa": 5489,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 56
-    },
-    "2022": {
-     "scenes": 23,
-     "used": 7,
-     "bareHa": 207,
-     "vegetatedHa": 5379,
-     "clearShare": 0.86,
-     "newlyBareHa": 66,
-     "comparedHa": 5578,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2023": {
-     "scenes": 26,
-     "used": 13,
-     "bareHa": 244,
-     "vegetatedHa": 5348,
-     "clearShare": 0.76,
-     "newlyBareHa": 33,
-     "comparedHa": 5586,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
-    },
-    "2024": {
-     "scenes": 11,
-     "used": 5,
-     "bareHa": 526,
-     "vegetatedHa": 5075,
-     "clearShare": 0.72,
-     "newlyBareHa": 280,
-     "comparedHa": 5592,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 5
-    },
-    "2025": {
-     "scenes": 18,
-     "used": 11,
-     "bareHa": 1091,
-     "vegetatedHa": 4516,
-     "clearShare": 0.7,
-     "newlyBareHa": 594,
-     "comparedHa": 5601,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 34
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 118 ha in 2019 to 1,091 ha in 2025. Over 2019\u20132025, about 1,069 ha turned from vegetated to bare and about 138 ha from bare to vegetated, so roughly 0.13 ha greened for every hectare opened. In 2025 alone: 594 ha newly bare, 34 ha newly vegetated. About 297 ha inside the outline is oil palm (2021 map); 3 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M6749_change.png"
-   },
-   "latest": {
-    "date": "2026-10-26",
-    "clear": 0.94
-   }
-  },
-  "M6757": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M6757",
-     "name": "Tanur Jaya Coal Mine",
-     "share": 0.99,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 5562,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point; ground shared with a larger mine of the same company left to that mine",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 2906,
-   "years": {
-    "2019": {
-     "scenes": 36,
-     "used": 14,
-     "bareHa": 160,
-     "vegetatedHa": 4849,
-     "clearShare": 0.93
-    },
-    "2020": {
-     "scenes": 32,
-     "used": 13,
-     "bareHa": 143,
-     "vegetatedHa": 5112,
-     "clearShare": 0.97,
-     "newlyBareHa": 7,
-     "comparedHa": 4976,
-     "palmGreenHa": 1,
-     "newlyGreenHa": 5
-    },
-    "2021": {
-     "scenes": 38,
-     "used": 13,
-     "bareHa": 189,
-     "vegetatedHa": 5144,
-     "clearShare": 0.96,
-     "newlyBareHa": 32,
-     "comparedHa": 5250,
-     "palmGreenHa": 3,
-     "newlyGreenHa": 12
-    },
-    "2022": {
-     "scenes": 50,
-     "used": 6,
-     "bareHa": 259,
-     "vegetatedHa": 5069,
-     "clearShare": 0.8,
-     "newlyBareHa": 80,
-     "comparedHa": 5303,
-     "palmGreenHa": 11,
-     "newlyGreenHa": 0
-    },
-    "2023": {
-     "scenes": 51,
-     "used": 13,
-     "bareHa": 405,
-     "vegetatedHa": 4942,
-     "clearShare": 0.75,
-     "newlyBareHa": 137,
-     "comparedHa": 5310,
-     "palmGreenHa": 3,
-     "newlyGreenHa": 8
-    },
-    "2024": {
-     "scenes": 21,
-     "used": 5,
-     "bareHa": 718,
-     "vegetatedHa": 4634,
-     "clearShare": 0.7,
-     "newlyBareHa": 340,
-     "comparedHa": 5333,
-     "palmGreenHa": 23,
-     "newlyGreenHa": 9
-    },
-    "2025": {
-     "scenes": 35,
-     "used": 11,
-     "bareHa": 492,
-     "vegetatedHa": 4826,
-     "clearShare": 0.79,
-     "newlyBareHa": 57,
-     "comparedHa": 5311,
-     "palmGreenHa": 235,
-     "newlyGreenHa": 13
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 160 ha in 2019 to 492 ha in 2025. Over 2019\u20132025, about 653 ha turned from vegetated to bare and about 47 ha from bare to vegetated, so roughly 0.07 ha greened for every hectare opened. In 2025 alone: 57 ha newly bare, 13 ha newly vegetated. About 2,906 ha inside the outline is oil palm (2021 map); 276 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M6757_change.png"
-   },
-   "latest": {
-    "date": "2026-08-29",
-    "clear": 1.0
-   }
-  },
-  "M6759": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M6759",
-     "name": "Tiwa Abadi Coal Mine",
-     "share": 0.9999,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 705,
-   "outline": "no footprint polygon nearby: circle of 6 km around GEM's mine point; ground shared with a larger mine of the same company left to that mine; ground shared with a larger mine of the same company left to that mine; ground shared with a larger mine of the same company left to that mine",
-   "fallback": true,
-   "masked": true,
-   "palmHa": 1,
-   "years": {
-    "2019": {
-     "scenes": 36,
-     "used": 12,
-     "bareHa": 2,
-     "vegetatedHa": 663,
-     "clearShare": 0.94
-    },
-    "2020": {
-     "scenes": 32,
-     "used": 14,
-     "bareHa": 3,
-     "vegetatedHa": 700,
-     "clearShare": 0.98,
-     "newlyBareHa": 0,
-     "comparedHa": 665,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2021": {
-     "scenes": 38,
-     "used": 13,
-     "bareHa": 1,
-     "vegetatedHa": 703,
-     "clearShare": 0.99,
-     "newlyBareHa": 0,
-     "comparedHa": 703,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
-    },
-    "2022": {
-     "scenes": 50,
-     "used": 8,
-     "bareHa": 1,
-     "vegetatedHa": 703,
-     "clearShare": 0.91,
-     "newlyBareHa": 0,
-     "comparedHa": 705,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2023": {
-     "scenes": 51,
-     "used": 10,
-     "bareHa": 4,
-     "vegetatedHa": 701,
-     "clearShare": 0.84,
-     "newlyBareHa": 2,
-     "comparedHa": 705,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2024": {
-     "scenes": 21,
-     "used": 7,
-     "bareHa": 7,
-     "vegetatedHa": 698,
-     "clearShare": 0.84,
-     "newlyBareHa": 3,
-     "comparedHa": 705,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2025": {
-     "scenes": 35,
-     "used": 11,
-     "bareHa": 7,
-     "vegetatedHa": 698,
-     "clearShare": 0.91,
-     "newlyBareHa": 1,
-     "comparedHa": 705,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 2 ha in 2019 to 7 ha in 2025. Over 2019\u20132025, about 6 ha turned from vegetated to bare and about 3 ha from bare to vegetated, so roughly 0.50 ha greened for every hectare opened. In 2025 alone: 1 ha newly bare, 1 ha newly vegetated. About 1 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M6759_change.png"
-   },
-   "latest": {
-    "date": "2026-10-26",
-    "clear": 0.99
-   }
-  },
   "M7209": {
    "ticker": "BYAN",
    "mines": [
@@ -3679,87 +3008,88 @@
      "productionMt": 50.5
     }
    ],
-   "areaHa": 3528,
-   "outline": "2 footprint polygons within 10 km, widened by 1.5 km",
+   "areaHa": 4918,
+   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; grown by 1,389 ha of connected bare ground the polygons missed",
    "fallback": false,
+   "grownHa": 1389,
    "masked": true,
-   "palmHa": 249,
+   "palmHa": 250,
    "years": {
     "2019": {
      "scenes": 36,
      "used": 14,
-     "bareHa": 1041,
-     "vegetatedHa": 2198,
-     "clearShare": 0.92
+     "bareHa": 1604,
+     "vegetatedHa": 2938,
+     "clearShare": 0.93
     },
     "2020": {
      "scenes": 32,
-     "used": 14,
-     "bareHa": 1134,
-     "vegetatedHa": 2315,
+     "used": 15,
+     "bareHa": 1788,
+     "vegetatedHa": 3031,
      "clearShare": 0.94,
-     "newlyBareHa": 94,
-     "comparedHa": 3217,
+     "newlyBareHa": 168,
+     "comparedHa": 4519,
      "palmGreenHa": 1,
-     "newlyGreenHa": 36
+     "newlyGreenHa": 53
     },
     "2021": {
      "scenes": 38,
-     "used": 15,
-     "bareHa": 1116,
-     "vegetatedHa": 2377,
-     "clearShare": 0.93,
-     "newlyBareHa": 54,
-     "comparedHa": 3439,
+     "used": 17,
+     "bareHa": 1849,
+     "vegetatedHa": 3026,
+     "clearShare": 0.92,
+     "newlyBareHa": 147,
+     "comparedHa": 4808,
      "palmGreenHa": 4,
-     "newlyGreenHa": 87
+     "newlyGreenHa": 109
     },
     "2022": {
      "scenes": 50,
-     "used": 12,
-     "bareHa": 1251,
-     "vegetatedHa": 2258,
-     "clearShare": 0.78,
-     "newlyBareHa": 121,
-     "comparedHa": 3489,
+     "used": 11,
+     "bareHa": 2182,
+     "vegetatedHa": 2711,
+     "clearShare": 0.8,
+     "newlyBareHa": 318,
+     "comparedHa": 4868,
      "palmGreenHa": 0,
-     "newlyGreenHa": 2
+     "newlyGreenHa": 3
     },
     "2023": {
      "scenes": 51,
-     "used": 9,
-     "bareHa": 1363,
-     "vegetatedHa": 2142,
-     "clearShare": 0.78,
-     "newlyBareHa": 136,
-     "comparedHa": 3496,
+     "used": 11,
+     "bareHa": 2525,
+     "vegetatedHa": 2365,
+     "clearShare": 0.8,
+     "newlyBareHa": 366,
+     "comparedHa": 4875,
      "palmGreenHa": 3,
-     "newlyGreenHa": 17
+     "newlyGreenHa": 19
     },
     "2024": {
-     "scenes": 21,
-     "used": 8,
-     "bareHa": 1667,
-     "vegetatedHa": 1850,
+     "scenes": 23,
+     "used": 9,
+     "bareHa": 3046,
+     "vegetatedHa": 1860,
      "clearShare": 0.79,
-     "newlyBareHa": 325,
-     "comparedHa": 3501,
+     "newlyBareHa": 548,
+     "comparedHa": 4884,
      "palmGreenHa": 2,
-     "newlyGreenHa": 31
+     "newlyGreenHa": 41
     },
     "2025": {
      "scenes": 35,
-     "used": 10,
-     "bareHa": 1826,
-     "vegetatedHa": 1680,
-     "clearShare": 0.7,
-     "newlyBareHa": 199,
-     "comparedHa": 3498,
+     "used": 13,
+     "bareHa": 3192,
+     "vegetatedHa": 1697,
+     "clearShare": 0.75,
+     "newlyBareHa": 206,
+     "comparedHa": 4880,
      "palmGreenHa": 4,
-     "newlyGreenHa": 24
+     "newlyGreenHa": 39
     }
    },
-   "reading": "Bare ground inside the outline grew, from 1,041 ha in 2019 to 1,826 ha in 2025. Over 2019\u20132025, about 929 ha turned from vegetated to bare and about 197 ha from bare to vegetated, so roughly 0.21 ha greened for every hectare opened. In 2025 alone: 199 ha newly bare, 24 ha newly vegetated. About 249 ha inside the outline is oil palm (2021 map); 14 ha of greening there is left out as plantation replanting.",
+   "reading": "Bare ground inside the outline grew, from 1,604 ha in 2019 to 3,192 ha in 2025. Over 2019\u20132025, about 1,753 ha turned from vegetated to bare and about 264 ha from bare to vegetated, so roughly 0.15 ha greened for every hectare opened. In 2025 alone: 206 ha newly bare, 39 ha newly vegetated. About 250 ha inside the outline is oil palm (2021 map); 14 ha of greening there is left out as plantation replanting.",
    "images": {
     "years": [
      2019,
@@ -3777,5 +3107,98 @@
     "clear": 0.92
    }
   }
- }
+ },
+ "skipped": [
+  {
+   "site": "M6739",
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M6739",
+     "name": "PEB Coal Mine",
+     "share": 0.9998,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M0689",
+   "ticker": "AADI",
+   "mines": [
+    {
+     "id": "M0689",
+     "name": "PCS Coal Mine",
+     "share": 0.75,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M4478",
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M4478",
+     "name": "Brian Anjat Sentosa Coal Mine",
+     "share": 0.999,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M6722",
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6722",
+     "name": "Cahaya Alam Coal Mine",
+     "share": 0.9999,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M6749",
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6749",
+     "name": "Silau Kencana Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M6757",
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6757",
+     "name": "Tanur Jaya Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M6759",
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6759",
+     "name": "Tiwa Abadi Coal Mine",
+     "share": 0.9999,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  }
+ ]
 }
