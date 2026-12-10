@@ -926,6 +926,14 @@ def use_dataset(name):
     The reader, the two-reading comparison, the gates and the choice of a primary figure are shared."""
     if name == "gpf": return
     import ce_profile as P
+    if name == "hr":   # workforce by business and contractors' commodity mix, for the Hires stage. Tables with headcount per unit or per commodity
+        use_dataset("tx"); base = ROOT / "taxonomy/hires"
+        globals().update(DATASET="hr", RUN_PREFIX="hr", PROMPT_VERSION="h0.1", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/hr/run.json",
+                         STRONG=[re.compile(r"(?i)(jumlah (karyawan|pegawai)|number of employees|total employees|headcount|karyawan baru|new (employee|hire))"),
+                                 re.compile(r"(?i)(komoditas|commodity)[^\n]{0,120}(batubara|coal)[^\n]{0,120}(emas|gold|nikel|nickel|bauksit|bauxite)")],
+                         TAKE=lambda dps, hit, table: max(hit.values(), default=0) >= 2 or (table and len(dps) >= 1))
+        return
     if name == "rc":   # mine land: reclaimed and disturbed hectares. Its own three definitions, so a re-read prompts for these alone
         use_dataset("tx"); base = ROOT / "taxonomy/reclamation"
         globals().update(DATASET="rc", RUN_PREFIX="rc", PROMPT_VERSION="r0.1", DEFS=base / "definitions.json", RUNS=base / "runs",
@@ -962,7 +970,7 @@ def main():
     ap.add_argument("--pages", default=""); ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default="")
     ap.add_argument("--combine-only", action="store_true", help="no model calls: combine the latest stored run of every document")
     ap.add_argument("--no-db", action="store_true")
-    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx", "rc"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
+    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx", "rc", "hr"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
     a = ap.parse_args()
     use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())
