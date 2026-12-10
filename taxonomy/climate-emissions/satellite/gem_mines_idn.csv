@@ -1,0 +1,546 @@
+id,name,status,parent,productionMt,sizeKm2,lat,lon,accuracy
+M6717,A3M Coal Mine,Operating,PT Amanah Anguerah Adi Mulia [100.0%],,5.6,-3.726630506,115.196834182859,Exact
+M3909,AAAA Coal Mine,Operating,PT Anugerah Alam Andalas Andalan [100.0%],0.15,1.99,-1.557062,102.742669,Exact
+M3910,AAB Coal Mine,Operating,PT Adidaya Akbar Berkarya [100.0%],0.18,0.62,-3.695902,115.622598,Exact
+M0650,ABB Coal Mine,Operating,unknown [24.6%]; PT United Tractors Tbk [75.4%],7.0,249.8,-0.989742,114.416514,Exact
+M3234,ABE Coal Mine,Operating,PT Astrindo Nusantara Infrastruktur Tbk,1.02,34.09,-0.447993,117.134375,Approximate
+M3912,ABJ Coal Mine,Mothballed,PT United Tractors Tbk [75.4%],,72.98,-0.990809,114.410053,Exact
+M0651,ABK Coal Mines,Operating,PT Anugerah Bara Kaltim [100.0%],6.0,69,-0.430956,117.268994,Approximate
+M0652,ABN Coal Mine,Operating,PT TBS Energi Utama Tbk [51.0%],1.87,29.9,-0.687029,117.243974,Exact
+M1476,ADK Coal Mine,Operating,PT Alam Duta Kalimantan Tbk [100.0%],0.6,1.1511,-3.845379,115.246478,Approximate
+M1506,ADP Coal Mine,Operating,PT Alfa Energi Investama Tbk [100.0%],0.35,20.89,-0.502823,117.175495,Approximate
+M0654,AGM Coal Mine,Operating,PT Baramulti Suksessarana Tbk [100.0%],16.02,207,-2.889157,115.259809,Exact
+M0655,Agung Bara Prima Coal Mine,Operating,PT United Tractors Tbk [100.0%],,12.71,-1.120132,114.474622,Approximate
+M3235,AJE Coal Mine,Operating,PT Angsana Jaya Energi [100.0%],,7.73,-3.714658,115.621257,Exact
+M3915,AJP Coal Mine,Mothballed,PT Exploitasi Energi Indonesia Tbk [51.2%],,35,-1.169524,115.056122,Approximate
+M3918,Akbar Mitra Jaya Coal Mine,Operating,unknown [62.6%]; PT Deli Coal [37.4%],1.33,1.4,-3.805291,115.301097,Exact
+M3919,ALE Coal Mine,Operating,PT Anugerah Lumbung Energi [100.0%],0.28,0.9739,-3.719586,115.185545,Exact
+M3920,Alhasanie Coal Mine,Operating,PT Atlas Resources Tbk [100.0%],1.33,9.33,-0.615843,117.271317,Exact
+M1339,AMC Coal Mines,Operating,PT Adaro Minerals Indonesia Tbk [100.0%],4.83,249.9,0.224239,113.550687,Approximate
+M3921,AMNK Coal Mine,Operating,PT Atha Marth Naha Kramo [100.0%],0.96,38.73,3.082742,116.495638,Approximate
+M3922,Anggaraksa Adisarana Coal Mine,Operating,PT Anggaraksa Adisarana [100.0%],0.84,1.27,-0.726371,117.076797,Exact
+M0656,Anzawara Satria Coal Mine,Operating,PT Anzawara Satria [100.0%],0.04,31,-3.730729,115.611243,Approximate
+M3923,APC Coal Mine,Operating,CV Arimbi Prima Coal [100.0%],0.01,0.92,-0.99773,116.935007,Exact
+M4471,APE Coal Mine,Operating,PT Arthaco Prima Energy [100.0%],,150,-2.6465401,103.8908891,Approximate
+M4472,Apira Utama Coal Mine,Operating,PT Bayan Resources Tbk [99.0%]; small shareholder(s) [1.0%],,17.1,0.311082,116.1082087,Approximate
+M3924,APT Coal Mine,Operating,PT Kutai Bara Nusantara,1.5,40.61,-0.477526,116.10771,Approximate
+M3925,Arantiga Coal Mine,Mothballed,PT Bukit Sunur [100.0%],,,-3.747372,102.518424,Exact
+M3926,Ardi Utama Coal Mine,Mothballed,Ardi Utama [100.0%],,,-1.252334,116.571069,Approximate
+M3928,Arini Coal Mine,Operating,PT Persada Capital Investama [100.0%],0.44,38.9,-0.507132,117.334486,Exact
+M6719,Arjuna Coal Mine,Operating,CV Arjuna [100.0%],0.081,1.7,-0.7018093,115.2468037,Approximate
+M0701,Arkara Prathama Energi Mine,Operating,unknown [70.0%]; PT Arkara Wira Sanjaya [30.0%],1.2,17.57,0.587412,117.245648,Approximate
+M0657,Asam-Asam Coal Mine,Operating,unknown [30.0%]; PT Bumi Resources Tbk [70.0%],5.6,,-3.877627,115.110224,Exact
+M3930,Asia Multi Investama Coal Mine,Operating,PT Titan Mining Indonesia,0.32,46.53,-1.43871,102.62425,Exact
+M1479,Astaka Dodol Coal Mine,Mothballed,PT Astaka Dodol [100.0%],1.0,237,-2.583189,103.390531,Exact
+M3236,Astrindo Gita Mandiri Coal Mine,Operating,PT Astrindo Gita Mandiri [100.0%],0.008,1.29,-0.972965,100.475644,Exact
+M3931,ATM Coal Mine,Operating,PT Ithaca Resources,0.7,29.93,2.246306,117.345711,Exact
+M3932,ATU Coal Mine,Operating,CV Atap Tri Utama [100.0%],0.09,4.14,-0.65266,117.184209,Exact
+M3933,AUJS Coal Mine,Operating,PT Andalan Usaha Jaya Semesta [100.0%],0.13,75,-0.584626,114.794639,Approximate
+M3934,AWL Coal Mine,Mothballed,CV Ayu Wulan Lestari [100.0%],0.13,1.75,-0.409676,117.025059,Exact
+M3936,Bama Coal Mine,Operating,PT Bara Adhi Pratama [100.0%],0.14,6.13,-3.205447,101.825818,Exact
+M3237,Banjarsari Pribumi Coal Mine,Operating,PT Banjarsari Pribumi [100.0%],1.55,5.2,-3.656677,103.805509,Exact
+M6720,BAPC Coal Mine,Mothballed,Energy Earth PCL [100.0%],,50,0.3658396,116.9282993,Approximate
+M3937,Bara Batin Pratama Coal Mine,Operating,PT Bara Batin Pratama [100.0%],0.11,6.34,-1.792756,102.988805,Exact
+M3938,Bara Mahakam Coal Mine,Operating,CV Bara Mahakam [100.0%],0.02,1.12,-1.091515,116.928067,Exact
+M7209,Bara Tabang Coal Mine,Operating,PT Bayan Resources Tbk [90.0%],50.5,30,0.550906,116.126335,Exact
+M3939,Baramega Berkah Utama Coal Mine,Operating,PT Baramega Berkah Utama [100.0%],0.02,,-2.804023,115.377182,Approximate
+M3238,BAS Coal Mine,Operating,PT Titan Global Energy [51.0%]; unknown [49.0%],1.25,21.64,-3.366257,101.899088,Exact
+M4474,Batualam Selaras Coal Mine,Operating,PT Batualam Selaras [100.0%],0.6,81.4,-3.7326702,103.4006355,Approximate
+M7210,Batubara Kalimantan Coal Mine,Operating,Batubara Kalimanta [100.0%],0.3,9.16,-1.782466,115.24768,Exact
+M3942,Batubara Lahat Coal Mine,Operating,PT Batubara Lahat [100.0%],0.25,5,-3.801805,103.602764,Exact
+M6721,Batubara Selaras Sapta Mine,Operating,PT Batubara Selaras Sapta [100.0%],0.02,390,-1.721297,116.3411955,Approximate
+M0659,Batulicin Coal Mine,Operating,unknown [30.0%]; PT Bumi Resources Tbk [70.0%],6.3,0.43,-3.390450127,116.012668651323,Exact
+M1480,Baturona Adimulya Coal Mine,Operating,PT Ucoal Sumberdaya [100.0%],1.93,237,-2.622927,104.12848,Exact
+M3264,BAU Coal Mine,Operating,PT Bara Alam Utama [100.0%],2.93,7.99,-3.772116,103.629522,Exact
+M3943,BBA Coal Mine,Operating,PT Berau Bara Abadi [100.0%],0.77,23.78,2.122746,117.182445,Exact
+M3945,BBE Coal Mine,Operating,PT Bukit Baiduri Energi [100.0%],0.62,40.81,-0.427653,117.080463,Exact
+M3947,BBMM Coal Mine,Operating,PT Bumi Bara Makmur Mandiri [100.0%],0.54,1.99,-1.808359,102.889466,Exact
+M4341,BBP Coal Mine,Operating,PT Batubara Bandung Pratama [100.0%],0.24,14.25,-0.769734,117.068067,Exact
+M1481,BBPK Coal Mine,Operating,PT Bangun Banua Persada Kalimantan [100.0%],0.05,69.6,-3.136096,115.184676,Exact
+M3950,BBU Coal Mine,Mothballed,PT Bukit Bara Utama [100.0%],,,-6.570278,106.837958,Approximate
+M3239,BCMP Coal Mine,Operating,PT Baramega Citra Mulia Persada [100.0%],3.99,43.41,-3.226223,116.009892,Approximate
+M3951,BDA Coal Mine,Operating,PT Kalteng Energi [25.0%]; PT Mandiri Tambang Sentosa [75.0%],0.26,65.24,-1.329817,115.318005,Approximate
+M3952,BDMD Coal Mine,Operating,PT Mitrabara Adiperdana Tbk [100.0%],3.19,10.3,3.146529,116.486364,Exact
+M3953,BEB Coal Mine,Operating,CV Bumi Etam Bebaya [100.0%],0.06,0.93,1.081356,117.721897,Exact
+M3955,BEH Coal Mine,Operating,PT Borneo Emas Hitam [100.0%],0.13,10.02,-0.331836,117.042761,Exact
+M3956,BEI Coal Mine,Operating,PT Bangun Energy Indonesia [100.0%],0.2,1.66,-1.735791,102.964792,Exact
+M3957,BEK Coal Mine,Operating,Bara Energi Kaltim [100.0%],0.12,1.97,-0.543458,117.148208,Exact
+M3240,BEL Coal Mine,Operating,PT ABM Investama Tbk; Media Group,1.82,14.95,4.121573,96.202574,Approximate
+M3958,Bencoolen Coal Mine,Operating,PT Bencoolen Mining [100.0%],0.26,15.43,-3.16955,101.784223,Exact
+M3265,BEP Coal Mine,Operating,PT Batuah Energi Prima [100.0%],0.84,12.53,-0.787083,117.128815,Exact
+M4476,Berau Bara Energi Coal Mine,Operating,PT Andalan Satria Permai [100.0%],0.06,50,2.165199514,117.411577004157,Approximate
+M3960,Berkat Bersujud Coal Mine,Operating,PT Berkat Bersujud [100.0%],0.03,1.94,-3.775628,115.432277,Exact
+M3961,Berkat Bumi Persada Coal Mine,Operating,PT Berkat Bumi Persada [100.0%],0.0,46.77,-1.037907,114.751928,Exact
+M3962,Bersama Alam Sentosa Coal Mine,Operating,CV Bersama Alam Sentosa [100.0%],0.11,1.82,-3.961349,114.85165,Exact
+M3963,Betuah Coal Mine,Operating,CV Betuah [100.0%],0.04,1.41,-1.091171,116.929552,Exact
+M3241,BGG Coal Mine,Operating,PT Budi Gema Gempita [100.0%],2.23,15.24,-6.214305,106.831385,Approximate
+M0660,Bharinto Ekatama Coal Mine,Operating,PT Indo Tambangraya Megah Tbk [100.0%],8.5,173.11,-0.581028,115.706,Exact
+M3266,BIC Coal Mine,Operating,PT Belayan Internasional Coal [100.0%],1.01,17,-0.484809,117.116261,Approximate
+M1482,BIL Coal Mine,Operating,PT ABM Investama Tbk; Media Group,0.1,9.95,-4.0258,102.581836,Approximate
+M0662,Binungan Coal Mine,Operating,Sojitz Corp [10.0%]; PT Sinar Mas Group; small shareholder(s) [17.0%],15.3,,2.036798,117.45344,Exact
+M3267,BISM Coal Mine,Operating,PT Bina Insan Sukses Mandiri [100.0%],4.26,50,-0.486982,117.127228,Approximate
+M3966,BJL Coal Mine,Operating,PT Batubara Jambi Lestari [100.0%],0.07,2.9,-1.773937,103.466008,Exact
+M3967,BJPE Coal Mine,Operating,PT Bumi Jaya Prima Etam [100.0%],0.03,7.4,-0.429206,116.517112,Exact
+M3968,BJU Coal Mine,Operating,PT Bara Jaya Utama [100.0%],1.495,8.13,2.145819,117.399955,Exact
+M3242,BKL Coal Mine,Operating,PT PLN Batubara Investment [51.0%]; PT Atlas Resources Tbk [48.9%]; small shareholder(s),1.08,109.8,-3.01578,104.7827,Exact
+M3969,BKP Coal Mine,Operating,PT Harum Energy Tbk [100.0%],0.05,41.88,-1.122451,115.196754,Exact
+M3268,BKS Coal Mine,Operating,PT Bara Kumala Sakti [100.0%],0.99,21.17,-0.56483,117.00909,Exact
+M3269,BMB Block 2 Coal Mine,Operating,PT Binuang Mitra Bersama [100.0%],9.38,22.8,-3.15864,115.107243,Exact
+M7211,BMB Block 3 Coal Mine,Operating,PT Binuang Mitra Bersama [100.0%],,1.57,-3.157949,115.110192,Exact
+M3270,BMB Block 4 Coal Mine,Operating,PT Binuang Mitra Bersama [100.0%],0.29,5.39,-3.157949,115.110192,Exact
+M3271,BMB Coal Mine,Operating,PT Binuang Mitra Bersama [100.0%],0.08,5.4,-3.165361,115.103284,Exact
+M3970,BME Coal Mine,Operating,PT Bumi Merapi Energi [100.0%],0.08,19,-3.804478,103.645386,Exact
+M3971,BML Coal Mine,Operating,PT Bukit Menjangan Lestari [100.0%],0.09,26.57,-0.4266,116.84511,Exact
+M1422,BMP Coal Mine,Operating,PT Gunung Sewu Kapital [75.0%]; Cargill Tropical Palm Holdings Pte Ltd,1.003,193.4,-2.600776,104.122196,Exact
+M3973,BMR Coal Mine,Operating,PT Berkat Murah Rejeki [100.0%],0.05,1,-3.029859,115.168117,Exact
+M3974,BMS Coal Mine,Operating,PT Bara Manunggal Sakti [100.0%],0.1,4.43,-3.753054,103.544828,Exact
+M3975,BN Coal Mine,Operating,CV Berkat Nanda [100.0%],0.01,4.36,-0.599172,117.253054,Exact
+M3976,BNJM Coal Mine,Operating,PT Bangun Nusantara Jaya Makmur [100.0%],0.27,30.74,-2.032638,115.411496,Exact
+M3977,BNY Coal Mine,Operating,PT Bakti Nugraha Yuda [100.0%],0.26,55,-4.084291,104.176962,Exact
+M0661,Borneo Indobara Coal Mine,Operating,unknown [1.9%]; PT Golden Energy Mines Tbk [98.1%],42.14,241,-3.700239,115.559833,Approximate
+M3978,Borneo Prima Coal Mine,Operating,unknown; Kirkham Finance Ltd [28.5%],,47.98,0.099752,114.378722,Approximate
+M1483,BOS Coal Mine,Mothballed,PT Borneo Olah Sarana Sukses Tbk [100.0%],0.204,11.25,-0.421117,115.912302,Exact
+M3979,BPA Coal Mine,Operating,PT Bara Pramulya Abadi [100.0%],0.2,162,-1.98253,115.567363,Approximate
+M3980,BPAC Coal Mine,Operating,PT Bima Putra Abadi Citranusa [100.0%],0.41,2.86,-3.881,103.673,Exact
+M3981,BPEP Coal Mine,Operating,PT Bintang Prima Energy Pratama [100.0%],0.03,12.43,-0.794475,117.187878,Exact
+M3982,BPI Coal Mine,Operating,CV Bumi Paramasari Indo [100.0%],0.02,1,0.099369,114.378701,Exact
+M6694,BPM Coal Mine,Operating,PT Bara Prima Mandiri [100.0%],7.53,38.51,-1.8315611,114.6646531,Approximate
+M3983,BPP Coal Mine,Operating,PT Bara Prima Pratama [100.0%],0.57,20.13,-0.982319,102.754944,Exact
+M3985,BRASU Coal Mine,Operating,PT Baratama Rezeki Anugerah Sentosa Utama [100.0%],0.11,1.13,-1.616515,101.915912,Exact
+M3986,BRCM Coal Mine,Operating,PT Bukit Raya Coal Mining [100.0%],0.09,4.18,-0.998974,116.936164,Exact
+M0663,BRE Coal Mine,Operating,PT Tapin Suthra Berjaya [99.0%],9.68,20.96,-2.944753,115.225696,Exact
+M4478,Brian Anjat Sentosa Coal Mine,Operating,PT Bayan Resources Tbk [99.9%],,40.25,0.5760994965,116.0146047522,Approximate
+M4479,BSA Coal Mine,Operating,PT Borneo Surya Abadi [100.0%],0.2,0.94,-2.064566599,116.188934531104,Exact
+M3987,BSI Coal Mine,Operating,PT Bara Setiu Indonesia [100.0%],0.1,5.02,-1.739938,116.173833,Exact
+M1508,BSL Coal Mine,Operating,small shareholder(s) [5.3%]; PT Duta Sarana Internusa [94.7%],1.53,233,-2.609275,103.223175,Exact
+M3988,BSPC Coal Mine,Operating,unknown [0.7%]; PT MNC Energy Investments Tbk [99.3%],1.32,69,-2.245207,103.923008,Exact
+M3989,BSS Coal Mine,Operating,PT Benamakmur Selaras Sejahtera [100.0%],0.73,5.12,2.804081,117.426389,Exact
+M3243,BSSR Coal Mine,Operating,PT Baramulti Suksessarana Tbk [100.0%],5.55,24.59,-0.7275948525,117.043682726311,Exact
+M3991,BTU Coal Mine,Operating,PT Borneo Tala Utama [100.0%],0.05,8.11,-3.870066,115.191678,Approximate
+M3992,BU Coal Mine,Operating,CV Brian Utama [100.0%],0.03,1,-1.013091,117.012234,Exact
+M3993,Buana Bara Ekapratama Coal Mine,Operating,PT Buana Bara Ekapratama [100.0%],0.18,50,-2.165281,103.75315,Exact
+M3995,BUK Coal Mine,Operating,Berkat Usaha Karya [100.0%],0.01,1.53,-3.932697,114.886368,Exact
+M4480,Bukit Enim Energi Coal Mine,Operating,unknown; PT Alamtri Resources Indonesia Tbk [61.0%],,111.3,-3.6584998,103.7817287,Approximate
+M3996,Bukit Telunjuk Coal Mine,Operating,Bukit Telunjuk [100.0%],0.29,5,-3.728929,103.656101,Exact
+M3997,Bumbun Coal Project,Operating,PT Adaro Minerals Indonesia Tbk [100.0%],,249.88,0.224239,113.550687,Exact
+M1484,BUMD Coal Mine,Operating,Baramarta [100.0%],0.54,26.22,-3.419361,114.850714,Exact
+M0664,Bumi Barito Mineral Coal Mine,Operating,Cokal Ltd [60.0%]; unknown [40.0%],0.15,149.8,-0.370821,114.067904,Approximate
+M3998,Bumi Enggang Khatulistiwa Coal Mine,Operating,PT Bumi Enggang Khatulistiwa [100.0%],0.23,45.7,-0.041862,115.586492,Exact
+M4000,Bumi Petangis Coal Mine,Operating,PT Bumi Petangis [100.0%],0.6,47.52,-2.107771,116.187987,Exact
+M4001,Bunda Kandung Coal Mine,Operating,SMK Bunda Kandung [100.0%],0.05,39.3,-1.144884,114.681569,Exact
+M4002,BUP Coal Mine,Operating,Bumi Unggul Permai [100.0%],0.01,1.99,-1.453697,102.654601,Exact
+M0665,BUPR Coal Mine,Mothballed,Zhongzheng International Co Ltd [100.0%],,40,-1.724352,115.191323,Approximate
+M6722,Cahaya Alam Coal Mine,Operating,PT Bayan Resources Tbk [100.0%],,31.93,0.2836612,116.0969144,Approximate
+M0666,Cahaya Energi Mandiri Coal Mine,Operating,PT Cahaya Energi Mandiri [100.0%],,16.8,-0.542138,117.190729,Exact
+M4003,CAS Coal Mine,Operating,PT Cahaya Alam Sejahtera [100.0%],0.15,1.998,-3.219605,115.837929,Exact
+M4005,CBS Coal Mine,Operating,PT Cahaya Belawan Sejahtera [100.0%],0.01,1.83,-0.340196,117.287044,Exact
+M4006,CDE Coal Mine,Operating,PT Cakrawala Dinamika Energi [100.0%],0.94,20,-3.309597,101.958069,Exact
+M6723,CEP Coal Mine,Operating,PT Petrosea Tbk [100.0%],0.29,47.76,-0.022482,115.6240883,Approximate
+M4008,CG Coal Mine,Operating,PT Candra Gemilang [100.0%],0.05,20.96,-2.115915,116.053043,Exact
+M4009,Ciracap Sumber Prima Coal Mine,Operating,PT Ciracap Sumber Prima [100.0%],0.02,58.35,-2.052439,115.603827,Exact
+M4010,Citra Coal Mine,Operating,Citra [100.0%],0.17,2.43,-0.764205,117.131503,Approximate
+M4011,CJP Coal Mine,Operating,CV Crista Jaya Perkasa [100.0%],0.03,9.73,-1.682062,103.690502,Exact
+M4012,CKT Coal Mine,Operating,PT Cipta Karya Tani [100.0%],0.02,1,-0.902728,116.897185,Exact
+M4013,CPP Coal Mine,Operating,Cinta Puri Pratama [100.0%],0.28,13.23,-3.233158,114.989603,Exact
+M6725,CSMP Coal Mine,Operating,PT Makmur Perkasa,,50.52,-1.2163082,115.0947825,Approximate
+M1486,CTSP Coal Mine,Operating,PT Aneka Tambang Tbk,0.21,1.99,-1.968396,103.007487,Exact
+M4021,Damanka Coal Mine,Operating,PT Damanka Prima [100.0%],,49.23,0.591203,117.489121,Exact
+M4016,DAS Coal Mine,Operating,PT Ever Pioneer,0.59,3.57,-3.754362,103.61721,Exact
+M4017,DBK Coal Mine,Operating,PT Petrindo Jaya Kreasi Tbk [65.0%],,148,-0.27008,114.498966,Approximate
+M4018,DBS Coal Mine,Operating,PT Daya Bambu Sejahtera [100.0%],0.71,35.49,-1.449982,102.688243,Exact
+M4019,DBU Coal Mine,Operating,PT Duta Bara Utama [100.0%],0.02,20,-3.656439,103.809545,Exact
+M0667,DGL Coal Mine,Operating,PT Dwi Guna Laksana Tbk [100.0%],4.12,4.13,-3.943623,114.855295,Approximate
+M3272,Dizamatra Powerindo Coal Mine,Operating,PT Priamanaya Djan International,1.81,9.71,-3.753965,103.636648,Exact
+M4020,DKB Coal Mine,Operating,PT Atlas Resources Tbk [100.0%],,48.64,-0.405231,115.628599,Approximate
+M4022,DMP Coal Mine,Operating,PT Black Diamond Resources Tbk [99.1%],0.0,48.83,-0.998738,113.88445,Exact
+M4023,DMS Coal Mine,Mothballed,PT Daya Mitra Sejati [100.0%],0.69,1.5,-3.236444,115.029654,Exact
+M4026,DPS Coal Mine,Mothballed,PT Delapan Paser Sejahtera [100.0%],,31.01,-1.691236,116.187533,Approximate
+M4027,DRP Coal Mine,Operating,PT Dianrana Petrojasa [100.0%],0.204,9.94,-3.723462,103.558414,Exact
+M4028,DSAS Coal Mine,Operating,PT Dasrat Sarana Arang Sejati [100.0%],0.06,1.25,-0.620666,100.786125,Exact
+M4029,DTKB Coal Mine,Operating,PT Daya Taka Kreasi Bersama [100.0%],0.02,3.33,0.521002,115.806053,Approximate
+M4483,DTSA Coal Mine,Operating,PT Duta Tambang Sumber Alam [100.0%],1.1,26.76,4.3848726,117.2368766,Approximate
+M4030,DUM Coal Mine,Operating,PT Dunia Usaha Maju [100.0%],0.39,11.92,-0.346142,117.203438,Exact
+M6728,Duta Sejahtera Mine,Operating,unknown [40.0%]; PT United Tractors Tbk [60.0%],,49.12,-0.4623897,114.9026585,Approximate
+M4031,Dutadharma Utama Coal Mine,Operating,PT Dutadharma Utama [100.0%],0.42,7.2497,-3.786229,115.31744,Exact
+M4032,Dwi Ghita Karya Mandiri Coal Mine,Operating,PT Dwi Ghita Karay Mandiri [100.0%],0.0,1.95,-1.071146,102.152595,Approximate
+M6763,EAB Coal Mine,Operating,PT Energi Amzal Bersama [100.0%],,37.5,-0.4270516,115.6817393,Approximate
+M4033,EBA Coal Mine,Operating,PT Energitama Bumi Arum [100.0%],0.02,48,-0.984143,114.931117,Exact
+M4034,EBJM Coal Mine,Operating,PT Energi Bumi Jaya Mandiri [100.0%],0.01,1.52,-2.807741,115.379499,Approximate
+M3244,EBL Coal Mine,Operating,PT Energi Batubara Lestari [100.0%],2.5,18.95,-2.95744,115.151507,Exact
+M4035,EBT Coal Mine,Operating,PT Energi Bumi Tapin [100.0%],0.03,1.99,-3.052748,115.163725,Exact
+M4036,ECI Coal Mine,Mothballed,PT Energi Cahaya Industritama [100.0%],0.48,19.77,-0.606803,117.248693,Approximate
+M1420,EEI Coal Mine,Operating,PT Exploitasi Energi Indonesia Tbk [100.0%],,4.99,-3.863435,115.194243,Exact
+M4037,EEM Coal Mine,Operating,PT Era Energi Mandiri [100.0%],0.32,14,-3.889,103.581,Approximate
+M4484,EIBP Coal Mine,Mothballed,unknown [0.7%]; PT MNC Energy Investments Tbk [99.3%],,136,-2.3449042,104.066637,Approximate
+M4038,Ekasatya Yanatama Coal Mine,Operating,PT Ekasatya Yanatama [100.0%],,55.87,-3.07823,115.831443,Approximate
+M4039,Elynda Jaya Coal Mine,Operating,Elynda Jaya (Semboja) [100%],0.12,1,0.77882,117.516551,Approximate
+M1488,Fajar Mineral Alami International Coal Mine,Mothballed,Smart Alliance Ltd [25.0%]; Oceanpro Investments Ltd [25.0%],0.24,7.49,-3.335555,115.666774,Exact
+M3245,FKP Coal Mine,Operating,PT Bayan Resources Tbk [100.0%],2.2,127.1,-0.292828,115.887316,Approximate
+M4042,FMP Coal Mine,Mothballed,PT Makmur Perkasa,,54.44,-0.926017,114.880952,Approximate
+M4043,FRI Coal Mine,Mothballed,PT Fontana Resources Indonesia [100.0%],0.47,66.6,-1.085345,114.926158,Exact
+M6730,FSP Coal Mine,Operating,PT Bayan Resources Tbk [90.0%],9.96,37.75,0.4385802,116.1332567,Approximate
+M4044,Gajah Mada Coal Mine,Mothballed,KUD Gajah Mada [100.0%],2.99,6.86,-3.23697,116.013122,Exact
+M0670,GAM Coal Mine,Operating,LX International Corp [60.0%]; unknown [40.0%],12.45,106,1.142666,117.873624,Exact
+M4045,Ganda Alam Timur Coal Mine,Mothballed,PT Ganda Alam Timur [100.0%],,,1.063042,117.677911,Exact
+M1489,GBP Coal Mine,Operating,PT Bayan Resources Tbk [88.3%],0.3,240.55,-0.577729,116.027835,Exact
+M4046,GBR Coal Mine,Mothballed,PT Global Borneo Resources [100.0%],0.02,1.79,-3.469532,115.584255,Exact
+M3246,GBU Coal Mine,Operating,PT Batu Kaya Berkat [74.8%]; PT Black Diamond Energy [25.2%],1.2,53.5,-0.408133,115.735322,Exact
+M4047,GCFP Coal Mine,Mothballed,PT Garuda Chindo Fatahillah Perkasa [100.0%],,62.18,-0.782117,115.184893,Approximate
+M4048,GCM Coal Mine,Operating,PT Garuda Chindo Makmur [100.0%],,99.92,-1.140454,115.029658,Approximate
+M4050,GDM Coal Mine,Operating,PT Gerbang Daya Mandiri [100.0%],0.43,17.58,0.076535,115.966728,Approximate
+M4049,GIE Coal Mine,Operating,PT Globalindo Inti Energi [100.0%],0.09,33.95,-0.796015,117.2007,Exact
+M4486,GME Coal Mine,Operating,PT Global Multi Energi [100.0%],,17.58,-1.8539305,115.4042185,Approximate
+M3247,Golden Great Borneo Coal Mine,Operating,PT Golden Great Borneo [100.0%],2.01,19.48,-3.701838,103.699957,Exact
+M4487,Gorby Energy Coal Mine,Operating,unknown [20.0%]; PT Atlas Resources Tbk [80.0%],0.84,49.9,-2.3449042,104.066637,Approximate
+M1490,GPB Coal Mine,Operating,PT Kutai Bara Nusantara [100.0%],1.07,32.05,0.370887,116.136031,Exact
+M2451,GPK Coal Mine,Operating,unknown; PT Indo Tambangraya Megah Tbk [66.5%]; small shareholder(s) [3.5%],1.09,50.6,-0.150391,115.901018,Exact
+M1491,GPU Coal Mine,Operating,unknown [30.2%]; PT Atlas Resources Tbk [69.8%],2.06,43.95,-2.507868,103.1542,Exact
+M4488,GTB Coal Mine,Operating,PT Garda Tujuh Buana Tbk [100.0%],1.87,7.1,3.57734043,117.786824372513,Exact
+M4052,Gunung Sambung Coal Mine,Mothballed,Gunung Sambung [100.0%],0.1,0.9065,-3.239378,115.150065,Exact
+M4489,Gurimbang Coal Mine,Operating,Sojitz Corp [10.0%]; PT Sinar Mas Group; small shareholder(s) [17.0%],5.1,,2.179380496,117.582190413116,Approximate
+M4053,HAA Coal Mine,Operating,PT Hamparan Anugrah Abadi [100.0%],0.15,38.25,2.058947,117.143789,Exact
+M4054,Hamparan Mulya Coal Mine,Operating,PT Hamparan Mulya [100.0%],0.58,42.98,-1.028895,115.044303,Exact
+M4055,Harindo Wahana Coal Mine,Operating,PT Harindo Wahana [100.0%],0.08,51.01,-0.099246,116.834259,Approximate
+M1492,Hasil Bumi Persada Coal Mine,Operating,PT Hasil Bumi Persada [100.0%],0.6,,-4.693093,122.876195,Approximate
+M3274,Haswi Kencana Indah Coal Mine,Operating,PT Haswi Kencana Indah [100.0%],0.17,12.89,-1.616782,103.586325,Approximate
+M4490,HEB Coal Mine,Operating,PT Hanson Energy Baturaja [100.0%],,149.9,-4.050971679,104.191067035206,Approximate
+M4056,HHI Coal Mine,Mothballed,CV Hidup Hidayah Ilahi [100.0%],0.17,0.58,-3.469721,115.582509,Exact
+M4057,Hirzan Raya Coal Mine,Mothballed,CV Hirzan Raya [100.0%],0.61,1.72,-3.250428,114.974036,Exact
+M4058,IBAP Coal Mine,Operating,PT Inti Baratama Anugerah Prima [100.0%],0.02,1.45,-1.58728,101.943946,Exact
+M4059,IBN Coal Mine,Operating,PT Inti Bara Nusalima [100.0%],0.4,10,-1.867,103.08,Exact
+M0671,IBP Coal Mine,Operating,PT Resource Alam Indonesia Tbk [100.0%]; small shareholder(s),5.92,7.49,-0.320587,117.084636,Approximate
+M4491,IBPE Coal Mine,Operating,unknown [0.7%]; PT MNC Energy Investments Tbk [99.3%],0.66,150,-2.5922563,104.1072369,Approximate
+M4060,IKJ Coal Mine,Operating,PT Indomas Karya Jaya [100.0%],0.0,1.59,-0.796489,117.090409,Exact
+M4061,IKM Coal Mine,Mothballed,CV Intan Karya Mandiri [100.0%],0.46,1.94,-3.227966,115.020082,Exact
+M4062,IMM Coal Mine,Mothballed,PT Indomarta Multi Mining [100.0%],0.33,10.37,-3.212761,115.036047,Exact
+M0672,Indexim Coalindo Coal Mine,Operating,PT Indexim Coalindo [100.0%],21.85,240,0.894663,117.80553,Exact
+M3685,Indo Bara Pratama Coal Mine,Operating,PT Indo Bara Pratama [100.0%],1.88,27,-0.381553,117.268169,Approximate
+M0673,Indominco Mandiri Coal Mine,Operating,PT Indo Tambangraya Megah Tbk [100.0%],7.35,241,0.145964,117.291968,Exact
+M1509,Indomining Coal Mine,Operating,PT TBS Energi Utama Tbk [100.0%],0.47,7,-0.664038,117.257289,Exact
+M4064,Injatama Coal Mine,Mothballed,PT Injatama [100.0%],0.31,60,-3.381209,101.827677,Exact
+M4065,Inti Bara Perdana Coal Mine,Operating,PT Inti Bara Perdana [100.0%],0.49,8.92,-3.84818,102.314314,Approximate
+M6731,Intitirta Primasakti Coal Mine,Operating,PT Duta Pertiwi Nusantara Tbk [35.4%]; PT Sriwijaya Resources [55.9%],,249.98,-2.3853404,103.7205239,Approximate
+M4066,IPC Coal Mine,Operating,PT Bukit Asam Tbk [51.0%]; PT Mega Raya Kusuma [49.0%],0.87,32.38,-0.678265,117.140294,Exact
+M4067,IRS Coal Mine,Operating,PT Indonesia Riau Sri Avantika [100.0%],0.03,8.239,-3.213312,101.822441,Exact
+M1493,ISR Coal Mine,Operating,PT Interex Sacra Raya [100.0%],0.08,156.5,-2.175661,115.545327,Exact
+M3248,Jambi Prima Coal Mine,Operating,PT Batubara Global Energy [60.0%]; PT Indobagus Energy [40.0%],1.7,10,-1.652267,103.5713,Exact
+M0674,Jangkar Prima Coal Mine,Operating,Bajaj Hindusthan (Singapore) Pte Ltd [99.9%],,41,-2.252444,111.540529,Approximate
+M1368,JBG Coal Mine,Operating,PT Indo Tambangraya Megah Tbk [100.0%],0.18,48.83,-3.978889,114.967228,Exact
+M4070,JDM Coal Mine,Operating,Jembatan Dua Mandiri [100.0%],0.0,1,-1.827354,115.239067,Exact
+M0675,Jembayan Coal Mine,Operating,PT Astrindo Nusantara Infrastruktur Tbk,5.88,70,-0.196807,117.132998,Exact
+M4071,JMS Coal Mine,Operating,Jasa Mandiri Sejahtera [100.0%],0.34,0.99,-0.319903,117.228723,Exact
+M3275,Jongkang I Coal Mine,Operating,CV Karya Putra Bersama [100.0%],0.12,1,-0.503249,117.046164,Exact
+M4073,JP Coal Mine,Operating,PT Jaya Prima [100.0%],0.11,1.62,-1.002903,116.956741,Exact
+M4074,KAI Coal Mine,Operating,PT Kurnia Alam Investama [100.0%],0.06,1.99,-1.806293,102.895897,Exact
+M4075,Kaltim Global Coal Mine,Operating,PT Kaltim Global [100.0%],0.81,9.21,-3.141075,101.739834,Exact
+M3249,Kaltim Jaya Bara Coal Mine,Operating,PT Kaltim Jaya Bara [100.0%],1.57,50,2.086082,117.318843,Exact
+M6732,Kaltim Mineral Coal Mine,Operating,unknown [25.0%]; PT Resource Alam Indonesia Tbk [75.0%],,100,1.4160853,116.382851,Approximate
+M4077,Kartika Selabumi Coal Mine,Operating,PT Kartika Selabumi Mining [100.0%],0.88,150,-0.299984,116.598569,Exact
+M4079,Karya Silvi Coal Mine,Operating,PT Karya Silvi [100.0%],0.07,7.02,-2.035632,116.252487,Exact
+M4080,KB Coal Mine,Operating,PT Kaltim Batumanunggal [100.0%],0.41,10,-0.797,117.100946,Exact
+M1510,KBB Coal Mine,Operating,CircleOne Consulting Co Ltd [90.0%]; small shareholder(s) [10.0%],1.45,154.2,-2.616597,102.780025,Approximate
+M4082,KBU Coal Mine,Operating,PT Kapuas Bara Utama [100.0%],0.3,50,-1.054812,114.24076,Exact
+M1511,KCM Coal Mine,Operating,PT United Tractors Tbk [100.0%],0.12,46.28,-3.311336,114.56699,Exact
+M4084,KD Coal Mine,Operating,Karya Desa [100.0%],0.36,0.99,-0.717714,117.085021,Exact
+M4085,Kedap Sayaaq Coal Mine,Mothballed,Korea Electric Power Corp [10.0%]; unknown [90.0%],0.47,50,-0.703476,116.966095,Approximate
+M1419,KEL Coal Mine,Operating,small shareholder(s) [5.5%]; MDJ Oil Trading Ltd [34.4%]; Mercuria Esop Ltd [20.3%]; Mercuria Energy Group Trustco Ltd [13.4%]; CCPC (Hong Kong) Ltd [12.0%]; Jankilevitsch Trust [7.2%]; Smolokowski Foundation [7.2%],1.4,62.61,-2.597793,115.971605,Exact
+M1512,Kendilo Coal Indonesia Coal Mine,Operating,BHP Group Ltd,1.2,19.89,-1.961112,115.868493,Approximate
+M4086,KGB Coal Mine,Operating,PT Exploitasi Energi Indonesia Tbk [99.9%],,,-2.914226,115.951046,Approximate
+M4087,KGLR Coal Mine,Operating,PT Karya Gemilang Limpah Rejeki [100.0%],0.12,25.92,-1.984282,115.339107,Exact
+M4089,KIM Coal Mine,Operating,PT Golden Energy Mines Tbk [100.0%],2.45,1.99,-1.401951,101.760224,Exact
+M4091,KKA Coal Mine,Operating,PT Kasih Karya Agung [100.0%],0.07,5.75,-3.789549,103.683045,Exact
+M4092,KKE Coal Mine,Operating,CV Kutai Kumala Energy [100.0%],0.28,,-0.143191,117.240753,Approximate
+M4093,KMB Coal Mine,Operating,PT Param Mitra Coal Movers [100.0%],0.41,5.45,-0.668618,117.183286,Exact
+M3250,KMIA Coal Mine,Operating,PT Khotai Makmur Insan Abadi [100.0%],1.4,27.48,-0.424481,117.08217,Exact
+M4094,Koetaindo Coal Mine,Operating,PT Koetaindo [100.0%],0.06,18.16,-0.283065,116.777028,Exact
+M4095,Komunitas Bangun Bersama Coal Mine,Operating,PT Komunitas Bangun Bersama [100.0%],0.82,19.03,-0.727375,117.082296,Exact
+M3251,KPB Coal Mine,Operating,Mercator Ltd; unknown,2.33,9.14,-0.755698,117.055914,Exact
+M0678,KPC Operation Coal Mine,Operating,Tata Power Company Ltd [30.0%]; PT Bumi Resources Tbk [51.0%]; Mountain Netherlands Investments BV [19.0%],53.5,615,0.823979,117.599032,Exact
+M4096,KRA Coal Mine,Operating,PT Astrindo Nusantara Infrastruktur Tbk [96.0%],0.22,24.79,-0.228293,117.11568,Exact
+M3276,KRU Coal Mine,Operating,natural person(s) [48.0%]; Highland Fund,0.53,9.846,-6.172984,106.809191,Approximate
+M4098,KUP Coal Mine,Operating,unknown [49.5%]; PT Harum Energy Tbk [50.5%],0.26,26.62,-0.065957,117.198212,Exact
+M3253,Kutai Coal Mine,Operating,PT TBS Energi Utama Tbk,3.42,68.92,-0.763911,117.131417,Exact
+M4099,La Tahzan Coal Mine,Operating,La Tahzan [100.0%],0.21,4.97,-0.358032,117.075204,Exact
+M4494,Lahai Coal Mine,Operating,PT Adaro Minerals Indonesia Tbk [100.0%],0.28,466.2,-0.7875133,115.0998452,Approximate
+M0709,Lanna Harita Coal Mine,Operating,Lanna Resources PCL [55.0%]; unknown,3.5,146.9,-0.408137,117.258252,Exact
+M0679,Lati Coal Mine,Operating,Sojitz Corp [10.0%]; PT Sinar Mas Group; small shareholder(s) [17.0%],11.5,,2.219299,117.604699,Exact
+M0680,LCP Coal Mine,Operating,PT Lestari Cipta Persada [100.0%],2.83,0.24,-3.422497,116.0001,Approximate
+M4100,Lembuswana Perkasa Coal Mine,Operating,PT Lembuswana Perkasa [100.0%],0.51,18.51,-0.950886,117.016283,Exact
+M4101,Lestari Coal Mine,Operating,Lestari [100.0%],0.09,1.5,-3.424221,115.494102,Approximate
+M3277,LIM Coal Mine,Operating,Adani Enterprises Ltd [99.2%]; small shareholder(s) [0.8%],3.46,24.14,3.518469,117.849083,Exact
+M4102,Limbuh Coal Mine,Mothballed,Limbuh [100.0%],0.002,12.09,-0.483204,117.193775,Exact
+M4495,Loa Haur Coal Mine,Operating,unknown [40.0%]; PT Resource Alam Indonesia Tbk [60.0%],,48.1,-0.0366864,113.8412436,Approximate
+M3254,LSA Coal Mine,Operating,unknown [25.0%]; PT Alamtri Resources Indonesia Tbk [75.0%],3.9,25,-2.354545,115.604525,Exact
+M4496,Lumpo Coal Mine,Operating,PT Lumpo [100.0%],,9.2,-1.2613079,100.5581039,Approximate
+M4103,Luon Coal Project,Operating,PT Adaro Minerals Indonesia Tbk [100.0%],,249.88,-0.281591,114.740058,Approximate
+M4104,Mada Perkasa Coal Mine,Operating,CV Mada Perkasa [100.0%],0.05,4.96,-0.402234,117.124358,Exact
+M4105,Madani Citra Mandiri Coal Mine,Operating,PT Madani Citra Mandiri [100.0%],0.03,50,0.264755,115.872831,Exact
+M4106,Madhucon Pasir Makmur Coal Mine,Operating,PT Madhucon Pasir Makmur [100.0%],0.05,1.4,-1.750475,116.061157,Exact
+M4108,Makmur Coal Mine,Operating,Makmur [100.0%],0.7,0.77,-3.0212597,115.1747472,Exact
+M4109,Mandiri Jaya Makmur Coal Mine,Operating,PT Mandiri Jaya Makmur [100.0%],0.0,1.97,-1.994301,115.152642,Exact
+M4111,Manggala Alam Lestari Coal Mine,Operating,PT Dian Swastatika Sentosa Tbk [100.0%],1.36,46,-2.209626,103.757125,Approximate
+M0681,Mantimin Coal Mine,Operating,PT Bangun Asia Persada [95.0%],0.51,39.44,-2.610055,115.525971,Approximate
+M4112,Marga Perkasa Coal Mine,Operating,PT Marga Perkasa [100.0%],0.15,17.2,-2.049936,102.898302,Exact
+M4113,Marlin Serantau Alam Coal Mine,Operating,PT Marlin Serantau Alam [100.0%],0.04,5,-2.123374,102.969225,Exact
+M4342,MAS Coal Mine,Operating,PT Bara Jaya Internasional Tbk [100.0%],0.58,32.74,2.082747,117.350799,Approximate
+M4114,Maslapita Coal Mine,Operating,PT Maslapita [100.0%],0.06,10.01,-1.969212,115.386925,Exact
+M4117,MEC Coal Mine,Operating,PT Mutiara Etam Coal [100.0%],0.76,5.46,-0.619157,117.217779,Exact
+M4118,Mega Multi Energi Coal Mine,Operating,PT Mega Multi Energi [100.0%],0.7,50,-1.083306,115.101997,Exact
+M4119,Megah Mulia Persada Jaya Coal Mine,Operating,PT Megah Mulia Persada Jaya [100.0%],0.88,1,-3.761077,115.335875,Exact
+M4120,Megaprima Persada Coal Mine,Operating,LX International Corp [75.0%]; unknown [25.0%],0.105,10.14,-0.536109,116.295368,Approximate
+M3257,MGM Coal Mine,Operating,PT Marunda Graha Mineral [100.0%],2.04,52.04,-0.586256,114.790889,Exact
+M0682,MHU Coal Mine,Operating,Private Resources Pty Ltd [40.0%]; PT Pakarti Putra Sang Fajar [60.0%],10.8,304,-0.534905,117.032835,Exact
+M0683,Mifa Bersaudara Coal Mine,Operating,PT ABM Investama Tbk [70.0%]; Media Group [30.0%],6.97,31,4.202094,96.236746,Exact
+M3278,Minemex Indonesia Coal Mine,Operating,Thriveni Earthmovers Pvt Ltd,1.25,37,-2.019079,102.989665,Exact
+M0684,MIP Adaro Coal Mine,Operating,unknown [25.0%]; PT Alamtri Resources Indonesia Tbk [75.0%],5.22,20,-3.800844,103.40783,Approximate
+M0685,MIP Coal Mine,Operating,PT Prima Andalan Mandiri Tbk [100.0%],10.08,92.4,3.290274,117.608774,Approximate
+M4123,Mitra Energi Agung Coal Mine,Mothballed,PT Indika Energy Tbk [60.0%],,,0.579799,116.52244,Approximate
+M4124,MJA Coal Mine,Operating,PT Mitra Jaya Abadi Bersama [100.0%],0.16,1.98,-3.500985,115.587486,Approximate
+M1513,MMC Coal Mine,Operating,PT Mandira Mitra Coalindo [100.0%],0.25,20,-0.316037,117.379087,Approximate
+M1369,MME Coal Mine,Operating,Electricity Generating PCL [40.0%]; unknown [60.0%],2.2,15.87,-3.813524,103.810142,Exact
+M1475,MMI Coal Mine,Operating,PT Merge Mining Industri [100.0%],,11.707,-3.172512,115.268174,Exact
+M3279,MNM Coal Mine,Mothballed,Adani Enterprises Ltd [99.2%]; small shareholder(s) [0.8%],0.02,,3.214686,117.05607,Approximate
+M4126,MPK Coal Mine,Operating,PT Mulia Persada Kartanegara [100.0%],0.1,50,0.146114,117.291543,Exact
+M0710,MPP Coal Mine,Operating,LX International Corp [75.0%]; unknown [25.0%],0.01,10.14,-0.544257,117.024437,Exact
+M3258,MSA Coal Mine,Operating,PT Multi Sarana Avindo [100.0%],2.78,40.51,-1.242208,116.878597,Approximate
+M0711,MSJ Coal Mine,Operating,unknown [20.0%]; PT Harum Energy Tbk [80.0%],5.8,203.8,-0.496832,117.229117,Approximate
+M4127,MSTB Coal Mine,Operating,PT Mitra Setia Tanah Bumbu [100.0%],0.43,13.4,-3.47739,115.587472,Exact
+M3259,MTU Coal Mine,Operating,PT Petrindo Jaya Kreasi Tbk [100.0%],1.5,249.7,-1.637721,115.213094,Exact
+M1494,Muara Alam Sejahtera Coal Mine,Operating,PT Muara Alam Sejahtera [100.0%],1.47,17.45,-3.751454,103.665651,Exact
+M3260,Musi Prima Coal Mine,Operating,PT Musi Prima Coal [100.0%],2.1,44.42,-3.400911,104.130741,Approximate
+M1495,NAL Coal Mine,Mothballed,PT Nusa Alam Lestari [100.0%],0.12,0.942,-2.945474,115.224,Approximate
+M3280,Nan Riang Coal Mine,Operating,PT Nan Riang [100.0%],0.23,9.66,-1.794541,103.09024,Exact
+M4128,NBC Coal Mine,Operating,PT Nusantara Berau Coal [100.0%],1.8,20,2.274559,117.336434,Exact
+M4129,NBL Coal Mine,Operating,PT Nantoy Bara Lestari [100.0%],0.03,18.15,-0.894334,114.627259,Exact
+M1496,NCI Coal Mine,Operating,unknown [49.0%]; PT MNC Energy Investments Tbk [51.0%],0.24,20.03,-0.635,117.190038,Exact
+M4497,Nirmala Coal Nusantara Coal Mine,Operating,PT Nagata Dinamika Hidro Pongko [70.0%]; PT Energi Murni Kencana [30.0%],,32,4.1704928,96.1410778,Approximate
+M4130,Nurul Hijrah Coal Mine,Mothballed,Nurul Hijrah [100.0%],0.13,0.72,-3.81726,114.999592,Exact
+M4131,Padang Anugerah Coal Mine,Operating,PT Bumi Alam Sejahtera [100.0%],,40.19,-1.007068,115.101502,Exact
+M4132,Padang Mulia Coal Mine,Operating,PT Bumi Alam Sejahtera [100.0%],0.06,24.34,-1.828954,115.246142,Exact
+M6736,Pagun Taka Mine,Operating,PT Pagun Taka [100.0%],,23.37,-0.9650195,114.6282591,Approximate
+M1498,Parambahan Coal Mine,Operating,Allied Queensland Coalfields Pty Ltd; PT Mitra Abadi Sakti [20.0%],0.31,4.27,-0.609505,100.777044,Exact
+M0688,Pasir Coal Mine,Operating,Samchully Co Ltd; PT Indika Energy Tbk [90.2%]; small shareholder(s) [0.8%],30.1,339,-1.890937,115.871586,Exact
+M4134,PBB Coal Mine,Mothballed,CV Perintis Bara Bersaudara [100.0%],0.03,18.64,-3.250506,114.974351,Exact
+M4135,PBSM Coal Mine,Operating,Pertambangan Bara Sumber Makmur [100.0%],0.02,0.88,-0.454605,117.067247,Exact
+M0689,PCS Coal Mine,Operating,unknown [25.0%]; PT Alamtri Resources Indonesia Tbk [75.0%],,25,-6.175735,106.884179,Exact
+M6739,PEB Coal Mine,Operating,PT Bumi Resources Tbk [100.0%],,178.4,-4.045008,103.6070815,Approximate
+M4138,Pengembangan Investasi Riau Coal Mine,Operating,PT Pengembangan Investasi Riau [100.0%],0.18,17.5,-0.608176,101.910508,Exact
+M4139,Perkasa Energi Coal Mine,Operating,PT Perkasa Energy [100.0%],0.19,36,3.091164,117.215092,Exact
+M4141,PGU Coal Mine,Operating,PT Pacific Global Utama [100.0%],0.71,15,-3.812992,103.755139,Exact
+M4142,PHI Coal Mine,Operating,CV Permata Hitam Indah [100.0%],0.06,1,-0.756075,117.230045,Exact
+M4143,PI Coal Mine,Operating,PT Pada Idi [100.0%],0.29,50,-0.729576,114.959084,Exact
+M0690,PIK Coal Mine,Operating,PT Antareja Mahada Makmur [100.0%],1.51,190.5,0.788681,117.678449,Exact
+M4144,PIR Coal Mine,Operating,PT Pacific Samudra Perkasa,0.08,40.74,-1.451933,115.167834,Exact
+M4145,PIS Coal Mine,Operating,PT Permata Indah Sinergi [100.0%],0.04,35.31,-0.649985,114.979757,Exact
+M6740,PJU Coal Mine,Operating,PT United Tractors Tbk [60.0%]; PT Borneo Berkat Sentosa; Borneo Prima Pte Ltd,,48,-1.1609978,114.2198596,Approximate
+M4146,PK Coal Mine,Operating,KUD Padat Karya [100.0%],0.14,0.26,-0.717132,117.079032,Exact
+M4499,PKN Coal Mines,Operating,Lanna Resources PCL [10.0%]; PT Energi Nusa Mandiri; PT Citra Duta Jaya Makmur,6.0,218.75,2.9037,116.9853,Approximate
+M4147,PM Coal Mine,Mothballed,Prima Mandiri [100.0%],0.02,0.6,-0.763936,117.230727,Exact
+M4148,PMC Coal Mine,Operating,unknown [0.7%]; PT MNC Energy Investments Tbk [99.3%],2.4,29.47,-2.540082,104.132646,Exact
+M4149,PMM Coal Mine,Operating,Koperasi Putra Mahakam Mandiri [100.0%],0.13,1,-0.455881,117.228025,Exact
+M4150,PMSS Coal Mine,Operating,PT Prima Mulia Sarana Sejahtera [100.0%],0.43,42,-3.819281,103.75206,Exact
+M4151,PMT Coal Mine,Operating,Pertambangan Mupakat Taka [100.0%],0.03,0.96,-1.754914,115.384076,Exact
+M0713,PMU Coal Mine,Mothballed,PT Perdana Maju Utama [100.0%],0.05,47,-0.865944,117.15056,Exact
+M4152,Praharana Muda Parama Coal Mine,Operating,PT Praharana Muda Parama [100.0%],,,-3.248536,115.693942,Exact
+M4500,Pratama Bersama Coal Mine,Operating,unknown [67.2%]; PT Borneo Olah Sarana Sukses Tbk [32.8%],0.08,42.1,-0.4401282,115.8414864,Approximate
+M4501,Prima Perkasa Abadi Coal Mine,Operating,PT Harner,,2,-2.1252897,101.0622674,Approximate
+M6741,Primaraya Energi Coal Mine,Mothballed,unknown [0.7%]; PT MNC Energy Investments Tbk [99.3%],,44.24,-2.4045497,103.6367531,Approximate
+M4502,PSA Coal Mine,Mothballed,PT Pancaran Surya Abadi [100.0%],0.41,9.91,-0.3390394,117.3844087,Approximate
+M6742,PSB Coal Mine,Operating,PT Pratama Sumber Bumibara [100.0%],0.186,36.12,1.9570111,117.2218307,Approximate
+M4153,PSPN Coal Mine,Operating,Putri Surya Pratama Natural [100.0%],0.03,0.3883,-0.614136,100.765738,Exact
+M0691,PTBA Coal Mines,Operating,PT Bukit Asam Tbk [100.0%],41.75,656.32,-3.739981,103.768323,Exact
+M4154,PTDN Coal Mine,Operating,PT United Tractors Tbk [60.0%],,49.99,-0.958849,115.093892,Exact
+M0692,PTKR Coal Mine,Operating,Taurus Resources No. 2 BV [51.0%],,42.58,-0.867972,112.588726,Approximate
+M0693,Putri Ahdadia Coal Mine,Operating,PT Putri Ahdadia [100.0%],,2,-3.826105,115.000448,Approximate
+M4155,PW Coal Mine,Operating,PT Pasir Walannae [100.0%],0.0,1.82,-4.656673,119.936723,Exact
+M6745,RBT Coal Mine,Operating,unknown [5.0%]; Kitty Hawk Natural Resources Pte Ltd [95.0%],0.05,11.79,-2.0869801,115.1042666,Approximate
+M4157,RDU Coal Mine,Operating,CV Rizky Dwi Utama [100.0%],0.17,0.89,-3.943656,114.882667,Exact
+M0694,REM Coal Mine,Operating,PT Rimau Energy Mining [100.0%],1.2,10,-2.021052,115.154141,Exact
+M4158,Restu Ibu Coal Mine,Mothballed,CV Restu Ibu [100.0%],0.41,0.82,-3.714775,115.174059,Exact
+M1499,RKBM Coal Mine,Operating,PT Ancora Indonesia Resources Tbk,1.32,84.04,-0.498021,117.180076,Exact
+M4161,RMB Coal Mine,Operating,PT Rencana Mulia Baratama [100.0%],0.25,39.93,0.385173,116.205163,Exact
+M4503,RTP Coal Mine,Operating,PT Rimau Tangguh Perkasa [100.0%],0.42,19,-2.109125,115.1593624,Approximate
+M3281,RUB Coal Mine,Operating,PT Rantaupanjang Utama Bhakti [100.0%],0.14,12.98,2.091799,117.454107,Exact
+M0695,Sambarata Coal Mine,Operating,Sojitz Corp [10.0%]; PT Sinar Mas Group; small shareholder(s) [17.0%],4.0,,2.165436,117.411245,Exact
+M4167,Saraba Kawa Coal Mine,Mothballed,Saraba Kawa [100.0%],0.2,3.93,-3.395898,115.632299,Exact
+M4168,Sarana Usaha Coal Mine,Operating,Sarana Usaha [100.0%],0.02,0.72,-3.695568,115.623607,Exact
+M4169,Sarolangun Bara Prima Coal Mine,Operating,PT Sarolangun Bara Prima [100.0%],0.35,2.43,-2.013721,103.001614,Exact
+M6746,SAS Coal Mine,Operating,PT Selo Argokencono Sakti [100.0%],,120.1,-2.7105304,103.5230662,Approximate
+M0714,Satui Coal Mine,Operating,unknown [30.0%]; PT Bumi Resources Tbk [70.0%],1.18,,-3.766755,115.336046,Exact
+M4171,SB Coal Mine,Operating,PT Harum Energy Tbk [100.0%],0.5,142.1,-0.008383,117.251141,Exact
+M4172,SBA Coal Mine,Operating,PT Sumber Bara Abadi [100.0%],0.03,49.09,-0.187234,116.959133,Exact
+M4173,SBB Coal Mine,Operating,PT Sungai Berlian Bhakti [100.0%],0.13,10,2.060657,117.361518,Exact
+M4174,SBE Coal Mine,Operating,PT Sumber Mitra Jaya,0.68,27.48,2.091664,117.395191,Exact
+M4175,SBJ Coal Mine,Operating,PT Sungai Berlian Jaya [100.0%],0.21,1.71,-0.641654,117.191824,Exact
+M4176,SBP Coal Mine,Operating,PT Sriwijaya Bara Priharum [100.0%],0.46,74.47,-3.870461,103.802405,Exact
+M4177,SCG Coal Mine,Operating,PT Sarana Cipta Gemilang [100.0%],0.05,3.85,-3.832713,103.693564,Exact
+M3261,SCM Coal Mine,Operating,unknown [25.0%]; PT Alamtri Resources Indonesia Tbk [75.0%],3.95,25,-2.354545,115.604525,Exact
+M6690,SDE Coal Mine,Operating,PT Widyanusa Mandiri [25.0%]; PT Lintas Timur Investama [5.0%]; China Qinfa Group Ltd [70.0%],0.88,185,-2.695510618,116.036988316242,Approximate
+M1515,SDJ Coal Mine,Operating,Geo Energy Resources Ltd [97.0%]; unknown [1.0%],1.99,2.35,-3.752699,115.468302,Approximate
+M3282,Sebakis Coal Mine,Operating,Pipit Group,0.22,35,3.525628,117.290867,Exact
+M0696,Sebuku Coal Mine,Operating,PT Sebuku Tanjung Coal [100.0%],1.62,89.9,-3.435313,116.391977,Exact
+M4178,Seluang Coal Mine,Mothballed,PT Bukit Sunur [100.0%],,,-3.754052,102.512266,Exact
+M4179,Seluma Prima Coal Mine,Operating,PT Seluma Prima Coal [100.0%],0.5,11.16,-2.084433,102.942807,Exact
+M0698,SEM Coal Mine,Operating,Agritrade Resources Ltd [65.0%]; unknown [35.0%],0.99,20,-1.996049,115.153441,Exact
+M4180,Semoga Surya Sentosa Coal Mine,Mothballed,CV Semoga Surya Sentosa [100.0%],0.16,0.34,-0.99589,117.030753,Exact
+M4181,Senakin Coal Mine,Operating,unknown [30.0%]; PT Bumi Resources Tbk [70.0%],0.55,114.03,-3.821315,115.273485,Exact
+M4183,Sentosa Prima Coal Mine,Operating,PT Sentosa Prima Coal [100.0%],0.4,20,-1.709131,103.004961,Exact
+M6749,Silau Kencana Coal Mine,Operating,PT Bayan Resources Tbk [99.0%],,47.74,0.2761082,116.0543424,Approximate
+M0699,Singlurus Pratama Coal Mine,Operating,Lanna Resources PCL [65.0%]; PT Indocoal Pratama Jaya [15.0%]; PT Harita Jayaraya Inc [12.0%]; PT Ambhara Karya Perdana [8.0%],4.99,216.69,-0.849881,117.141823,Exact
+M4184,Sinomast Coal Mine,Operating,PT Sinomast Mining [100.0%],,48.34,-0.908139,114.915694,Exact
+M1500,SKB Coal Mine,Operating,PT Baramulti Suksessarana Tbk,0.06,109.2,-3.164769,115.103014,Approximate
+M1501,SKN Coal Mines,Operating,PT Sinar Kumala Naga [100.0%],1.25,26.49,-0.512412,117.314356,Exact
+M4185,SKS Coal Mine,Operating,PT Dian Swastatika Sentosa Tbk [98.5%],0.35,68,-1.372443,113.543369,Exact
+M4186,SMG Coal Mine,Operating,PT Satria Mahkota Gotek [100.0%],0.01,7.38,-1.660914,116.203347,Exact
+M1502,SMM Coal Mine,Operating,ICRA SMM Pty Ltd [20.0%]; PT United Tractors Tbk [80.0%],3.81,239.4,-1.114128,114.486164,Approximate
+M4187,SMS Coal Mine,Operating,PT Satria Mayangkara Sejahtera [100.0%],0.03,1.95,-3.769199,103.601808,Exact
+M6750,SMU Coal Mine,Mothballed,PT Bara Jaya Internasional Tbk [69.3%]; PT Batavia Energi Jaya [30.0%],0.015,19.91,3.5212706,117.1243526,Approximate
+M4188,SPC Coal Mine,Operating,PT Saijaan Prima Coal [100.0%],0.03,0.7696,-2.939211,116.260528,Exact
+M4504,SPD Coal Mine,Operating,PT Sapta Persona Dinamika [100.0%],,16.98,-1.9829662,115.3803725,Approximate
+M4505,SPK Coal Mine,Operating,Morella Corporation Ltd [70.0%]; unknown [30.0%],,18.64,-1.8136492,115.297827,Approximate
+M4190,SRE Coal Mine,Operating,PT Sumber Rejeki Ekonomi [100.0%],0.05,50,-1.08038,114.791733,Exact
+M1503,SRI Coal Mine,Operating,PT Exploitasi Energi Indonesia Tbk,0.3,26.59,-2.23686,113.908096,Approximate
+M4191,SSDB Coal Mine,Operating,CV Surya Sunfan Dwi Bahtera [100.0%],0.04,,-3.396804,115.45565,Approximate
+M4192,SSDK Coal Mine,Operating,PT Surya Sakti Darma Kencana [100.0%],0.21,1.01,-3.813285,115.281102,Exact
+M4506,SSKB Coal Mine,Operating,PT Srinata Mahajati Corpora [100.0%],1.53,250,-2.3383415,102.2585068,Approximate
+M6752,STT Coal Mine,Operating,Geo Energy Resources Ltd [98.1%],,46,-0.6183516,115.4714752,Approximate
+M4194,STU Coal Mine,Mothballed,PT Satui Terminal Umum [100.0%],0.96,19.76,-3.757073,115.392405,Exact
+M6754,Sumber Barito Coal Mine,Operating,PT Adaro Minerals Indonesia Tbk [99.0%],,249.93,-0.0222668,113.9435541,Approximate
+M4195,Suraindo Bara Coal Mine,Operating,CV Suraindo Bara [100.0%],0.12,17.8525,-3.218275,115.021257,Exact
+M4196,Surya Anugrah Sejahtera Coal Mine,Operating,PT Surya Anugrah Sejahtera [100.0%],0.16,1.71,-1.650388,101.94124,Exact
+M4197,Surya Global Makmur Coal Mine,Operating,natural person(s); PT Indobagus Energy,0.8,8.02,-2.057951,102.926396,Exact
+M6755,Suryaraya Pusaka Coal Mine,Operating,Morella Corporation Ltd [70.0%]; PT Unitras Jaya Investama [30.0%],,32.5,-1.6683214,115.4081851,Approximate
+M1504,TAJ Coal Mine,Operating,PT Timah Tbk [50.0%]; PT Timah Investasi Mineral [50.0%],0.44,60.38,-3.236505,115.151495,Approximate
+M6756,TAM Coal Mine,Operating,PT Tadjahan Antang Mineral [100.0%],0.14,103.72,-1.0673218,113.8301334,Approximate
+M4198,Tamarona Mas International Coal Mine,Operating,PT Tamarona Mas International [100.0%],0.26,7.25,-1.991755,103.021529,Exact
+M4199,Tambang Bukit Tambi Coal Mine,Operating,PT Nan Riang,0.4,32.2,-1.490183,103.663326,Exact
+M0700,Tambang Damai Coal Mine,Operating,PT Tambang Damai [100.0%],1.86,243.91,0.223309,117.280383,Exact
+M6757,Tanur Jaya Coal Mine,Operating,PT Bayan Resources Tbk [99.0%],,50,0.2747349,116.1387998,Approximate
+M4200,TBB Coal Mine,Operating,PT Tiara Bara Borneo [100.0%],0.15,5.65,-0.398018,117.295014,Exact
+M3262,TBR Coal Mine,Operating,Geo Energy Resources Ltd [99.6%],5.98,4.89,-3.714308,115.620134,Exact
+M4508,TCM Coal Mine,Operating,unknown [55.0%]; Innovation West Mantewe Pte Ltd [45.0%],,34.13,-3.1865187,115.6678069,Approximate
+M4201,Tebo Agung Internasional Coal Mine,Operating,PT Tebo Agung Internasional [100.0%],0.1,31.5,-1.181409,102.423112,Exact
+M4202,Tebo Batubara Investama Coal Mine,Operating,PT Tebo Batubara Investama [100.0%],0.03,1.93,-1.423605,102.743546,Approximate
+M4203,Tebo Prima Coal Mine,Operating,PT Tebo Prima [100.0%],0.3,18,-1.510002,102.720918,Exact
+M6758,Tekno Orbit Persada Mine,Operating,MEC Coal Pte Ltd; Trimex International FZE,,50,1.4614219,116.6026248,Approximate
+M4204,TER Coal Mine,Operating,PT Pembangunan Graha Lestari Indah Tbk [29.7%],0.66,46,-2.381581,103.982709,Exact
+M0702,TIA Coal Mine,Operating,PT ABM Investama Tbk [100.0%],2.43,31,-3.580493,115.59542,Exact
+M4206,Tigadaya Minergy Coal Mine,Operating,Indorama Corp; Sarda Energy & Minerals Ltd [49.0%],0.02,100,-2.516463,104.045998,Exact
+M7212,TIS Coal Mine,Operating,PT Tepian Indah Sukses [100.0%],0.17,20.65,-0.581028,115.706,Exact
+M6759,Tiwa Abadi Coal Mine,Operating,PT Bayan Resources Tbk [100.0%],,49.96,0.2690562,116.0860494,Approximate
+M4207,TKS Coal Mine,Operating,PT Golden Energy Mines Tbk [100.0%],,114.55,-1.864455,115.235346,Exact
+M6760,TMI Coal Mine,Operating,PT Tamarona Mas International [100.0%],0.114,7.25,-2.096985,103.040651,Approximate
+M4208,TMJ Coal Mine,Operating,PT Tunas Muda Jaya [100.0%],0.05,19.92,1.054259,117.317657,Approximate
+M4209,TMP Coal Mine,Operating,PT Tri Mandiri Perkasa [100.0%],0.22,5.82,-3.751043,103.559603,Exact
+M4210,TMR Coal Mine,Operating,PT Sentosa Laju Energy,1.2,62.05,0.689295,117.595172,Exact
+M4211,TMU Coal Mine,Operating,PT Trisensa Mineral Utama [100.0%],0.98,34.14,-0.710496,117.156268,Exact
+M0703,TOP Coal Mine,Operating,PT United Tractors Tbk [100.0%],0.71,48.97,-2.103653,114.869889,Exact
+M1505,Triaryani Coal Mine,Operating,unknown [15.0%]; PT Golden Eagle Energy Tbk [84.3%]; small shareholder(s) [0.7%],1.75,21.43,-3.237308,102.874071,Exact
+M4509,Trimata Benua Coal Mine,Operating,PT Trimata Benua [100.0%],2.1,43.5,-2.3801274,104.5735532,Approximate
+M0716,Trubaindo Coal Mine,Operating,PT Indo Tambangraya Megah Tbk [100.0%],2.94,225.73,-0.317194,115.85404,Exact
+M4212,TSB Coal Mine,Operating,CV Tiga Serangkai Binuang [100.0%],0.18,5.76,-2.962935,115.197626,Exact
+M4214,Tubindo Coal Mine,Operating,Tubindo [100.0%],0.17,58.17,3.04594,117.275921,Exact
+M6762,Tuhup Coal Mine,Operating,PT Ocean Metal Indo [80.0%]; PT Air Batu Sejahtera [20.0%],,112.6,-0.3723269,114.6689295,Approximate
+M4215,TUL Coal Mine,Mothballed,PT Tunggal Utama Lestari [100.0%],0.09,13,-3.171817,115.995886,Exact
+M4216,TUTB Coal Mine,Mothballed,PT Titian Utama Tanah Bumbu [100.0%],0.12,1.93,-1.882847,115.294311,Exact
+M0704,Tutupan Coal Mine,Operating,unknown; PT Alamtri Resources Indonesia Tbk [88.5%],43.8,,-2.204484,115.527798,Exact
+M4217,UBJ Coal Mine,Operating,CV Cahaya Abadi,0.37,1.97,-3.649012,115.274375,Approximate
+M4220,UMP Coal Mine,Operating,PT Unirich Mega Persada [100.0%],0.65,39.2,-1.033171,115.01396,Exact
+M4221,UN Coal Mine,Operating,PT Bara Indah Sinergi,0.05,25.39,-1.102767,114.718746,Exact
+M4222,VDTM Coal Mine,Operating,natural person(s) [73.0%]; Energy Coal Resources Pte Ltd [10.0%]; PT Prime Star Energi [17.0%],0.3,34.64,-0.784512,114.945757,Exact
+M4336,Wahana Rimba Lestari Coal Mine,Operating,PT Wahana Rimba Lestari [100.0%],,47.39,-2.5047,103.601211,Exact
+M0705,Wara Coal Mine,Operating,unknown; PT Alamtri Resources Indonesia Tbk [88.5%],7.0,,-2.204484,115.527798,Exact
+M0706,WBM Coal Mine,Operating,PT Bayan Resources Tbk [100.0%],2.35,78.11,-3.737844,115.297344,Exact
+M4223,WBS Coal Mine,Operating,PT Wira Bara Sakti [100.0%],0.07,0.71,-3.868124,115.151829,Exact
+M4224,Winner Prima Sekata Coal Mine,Operating,PT Winner Prima Sekata [100.0%],0.24,12,-1.522641,102.7644,Exact
+M4227,Yastra Energy Coal Mine,Operating,PT Jhonlin Baratama,0.14,20.58,-1.07198,114.527659,Exact
+M4025,DPP Coal Mine,Operating,,0.08,3.35,-0.294693,117.145743,Exact
+M3911,AAJ Coal Mine,,Anjas Anita Jaya,0.21,,4.126354,117.198499,Exact
+M0653,ABP Coal Mine,,Alamjaya Bara Pratama [84%]; Others [16%],3.74,,-0.595281,116.975981,Exact
+M3913,Aero Mandiri Coal Mine,,Aero Mandiri,0.45,,-3.227468,115.013763,Exact
+M3914,AJI Coal Mine,,Alam Jaya Indah,0.42,,-0.755623,117.055735,Exact
+M3916,Akbar 2 Coal Mine,,Aims Indo Investama,0.08,,-3.215461,115.02073,Exact
+M3917,Akbar Coal Mine,,Aims Indo Investama,0.19,,-3.316952,114.936559,Exact
+M4469,Andrea Multi Energy Coal Mine,,SLS Group,0.8,,-0.0095717,115.9195307,Approximate
+M6718,Anugerah Bara Hampang Mine,,PT Anugerah Bara Hampang,,,-2.923225957,115.7243824,Approximate
+M3927,ARG Coal Mine,,Anugerah Rizkie Gunung,0.17,,-3.206961,115.006916,Exact
+M3929,ARJ Coal Mine,,Alfa Riung Jaya,0.03,,-3.912362,114.942233,Exact
+M3935,BAM Coal Mine,,Borneo Anugerah Mandiri,0.04,,-3.809208,115.339369,Exact
+M3948,Banjar Bumi Persada Coal Mine,,PT Prima Mining Sukses,0.53,,-3.270789,114.961076,Exact
+M3940,Baratama Coal Mine,,Baratama,0.12,,-3.241396,115.119423,Exact
+M3944,BBAP Coal Mine,,Bara Batu Ampar Prima,0.18,,-0.994167,102.715682,Exact
+M3946,BBK Coal Mine,,Bara Bumi Kartanegara,0.34,,-0.916549,117.180524,Exact
+M3954,Bebatu Coal Mine,,Pipit Mutiara Jaya,1.22,,3.525628,117.290867,Exact
+M3959,Bengkulu Bio Energi Coal Mine,,Bengkulu Bio Energi,0.0,,-3.75237,102.48424,Exact
+M1507,BIM Coal Mine,,Banjar Regency,0.02,,-2.033411,116.400445,Exact
+M3965,BIP Coal Mine,,Barito Inti Perdana,0.04,,-3.868744,115.040656,Exact
+M3972,BMQ Coal Mine,,Bara Mega Quantum,0.09,,-3.844925,102.343351,Approximate
+M3984,BRA Coal Mine,,Buana Rizky Armia,1.49,,-0.671211,117.179303,Exact
+M3990,BTP Coal Mine,,Banua Tuntung Pandang,0.07,,-3.782402,115.044831,Exact
+M3994,Buana Karsatama Coal Mine,,Buana Karsatama,0.02,,-2.892199,115.494198,Approximate
+M4004,CBP Coal Mine,,Cahaya Bumi Perdana,0.05,,-0.587849,100.800376,Exact
+M4007,CES Coal Mine,,Cereno Energi Selaras,0.31,,-3.308563,101.960219,Exact
+M1485,Cipta Buana Seraya Coal Mine,,Cipta Buana Seraya,0.36,,-3.75918,102.509461,Approximate
+M4481,Citra Bara Prima Coal Mine,,PT Citra Bara Prima,0.1,,-3.846812,114.7800878,Approximate
+M4014,CSP Coal Mine,,Citra Segara Pratama,,,-1.741585,102.440796,Approximate
+M4015,Danau Mashitam Coal Mine,,Danau Mas Hitam,,,-3.698278,102.484413,Approximate
+M6726,Delta Samudra Mine,,PT SMR Utama,,,-0.2962641,115.2997605,Approximate
+M0668,DMC Coal Mine,,Risjadson Development,,,2.881242,116.982546,Approximate
+M4024,DPM Coal Mine,,Dharma Puspita Mining,,,-0.41316,116.664727,Approximate
+M1487,DTR Coal Mine,,Medco Energi International,0.09,,4.13045,117.192819,Exact
+M0707,Embalut Coal Mine,,Banpu,0.2,,-0.32129,117.118326,Exact
+M4040,ESE Coal Mine,,Ena Sarana Energi,0.02,,1.098196,116.164482,Approximate
+M4041,FBS Coal Mine,,Bumi Resources,,,-0.267421,117.120613,Approximate
+M4051,Gunung Limo Coal Mine,,Gunung Limo,0.04,,-3.199378,115.653403,Approximate
+M4063,Indra Berjaya Coal Mine,,Indra Berjaya,0.03,,0.301823,116.387146,Approximate
+M4068,Jamrud Prima Citra Coal Mine,,Jamrud Prima Citra,,,-3.501802,115.589285,Approximate
+M4069,JAR Coal Mine,,Jasa Andhika Raya,0.04,,0.62584,117.064972,Approximate
+M4072,Jongkang II Coal Mine,,JATEnergy,,,0.097709,116.384259,Approximate
+M4076,Kamalindo Sompurna Coal Mine,,Kamalindo Sompurna,0.77,,-2.34517,102.73544,Exact
+M4078,Karya Murni Coal Mine,,Karya Murni,1.34,,-2.867529,115.271651,Exact
+M4081,KBM Coal Mine,,Keritang Buana Mining,0.34,,-0.961959,102.712433,Exact
+M4493,KEP Coal Mine,,PT Atlas Resources,,,0.5760994965,116.0146048,Approximate
+M4088,KH Coal Mine,,Karya Harapan,0.03,,-1.093275,117.016143,Exact
+M0677,Kintap Coal Mine,,Bumi Resources,8.4,,-3.86281,115.186712,Exact
+M4090,KJ Coal Mine,,Karya Jaya,0.13,,-0.796303,117.071573,Exact
+M3252,KPUC Coal Mine,,Kayan Putra Utama Coal,1.05,,-0.292322,117.079914,Exact
+M4097,KTS Coal Mine,,Kemuning Tambang Sentosa,,,0.167703,101.511916,Approximate
+M6733,Mahakam Bara Energi Mine,,PT Bayan Resources,,,-0.4705485,115.5447586,Approximate
+M6734,Mahakam Energi Lestari Mine,,PT Bayan Resources,,,-0.4499498,115.8770951,Approximate
+M4107,Makmur Bersama Coal Mine,,Makmur Bersama,0.18,,-3.199905,115.088744,Exact
+M4110,Mandiri Makmur Citra Tambang Coal Mine,,Mandiri Makmur Citra Tambang,0.06,,-3.723726,115.451636,Exact
+M4115,MCM Coal Mine,,PT Bayan Resources Tbk,0.6,,0.511002,115.433961,Exact
+M4121,Metalindo Bumi Raya Coal Mine,,Metalindo Bumi Raya,0.34,,-3.435188,115.510581,Approximate
+M4122,Mitra Anugrah Sejahtera Coal Mine,,Mitra Anugerah Sejahtera,0.04,,-3.407771,115.351279,Approximate
+M4125,MJE Coal Mine,,Multi Jaya Energi,0.09,,3.040485,117.276297,Exact
+M0712,Mulia Coal Mine,,Bumi Resources,3.3,,-3.877627,115.110224,Approximate
+M1497,NTC Coal Mine,,Permata Prima Sakti,1.8,,-1.595694,101.929279,Exact
+M4133,PAR Coal Mine,,Mega Coal International and South East Asia Reources Limited,0.06,,-1.455059,116.141826,Exact
+M0687,Paringin Coal Mine,,Adaro Energy,4.9,,-2.204484,115.527798,Exact
+M4136,PBT Coal Mine,,Putra Banua Tapin,0.15,,-2.995713,115.212193,Exact
+M4137,PCMU Coal Mine,,Pribumi Citra Megah Utama,0.98,,-3.816909,115.287575,Exact
+M4140,PGS Coal Mine,,Panca Gemilang Semesta,,,-2.195955,115.507165,Exact
+M4156,Rabani Corporindo Coal Mine,,Rabani Corporindo,0.11,,0.38415,117.174835,Approximate
+M4159,Rinjani Kartanegara Coal Mine,,Rinjani Kartanegara,0.34,,0.461052,117.306671,Approximate
+M4160,Rizqi Utama Indobara Coal Mine,,Rizqi Utama Indobara,,,-3.780722,115.458806,Exact
+M4162,RPC Coal Mine,,Rahmat Prima Coal,0.02,,0.515981,115.801933,Approximate
+M4163,RS Coal Mine,,Rukun Sentosa,0.06,,-1.078614,117.021333,Exact
+M4164,Rukun Dadi Coal Mine,,Rukun Dadi,0.11,,0.054563,117.196808,Approximate
+M4165,SAIM Coal Mine,,Sumber Alam Inti Mandiri,0.01,,-3.695994,115.623382,Exact
+M1514,Samantaka Batubara Coal Mine,,BlackGold Natural Resources,0.24,,0.926258,101.514545,Approximate
+M4166,Saptajaya Menjak Sengewari Coal Mine,,Saptajaya Menjak Sengewari,,,-5.055389,104.834957,Approximate
+M4170,Sarolangun Prima Coal Mine,,Sarolangun Prima Coal,0.79,,-2.289826,102.769967,Exact
+M4182,Senamas Energindo Mulia Coal Mine,,Senamas Energindo Mulia,,,-2.630993,116.193346,Approximate
+M4189,SPH Coal Mine,,PT BintangDelapan Group,0.44,,-0.187136,117.152862,Approximate
+M4193,SSP Coal Mine,,Sanga-Sanga Perkasa,0.072,,-0.635059,117.238479,Exact
+M0715,Tandung Mayang Coal Mine,,Banpu,0.0,,-0.321902,117.086236,Exact
+M4507,Tanito Harum Coal Mine,,PT Kibar Energi Investama [75%]; PT Tanito Bara Utama [25%],0.24,,-0.1452029,116.444123,Approximate
+M4205,TES Coal Mine,,Transisi Energy Satunama,0.38,,0.417108,117.350616,Approximate
+M3263,TSA Coal Mine,,Bayan Resources,0.0,,-0.292828,115.887316,Approximate
+M4213,TTP Coal Mine,,Energy Earth Public Company,,,-3.625607,115.617367,Exact
+M1421,Tuang Satu Coal Mine,,PT Surya Prisma Indah[90%],,,-0.852615,101.355639,Exact
+M4218,UKB Coal Mine,,Energi Group,,,-3.424692,114.969376,Exact
+M4219,UKS Coal Mine,,Usaha Kawan Sejati,,,-3.776799,115.433106,Exact
+M4225,WTB Coal Mine,,Wahyu Taruna Bakti,0.16,,-3.721282,115.183809,Exact
+M4226,Yamabhumi Palaka Coal Mine,,Yamabhumi Palaka,,,-1.268723,113.086535,Approximate
+M4228,YNH Coal Mine,,Yuni Nur Has,0.02,,-2.684372,116.228239,Exact

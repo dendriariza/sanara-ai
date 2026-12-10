@@ -22,6 +22,10 @@ Growth   Footprint polygons date from about 2019, so pits that grew since can ru
          (its Voronoi cell, up to 4 km beyond the polygons' reach), ground bare in at least two dry seasons is added when it connects to
          the outline, after an opening that cuts features narrower than about 100 m (haul roads), so roads do not drag in villages or
          plantation blocks; oil palm is never added. Figures are measured on the grown outline.
+Split    Ground is attributed to the mine with the smallest weighted distance, d - r, where d is the distance to the mine's GEM point
+         and r = sqrt(size / pi) is the radius of a circle with the mine's size in GEM (km2; median where missing), among every
+         Indonesian coal mine GEM lists, tracked here or not. Big mines reach further than small neighbours; no cell belongs to two
+         mines, so no hectare is counted for two companies. A modelled split, not licence boundaries.
 Output   One site per call: <out>/<site>.json, public/satellite/<site>_*.png, cache/<site>/<year>.npz. satellite_merge.py joins
          the sites into lib/satellite.json.
 
@@ -39,6 +43,7 @@ OUT = Path("lib/satellite.json"); PNG = Path("public/satellite")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
 BARE, VEG, MIN_OBS, RES = 0.30, 0.50, 2, 20
 MIN_CLEAR, TOP_RGB, GROW_YEARS, OPEN_IT = 0.20, 6, 2, 2
+ALL_MINES = Path("taxonomy/climate-emissions/satellite/gem_mines_idn.csv")
 CACHE, PALM = Path("taxonomy/climate-emissions/satellite/cache"), Path("taxonomy/climate-emissions/satellite/oilpalm")
 CLEAR = [2, 4, 5, 6, 7]           # scene classes kept: dark area (exposed coal, wet pits), vegetation, bare soil, water, unclassified; cloud, shadow, cirrus dropped
 CREDIT = "Contains modified Copernicus Sentinel data"
@@ -102,6 +107,37 @@ def to_png(rgb, outline, path, overlay=None):
     im = Image.fromarray(img)
     if max(im.size) > 1200: im.thumbnail((1200, 1200))
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
+
+
+def owner_mask(p, epsg, geobox):
+    """Cells this site owns under the size-weighted split (see Split above)."""
+    import csv, math
+    from pyproj import Transformer
+    rows = list(csv.DictReader(ALL_MINES.open()))
+    def num(v):
+        try: return float(v)
+        except (TypeError, ValueError): return None
+    sizes = [x for x in (num(r["sizeKm2"]) for r in rows) if x]
+    med = sorted(sizes)[len(sizes) // 2]
+    own = {m["id"] for m in p["mines"]}
+    pts = {}
+    for r in rows:   # group by place: mines sharing a GEM point act as one, sizes added
+        key = "SELF" if r["id"] in own else (round(float(r["lon"]), 4), round(float(r["lat"]), 4))
+        q = pts.setdefault(key, {"lon": float(r["lon"]), "lat": float(r["lat"]), "size": 0.0})
+        q["size"] += num(r["sizeKm2"]) or med
+    if "SELF" not in pts: pts["SELF"] = {"lon": p["lon"], "lat": p["lat"], "size": med}
+    tf = Transformer.from_crs(4326, epsg, always_xy=True)
+    h, w = geobox.shape; tr = geobox.affine
+    xs = tr.c + tr.a * (np.arange(w) + 0.5); ys = tr.f + tr.e * (np.arange(h) + 0.5)
+    cx, cy = (xs[0] + xs[-1]) / 2, (ys[0] + ys[-1]) / 2; reach = max(xs[-1] - xs[0], ys[0] - ys[-1]) + 60000
+    X, Y = np.meshgrid(xs, ys)
+    best = np.full((h, w), np.inf, np.float32); mine = np.zeros((h, w), bool)
+    for key, q in pts.items():
+        x, y = tf.transform(q["lon"], q["lat"])
+        if key != "SELF" and math.hypot(x - cx, y - cy) > reach: continue
+        dd = np.hypot(X - x, Y - y).astype(np.float32) - 1000 * math.sqrt(q["size"] / math.pi)
+        win = dd < best; best[win] = dd[win]; mine[win] = key == "SELF"
+    return mine
 
 
 def grid_masks(geom, epsg, geobox):
@@ -222,8 +258,11 @@ def measure(cat, f, years):
     bbox = lim_geom.bounds
     first = next(iter(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{years[-1]}-06-01/{years[-1]}-10-31", max_items=1).items()))
     gb = odc.stac.load([first], bands=["SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, chunks={}).odc.geobox
-    core, _ = grid_masks(geom, epsg, gb)
-    limit, _ = grid_masks(lim_geom, epsg, gb)
+    core0, _ = grid_masks(geom, epsg, gb)
+    limit0, _ = grid_masks(lim_geom, epsg, gb)
+    own = owner_mask(p, epsg, gb)
+    core, limit = core0 & own, limit0 & own
+    shared = round(float((core0 & ~own).sum() * (RES * RES) / 1e4))
     palm = palm_mask(site, epsg, gb)
     ha = (RES * RES) / 1e4
     cdir = CACHE / site; cdir.mkdir(parents=True, exist_ok=True)
@@ -233,7 +272,7 @@ def measure(cat, f, years):
         if c.exists():
             z = np.load(c)
             if tuple(z["shape"]) == limit.shape: raw[y] = z["cls"]; meta[y] = json.loads(str(z["meta"])); print(f"   {y}: cached", flush=True); continue
-        got = load_season(cat, bbox, epsg, limit, y)
+        got = load_season(cat, bbox, epsg, limit if limit.any() else limit0, y)
         if not got or "cls" not in got: meta[y] = {"scenes": (got or {}).get("scenes", 0)}; print(f"   {y}: nothing usable", flush=True); continue
         raw[y] = got["cls"]; meta[y] = {"scenes": got["scenes"], "used": got["used"]}; rgbs[y] = got["rgb"]
         np.savez_compressed(c, cls=raw[y], shape=np.array(limit.shape), meta=json.dumps(meta[y]))
@@ -272,8 +311,9 @@ def measure(cat, f, years):
         overlay_png(PNG / f"{site}_{done[-1]}.png", [((both & (a == 2) & (b == 1))[sl], (230, 60, 50)), (green[sl], (60, 200, 90))], PNG / f"{site}_change.png")
         change = f"{site}_change.png"
     area = round(float(inside.sum() * ha)); grown = round(added * ha)
-    how = p["how"] + (f"; grown by {grown:,} ha of connected bare ground the polygons missed" if grown else "")
+    how = p["how"] + (f"; {shared:,} ha of it nearer another mine (size-weighted) left to that mine" if shared else "") + (f"; grown by {grown:,} ha of connected bare ground the polygons missed" if grown else "")
     out = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": area, "outline": how, "fallback": p["fallback"], "grownHa": grown,
+           "sharedHa": shared, "crowded": round(shared / max(shared + area, 1), 2), "split": "size-weighted",
            "masked": palm is not None, "palmHa": round(float((palm & inside).sum() * ha)) if palm is not None else None,
            "years": {str(k): v for k, v in yrs.items()}, "reading": reading(site, yrs, None),
            "images": {"years": done, "change": change}, "latest": latest_picture(cat, geom, epsg, site, inside_override=(inside, outline, gb))}

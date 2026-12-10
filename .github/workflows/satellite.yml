@@ -8,7 +8,7 @@ name: satellite
 on:
   workflow_dispatch:
     inputs:
-      tickers: { description: "Companies to measure, comma separated", required: false, default: "BUMI,PTBA,AADI,HRUM,BYAN" }
+      tickers: { description: "Companies to measure, comma separated", required: false, default: "ITMG,GEMS,BUMI,PTBA,AADI,HRUM,BYAN" }
       years: { description: "First-last dry season", required: false, default: "2019-2025" }
       latest_only: { description: "Only refresh the latest pictures (yes/no)", required: false, default: "no" }
   schedule:
@@ -20,7 +20,7 @@ on:
 concurrency: { group: satellite, cancel-in-progress: false }
 
 env:
-  TICKERS: ${{ inputs.tickers || 'BUMI,PTBA,AADI,HRUM,BYAN' }}
+  TICKERS: ${{ inputs.tickers || 'ITMG,GEMS,BUMI,PTBA,AADI,HRUM,BYAN' }}
   YEARS: ${{ inputs.years || '2019-2025' }}
   LATEST: ${{ inputs.latest_only || (github.event_name == 'schedule' && 'yes') || 'no' }}
 
@@ -75,7 +75,7 @@ jobs:
         env: { SITE: "${{ matrix.site }}" }
         run: |
           [[ "$SITE" =~ ^M[0-9]{4}(_M[0-9]{4})*$ ]] || { echo "bad site id"; exit 1; }
-          pip install -q geopandas shapely pyogrio pystac-client planetary-computer odc-stac rasterio dask pillow scipy
+          pip install -q geopandas shapely pyogrio pyproj pystac-client planetary-computer odc-stac rasterio dask pillow scipy
           if [ "$LATEST" = "yes" ]; then python3 -I pipeline/satellite_land.py --site "$SITE" --latest-only --out out
           else python3 -I pipeline/satellite_land.py --site "$SITE" --years "$YEARS" --out out; fi
           mkdir -p art/public art/cache && cp out/*.json art/
