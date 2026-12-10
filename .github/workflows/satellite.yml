@@ -4,7 +4,7 @@ name: satellite
 #   outlines  draw outlines for the companies asked for, cut the oil-palm map to them, list the sites to measure
 #   measure   one job per site, in parallel: dry-season composites (cached per year), land opened and greened, pictures
 #   merge     join the sites into lib/satellite.json and commit outlines, pictures and cache
-# Monthly run refreshes the latest picture of every site already measured.
+# Monthly run refreshes the latest picture of every site already measured. Figures use the split among watched sites only.
 on:
   workflow_dispatch:
     inputs:
