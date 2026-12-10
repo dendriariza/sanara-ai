@@ -12,9 +12,17 @@ Method   Inside each outline (pipeline/satellite_aoi.py), every 20 m cell is cla
            newly bare  vegetated last year, bare this year   -> compared with the land a company says it opened
            newly green bare last year, vegetated this year   -> compared with the land a company says it reclaimed
          Replanted land takes one to three years to read as vegetated, so the satellite lags the reports.
-Output   lib/satellite.json (figures and a written reading per site) and public/satellite/*.png (true colour per year, a change map).
+Oil palm Plantation replanting also reads as bare then vegetated. Cells inside the oil-palm extent (Descals et al. 2024, as of
+         2021; cut per outline by satellite_aoi.py) are left out of newly green only. Newly bare keeps them, because mines also expand
+         into former plantations and that opening must still count. Sites measured before the mask existed carry masked: false.
+Speed    Only the scene classification is read first; passes that see less than MIN_CLEAR of the outline are dropped before any band
+         is read. Red and near-infrared come from the kept passes; blue and green only from the clearest TOP_RGB. Each year's classes
+         are cached per site, so a rerun or a new dry season reads only the years not cached.
+Output   One site per call: <out>/<site>.json, public/satellite/<site>_*.png, cache/<site>/<year>.npz. satellite_merge.py joins
+         the sites into lib/satellite.json.
 
-  python3 -I pipeline/satellite_land.py --years 2019-2025
+  python3 -I pipeline/satellite_land.py --site M0678 --years 2019-2025 --out out/
+  python3 -I pipeline/satellite_land.py --site M0678 --latest-only --out out/
 """
 import argparse, io, json, sys
 from datetime import date
@@ -26,6 +34,8 @@ AOI = Path("taxonomy/climate-emissions/satellite/aoi.geojson")
 OUT = Path("lib/satellite.json"); PNG = Path("public/satellite")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
 BARE, VEG, MIN_OBS, RES = 0.30, 0.50, 2, 20
+MIN_CLEAR, TOP_RGB = 0.20, 6
+CACHE, PALM = Path("taxonomy/climate-emissions/satellite/cache"), Path("taxonomy/climate-emissions/satellite/oilpalm")
 CLEAR = [2, 4, 5, 6, 7]           # scene classes kept: dark area (exposed coal, wet pits), vegetation, bare soil, water, unclassified; cloud, shadow, cirrus dropped
 CREDIT = "Contains modified Copernicus Sentinel data"
 
@@ -46,12 +56,15 @@ def classify(red, nir, scl):
     return cls, med, n
 
 
-def transitions(prev, cur, inside):
+def transitions(prev, cur, inside, palm=None):
     both = inside & (prev > 0) & (cur > 0) & (prev != 3) & (cur != 3)
     ha = (RES * RES) / 1e4
-    return {"newlyBareHa": round(float((both & (prev == 2) & (cur == 1)).sum() * ha)),
-            "newlyGreenHa": round(float((both & (prev == 1) & (cur == 2)).sum() * ha)),
-            "comparedHa": round(float(both.sum() * ha))}
+    green = both & (prev == 1) & (cur == 2)
+    out = {"newlyBareHa": round(float((both & (prev == 2) & (cur == 1)).sum() * ha)), "comparedHa": round(float(both.sum() * ha))}
+    if palm is not None:
+        out["palmGreenHa"] = round(float((green & palm).sum() * ha)); green = green & ~palm
+    out["newlyGreenHa"] = round(float(green.sum() * ha))
+    return out
 
 
 def reading(site, yrs, latest):
@@ -87,88 +100,150 @@ def to_png(rgb, outline, path, overlay=None):
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
 
 
-def latest_picture(cat, geom, epsg, site, days=150, want=0.85):
-    """Most recent pass in the last `days` that sees at least `want` of the outline clear (judged on the scene classification
-    inside the outline, not the tile's cloud cover), else the clearest one found. Writes {site}_latest.png; returns its date."""
-    import odc.stac, rasterio.features, geopandas as gpd
-    today = date.today(); bbox = geom.bounds
-    items = sorted(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{date.fromordinal(today.toordinal() - days)}/{today}",
-                              query={"eo:cloud_cover": {"lt": 70}}, max_items=40).items(), key=lambda i: i.datetime, reverse=True)
-    if not items: return None
-    ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, groupby="solar_day").compute()
-    g = gpd.GeoSeries([geom], crs=4326).to_crs(epsg).iloc[0]; tr = ds.odc.geobox.affine; shp = ds.SCL.shape[1:]
+def grid_masks(geom, epsg, geobox):
+    import rasterio.features, geopandas as gpd
+    g = gpd.GeoSeries([geom], crs=4326).to_crs(epsg).iloc[0]; tr = geobox.affine; shp = geobox.shape
     inside = rasterio.features.geometry_mask([g], out_shape=shp, transform=tr, invert=True)
     outline = inside & ~rasterio.features.geometry_mask([g.buffer(-2 * RES)], out_shape=shp, transform=tr, invert=True)
-    clear = [float((np.isin(ds.SCL.values[i], CLEAR) & inside).sum() / max(inside.sum(), 1)) for i in range(ds.sizes["time"])]
+    return inside, outline
+
+
+def palm_mask(site, epsg, geobox):
+    """Oil-palm extent on the measurement grid (True = plantation as of 2021), or None if the site has no cut."""
+    f = PALM / f"{site}.tif"
+    if not f.exists(): return None
+    import rasterio
+    from rasterio.warp import reproject, Resampling
+    dst = np.zeros(geobox.shape, np.uint8)
+    with rasterio.open(f) as src:
+        reproject(rasterio.band(src, 1), dst, dst_transform=geobox.affine, dst_crs=f"EPSG:{epsg}", resampling=Resampling.mode)
+    return dst > 0
+
+
+def load_season(cat, bbox, epsg, inside, y):
+    """Dry-season composite for one year, reading the scene classification first and bands only for passes worth reading."""
+    import odc.stac
+    items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{y}-06-01/{y}-10-31",
+                            query={"eo:cloud_cover": {"lt": 80}}, max_items=80).items())
+    if not items: return None
+    ds = odc.stac.load(items, bands=["B04", "B03", "B02", "B08", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES,
+                       groupby="solar_day", chunks={"x": 2048, "y": 2048})
+    scl = ds.SCL.values                                           # only SCL is read here
+    if scl.shape[1:] != inside.shape: raise ValueError(f"grid changed: {scl.shape[1:]} vs {inside.shape}")
+    frac = np.array([(np.isin(scl[i], CLEAR) & inside).sum() / max(inside.sum(), 1) for i in range(scl.shape[0])])
+    keep = [i for i in range(len(frac)) if frac[i] >= MIN_CLEAR]
+    if not keep: return {"scenes": len(items), "used": 0}
+    sub = ds.isel(time=keep)
+    red, nir = sub.B04.values.astype("float32"), sub.B08.values.astype("float32")
+    cls, med, n = classify(red, nir, scl[keep])
+    top = sorted(range(len(keep)), key=lambda j: -frac[keep[j]])[:TOP_RGB]
+    ok = np.isin(scl[keep][top], CLEAR)
+    def comp(v):
+        v = v.astype("float32"); v[~ok] = np.nan
+        with np.errstate(all="ignore"): return np.nanmedian(v, 0)
+    rgb = np.dstack([comp(red[top]), comp(sub.B03.isel(time=top).values), comp(sub.B02.isel(time=top).values)])
+    return {"scenes": len(items), "used": len(keep), "cls": cls, "rgb": rgb}
+
+
+def overlay_png(base, masks, path):
+    """Change map drawn on an existing yearly picture (masks resized to the picture)."""
+    from PIL import Image
+    im = np.array(Image.open(base).convert("RGB")); h, w = im.shape[:2]
+    for m, col in masks:
+        mm = np.array(Image.fromarray(m.astype(np.uint8) * 255).resize((w, h), Image.NEAREST)) > 0
+        im[mm] = (0.45 * im[mm] + 0.55 * np.array(col)).astype(np.uint8)
+    Image.fromarray(im).save(path, optimize=True)
+
+
+def latest_picture(cat, geom, epsg, site, days=150, want=0.85):
+    """Most recent pass in the last `days` that sees at least `want` of the outline clear (judged on the scene classification
+    inside the outline, not the tile's cloud cover), else the clearest one found. Reads SCL first, colour for one pass only."""
+    import odc.stac
+    today = date.today(); bbox = geom.bounds
+    items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{date.fromordinal(today.toordinal() - days)}/{today}",
+                            query={"eo:cloud_cover": {"lt": 70}}, max_items=40).items())
+    if not items: return None
+    ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, groupby="solar_day",
+                       chunks={"x": 2048, "y": 2048})
+    inside, outline = grid_masks(geom, epsg, ds.odc.geobox)
+    scl = ds.SCL.values
+    clear = [float((np.isin(scl[i], CLEAR) & inside).sum() / max(inside.sum(), 1)) for i in range(scl.shape[0])]
     order = sorted(range(len(clear)), key=lambda i: ds.time.values[i], reverse=True)
     pick = next((i for i in order if clear[i] >= want), max(range(len(clear)), key=clear.__getitem__))
-    rgb = np.dstack([ds.B04.values[pick], ds.B03.values[pick], ds.B02.values[pick]]).astype("float32")
+    one = ds.isel(time=pick)
+    rgb = np.dstack([one.B04.values, one.B03.values, one.B02.values]).astype("float32")
     to_png(rgb, outline, PNG / f"{site}_latest.png")
     return {"date": str(ds.time.values[pick])[:10], "clear": round(clear[pick], 2)}
 
 
-def main():
-    import planetary_computer, pystac_client, odc.stac, rasterio.features
+def measure(cat, f, years):
+    import odc.stac
     from shapely.geometry import shape
-    import geopandas as gpd
-    ap = argparse.ArgumentParser(); ap.add_argument("--years", default="2019-2025"); ap.add_argument("--sites", default=""); ap.add_argument("--latest-only", action="store_true")
+    p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]; bbox = geom.bounds
+    gb = None
+    # the grid: same bbox, crs and resolution every year, so take it from a one-item load
+    first = next(iter(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{years[-1]}-06-01/{years[-1]}-10-31", max_items=1).items()))
+    gb = odc.stac.load([first], bands=["SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, chunks={}).odc.geobox
+    inside, outline = grid_masks(geom, epsg, gb)
+    palm = palm_mask(site, epsg, gb)
+    ha = (RES * RES) / 1e4
+    cdir = CACHE / site; cdir.mkdir(parents=True, exist_ok=True)
+    yrs, raw, carry, prev = {}, {}, None, None
+    for y in years:
+        c = cdir / f"{y}.npz"; got = None
+        if c.exists():
+            z = np.load(c)
+            if tuple(z["shape"]) == inside.shape: raw[y] = z["cls"]; yrs[y] = json.loads(str(z["meta"])); print(f"   {y}: cached", flush=True)
+        if y not in raw:
+            got = load_season(cat, bbox, epsg, inside, y)
+            if not got or "cls" not in got: yrs[y] = {"scenes": (got or {}).get("scenes", 0)}; print(f"   {y}: nothing usable", flush=True); continue
+            raw[y] = got["cls"]; yrs[y] = {"scenes": got["scenes"], "used": got["used"]}
+            to_png(got["rgb"], outline, PNG / f"{site}_{y}.png")
+            np.savez_compressed(c, cls=raw[y], shape=np.array(inside.shape), meta=json.dumps(yrs[y]))
+        seen = raw[y] > 0
+        cls = np.where(seen, raw[y], carry) if carry is not None else raw[y]
+        yrs[y].update({"bareHa": round(float(((cls == 1) & inside).sum() * ha)), "vegetatedHa": round(float(((cls == 2) & inside).sum() * ha)),
+                       "clearShare": round(float((seen & inside).sum() / max(inside.sum(), 1)), 2)})
+        if prev is not None: yrs[y].update(transitions(prev, cls, inside, palm))
+        print(f"   {y}: bare {yrs[y]['bareHa']:,} ha, clear {yrs[y]['clearShare']:.0%}" + (f", newly bare {yrs[y]['newlyBareHa']:,}, newly green {yrs[y]['newlyGreenHa']:,}" if prev is not None else ""), flush=True)
+        prev = carry = cls
+        raw[y] = cls     # keep the carried class for the change map
+    done = [y for y in years if y in raw]
+    change = None
+    if len(done) >= 2 and (PNG / f"{site}_{done[-1]}.png").exists():
+        a, b = raw[done[0]], raw[done[-1]]; both = inside & (a > 0) & (b > 0)
+        green = both & (a == 1) & (b == 2)
+        if palm is not None: green &= ~palm
+        overlay_png(PNG / f"{site}_{done[-1]}.png", [(both & (a == 2) & (b == 1), (230, 60, 50)), (green, (60, 200, 90))], PNG / f"{site}_change.png")
+        change = f"{site}_change.png"
+    out = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": p["areaHa"], "outline": p["how"], "fallback": p["fallback"],
+           "masked": palm is not None, "palmHa": round(float((palm & inside).sum() * ha)) if palm is not None else None,
+           "years": {str(k): v for k, v in yrs.items()}, "reading": reading(site, yrs, None),
+           "images": {"years": done, "change": change}, "latest": latest_picture(cat, geom, epsg, site)}
+    if palm is not None and out["palmHa"]:
+        pg = sum(v.get("palmGreenHa") or 0 for v in yrs.values())
+        out["reading"] += f" About {out['palmHa']:,} ha inside the outline is oil palm (2021 map); {pg:,} ha of greening there is left out as plantation replanting."
+    return out
+
+
+def main():
+    import planetary_computer, pystac_client, odc.stac, dask
+    odc.stac.configure_rio(cloud_defaults=True); dask.config.set(scheduler="threads", num_workers=16)
+    ap = argparse.ArgumentParser(); ap.add_argument("--site", required=True); ap.add_argument("--years", default="2019-2025")
+    ap.add_argument("--latest-only", action="store_true"); ap.add_argument("--out", default="out")
     a = ap.parse_args()
-    y0, y1 = map(int, a.years.split("-")); years = list(range(y0, y1 + 1))
+    y0, y1 = map(int, a.years.split("-"))
     cat = pystac_client.Client.open(STAC, modifier=planetary_computer.sign_inplace)
-    feats = json.loads(AOI.read_text())["features"]
-    if a.sites: feats = [f for f in feats if f["properties"]["site"] in a.sites.split(",")]
-    out = json.loads(OUT.read_text()) if OUT.exists() else {"credit": CREDIT, "method": {}, "sites": {}}
-    out["method"] = {"res": RES, "bare": BARE, "veg": VEG, "minObs": MIN_OBS, "season": "June to October", "imagery": "Sentinel-2 L2A, Microsoft Planetary Computer"}
-    for f in feats:
-        p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]
-        if a.latest_only:   # monthly: refresh the latest picture only; the yearly figures change once a dry season is complete
-            if site in out["sites"]:
-                out["sites"][site]["latest"] = latest_picture(cat, geom, epsg, site); OUT.write_text(json.dumps(out, indent=1))
-                print(f"   {site}: latest {out['sites'][site]['latest']}", flush=True)
-            continue
-        bbox = geom.bounds
-        print(f"== {p['ticker']} {site} ({p['areaHa']:,} ha)", flush=True)
-        yrs, cls_by, rgb_by, inside, outline, carry = {}, {}, {}, None, None, None
-        for y in years:
-            items = list(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{y}-06-01/{y}-10-31",
-                                    query={"eo:cloud_cover": {"lt": 80}}, max_items=80).items())
-            if not items: yrs[y] = {"scenes": 0}; print(f"   {y}: no scenes", flush=True); continue
-            ds = odc.stac.load(items, bands=["B04", "B03", "B02", "B08", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES,
-                               groupby="solar_day", chunks={"x": 1024, "y": 1024}).compute()
-            red, nir, scl = ds.B04.values.astype("float32"), ds.B08.values.astype("float32"), ds.SCL.values
-            cls, med, n = classify(red, nir, scl)
-            seen = cls > 0
-            if carry is not None: cls = np.where(seen, cls, carry)   # cloud-hidden cells keep their last clear class
-            carry = cls
-            if inside is None:
-                g = gpd.GeoSeries([geom], crs=4326).to_crs(epsg).iloc[0]
-                tr = ds.odc.geobox.affine
-                inside = rasterio.features.geometry_mask([g], out_shape=cls.shape, transform=tr, invert=True)
-                outline = inside & ~rasterio.features.geometry_mask([g.buffer(-2 * RES)], out_shape=cls.shape, transform=tr, invert=True)
-            ha = (RES * RES) / 1e4
-            ok = np.isin(scl, CLEAR)
-            def comp(b):
-                v = ds[b].values.astype("float32"); v[~ok] = np.nan
-                with np.errstate(all="ignore"): return np.nanmedian(v, 0)
-            rgb = np.dstack([comp("B04"), comp("B03"), comp("B02")]); rgb_by[y] = rgb
-            cls_by[y] = cls
-            yrs[y] = {"scenes": len(items), "bareHa": round(float(((cls == 1) & inside).sum() * ha)), "vegetatedHa": round(float(((cls == 2) & inside).sum() * ha)),
-                      "clearShare": round(float((seen & inside).sum() / max(inside.sum(), 1)), 2), "classedShare": round(float(((cls > 0) & inside).sum() / max(inside.sum(), 1)), 2)}
-            if y - 1 in cls_by: yrs[y].update(transitions(cls_by[y - 1], cls, inside))
-            to_png(rgb, outline, PNG / f"{site}_{y}.png")
-            print(f"   {y}: {len(items)} scenes, bare {yrs[y]['bareHa']:,} ha, clear {yrs[y]['clearShare']:.0%}", flush=True)
-        done = [y for y in years if y in cls_by]
-        if len(done) >= 2:   # change map, first to last measured year: red = opened, green = turned green
-            first, last = done[0], done[-1]
-            both = inside & (cls_by[first] > 0) & (cls_by[last] > 0)
-            opened = both & (cls_by[first] == 2) & (cls_by[last] == 1); greened = both & (cls_by[first] == 1) & (cls_by[last] == 2)
-            to_png(rgb_by[last], outline, PNG / f"{site}_change.png", overlay=[(opened, (230, 60, 50)), (greened, (60, 200, 90))])
-        latest = latest_picture(cat, geom, epsg, site)
-        out["sites"][site] = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": p["areaHa"], "outline": p["how"], "fallback": p["fallback"],
-                              "years": {str(k): v for k, v in yrs.items()}, "latest": latest, "reading": reading(site, yrs, latest),
-                              "images": {"years": [y for y in done], "change": f"{site}_change.png" if len(done) >= 2 else None}}
-        print("   " + out["sites"][site]["reading"], flush=True)
-        OUT.write_text(json.dumps(out, indent=1))   # save after each site, so a long run keeps what it finished
+    f = next(x for x in json.loads(AOI.read_text())["features"] if x["properties"]["site"] == a.site)
+    Path(a.out).mkdir(parents=True, exist_ok=True)
+    if a.latest_only:
+        from shapely.geometry import shape
+        res = {"latest": latest_picture(cat, shape(f["geometry"]), f["properties"]["epsg"], a.site)}
+    else:
+        print(f"== {f['properties']['ticker']} {a.site} ({f['properties']['areaHa']:,} ha)", flush=True)
+        res = measure(cat, f, list(range(y0, y1 + 1)))
+        print("   " + res["reading"], flush=True)
+    (Path(a.out) / f"{a.site}.json").write_text(json.dumps({a.site: res}))
 
 
 if __name__ == "__main__":

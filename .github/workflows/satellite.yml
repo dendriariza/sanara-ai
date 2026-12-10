@@ -1,52 +1,111 @@
 name: satellite
 
-# Reclamation check from space. Draws the outlines to watch around each company's coal mines (global mining-footprint
-# polygons, Zenodo 7894216), then measures land opened and land turned green each dry season from Sentinel-2
-# (Microsoft Planetary Computer, no account), and saves the figures, a written reading and pictures.
-# Monthly run refreshes the latest clear picture; the yearly figures only change when a new dry season is complete.
+# Reclamation check from space, one runner per mine site.
+#   outlines  draw outlines for the companies asked for, cut the oil-palm map to them, list the sites to measure
+#   measure   one job per site, in parallel: dry-season composites (cached per year), land opened and greened, pictures
+#   merge     join the sites into lib/satellite.json and commit outlines, pictures and cache
+# Monthly run refreshes the latest picture of every site already measured.
 on:
   workflow_dispatch:
     inputs:
-      tickers: { description: "Companies, comma separated", required: false, default: "ITMG,GEMS" }
+      tickers: { description: "Companies to measure, comma separated", required: false, default: "BUMI,PTBA,AADI,HRUM,BYAN" }
       years: { description: "First-last dry season", required: false, default: "2019-2025" }
-      outlines: { description: "Redraw outlines (yes/no)", required: false, default: "yes" }
-      latest_only: { description: "Only refresh the latest picture (yes/no)", required: false, default: "no" }
+      latest_only: { description: "Only refresh the latest pictures (yes/no)", required: false, default: "no" }
   schedule:
     - cron: "41 7 5 * *"   # 5th of each month
+  push:                    # first run from the branch, before the workflow is on main; removed before merge
+    branches: [satellite-land]
+    paths: [.github/workflows/satellite.yml]
 
 concurrency: { group: satellite, cancel-in-progress: false }
 
+env:
+  TICKERS: ${{ inputs.tickers || 'BUMI,PTBA,AADI,HRUM,BYAN' }}
+  YEARS: ${{ inputs.years || '2019-2025' }}
+  LATEST: ${{ inputs.latest_only || (github.event_name == 'schedule' && 'yes') || 'no' }}
+
 jobs:
-  run:
+  outlines:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
-    permissions:
-      contents: write
-    env:
-      TICKERS: ${{ inputs.tickers || 'ITMG,GEMS' }}
-      YEARS: ${{ inputs.years || '2019-2025' }}
-      OUTLINES: ${{ inputs.outlines || 'no' }}
-      LATEST: ${{ inputs.latest_only || (github.event_name == 'schedule' && 'yes') || 'no' }}
+    timeout-minutes: 60
+    outputs:
+      sites: ${{ steps.list.outputs.sites }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Install
-        run: pip install -q geopandas shapely pyogrio pystac-client planetary-computer odc-stac rasterio dask pillow
       - name: Check inputs
         run: |
-          [[ "$TICKERS" =~ ^[A-Z]{4}(,[A-Z]{4})*$ ]] || { echo "tickers must be 4-letter codes"; exit 1; }
+          [[ "$TICKERS" =~ ^[A-Z]{3,4}(,[A-Z]{3,4})*$ ]] || { echo "tickers must be 3-4 letter codes"; exit 1; }
           [[ "$YEARS" =~ ^20[0-9]{2}-20[0-9]{2}$ ]] || { echo "years must look like 2019-2025"; exit 1; }
-      - name: Outlines
-        if: env.OUTLINES == 'yes' || hashFiles('taxonomy/climate-emissions/satellite/aoi.geojson') == ''
-        run: python3 -I pipeline/satellite_aoi.py --tickers "$TICKERS"
-      - name: Measure
+      - name: Outlines and oil palm
+        if: env.LATEST != 'yes'
         run: |
-          if [ "$LATEST" = "yes" ]; then python3 -I pipeline/satellite_land.py --latest-only; else python3 -I pipeline/satellite_land.py --years "$YEARS"; fi
+          pip install -q geopandas shapely pyogrio rasterio
+          python3 -I pipeline/satellite_aoi.py --tickers "$TICKERS" --sites-out sites.json
+      - name: List sites
+        id: list
+        run: |
+          if [ "$LATEST" = "yes" ]; then python3 -c "import json;print(json.dumps(sorted(json.load(open('lib/satellite.json'))['sites'])))" > sites.json; fi
+          echo "sites=$(cat sites.json)" >> "$GITHUB_OUTPUT"; cat sites.json
+      - uses: actions/upload-artifact@v4
+        with: { name: outlines, path: taxonomy/climate-emissions/satellite, retention-days: 3 }
+
+  measure:
+    needs: outlines
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        site: ${{ fromJson(needs.outlines.outputs.sites) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: outlines, path: taxonomy/climate-emissions/satellite }
+      - name: Measure
+        env: { SITE: "${{ matrix.site }}" }
+        run: |
+          [[ "$SITE" =~ ^M[0-9]{4}(_M[0-9]{4})*$ ]] || { echo "bad site id"; exit 1; }
+          pip install -q geopandas shapely pyogrio pystac-client planetary-computer odc-stac rasterio dask pillow
+          if [ "$LATEST" = "yes" ]; then python3 -I pipeline/satellite_land.py --site "$SITE" --latest-only --out out
+          else python3 -I pipeline/satellite_land.py --site "$SITE" --years "$YEARS" --out out; fi
+          mkdir -p art/public art/cache && cp out/*.json art/
+          cp public/satellite/${SITE}_* art/public/ 2>/dev/null || true
+          if [ -d "taxonomy/climate-emissions/satellite/cache/$SITE" ]; then cp -r "taxonomy/climate-emissions/satellite/cache/$SITE" art/cache/; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: "site-${{ matrix.site }}", path: art, retention-days: 3 }
+
+  merge:
+    needs: [outlines, measure]
+    if: always() && needs.outlines.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: outlines, path: taxonomy/climate-emissions/satellite }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "site-*", path: sites }
+      - name: Merge
+        run: |
+          mkdir -p public/satellite taxonomy/climate-emissions/satellite/cache
+          for d in sites/*/; do
+            cp "$d"public/* public/satellite/ 2>/dev/null || true
+            cp -r "$d"cache/* taxonomy/climate-emissions/satellite/cache/ 2>/dev/null || true
+          done
+          python3 -I pipeline/satellite_merge.py sites
       - name: Commit
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
           git add taxonomy/climate-emissions/satellite lib/satellite.json public/satellite
           git diff --cached --quiet && exit 0
-          git commit -m "satellite: land opened and greened ($TICKERS, $YEARS)"
+          git commit -m "satellite: $([ "$LATEST" = yes ] && echo 'latest pictures' || echo "land opened and greened ($TICKERS, $YEARS)")"
           git pull --rebase && git push
