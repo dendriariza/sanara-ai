@@ -20,12 +20,19 @@ gets used later. Newest decisions first within each section.
 
 ## Checks to add
 - Reserves and licence end years against the annual reports (GEM reserves, R/P, closing year). Needs the annual reports.
-- Satellite land check of reclamation, starting with ITMG and GEMS (mine boundaries from GEM are on disk).
+- **Satellite land check (branch satellite-land, PR #13; do not merge as it stands).** Built: Sentinel-2 dry-season land opened
+  and greened for ITMG, GEMS, BUMI, PTBA, AADI, HRUM, BYAN (25 sites), one runner per site (about 11 min; 32 min with the current
+  split), yearly cache, oil-palm mask on newly green, outlines that grow with the pit, sites with no mapped footprint skipped.
+  Open: who owns which ground in crowded districts. No split by mine points holds up: watched mines only leaves neighbours' pits
+  in (Arutmin, PTBA, HRUM 3-6x the reports); all GEM mines by distance cuts big mines short (KPC); size-weighted (current on the
+  branch) misreads GEM's mine size (Tutupan loses its own pit, Borneo Indobara its main pits). Next: test Global Forest Watch
+  mining concessions for real boundaries; failing that, figures beside the reports for isolated mines only, pictures for the rest.
+  MOMI licence layers need a ministry token (tested Dec 2026). Method and lessons are in the satellite-mine-land-check skill.
 - Ember electricity data (CC BY 4.0): national generation by fuel, to check PLN's renewable share and back the fleet charts.
 
 ## Data to deepen
 - Transition and mine land readings on the 2022-2024 reports, so each stage shows a trend.
-- Job postings for the Hires stage: decide the source (licensed feed or a public portal).
+- Job postings for the Hires stage: in progress (Dec 2026).
 - ESCO green-skill wordings into the keyword screen.
 - GEM methane emitters, steel and cement trackers (lower priority). Coal terminals skipped (data from 2024).
 
