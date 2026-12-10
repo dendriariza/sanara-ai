@@ -3,9 +3,6 @@ name: forest-loss
 # Tree cover lost per year inside each watched mine outline (Hansen Global Forest Change, CC BY 4.0), windowed reads over HTTP.
 on:
   workflow_dispatch:
-  push:                    # first run from the branch, before the workflow is on main; removed before merge
-    branches: [satellite-land]
-    paths: [pipeline/forest_loss.py, .github/workflows/forest-loss.yml]
 
 concurrency: { group: satellite, cancel-in-progress: false }
 

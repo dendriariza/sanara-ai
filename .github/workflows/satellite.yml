@@ -13,9 +13,6 @@ on:
       latest_only: { description: "Only refresh the latest pictures (yes/no)", required: false, default: "no" }
   schedule:
     - cron: "41 7 5 * *"   # 5th of each month
-  push:                    # first run from the branch, before the workflow is on main; removed before merge
-    branches: [satellite-land]
-    paths: [.github/workflows/satellite.yml]
 
 concurrency: { group: satellite, cancel-in-progress: false }
 
