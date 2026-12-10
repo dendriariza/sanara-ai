@@ -91,6 +91,69 @@
   },
   {
    "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 827,
+   "satGreen": 191,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2025,
+   "unit": "ha",
+   "report": 622.15,
+   "reportRef": "SR 2025 p. 12",
+   "outside": 191,
+   "outsideBasis": "Sentinel-2, 3 mine outlines, dry season 2024 to 2025; cloud left only 59% of one outline measurable; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 225.7,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 1415,
+   "satGreen": 260,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2024,
+   "unit": "ha",
+   "report": 533.98,
+   "reportRef": "SR 2025 p. 12",
+   "outside": 260,
+   "outsideBasis": "Sentinel-2, 3 mine outlines, dry season 2023 to 2024; cloud left only 50% of one outline measurable; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 105.4,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 2733,
+   "satGreen": 3,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2023,
+   "unit": "ha",
+   "report": 475.24,
+   "reportRef": "SR 2025 p. 12",
+   "outside": 3,
+   "outsideBasis": "Sentinel-2, 3 mine outlines, dry season 2022 to 2023; cloud left only 41% of one outline measurable; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 15741.3,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
    "check": "closure",
    "item": "Licence ends by 2031: closure plan with dates and for workers published?",
    "year": null,
@@ -569,6 +632,90 @@
   },
   {
    "topic": "transition",
+   "check": "land_opened",
+   "group": "Arutmin",
+   "satBare": 1294,
+   "satGreen": 577,
+   "item": "Land opened in the year against satellite: newly bare (Arutmin)",
+   "year": 2025,
+   "unit": "ha",
+   "report": 202.96,
+   "reportRef": "SR 2025 p. 174",
+   "outside": 1294,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -84.3,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "group": "KPC",
+   "satBare": 440,
+   "satGreen": 213,
+   "item": "Land opened in the year against satellite: newly bare (KPC)",
+   "year": 2025,
+   "unit": "ha",
+   "report": 1310.3,
+   "reportRef": "SR 2025 p. 174",
+   "outside": 440,
+   "outsideBasis": "Sentinel-2, 1 mine outline, dry season 2024 to 2025",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 197.8,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": "Arutmin",
+   "satBare": 1294,
+   "satGreen": 577,
+   "item": "Land reclaimed in the year against satellite: newly green (Arutmin)",
+   "year": 2025,
+   "unit": "ha",
+   "report": 328.97,
+   "reportRef": "SR 2025 p. 174",
+   "outside": 577,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -43.0,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": "KPC",
+   "satBare": 440,
+   "satGreen": 213,
+   "item": "Land reclaimed in the year against satellite: newly green (KPC)",
+   "year": 2025,
+   "unit": "ha",
+   "report": 1277.29,
+   "reportRef": "SR 2025 p. 174",
+   "outside": 213,
+   "outsideBasis": "Sentinel-2, 1 mine outline, dry season 2024 to 2025; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 499.7,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
    "check": "closure",
    "item": "Licence ends by 2031: closure plan with dates and for workers published?",
    "year": null,
@@ -713,6 +860,69 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 939,
+   "satGreen": 566,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2025,
+   "unit": "ha",
+   "report": 486.19,
+   "reportRef": "SR 2025 p. 21",
+   "outside": 566,
+   "outsideBasis": "Sentinel-2, 6 mine outlines, dry season 2024 to 2025; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -14.1,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 1250,
+   "satGreen": 628,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2024,
+   "unit": "ha",
+   "report": 597.64,
+   "reportRef": "SR 2025 p. 21",
+   "outside": 628,
+   "outsideBasis": "Sentinel-2, 6 mine outlines, dry season 2023 to 2024; cloud left only 43% of one outline measurable; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -4.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 1927,
+   "satGreen": 70,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2023,
+   "unit": "ha",
+   "report": 528.5,
+   "reportRef": "SR 2025 p. 21",
+   "outside": 70,
+   "outsideBasis": "Sentinel-2, 6 mine outlines, dry season 2022 to 2023; cloud left only 41% of one outline measurable; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 655.0,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
   },
   {
    "topic": "transition",
@@ -1344,6 +1554,69 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 1157,
+   "satGreen": 1050,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2025,
+   "unit": "ha",
+   "report": 295.9,
+   "reportRef": "SR 2025 p. 23",
+   "outside": 1050,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -71.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 1452,
+   "satGreen": 796,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2024,
+   "unit": "ha",
+   "report": 240.0,
+   "reportRef": "SR 2025 p. 23",
+   "outside": 796,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2023 to 2024; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -69.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "group": null,
+   "satBare": 2920,
+   "satGreen": 239,
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2023,
+   "unit": "ha",
+   "report": 232.3,
+   "reportRef": "SR 2025 p. 23",
+   "outside": 239,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2022 to 2023; oil palm left out",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -2.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. Shown beside the report, not judged against it."
   },
   {
    "topic": "transition",
@@ -2280,6 +2553,48 @@
    },
    "label": "outside_estimate",
    "reason": "The report does not disclose fugitive methane; Climate TRACE's estimate is shown beside GEM's."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "group": null,
+   "satBare": 1735,
+   "satGreen": 1186,
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2025,
+   "unit": "ha",
+   "report": 419.95,
+   "reportRef": "SR 2025 p. 124 (opened = growth in total disturbed area)",
+   "outside": 1735,
+   "outsideBasis": "Sentinel-2, 2 mine outlines, dry season 2024 to 2025",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -75.8,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "group": null,
+   "satBare": 2494,
+   "satGreen": 612,
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2024,
+   "unit": "ha",
+   "report": 758.95,
+   "reportRef": "SR 2025 p. 124 (opened = growth in total disturbed area)",
+   "outside": 2494,
+   "outsideBasis": "Sentinel-2, 2 mine outlines, dry season 2023 to 2024; cloud left only 59% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -69.6,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
   },
   {
    "topic": "transition",

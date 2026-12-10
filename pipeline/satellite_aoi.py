@@ -7,8 +7,9 @@ Method  For each operating GEM mine of the companies asked for, keep the footpri
         the GEM mine point, merge them and widen by BUFFER_KM so that land opened since the polygons were drawn is inside. Mines
         sharing one GEM point are watched once. A site with no mapped footprint nearby is not measured (GEM points are sometimes an
         office, not the mine); --allow-fallback restores the old circle. Ground claimed by more than one site, of any company, goes
-        to the site whose GEM point is nearest (each outline is cut to its Voronoi cell among all watched sites), so no hectare is
-        counted twice. Each site also gets a growth limit (its cell, within RADIUS_KM + GROW_KM of the point) inside which the
+        to the site whose GEM point is nearest, and ground nearer any other Indonesian coal mine GEM lists, tracked here or not, is
+        left out: each outline is cut to its Voronoi cell among all of them, so neighbours' pits in crowded districts are not taken
+        in and no hectare is counted twice. Each site also gets a growth limit (its cell, within RADIUS_KM + GROW_KM of the point) inside which the
         measurement step may add bare ground connected to the outline, for pits that have grown since the polygons were drawn.
         The oil-palm extent (industrial and smallholder, as of 2021) is cut to each outline's box and saved, so the measurement step
         can leave plantation replanting out of "newly green".
@@ -22,7 +23,8 @@ from pathlib import Path
 FOOT_REC, PALM_REC = "https://zenodo.org/api/records/7894216", "https://zenodo.org/api/records/13379129"
 DIR = Path("taxonomy/climate-emissions/satellite")
 OUT, FOOT, PALM = DIR / "aoi.geojson", DIR / "footprint_idn.gpkg", DIR / "oilpalm"
-RADIUS_KM, BUFFER_KM, FALLBACK_KM, GROW_KM = 10.0, 1.5, 6.0, 4.0
+RADIUS_KM, BUFFER_KM, FALLBACK_KM, GROW_KM = 15.0, 1.5, 6.0, 4.0
+ALL_MINES = DIR / "gem_mines_idn.csv"   # every Indonesian coal mine GEM lists (operating, mothballed, closed), for the split
 
 
 def utm_of(lat, lon):
@@ -123,15 +125,22 @@ def main():
                 print(f"  {t} {[m['name'] for m in s['mines']]}: skipped, no mapped footprint nearby", file=sys.stderr); continue
             raw.append({"site": site, "ticker": t, "mines": s["mines"], "lat": lat, "lon": lon, "utm": utm, "geom": geom, "how": how, "fallback": not len(near)})
     # Voronoi cells among every watched site, old and new, in degrees (fine at this scale for a nearest-point split)
+    import csv, math
     pts = [(r["lon"], r["lat"]) for r in raw] + [site_point(f, gem_pts) for f in old]
-    cells = voronoi_diagram(MultiPoint(pts), envelope=box(90, -15, 145, 10))
+    def far(q): return all(math.hypot(q[0] - x, q[1] - y) > 0.002 for x, y in pts)   # about 200 m: same place as a watched site
+    others = []
+    for row in csv.DictReader(ALL_MINES.open()):
+        q = (float(row["lon"]), float(row["lat"]))
+        if far(q) and all(math.hypot(q[0] - x, q[1] - y) > 0.002 for x, y in others): others.append(q)
+    print(f"  split among {len(pts)} watched sites and {len(others)} other Indonesian coal mines", file=sys.stderr)
+    cells = voronoi_diagram(MultiPoint(pts + others), envelope=box(90, -15, 145, 10))
     def cell_of(lon, lat):
         q = Point(lon, lat); return next(c for c in cells.geoms if c.contains(q) or c.touches(q))
     feats = []
     for r in raw:
         c = gpd.GeoSeries([cell_of(r["lon"], r["lat"])], crs=4326).to_crs(r["utm"]).iloc[0]
         g = r["geom"].intersection(c); how = r["how"]
-        if g.area < r["geom"].area * 0.98: how += f"; {(r['geom'].area - g.area) / 1e4:,.0f} ha nearer another site's mine left to it"
+        if g.area < r["geom"].area * 0.98: how += f"; {(r['geom'].area - g.area) / 1e4:,.0f} ha nearer another mine left out"
         if g.area < 50 * 1e4:
             skipped.append({"site": r["site"], "ticker": r["ticker"], "mines": r["mines"], "why": "outline almost entirely nearer another mine"}); continue
         pt = gpd.GeoSeries([Point(r["lon"], r["lat"])], crs=4326).to_crs(r["utm"]).iloc[0]

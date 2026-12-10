@@ -1,6 +1,6 @@
 name: momi-probe
 
-# One-off, read-only: can the runner reach the ministry's mining-licence map (MOMI / ESDM geoportal), and what does it publish?
+# One-off, read-only: what licence layers does MOMI publish, and can they be queried with holder names and geometry?
 on:
   push:
     branches: [satellite-land]
@@ -9,21 +9,15 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Probe
         run: |
-          for u in \
-            "https://momi.minerba.esdm.go.id/gisportal/sharing/rest?f=json" \
-            "https://momi.minerba.esdm.go.id/gisportal/sharing/rest/search?q=WIUP&f=json&num=20" \
-            "https://momi.minerba.esdm.go.id/gisserver/rest/services?f=json" \
-            "https://momi.minerba.esdm.go.id/server/rest/services?f=json" \
-            "https://momi.minerba.esdm.go.id/arcgis/rest/services?f=json" \
-            "https://geoportal.esdm.go.id/" \
-            "https://geoportal.esdm.go.id/gis4/rest/services?f=json" \
-            "https://geoportal.esdm.go.id/arcgis/rest/services?f=json" \
-            "https://geoportal.esdm.go.id/monaresia/sharing/rest/search?q=IUP&f=json&num=20"; do
-            echo "=== $u"
-            curl -sS -m 25 -L -o body -w "HTTP %{http_code}, %{size_download} bytes, %{content_type}\n" "$u" || echo "failed"
-            head -c 1500 body 2>/dev/null | tr -d '\r'; echo
+          B="https://momi.minerba.esdm.go.id/gisserver/rest/services"
+          for f in Pusat Daerah FS Hosted KaltimPrimaCoal EDW; do
+            echo "=== folder $f"; curl -sS -m 30 "$B/$f?f=json" | head -c 2500; echo
+          done
+          # first MapServer/FeatureServer in Pusat: list its layers
+          for s in $(curl -sS -m 30 "$B/Pusat?f=json" | python3 -c "import sys,json;d=json.load(sys.stdin);print(' '.join(x['name']+'/'+x['type'] for x in d.get('services',[])[:12]))"); do
+            echo "=== layers $s"; curl -sS -m 30 "$B/$s?f=json" | python3 -c "import sys,json;d=json.load(sys.stdin);print([(l['id'],l['name']) for l in d.get('layers',[])][:30]); print('capabilities:',d.get('capabilities'))" 2>&1 | head -c 2000; echo
           done
