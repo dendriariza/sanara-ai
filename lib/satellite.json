@@ -97,7 +97,10 @@
      "comparedHa": 12135
     }
    },
-   "latest": null,
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.92
+   },
    "reading": "Bare ground inside the outline grew, from 1,232 ha in 2019 to 2,129 ha in 2025. Over 2019\u20132025, about 1,104 ha turned from vegetated to bare and about 463 ha from bare to vegetated, so roughly 0.42 ha greened for every hectare opened. In 2025 alone: 117 ha newly bare, 104 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
@@ -194,7 +197,10 @@
      "comparedHa": 27247
     }
    },
-   "latest": "2026-12-07",
+   "latest": {
+    "date": "2026-08-29",
+    "clear": 0.86
+   },
    "reading": "Bare ground inside the outline grew, from 5,621 ha in 2019 to 5,951 ha in 2025. Over 2019\u20132025, about 1,534 ha turned from vegetated to bare and about 1,272 ha from bare to vegetated, so roughly 0.83 ha greened for every hectare opened. In 2025 alone: 248 ha newly bare, 167 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
@@ -291,7 +297,10 @@
      "comparedHa": 10523
     }
    },
-   "latest": null,
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.9
+   },
    "reading": "Bare ground inside the outline grew, from 1,233 ha in 2019 to 1,720 ha in 2025. Over 2019\u20132025, about 712 ha turned from vegetated to bare and about 522 ha from bare to vegetated, so roughly 0.73 ha greened for every hectare opened. In 2025 alone: 112 ha newly bare, 120 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024, 2025; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
@@ -388,7 +397,10 @@
      "comparedHa": 13274
     }
    },
-   "latest": "2026-12-07",
+   "latest": {
+    "date": "2026-12-07",
+    "clear": 0.99
+   },
    "reading": "Bare ground inside the outline grew, from 2,452 ha in 2019 to 3,860 ha in 2025. Over 2019\u20132025, about 2,007 ha turned from vegetated to bare and about 927 ha from bare to vegetated, so roughly 0.46 ha greened for every hectare opened. In 2025 alone: 336 ha newly bare, 245 ha newly vegetated. Cloud hid more than 40% of the area all season in 2024; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
@@ -485,7 +497,10 @@
      "comparedHa": 11167
     }
    },
-   "latest": null,
+   "latest": {
+    "date": "2026-09-06",
+    "clear": 0.93
+   },
    "reading": "Bare ground inside the outline grew, from 348 ha in 2019 to 1,004 ha in 2025. Over 2019\u20132025, about 889 ha turned from vegetated to bare and about 340 ha from bare to vegetated, so roughly 0.38 ha greened for every hectare opened. In 2025 alone: 324 ha newly bare, 80 ha newly vegetated.",
    "images": {
     "years": [
@@ -582,7 +597,10 @@
      "comparedHa": 24650
     }
    },
-   "latest": "2026-10-21",
+   "latest": {
+    "date": "2026-09-26",
+    "clear": 0.77
+   },
    "reading": "Bare ground inside the outline grew, from 6,263 ha in 2019 to 9,687 ha in 2025. Over 2019\u20132025, about 4,411 ha turned from vegetated to bare and about 1,609 ha from bare to vegetated, so roughly 0.36 ha greened for every hectare opened. In 2025 alone: 584 ha newly bare, 244 ha newly vegetated.",
    "images": {
     "years": [
@@ -679,7 +697,10 @@
      "comparedHa": 4109
     }
    },
-   "latest": null,
+   "latest": {
+    "date": "2026-09-16",
+    "clear": 1.0
+   },
    "reading": "Bare ground inside the outline grew, from 687 ha in 2019 to 1,254 ha in 2025. Over 2019\u20132025, about 609 ha turned from vegetated to bare and about 117 ha from bare to vegetated, so roughly 0.19 ha greened for every hectare opened. In 2025 alone: 75 ha newly bare, 25 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
@@ -776,7 +797,10 @@
      "comparedHa": 11279
     }
    },
-   "latest": "2026-09-11",
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.99
+   },
    "reading": "Bare ground inside the outline grew, from 244 ha in 2019 to 632 ha in 2025. Over 2019\u20132025, about 599 ha turned from vegetated to bare and about 258 ha from bare to vegetated, so roughly 0.43 ha greened for every hectare opened. In 2025 alone: 81 ha newly bare, 84 ha newly vegetated.",
    "images": {
     "years": [
@@ -873,7 +897,10 @@
      "comparedHa": 11279
     }
    },
-   "latest": "2026-12-05",
+   "latest": {
+    "date": "2026-10-06",
+    "clear": 0.91
+   },
    "reading": "Bare ground inside the outline grew, from 97 ha in 2019 to 639 ha in 2025. Over 2019\u20132025, about 686 ha turned from vegetated to bare and about 184 ha from bare to vegetated, so roughly 0.27 ha greened for every hectare opened. In 2025 alone: 220 ha newly bare, 96 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late.",
    "images": {
     "years": [
