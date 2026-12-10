@@ -41,6 +41,7 @@ RUN_PREFIX = "gpf"              # stored run files are <prefix>_<time>_<id>.json
 TARGET_DPS = {"SF02"}           # datapoints that are themselves a target: the only ones a "target" column is read into
 STRONG = []                     # patterns that make a page worth reading on their own (none for this dataset)
 SKIP_PAGE = None                # function(raw page text) -> True for pages never read (none for this dataset)
+TAKE = None                     # function(datapoints hit, hit counts, has table) -> True to read the page; None = the default rule
 ROUTE = None                    # function(datapoint id, printed unit) -> datapoint id, for datapoints told apart by their unit
 WIDEST = set()                  # datapoints printed in nested tables (a narrower group, then a wider one): the largest on a page is the datapoint
 ANALYSIS = "gpf_analysis"       # module whose build() turns the combined figures into the public analysis
@@ -81,7 +82,7 @@ def locate(pages, defs, max_pages):
         bond = sum(w in t for w in BOND_WORDS)
         policy = sum(w in t for w in POLICY_WORDS) if any(w in t for w in FOSSIL) else 0
         score = len(dps) + sum(min(n, 3) for n in hit.values()) * 0.5 + (3 if p["layout"] else 0) + bond * 1.5 + (6 if policy >= 2 else 0)
-        take = len(dps) >= 5 or (p["layout"] and len(dps) >= 3) or bond >= 3 or (p["layout"] and bond >= 2) or policy >= 2
+        take = TAKE(dps, hit, bool(p["layout"])) if TAKE else (len(dps) >= 5 or (p["layout"] and len(dps) >= 3) or bond >= 3 or (p["layout"] and bond >= 2) or policy >= 2)
         if not take and STRONG and any(rx.search(p["raw"] or "") for rx in STRONG): take = True; score += 2
         info[p["page"]] = {"page": p["page"], "score": round(score, 1), "datapoints": dps, "bond": bond, "policy": policy, "table": bool(p["layout"]), "take": take}
     for n in sorted(info):
@@ -696,6 +697,24 @@ def choose_pages(path, pages, defs, max_pages):
     return locate(pages, defs, max_pages)
 
 
+def submit_doc(path, spec, max_pages):
+    """First half of a multi-report run: build the page requests of one report and submit them as batches without waiting.
+    The requests are dropped once submitted, so memory holds one report's page images at a time. Returns the batch ids."""
+    import pymupdf as fitz
+    from llm import collecting, prefetch
+    pdf = fitz.open(ROOT / path); pages = clean_document(pdf); pmap = {p["page"]: p for p in pages}
+    chosen = choose_pages(path, pages, spec["datapoints"], max_pages); m = doc_meta(path)
+    def render(page_no, long_side=1568):
+        pg = pdf[page_no - 1]; z = long_side / max(pg.rect.width, pg.rect.height, 1)
+        return pg.get_pixmap(matrix=fitz.Matrix(z, z), alpha=False).tobytes("jpeg", jpg_quality=88)
+    system = SYSTEM + "\n" + catalogue(spec["datapoints"])
+    with collecting() as reqs:
+        for c in chosen:
+            read_page((c["page"], pmap[c["page"]]["clean"] or pmap[c["page"]]["raw"], pmap[c["page"]]["layout"], m["ticker"], m["fy"], system, render, None))
+    print(f"{path}: {len(pages)} pages; {len(chosen)} chosen; {len(reqs)} requests", flush=True)
+    return prefetch(reqs, f"{RUN_PREFIX} {path}", wait=False)
+
+
 def read_doc(path, spec, budget, max_pages, only_pages=None, replay=None):
     """Read one report with the model (or from stored readings). Returns the payload that is saved under runs/."""
     import pymupdf as fitz
@@ -907,6 +926,34 @@ def use_dataset(name):
     The reader, the two-reading comparison, the gates and the choice of a primary figure are shared."""
     if name == "gpf": return
     import ce_profile as P
+    if name == "hr":   # workforce by business and contractors' commodity mix, for the Hires stage. Tables with headcount per unit or per commodity
+        use_dataset("tx"); base = ROOT / "taxonomy/hires"
+        globals().update(DATASET="hr", RUN_PREFIX="hr", PROMPT_VERSION="h0.1", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/hr/run.json",
+                         STRONG=[re.compile(r"(?i)(jumlah (karyawan|pegawai)|number of employees|total employees|headcount|karyawan baru|new (employee|hire))"),
+                                 re.compile(r"(?i)(komoditas|commodity)[^\n]{0,120}(batubara|coal)[^\n]{0,120}(emas|gold|nikel|nickel|bauksit|bauxite)")],
+                         TAKE=lambda dps, hit, table: max(hit.values(), default=0) >= 2 or (table and len(dps) >= 1))
+        return
+    if name == "rc":   # mine land: reclaimed and disturbed hectares. Its own three definitions, so a re-read prompts for these alone
+        use_dataset("tx"); base = ROOT / "taxonomy/reclamation"
+        globals().update(DATASET="rc", RUN_PREFIX="rc", PROMPT_VERSION="r0.1", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/rc/run.json",
+                         STRONG=[re.compile(r"(?i)(reklamasi|reclam|revegeta|area terganggu|disturbed area|bukaan lahan)[^\n]{0,160}\d[\d.,]*\s*(ha\b|hektar|hectare)"),
+                                 re.compile(r"(?i)\d[\d.,]*\s*(ha\b|hektar|hectare)[^\n]{0,160}(reklamasi|reclam|revegeta|terganggu|disturbed|bukaan)")],
+                         TAKE=lambda dps, hit, table: max(hit.values(), default=0) >= 2)
+        return
+    if name == "tx":   # transition module: the climate reader's page handling, its own definitions, runs and results file
+        me = sys.modules[__name__]; base = ROOT / "taxonomy/transition"
+        globals().update(DATASET="tx", RUN_PREFIX="tx", PROMPT_VERSION="t0.1", ANALYSIS="tx_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
+                         COMPANIES=base / "companies.json", OUT=ROOT / "lib/tx/run.json", SYSTEM=P.system(SYSTEM), TARGET_DPS=set(), SPLIT_SUM=set(),
+                         GENERIC=GENERIC | P.GENERIC, BOND_WORDS=[], FOSSIL=[""], POLICY_WORDS=P.POLICY_WORDS + ["closure", "penutupan tambang", "reskilling", "non-coal", "non-batubara", "diversif", "pltu", "pkb", "serikat pekerja", "local hire", "tenaga kerja lokal"],
+                         to_unit=P.to_unit, ukind=P.ukind, SKIP_PAGE=P.skip_page, ROUTE=lambda dp, unit: dp, WIDEST=set(),
+                         # power plants are written as "2 x 110 MW" or named PLTU in running text: always read such pages
+                         STRONG=list(P.STRONG) + [re.compile(r"\b\d\s*[x×]\s*\d{2,4}\s*MW", re.I), re.compile(r"\bPLTU\b"), re.compile(r"(?i)coal-fired (steam )?power plant")],
+                         run_checks=lambda rows, snaps, years: [],
+                         # few datapoints, often one sentence each: a page with two of them, or two keywords of one, is read
+                         TAKE=lambda dps, hit, table: len(dps) >= 2 or max(hit.values(), default=0) >= 2)
+        return
     me = sys.modules[__name__]
     base = ROOT / "taxonomy/climate-emissions"
     globals().update(DATASET="ce", RUN_PREFIX="ce", PROMPT_VERSION="c1.0", ANALYSIS="ce_analysis", DEFS=base / "definitions.json", RUNS=base / "runs",
@@ -923,12 +970,20 @@ def main():
     ap.add_argument("--pages", default=""); ap.add_argument("--locate-only", action="store_true"); ap.add_argument("--replay", default="")
     ap.add_argument("--combine-only", action="store_true", help="no model calls: combine the latest stored run of every document")
     ap.add_argument("--no-db", action="store_true")
-    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce"], help="gpf = Green Project Financing; ce = Climate and Emissions")
+    ap.add_argument("--dataset", default="gpf", choices=["gpf", "ce", "tx", "rc", "hr"], help="gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module")
     a = ap.parse_args()
     use_dataset(a.dataset)
     spec = json.loads(DEFS.read_text())
     new = []
-    for path in [x.strip() for x in a.doc.split(",") if x.strip()]:
+    paths = [x.strip() for x in a.doc.split(",") if x.strip()]
+    if len(paths) > 1 and not (a.locate_only or a.replay or a.pages):
+        # submit every report's pages first, then wait once: the batches run side by side instead of one report after another.
+        # read_doc below then finds the answers stored and only assembles them.
+        from llm import wait_for
+        ids = []
+        for path in paths: ids += submit_doc(path, spec, a.max_pages)
+        wait_for(ids, f"{RUN_PREFIX} {len(paths)} reports")
+    for path in paths:
         if a.locate_only:
             import pymupdf as fitz
             pages = clean_document(fitz.open(ROOT / path))

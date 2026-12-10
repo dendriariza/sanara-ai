@@ -8,7 +8,7 @@ on:
       doc:       { description: "PDFs under reports/, comma-separated (ticker and year come from the file name); blank = combine stored runs only", required: false, default: "" }
       budget:    { description: "spending cap per document, USD", required: true, default: "4" }
       max_pages: { description: "most pages to read per document", required: true, default: "70" }
-      dataset:   { description: "gpf = Green Project Financing; ce = Climate and Emissions", required: false, default: "gpf" }
+      dataset:   { description: "gpf = Green Project Financing; ce = Climate and Emissions; tx = transition module; rc = mine land reclaimed and disturbed; hr = workforce by business and contractors' commodity mix", required: false, default: "gpf" }
       pages:     { description: "optional: read exactly these pages (comma-separated) instead of the located ones; one document only", required: false, default: "" }
 
 concurrency: { group: gpf-run, cancel-in-progress: false }
@@ -16,7 +16,7 @@ concurrency: { group: gpf-run, cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 300   # batches usually finish within an hour; the API allows up to 24 h
+    timeout-minutes: 360   # the most a GitHub-hosted job may run; batches usually finish within an hour
     permissions:
       contents: write
     env:
@@ -38,7 +38,7 @@ jobs:
       - name: Run
         run: |
           set -euo pipefail
-          case "$DATASET" in gpf|ce) ;; *) echo "dataset must be gpf or ce"; exit 1;; esac
+          case "$DATASET" in gpf|ce|tx|rc|hr) ;; *) echo "dataset must be gpf, ce, tx, rc or hr"; exit 1;; esac
           IFS=',' read -ra DOCS <<< "$DOC"
           for d in "${DOCS[@]}"; do
             d="$(echo "$d" | xargs)"; [ -z "$d" ] && continue
@@ -58,6 +58,8 @@ jobs:
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"
           git add lib/gpf/run.json lib/gpf/analysis.json taxonomy/green-financing/runs
           if [ "$DATASET" = ce ]; then git add lib/ce taxonomy/climate-emissions/runs; fi
+          if [ "$DATASET" = tx ]; then git add lib/tx taxonomy/transition/runs; fi
+          if [ "$DATASET" = rc ]; then git add lib/rc taxonomy/reclamation/runs; fi
           git diff --cached --quiet && exit 0
           git commit -m "$DATASET: pilot run on $DOC"
           git pull --rebase && git push
