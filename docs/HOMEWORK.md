@@ -20,15 +20,21 @@ gets used later. Newest decisions first within each section.
 
 ## Checks to add
 - Reserves and licence end years against the annual reports (GEM reserves, R/P, closing year). Needs the annual reports.
-- **Satellite land check (branch satellite-land, PR #13; do not merge as it stands).** Built: Sentinel-2 dry-season land opened
-  and greened for ITMG, GEMS, BUMI, PTBA, AADI, HRUM, BYAN (25 sites), one runner per site (about 11 min; 32 min with the current
-  split), yearly cache, oil-palm mask on newly green, outlines that grow with the pit, sites with no mapped footprint skipped.
-  Open: who owns which ground in crowded districts. No split by mine points holds up: watched mines only leaves neighbours' pits
-  in (Arutmin, PTBA, HRUM 3-6x the reports); all GEM mines by distance cuts big mines short (KPC); size-weighted (current on the
-  branch) misreads GEM's mine size (Tutupan loses its own pit, Borneo Indobara its main pits). Next: test Global Forest Watch
-  mining concessions for real boundaries; failing that, figures beside the reports for isolated mines only, pictures for the rest.
-  MOMI licence layers need a ministry token (tested Dec 2026). Method and lessons are in the satellite-mine-land-check skill.
+- **Satellite land check (PR #13).** Closed out Dec 2026: pictures and yearly figures for 22 sites of ITMG, GEMS, BUMI, PTBA,
+  AADI, HRUM, BYAN; each site labelled isolated or crowded; tree cover loss (Hansen) for isolated sites. No company comparison:
+  it switches on when isolated sites carry 90% of a company's GEM output (best: BYAN 81%, ITMG 79%). What would unlock it:
+  licence boundaries (MOMI needs a ministry token; Global Forest Watch concessions untested).
 - Ember electricity data (CC BY 4.0): national generation by fuel, to check PLN's renewable share and back the fleet charts.
+
+## Outside checks, next
+- **PROPER ratings** (official, 2024-2025): Decree 1581/2026 and amendment 2026/2026, linked from proper.kemenlh.go.id
+  (announcement 402) through ppkl.link and Google Drive; needs the PDFs downloaded in a browser, then parsing and matching to
+  company sites. Candidate lists for 2025-2026 (SK 51, SK 52/2026) are direct PDFs on the same site.
+- **SBTi** target status: public files.sciencebasedtargets.org/production/files/companies-excel.xlsx; terms allow citing with
+  credit and link, not republishing the file. Likely shows no commitments for our coal companies.
+- **Licence decision for non-commercial data**: UNEP Eye on Methane (CC BY-NC-SA 4.0), Net Zero Tracker (CC BY-NC 4.0),
+  Carbon Mapper (non-commercial research). Usable only if SANARA counts as non-commercial.
+- **HEESI 2025** plant-level captive power data from the energy ministry, once the file is found.
 
 ## Data to deepen
 - Transition and mine land readings on the 2022-2024 reports, so each stage shows a trend.
