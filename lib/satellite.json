@@ -1813,115 +1813,6 @@
     "clear": 0.99
    }
   },
-  "M3245": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M3245",
-     "name": "FKP Coal Mine",
-     "share": 1.0,
-     "productionMt": 2.2
-    }
-   ],
-   "areaHa": 249,
-   "outline": "6 footprint polygons within 10 km, widened by 1.5 km; 3,971 ha nearer another site's mine left to it",
-   "fallback": false,
-   "grownHa": 0,
-   "masked": true,
-   "palmHa": 0,
-   "years": {
-    "2019": {
-     "scenes": 17,
-     "used": 15,
-     "bareHa": 14,
-     "vegetatedHa": 174,
-     "clearShare": 0.96
-    },
-    "2020": {
-     "scenes": 16,
-     "used": 13,
-     "bareHa": 16,
-     "vegetatedHa": 173,
-     "clearShare": 0.96,
-     "newlyBareHa": 2,
-     "comparedHa": 185,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2021": {
-     "scenes": 15,
-     "used": 13,
-     "bareHa": 15,
-     "vegetatedHa": 175,
-     "clearShare": 0.96,
-     "newlyBareHa": 2,
-     "comparedHa": 186,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
-    },
-    "2022": {
-     "scenes": 23,
-     "used": 7,
-     "bareHa": 18,
-     "vegetatedHa": 172,
-     "clearShare": 0.33,
-     "newlyBareHa": 2,
-     "comparedHa": 189,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2023": {
-     "scenes": 32,
-     "used": 17,
-     "bareHa": 22,
-     "vegetatedHa": 171,
-     "clearShare": 0.58,
-     "newlyBareHa": 2,
-     "comparedHa": 188,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2024": {
-     "scenes": 10,
-     "used": 7,
-     "bareHa": 27,
-     "vegetatedHa": 167,
-     "clearShare": 0.5,
-     "newlyBareHa": 4,
-     "comparedHa": 192,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2025": {
-     "scenes": 18,
-     "used": 11,
-     "bareHa": 30,
-     "vegetatedHa": 164,
-     "clearShare": 0.63,
-     "newlyBareHa": 4,
-     "comparedHa": 192,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 14 ha in 2019 to 30 ha in 2025. Over 2019\u20132025, about 16 ha turned from vegetated to bare and about 5 ha from bare to vegetated, so roughly 0.31 ha greened for every hectare opened. In 2025 alone: 4 ha newly bare, 1 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M3245_change.png"
-   },
-   "latest": {
-    "date": "2026-11-30",
-    "clear": 0.98
-   }
-  },
   "M3254_M3261": {
    "ticker": "AADI",
    "mines": [
@@ -2600,115 +2491,6 @@
     "clear": 0.85
    }
   },
-  "M4472": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M4472",
-     "name": "Apira Utama Coal Mine",
-     "share": 0.99,
-     "productionMt": null
-    }
-   ],
-   "areaHa": 747,
-   "outline": "2 footprint polygons within 10 km, widened by 1.5 km; 1,328 ha nearer another site's mine left to it",
-   "fallback": false,
-   "grownHa": 0,
-   "masked": true,
-   "palmHa": 116,
-   "years": {
-    "2019": {
-     "scenes": 36,
-     "used": 17,
-     "bareHa": 74,
-     "vegetatedHa": 587,
-     "clearShare": 0.92
-    },
-    "2020": {
-     "scenes": 32,
-     "used": 13,
-     "bareHa": 64,
-     "vegetatedHa": 619,
-     "clearShare": 0.95,
-     "newlyBareHa": 3,
-     "comparedHa": 643,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 3
-    },
-    "2021": {
-     "scenes": 38,
-     "used": 14,
-     "bareHa": 80,
-     "vegetatedHa": 626,
-     "clearShare": 0.95,
-     "newlyBareHa": 3,
-     "comparedHa": 682,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 3
-    },
-    "2022": {
-     "scenes": 50,
-     "used": 8,
-     "bareHa": 95,
-     "vegetatedHa": 613,
-     "clearShare": 0.77,
-     "newlyBareHa": 11,
-     "comparedHa": 703,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 0
-    },
-    "2023": {
-     "scenes": 51,
-     "used": 13,
-     "bareHa": 105,
-     "vegetatedHa": 604,
-     "clearShare": 0.79,
-     "newlyBareHa": 10,
-     "comparedHa": 702,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 1
-    },
-    "2024": {
-     "scenes": 21,
-     "used": 6,
-     "bareHa": 110,
-     "vegetatedHa": 598,
-     "clearShare": 0.45,
-     "newlyBareHa": 8,
-     "comparedHa": 708,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
-    },
-    "2025": {
-     "scenes": 35,
-     "used": 12,
-     "bareHa": 110,
-     "vegetatedHa": 591,
-     "clearShare": 0.83,
-     "newlyBareHa": 11,
-     "comparedHa": 698,
-     "palmGreenHa": 0,
-     "newlyGreenHa": 2
-    }
-   },
-   "reading": "Bare ground inside the outline grew, from 74 ha in 2019 to 110 ha in 2025. Over 2019\u20132025, about 46 ha turned from vegetated to bare and about 11 ha from bare to vegetated, so roughly 0.24 ha greened for every hectare opened. In 2025 alone: 11 ha newly bare, 2 ha newly vegetated. Cloud hid more than 40% of the area all season in 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 116 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
-   "images": {
-    "years": [
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
-    ],
-    "change": "M4472_change.png"
-   },
-   "latest": {
-    "date": "2026-09-21",
-    "clear": 0.94
-   }
-  },
   "M4480": {
    "ticker": "AADI",
    "mines": [
@@ -3096,5 +2878,33 @@
    ],
    "why": "no mapped mine footprint within 10 km of GEM's point"
   }
- ]
+ ],
+ "splitAway": {
+  "M3245": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M3245",
+     "name": "FKP Coal Mine",
+     "share": 1.0,
+     "productionMt": 2.2
+    }
+   ],
+   "sharedHa": null,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  },
+  "M4472": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M4472",
+     "name": "Apira Utama Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": null,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  }
+ }
 }

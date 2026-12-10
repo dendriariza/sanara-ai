@@ -140,7 +140,7 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
   return (
     <div className="b-card sat">
       <h4 className="ds-h" style={{ marginTop: 0 }}>Seen from space: land opened and land turned green <span className="an-label an-label-outside_estimate" style={{ verticalAlign: "middle" }}>Outside estimate</span></h4>
-      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. {anyMasked
+      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. Where mines sit close together, ground goes to the mine nearest it once each mine's size in Global Energy Monitor's tracker is allowed for, among every coal mine GEM lists in Indonesia, so no hectare counts for two companies; this is a modelled split, not licence boundaries. {anyMasked
         ? "Land the 2021 oil-palm map shows as plantation is left out of newly green, so plantation replanting does not count as reclamation; it stays in newly bare, because mines also expand into old plantations."
         : "The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure."}</p>
       {keys.length > 0 && (
@@ -154,7 +154,7 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
         const ys = s.images.years; const a = ys[0], b = ys[ys.length - 1]; const name = s.mines.map((m) => m.name.replace(/ Coal Mine$/, "")).join(", ");
         return (
           <div key={id} className="sat-site">
-            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched</span></h5>
+            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched{s.crowded != null && s.crowded >= 0.5 ? ` · crowded district: ${Math.round(s.crowded * 100)}% of the ground around it is nearer other mines` : ""}</span></h5>
             <p>{s.reading}</p>
             {ys.length >= 2 && <div className="sat-grid">
               <figure><BeforeAfter before={`/satellite/${id}_${a}.png`} after={`/satellite/${id}_${b}.png`} a={String(a)} b={String(b)} alt={name} /><figcaption>Drag to compare the {a} and {b} dry seasons. White line: the outline watched.</figcaption></figure>

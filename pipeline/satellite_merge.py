@@ -15,6 +15,11 @@ def main():
     d["credit"], d["method"] = CREDIT, METHOD
     for f in sorted(Path(sys.argv[1]).rglob("*.json")):
         for site, res in json.loads(f.read_text()).items():
+            if res.get("empty"):
+                d["sites"].pop(site, None)
+                d.setdefault("splitAway", {})[site] = {k: res[k] for k in ("ticker", "mines", "sharedHa", "why")}
+                for png in Path("public/satellite").glob(f"{site}_*.png"): png.unlink()
+                print(site, "has no ground of its own", file=sys.stderr); continue
             if set(res) == {"latest"}:
                 if site in d["sites"]: d["sites"][site]["latest"] = res["latest"]
             else:

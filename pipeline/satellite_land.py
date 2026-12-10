@@ -263,6 +263,10 @@ def measure(cat, f, years):
     own = owner_mask(p, epsg, gb)
     core, limit = core0 & own, limit0 & own
     shared = round(float((core0 & ~own).sum() * (RES * RES) / 1e4))
+    if core.sum() * (RES * RES) / 1e4 < 50:   # under 50 ha left: the ground around it belongs to bigger mines nearby
+        print(f"   no ground of its own after the size-weighted split ({shared:,} ha nearer other mines)", flush=True)
+        return {"empty": True, "ticker": p["ticker"], "mines": p["mines"], "sharedHa": shared,
+                "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"}
     palm = palm_mask(site, epsg, gb)
     ha = (RES * RES) / 1e4
     cdir = CACHE / site; cdir.mkdir(parents=True, exist_ok=True)

@@ -186,7 +186,9 @@ def land_rows(t):
             if not all(v.get("newlyBareHa") is not None for v in ys): continue
             nb, ng = sum(v["newlyBareHa"] for v in ys), sum(v["newlyGreenHa"] for v in ys)
             clear = min(v.get("clearShare", 0) for v in ys)
-            base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}"
+            crowd = max((s.get("crowded") or 0) for s in sites)
+            base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}; ground split with neighbouring mines by size"
+                    + (f"; crowded district ({crowd:.0%} of the ground around one site went to other mines)" if crowd >= 0.5 else "")
                     + (f"; cloud left only {clear:.0%} of one outline measurable" if clear < 0.6 else ""))
             if opened is not None:
                 rows.append({"topic": "transition", "check": "land_opened", "group": g, "satBare": nb, "satGreen": ng, "item": f"Land opened in the year against satellite: newly bare{lab}", "year": y, "unit": "ha",
