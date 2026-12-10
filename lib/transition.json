@@ -974,6 +974,15 @@
        "disclosed": true,
        "value": "1 core green, 2 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: coal power about 45,880. Permanent jobs its operating plants imply: coal power about 270. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": true
       }
      ]
     },
@@ -2121,6 +2130,15 @@
        "disclosed": true,
        "value": "0 core green, 1 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: coal power about 15,770. Permanent jobs its operating plants imply: none. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": true
       }
      ]
     },
@@ -2860,6 +2878,15 @@
        "disclosed": true,
        "value": "0 core green, 2 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: none. Permanent jobs its operating plants imply: coal power about 50. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": false
       }
      ]
     },
@@ -3716,6 +3743,15 @@
        "disclosed": true,
        "value": "2 core green, 6 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: none. Permanent jobs its operating plants imply: coal power about 10. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": false
       }
      ]
     },
@@ -4148,6 +4184,15 @@
        "disclosed": true,
        "value": "1 core green, 1 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: none. Permanent jobs its operating plants imply: coal power about 100. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": false
       }
      ]
     },
@@ -6082,6 +6127,15 @@
      "status": "partial",
      "items": [
       {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: clean power about 57,400; coal power about 23,960; gas and other about 15,470. Permanent jobs its operating plants imply: clean power about 2,060; coal power about 6,260. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": false
+      },
+      {
        "id": "PLN-JOBS",
        "name": "Jobs created by transition projects",
        "source": "report",
@@ -6367,6 +6421,15 @@
        "disclosed": true,
        "value": "4 core green, 21 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: clean power about 17,940; coal power about 30,910. Permanent jobs its operating plants imply: coal power about 230. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": true
       }
      ]
     },
@@ -7516,6 +7579,15 @@
        "disclosed": true,
        "value": "3 core green, 2 greening roles named; no headcount",
        "ref": "SANARA match of roles named in the report to ESCO occupations"
+      },
+      {
+       "id": "GEM-JOBS",
+       "name": "Jobs its own power projects imply, clean versus coal (calculated)",
+       "source": "derived",
+       "disclosed": true,
+       "value": "Construction work its planned plants imply, in job-years: none. Permanent jobs its operating plants imply: coal power about 160. Indicative: published jobs-per-MW factors, at its share of each plant; GEM covers utility-scale plants only",
+       "ref": "Calculated from GEM capacity at the company's share x employment factors in Rutovitz, Dominish and Downes (2015), Calculating global energy sector jobs, ISF/UTS, Table 1 and Table 6 (Non-OECD Asia multiplier 2.3)",
+       "flag": false
       }
      ]
     },
