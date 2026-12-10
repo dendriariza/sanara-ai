@@ -1,0 +1,163 @@
+{
+ "BUMI": {
+  "units": [
+   {
+    "name": "Kaltim Prima Coal",
+    "years": {
+     "2025": 3330,
+     "2024": 3555,
+     "2023": 3769
+    },
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "name": "Arutmin Indonesia",
+    "years": {
+     "2025": 430,
+     "2024": 434,
+     "2023": 497
+    },
+    "ref": "SR 2025 p. 92"
+   },
+   {
+    "name": "Bumi Resources",
+    "years": {
+     "2025": 94,
+     "2024": 91,
+     "2023": 85
+    },
+    "ref": "SR 2025 p. 92"
+   }
+  ],
+  "notes": [
+   {
+    "text": "KPC: 3,330 company employees (2025); Arutmin: 964 company employees (2025) (employees only, excluding contractor workers)",
+    "quote": "there were 3,330 company employees and 22,939 contractor workers at KPC, as well as 964 company employees and 11,220 contractor workers at Arutmin",
+    "ref": "SR 2025 p. 129"
+   }
+  ]
+ },
+ "BYAN": {
+  "units": [],
+  "notes": [
+   {
+    "text": "PT Bayan Resources Tbk (group total, all employees): 4,302",
+    "quote": "4,302  karyawan / employees",
+    "ref": "SR 2025 p. 29"
+   }
+  ]
+ },
+ "ITMG": {
+  "units": [
+   {
+    "name": "PT Indominco Mandiri",
+    "years": {
+     "2025": 482
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Bharinto Ekatama",
+    "years": {
+     "2025": 368
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Trubaindo Coal Mining",
+    "years": {
+     "2025": 302
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Indo Tambangraya Megah",
+    "years": {
+     "2025": 206
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Tambang Raya Usaha Tama",
+    "years": {
+     "2025": 85
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Jorong Barutama Greston",
+    "years": {
+     "2025": 81
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Graha Panca Karsa",
+    "years": {
+     "2025": 36
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Nusa Persada Resources",
+    "years": {
+     "2025": 29
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Cahaya Power Indonesia",
+    "years": {
+     "2025": 21
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Kitadin",
+    "years": {
+     "2025": 18
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT ITM Bhinneka Power",
+    "years": {
+     "2025": 17
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Tepian Indah Sukses",
+    "years": {
+     "2025": 10
+    },
+    "ref": "SR 2025 p. 162"
+   },
+   {
+    "name": "PT Energi Batubara Perkasa",
+    "years": {
+     "2025": 6
+    },
+    "ref": "SR 2025 p. 162"
+   }
+  ],
+  "notes": []
+ },
+ "UNTR": {
+  "units": [
+   {
+    "name": "Total Employees - Parent Company",
+    "years": {
+     "2025": 2545,
+     "2024": 2551,
+     "2023": 2626,
+     "2022": 2609,
+     "2021": 2670,
+     "2020": 2710
+    },
+    "ref": "SR 2025 p. 41"
+   }
+  ],
+  "notes": []
+ }
+}

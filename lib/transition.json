@@ -186,9 +186,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -212,6 +212,41 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "469 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 104",
+       "series": [
+        {
+         "year": 2023,
+         "value": "569 people"
+        },
+        {
+         "year": 2024,
+         "value": "597 people"
+        },
+        {
+         "year": 2025,
+         "value": "469 people"
+        }
+       ],
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -539,9 +574,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -565,6 +600,41 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "74 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 158",
+       "series": [
+        {
+         "year": 2023,
+         "value": "30 people"
+        },
+        {
+         "year": 2024,
+         "value": "171 people"
+        },
+        {
+         "year": 2025,
+         "value": "74 people"
+        }
+       ],
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -939,9 +1009,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -965,6 +1035,41 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "2,341 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 178",
+       "series": [
+        {
+         "year": 2023,
+         "value": "2,247 people"
+        },
+        {
+         "year": 2024,
+         "value": "1,415 people"
+        },
+        {
+         "year": 2025,
+         "value": "2,341 people"
+        }
+       ],
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -1322,9 +1427,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -1348,6 +1453,27 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": true,
+       "value": "Kaltim Prima Coal: 3,330 in 2025 (3,769 in 2023); Arutmin Indonesia: 430 in 2025 (497 in 2023); Bumi Resources: 94 in 2025 (85 in 2023); KPC: 3,330 company employees (2025); Arutmin: 964 company employees (2025) (employees only, excluding contractor workers)",
+       "ref": "SR 2025 p. 92; SR 2025 p. 129",
+       "series": null,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       }
      ]
@@ -1682,9 +1808,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -1708,6 +1834,31 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": true,
+       "value": "PT Bayan Resources Tbk (group total, all employees): 4,302",
+       "ref": "SR 2025 p. 29",
+       "series": null,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "582 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 102",
+       "series": null,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -2095,9 +2246,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -2121,6 +2272,28 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "7,936 people (Petrosea's hires, CUAN's subsidiary, as printed in CUAN's report; Petrosea's own report prints 7,836)",
+       "year": 2025,
+       "ref": "SR 2025 p. 54",
+       "series": null,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -2448,9 +2621,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -2474,6 +2647,47 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "1,668 employees",
+       "year": 2024,
+       "ref": "SR 2024 p. 125",
+       "series": [
+        {
+         "year": 2022,
+         "value": "3,098 employees"
+        },
+        {
+         "year": 2023,
+         "value": "2,319 employees"
+        },
+        {
+         "year": 2024,
+         "value": "1,668 employees"
+        }
+       ],
+       "id": "HR03",
+       "source": "report"
+      },
+      {
+       "name": "Revenue, volume or contracts by commodity (mining contractors)",
+       "disclosed": false,
+       "id": "HR04",
        "source": "report"
       }
      ]
@@ -2844,7 +3058,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 6,
      "status": "none",
      "items": [
       {
@@ -2869,6 +3083,24 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -3273,7 +3505,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 6,
      "status": "none",
      "items": [
       {
@@ -3298,6 +3530,24 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -3708,9 +3958,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -3734,6 +3984,33 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
+       "source": "report"
+      },
+      {
+       "name": "Revenue, volume or contracts by commodity (mining contractors)",
+       "disclosed": true,
+       "value": "Nickel approximately 57% of consolidated revenue (2024); nickel 69% of consolidated revenue (2025)",
+       "ref": "SR 2025 p. 11",
+       "series": null,
+       "id": "HR04",
        "source": "report"
       },
       {
@@ -4150,7 +4427,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 6,
      "status": "none",
      "items": [
       {
@@ -4175,6 +4452,24 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -4558,9 +4853,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -4584,6 +4879,44 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": true,
+       "value": "PT Indominco Mandiri: 482 in 2025; PT Bharinto Ekatama: 368 in 2025; PT Trubaindo Coal Mining: 302 in 2025; PT Indo Tambangraya Megah: 206 in 2025; PT Tambang Raya Usaha Tama: 85 in 2025; PT Jorong Barutama Greston: 81 in 2025; PT Graha Panca Karsa: 36 in 2025; PT Nusa Persada Resources: 29 in 2025",
+       "ref": "SR 2025 p. 162",
+       "series": null,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "45 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 162",
+       "series": [
+        {
+         "year": 2023,
+         "value": "201 people"
+        },
+        {
+         "year": 2024,
+         "value": "301 people"
+        },
+        {
+         "year": 2025,
+         "value": "45 people"
+        }
+       ],
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -4990,7 +5323,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 6,
      "status": "none",
      "items": [
       {
@@ -5015,6 +5348,24 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -5391,7 +5742,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 6,
      "status": "none",
      "items": [
       {
@@ -5416,6 +5767,24 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -5750,7 +6119,7 @@
     {
      "key": "hires",
      "disclosed": 0,
-     "of": 3,
+     "of": 7,
      "status": "none",
      "items": [
       {
@@ -5775,6 +6144,30 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": false,
+       "id": "HR03",
+       "source": "report"
+      },
+      {
+       "name": "Revenue, volume or contracts by commodity (mining contractors)",
+       "disclosed": false,
+       "id": "HR04",
        "source": "report"
       },
       {
@@ -6122,10 +6515,32 @@
     },
     {
      "key": "hires",
-     "disclosed": 1,
-     "of": 1,
-     "status": "partial",
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence",
      "items": [
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "76 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 203",
+       "series": null,
+       "id": "HR03",
+       "source": "report"
+      },
       {
        "id": "GEM-JOBS",
        "name": "Jobs its own power projects imply, clean versus coal (calculated)",
@@ -6386,9 +6801,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -6412,6 +6827,41 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "40 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 281",
+       "series": [
+        {
+         "year": 2023,
+         "value": "60 people"
+        },
+        {
+         "year": 2024,
+         "value": "188 people"
+        },
+        {
+         "year": 2025,
+         "value": "40 people"
+        }
+       ],
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -6796,9 +7246,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -6822,6 +7272,47 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "7,836 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 66",
+       "series": [
+        {
+         "year": 2023,
+         "value": "2,416 people"
+        },
+        {
+         "year": 2024,
+         "value": "4,202 people"
+        },
+        {
+         "year": 2025,
+         "value": "7,836 people"
+        }
+       ],
+       "id": "HR03",
+       "source": "report"
+      },
+      {
+       "name": "Revenue, volume or contracts by commodity (mining contractors)",
+       "disclosed": false,
+       "id": "HR04",
        "source": "report"
       },
       {
@@ -7145,9 +7636,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -7171,6 +7662,28 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": false,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "42 people",
+       "year": 2025,
+       "ref": "AR 2025 p. 200",
+       "series": null,
+       "id": "HR03",
        "source": "report"
       },
       {
@@ -7544,9 +8057,9 @@
     },
     {
      "key": "hires",
-     "disclosed": 0,
-     "of": 3,
-     "status": "none",
+     "disclosed": 2,
+     "of": 7,
+     "status": "partial",
      "items": [
       {
        "id": "G08",
@@ -7570,6 +8083,50 @@
        "name": "Employees in non-coal businesses",
        "disclosed": false,
        "id": "X05",
+       "source": "report"
+      },
+      {
+       "name": "Employees by business unit, segment or subsidiary",
+       "disclosed": true,
+       "value": "Total employees - Parent Company: 2,545 in 2025 (2,710 in 2020)",
+       "ref": "SR 2025 p. 41",
+       "series": null,
+       "id": "HR01",
+       "source": "report"
+      },
+      {
+       "name": "Employees in non-coal or renewable businesses",
+       "disclosed": false,
+       "id": "HR02",
+       "source": "report"
+      },
+      {
+       "name": "New employees hired in the year",
+       "disclosed": true,
+       "value": "1,687 people",
+       "year": 2025,
+       "ref": "SR 2025 p. 171",
+       "series": [
+        {
+         "year": 2023,
+         "value": "2,536 people"
+        },
+        {
+         "year": 2024,
+         "value": "2,644 people"
+        },
+        {
+         "year": 2025,
+         "value": "1,687 people"
+        }
+       ],
+       "id": "HR03",
+       "source": "report"
+      },
+      {
+       "name": "Revenue, volume or contracts by commodity (mining contractors)",
+       "disclosed": false,
+       "id": "HR04",
        "source": "report"
       },
       {
