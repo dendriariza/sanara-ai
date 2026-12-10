@@ -1,0 +1,29 @@
+name: momi-probe
+
+# One-off, read-only: can the runner reach the ministry's mining-licence map (MOMI / ESDM geoportal), and what does it publish?
+on:
+  push:
+    branches: [satellite-land]
+    paths: [.github/workflows/momi-probe.yml]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe
+        run: |
+          for u in \
+            "https://momi.minerba.esdm.go.id/gisportal/sharing/rest?f=json" \
+            "https://momi.minerba.esdm.go.id/gisportal/sharing/rest/search?q=WIUP&f=json&num=20" \
+            "https://momi.minerba.esdm.go.id/gisserver/rest/services?f=json" \
+            "https://momi.minerba.esdm.go.id/server/rest/services?f=json" \
+            "https://momi.minerba.esdm.go.id/arcgis/rest/services?f=json" \
+            "https://geoportal.esdm.go.id/" \
+            "https://geoportal.esdm.go.id/gis4/rest/services?f=json" \
+            "https://geoportal.esdm.go.id/arcgis/rest/services?f=json" \
+            "https://geoportal.esdm.go.id/monaresia/sharing/rest/search?q=IUP&f=json&num=20"; do
+            echo "=== $u"
+            curl -sS -m 25 -L -o body -w "HTTP %{http_code}, %{size_download} bytes, %{content_type}\n" "$u" || echo "failed"
+            head -c 1500 body 2>/dev/null | tr -d '\r'; echo
+          done
