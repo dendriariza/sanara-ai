@@ -156,6 +156,41 @@ def note(t, check, year):
     return NOTES.get((t, check, year)) or NOTES.get((t, check, None))
 
 
+# ---- satellite: land the report says it opened and reclaimed each year, against Sentinel-2 change inside the mine outlines
+LAND_REPORTED = {   # (opened ha, reclaimed ha) per year, from the report's own pages
+    "ITMG": {"ref": "SR 2025 p. 64", "years": {2023: (691.07, 630.40), 2024: (863.75, 551.28), 2025: (1283.31, 475.82)}},
+    "GEMS": {"ref": "SR 2025 p. 154 (opened = growth in total disturbed area)", "years": {2024: (1069.00, 218.93), 2025: (1030.62, 177.72)}},
+}
+SAT_SRC = {"label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+           "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"}
+
+
+def land_rows(t):
+    sat = Path("lib/satellite.json")
+    if t not in LAND_REPORTED or not sat.exists(): return []
+    sites = [s for s in json.loads(sat.read_text())["sites"].values() if s["ticker"] == t]
+    if not sites: return []
+    rep = LAND_REPORTED[t]; rows = []
+    for y, (opened, recl) in sorted(rep["years"].items(), reverse=True):
+        ys = [s["years"].get(str(y), {}) for s in sites]
+        if not all(v.get("newlyBareHa") is not None for v in ys): continue
+        nb, ng = sum(v["newlyBareHa"] for v in ys), sum(v["newlyGreenHa"] for v in ys)
+        clear = min(v.get("clearShare", 0) for v in ys)
+        base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}"
+                + (f"; cloud left only {clear:.0%} of one outline measurable" if clear < 0.6 else ""))
+        rows.append({"topic": "transition", "check": "land_opened", "item": "Land opened in the year against satellite: newly bare", "year": y, "unit": "ha",
+                     "report": opened, "reportRef": rep["ref"], "outside": nb, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
+                     "gap": round(100 * (opened - nb) / nb, 1) if nb else None,
+                     "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; "
+                               "land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."})
+        rows.append({"topic": "transition", "check": "land_greened", "item": "Land reclaimed in the year against satellite: newly green", "year": y, "unit": "ha",
+                     "report": recl, "reportRef": rep["ref"], "outside": ng, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
+                     "gap": round(100 * (recl - ng) / ng, 1) if ng else None,
+                     "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; "
+                               "natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."})
+    return rows
+
+
 def main():
     run = json.loads(RUN.read_text()); gem = json.loads(GEM.read_text())["companies"]
     gold = {(g["ticker"], g["id"], str(g["fy"])): g for g in json.loads(GOLD.read_text())["items"]}
@@ -310,6 +345,7 @@ def main():
                              "reason": ("Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. "
                                         "GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure.") if t in CLOSURE else
                                        (None if plan else "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure.")})
+        rows += land_rows(t)
         rows.append({"topic": "climate-emissions", "check": "coverage", "item": "Mines covered by the report", "label": "pending",
                      "reason": f"GEM lists {g['operating']} operating mine{'s' if g['operating'] != 1 else ''}; the report's own list of mines is not read yet.", "outside": g["operating"]})
         order = {"differs": 0, "checked": 1, "outside_estimate": 2, "pending": 3}

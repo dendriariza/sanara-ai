@@ -87,11 +87,31 @@ def to_png(rgb, outline, path, overlay=None):
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
 
 
+def latest_picture(cat, geom, epsg, site, days=150, want=0.85):
+    """Most recent pass in the last `days` that sees at least `want` of the outline clear (judged on the scene classification
+    inside the outline, not the tile's cloud cover), else the clearest one found. Writes {site}_latest.png; returns its date."""
+    import odc.stac, rasterio.features, geopandas as gpd
+    today = date.today(); bbox = geom.bounds
+    items = sorted(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{date.fromordinal(today.toordinal() - days)}/{today}",
+                              query={"eo:cloud_cover": {"lt": 70}}, max_items=40).items(), key=lambda i: i.datetime, reverse=True)
+    if not items: return None
+    ds = odc.stac.load(items, bands=["B04", "B03", "B02", "SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, groupby="solar_day").compute()
+    g = gpd.GeoSeries([geom], crs=4326).to_crs(epsg).iloc[0]; tr = ds.odc.geobox.affine; shp = ds.SCL.shape[1:]
+    inside = rasterio.features.geometry_mask([g], out_shape=shp, transform=tr, invert=True)
+    outline = inside & ~rasterio.features.geometry_mask([g.buffer(-2 * RES)], out_shape=shp, transform=tr, invert=True)
+    clear = [float((np.isin(ds.SCL.values[i], CLEAR) & inside).sum() / max(inside.sum(), 1)) for i in range(ds.sizes["time"])]
+    order = sorted(range(len(clear)), key=lambda i: ds.time.values[i], reverse=True)
+    pick = next((i for i in order if clear[i] >= want), max(range(len(clear)), key=clear.__getitem__))
+    rgb = np.dstack([ds.B04.values[pick], ds.B03.values[pick], ds.B02.values[pick]]).astype("float32")
+    to_png(rgb, outline, PNG / f"{site}_latest.png")
+    return {"date": str(ds.time.values[pick])[:10], "clear": round(clear[pick], 2)}
+
+
 def main():
     import planetary_computer, pystac_client, odc.stac, rasterio.features
     from shapely.geometry import shape
     import geopandas as gpd
-    ap = argparse.ArgumentParser(); ap.add_argument("--years", default="2019-2025"); ap.add_argument("--sites", default="")
+    ap = argparse.ArgumentParser(); ap.add_argument("--years", default="2019-2025"); ap.add_argument("--sites", default=""); ap.add_argument("--latest-only", action="store_true")
     a = ap.parse_args()
     y0, y1 = map(int, a.years.split("-")); years = list(range(y0, y1 + 1))
     cat = pystac_client.Client.open(STAC, modifier=planetary_computer.sign_inplace)
@@ -101,6 +121,11 @@ def main():
     out["method"] = {"res": RES, "bare": BARE, "veg": VEG, "minObs": MIN_OBS, "season": "June to October", "imagery": "Sentinel-2 L2A, Microsoft Planetary Computer"}
     for f in feats:
         p = f["properties"]; geom = shape(f["geometry"]); site = p["site"]; epsg = p["epsg"]
+        if a.latest_only:   # monthly: refresh the latest picture only; the yearly figures change once a dry season is complete
+            if site in out["sites"]:
+                out["sites"][site]["latest"] = latest_picture(cat, geom, epsg, site); OUT.write_text(json.dumps(out, indent=1))
+                print(f"   {site}: latest {out['sites'][site]['latest']}", flush=True)
+            continue
         bbox = geom.bounds
         print(f"== {p['ticker']} {site} ({p['areaHa']:,} ha)", flush=True)
         yrs, cls_by, rgb_by, inside, outline, carry = {}, {}, {}, None, None, None
@@ -138,17 +163,7 @@ def main():
             both = inside & (cls_by[first] > 0) & (cls_by[last] > 0)
             opened = both & (cls_by[first] == 2) & (cls_by[last] == 1); greened = both & (cls_by[first] == 1) & (cls_by[last] == 2)
             to_png(rgb_by[last], outline, PNG / f"{site}_change.png", overlay=[(opened, (230, 60, 50)), (greened, (60, 200, 90))])
-        # latest clear picture, last 120 days
-        latest = None
-        today = date.today()
-        recent = sorted(cat.search(collections=["sentinel-2-l2a"], bbox=bbox, datetime=f"{date.fromordinal(today.toordinal() - 120)}/{today}",
-                                   query={"eo:cloud_cover": {"lt": 25}}, max_items=20).items(), key=lambda i: i.datetime, reverse=True)
-        if recent:
-            it = recent[0]
-            ds = odc.stac.load([it], bands=["B04", "B03", "B02"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES).compute()
-            rgb = np.dstack([ds.B04.values[0], ds.B03.values[0], ds.B02.values[0]]).astype("float32")
-            if inside is not None and rgb.shape[:2] == inside.shape:
-                to_png(rgb, outline, PNG / f"{site}_latest.png"); latest = it.datetime.date().isoformat()
+        latest = latest_picture(cat, geom, epsg, site)
         out["sites"][site] = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": p["areaHa"], "outline": p["how"], "fallback": p["fallback"],
                               "years": {str(k): v for k, v in yrs.items()}, "latest": latest, "reading": reading(site, yrs, latest),
                               "images": {"years": [y for y in done], "change": f"{site}_change.png" if len(done) >= 2 else None}}

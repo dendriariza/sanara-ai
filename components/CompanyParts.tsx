@@ -3,7 +3,9 @@ import type { ReactNode } from "react";
 import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
 import { STATUS, TX, txFor } from "@/lib/transition";
-import { industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
+import { SAT, SAT_SRC, satFor } from "@/lib/satellite";
+import { BeforeAfter, YearStrip } from "@/components/SatelliteView";
+import { checksFor, industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
 
 /** The shell every company tab shares: the existing page head, with the company's tabs in the existing switch style. */
 export function CompanyShell({ ticker, tab, children }: { ticker: string; tab: string; children: ReactNode }) {
@@ -116,9 +118,53 @@ export function TransitionLadder({ ticker }: { ticker: string }) {
               ))}
             </ul>
           </div>
+          {s.key === "results" && <SatelliteLand ticker={ticker} />}
         </section>
       ))}
       <p className="ds-note">How the stages are built and what each datapoint means: <Link href="/topics/transition/">Transition across companies</Link> and <Link href="/methodology/">Method</Link>.</p>
     </>
+  );
+}
+
+const ha = (v?: number | null) => v == null ? "–" : `${Math.round(v).toLocaleString("en-US")} ha`;
+
+/** Results, seen from space: pictures of each mine by dry season, what changed, and the satellite's hectares beside the report's. */
+export function SatelliteLand({ ticker }: { ticker: string }) {
+  const sites = satFor(ticker); if (!sites.length) return null;
+  const rep = checksFor(ticker, "transition").filter((c) => c.check === "land_opened" || c.check === "land_greened");
+  const yrs = [...new Set(rep.map((c) => c.year as number))].sort();
+  const get = (k: string, y: number) => rep.find((c) => c.check === k && c.year === y);
+  return (
+    <div className="b-card sat">
+      <h4 className="ds-h" style={{ marginTop: 0 }}>Seen from space: land opened and land turned green <span className="an-label an-label-outside_estimate" style={{ verticalAlign: "middle" }}>Outside estimate</span></h4>
+      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure.</p>
+      {yrs.length > 0 && (
+        <table className="data sat-table">
+          <thead><tr><th>Year</th><th>Report: opened</th><th>Satellite: newly bare</th><th>Report: reclaimed</th><th>Satellite: newly green</th></tr></thead>
+          <tbody>{yrs.map((y) => { const o = get("land_opened", y), g = get("land_greened", y); return (
+            <tr key={y}><td>{y}</td><td>{ha(o?.report as number)}</td><td>{ha(o?.outside as number)}</td><td>{ha(g?.report as number)}</td><td>{ha(g?.outside as number)}</td></tr>); })}</tbody>
+        </table>
+      )}
+      {sites.map(([id, s]) => {
+        const ys = s.images.years; const a = ys[0], b = ys[ys.length - 1]; const name = s.mines.map((m) => m.name.replace(/ Coal Mine$/, "")).join(", ");
+        return (
+          <div key={id} className="sat-site">
+            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched</span></h5>
+            <p>{s.reading}</p>
+            {ys.length >= 2 && <div className="sat-grid">
+              <figure><BeforeAfter before={`/satellite/${id}_${a}.png`} after={`/satellite/${id}_${b}.png`} a={String(a)} b={String(b)} alt={name} /><figcaption>Drag to compare the {a} and {b} dry seasons. White line: the outline watched.</figcaption></figure>
+              {s.images.change && <figure><img className="sat-img" src={`/satellite/${s.images.change}`} alt={`${name}, change ${a} to ${b}`} /><figcaption><span className="sat-key" style={{ background: "#e63c32" }} /> opened since {a} · <span className="sat-key" style={{ background: "#3cc85a" }} /> turned green since {a}</figcaption></figure>}
+              <figure><YearStrip site={id} years={ys} alt={name} /><figcaption>Each dry season.</figcaption></figure>
+              {s.latest && <figure><img className="sat-img" src={`/satellite/${id}_latest.png`} alt={`${name}, latest clear picture`} /><figcaption>Latest picture, {typeof s.latest === "string" ? s.latest : `${s.latest.date}, ${Math.round(s.latest.clear * 100)}% of the outline clear`}. Refreshed monthly.</figcaption></figure>}
+            </div>}
+            <table className="data sat-table"><thead><tr><th>Dry season</th><th>Bare</th><th>Vegetated</th><th>Newly bare</th><th>Newly green</th><th>Measurable</th></tr></thead>
+              <tbody>{Object.entries(s.years).filter(([, v]) => v.bareHa != null).map(([y, v]) => (
+                <tr key={y}><td>{y}</td><td>{ha(v.bareHa)}</td><td>{ha(v.vegetatedHa)}</td><td>{ha(v.newlyBareHa)}</td><td>{ha(v.newlyGreenHa)}</td><td>{Math.round((v.clearShare ?? 0) * 100)}%</td></tr>))}</tbody></table>
+            <p className="dim" style={{ fontSize: 12 }}>Outline: {s.outline}{s.fallback ? " (approximate)" : ""}.</p>
+          </div>
+        );
+      })}
+      <p className="dim" style={{ fontSize: 12 }}>{SAT.credit}. Sources: {SAT_SRC.map((x, i) => <span key={i}>{i ? "; " : ""}<a href={x.url}>{x.label}</a></span>)}. Bare below NDVI {SAT.method.bare}, vegetated from {SAT.method.veg}, {SAT.method.res} m cells. The outline says where to look; the land is attributed to the company through GEM's mine ownership, and outlines can include neighbouring operations.</p>
+    </div>
   );
 }

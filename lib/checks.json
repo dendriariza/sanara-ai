@@ -1081,6 +1081,78 @@
   },
   {
    "topic": "transition",
+   "check": "land_opened",
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2025,
+   "unit": "ha",
+   "report": 1030.62,
+   "reportRef": "SR 2025 p. 154 (opened = growth in total disturbed area)",
+   "outside": 960,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 7.4,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2024,
+   "unit": "ha",
+   "report": 1069.0,
+   "reportRef": "SR 2025 p. 154 (opened = growth in total disturbed area)",
+   "outside": 878,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2023 to 2024",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 21.8,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2025,
+   "unit": "ha",
+   "report": 177.72,
+   "reportRef": "SR 2025 p. 154 (opened = growth in total disturbed area)",
+   "outside": 449,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2024 to 2025",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -60.4,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2024,
+   "unit": "ha",
+   "report": 218.93,
+   "reportRef": "SR 2025 p. 154 (opened = growth in total disturbed area)",
+   "outside": 422,
+   "outsideBasis": "Sentinel-2, 4 mine outlines, dry season 2023 to 2024",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -48.1,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
    "check": "closure",
    "item": "Licence ends by 2031: closure plan with dates and for workers published?",
    "year": null,
@@ -1575,6 +1647,114 @@
    "label": "outside_estimate",
    "gap": 103.1,
    "reason": "GEM's figure is an emission-factor estimate; differences beyond 25% are shown, not judged."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2025,
+   "unit": "ha",
+   "report": 1283.31,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 1137,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2024 to 2025; cloud left only 59% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 12.9,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2024,
+   "unit": "ha",
+   "report": 863.75,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 989,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2023 to 2024; cloud left only 47% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -12.7,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_opened",
+   "item": "Land opened in the year against satellite: newly bare",
+   "year": 2023,
+   "unit": "ha",
+   "report": 691.07,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 1772,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2022 to 2023; cloud left only 51% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -61.0,
+   "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2025,
+   "unit": "ha",
+   "report": 475.82,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 716,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2024 to 2025; cloud left only 59% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": -33.5,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2024,
+   "unit": "ha",
+   "report": 551.28,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 502,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2023 to 2024; cloud left only 47% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 9.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."
+  },
+  {
+   "topic": "transition",
+   "check": "land_greened",
+   "item": "Land reclaimed in the year against satellite: newly green",
+   "year": 2023,
+   "unit": "ha",
+   "report": 630.4,
+   "reportRef": "SR 2025 p. 64",
+   "outside": 272,
+   "outsideBasis": "Sentinel-2, 5 mine outlines, dry season 2022 to 2023; cloud left only 51% of one outline measurable",
+   "source": {
+    "label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216",
+    "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+   },
+   "label": "outside_estimate",
+   "gap": 131.8,
+   "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. Shown beside the report, not judged against it."
   },
   {
    "topic": "transition",

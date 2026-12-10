@@ -1,0 +1,14 @@
+import file from "@/lib/satellite.json";
+
+/** Land opened and land turned green at each mine, measured from Sentinel-2 (pipeline/satellite_land.py). Outside estimate. */
+export type SatYear = { scenes: number; bareHa?: number; vegetatedHa?: number; clearShare?: number; newlyBareHa?: number; newlyGreenHa?: number; comparedHa?: number };
+export type SatSite = {
+  ticker: string; mines: { id: string; name: string; share: number; productionMt: number | null }[]; areaHa: number; outline: string; fallback: boolean;
+  years: Record<string, SatYear>; latest: { date: string; clear: number } | string | null; reading: string; images: { years: number[]; change: string | null };
+};
+export const SAT = file as unknown as { credit: string; method: { res: number; bare: number; veg: number; minObs: number; season: string; imagery: string }; sites: Record<string, SatSite> };
+export const satFor = (t: string) => Object.entries(SAT.sites ?? {}).filter(([, s]) => s.ticker === t.toUpperCase()).sort((a, b) => b[1].areaHa - a[1].areaHa);
+export const SAT_SRC = [
+  { label: "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer (contains modified Copernicus Sentinel data)", url: "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a" },
+  { label: "Mine outlines: Tang and Werner (2023), global mining footprint, Zenodo 7894216, CC BY 4.0", url: "https://zenodo.org/records/7894216" },
+];

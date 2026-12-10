@@ -10,6 +10,7 @@ on:
       tickers: { description: "Companies, comma separated", required: false, default: "ITMG,GEMS" }
       years: { description: "First-last dry season", required: false, default: "2019-2025" }
       outlines: { description: "Redraw outlines (yes/no)", required: false, default: "yes" }
+      latest_only: { description: "Only refresh the latest picture (yes/no)", required: false, default: "no" }
   schedule:
     - cron: "41 7 5 * *"   # 5th of each month
   push:                    # first run from the branch, before the workflow is on main
@@ -27,7 +28,8 @@ jobs:
     env:
       TICKERS: ${{ inputs.tickers || 'ITMG,GEMS' }}
       YEARS: ${{ inputs.years || '2019-2025' }}
-      OUTLINES: ${{ inputs.outlines || (github.event_name == 'push' && 'yes') || 'no' }}
+      OUTLINES: ${{ inputs.outlines || 'no' }}
+      LATEST: ${{ inputs.latest_only || (github.event_name == 'schedule' && 'yes') || (github.event_name == 'push' && 'yes') || 'no' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,7 +44,8 @@ jobs:
         if: env.OUTLINES == 'yes' || hashFiles('taxonomy/climate-emissions/satellite/aoi.geojson') == ''
         run: python3 -I pipeline/satellite_aoi.py --tickers "$TICKERS"
       - name: Measure
-        run: python3 -I pipeline/satellite_land.py --years "$YEARS"
+        run: |
+          if [ "$LATEST" = "yes" ]; then python3 -I pipeline/satellite_land.py --latest-only; else python3 -I pipeline/satellite_land.py --years "$YEARS"; fi
       - name: Commit
         run: |
           git config user.name "sanara-bot"; git config user.email "bot@sanara.ai"

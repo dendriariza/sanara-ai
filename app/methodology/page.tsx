@@ -72,6 +72,15 @@ export default async function Methodology() {
           the likely reason and not judged, since Climate TRACE’s mine figures are modelled.
         </p>
         <p>
+          Land opened and reclaimed is checked from space. Each mine is outlined from published mining-footprint polygons, widened by
+          1.5 km so newer pits fall inside. For every dry season (June to October) the Sentinel-2 passes are combined into one cloud-free
+          picture at 20 m. A cell is bare when its vegetation index (NDVI) is below 0.30 and vegetated from 0.50; cells in between, water,
+          and cells seen clear fewer than twice are left out. A cell that is vegetated one season and bare the next counts as newly bare,
+          set beside the land the company says it opened; one that is bare and then vegetated counts as newly green, set beside the land it
+          says it reclaimed. These are outside estimates and never counted in the stages: replanting takes one to three years to read as
+          vegetated, natural regrowth and scrub clearing also count, and an outline can take in a neighbour’s ground.
+        </p>
+        <p>
           Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether
           the report discloses the coal plant that powers the company’s smelter, and its size. Proposed mines: whether the report mentions
           the new mines GEM lists as proposed. Licence and closure: where most of a company’s mine workers are at mines whose licence or
