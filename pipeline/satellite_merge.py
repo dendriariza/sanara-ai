@@ -13,7 +13,7 @@ METHOD = {"res": 20, "bare": 0.30, "veg": 0.50, "minObs": 2, "season": "June to 
 def main():
     d = json.loads(OUT.read_text()) if OUT.exists() else {"credit": CREDIT, "method": METHOD, "sites": {}}
     d["credit"], d["method"] = CREDIT, METHOD
-    for f in sorted(Path(sys.argv[1]).rglob("*.json")):
+    for f in sorted(Path(sys.argv[1]).glob("*/*.json")):   # one result file per site folder; cache files below are not results
         for site, res in json.loads(f.read_text()).items():
             if res.get("empty"):
                 d["sites"].pop(site, None)

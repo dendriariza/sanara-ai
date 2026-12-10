@@ -353,7 +353,7 @@ def main():
     else:
         print(f"== {f['properties']['ticker']} {a.site} ({f['properties']['areaHa']:,} ha)", flush=True)
         res = measure(cat, f, list(range(y0, y1 + 1)))
-        print("   " + res["reading"], flush=True)
+        print("   " + res.get("reading", res.get("why", "")), flush=True)
     (Path(a.out) / f"{a.site}.json").write_text(json.dumps({a.site: res}))
 
 
