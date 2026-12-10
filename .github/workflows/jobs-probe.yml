@@ -13,4 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Probe
-        run: python3 -I pipeline/jobs_probe.py
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium > /dev/null
+          python3 -I pipeline/jobs_probe.py

@@ -1,17 +1,26 @@
-import re, urllib.request, ssl
-UA = {"User-Agent": "Mozilla/5.0 (research; SANARA Intelligence)"}
-def get(u):
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25, context=ssl.create_default_context()); return r.status, r.read(3000000).decode("utf-8", "ignore")
-    except Exception as e: return getattr(e, "code", None), ""
-st, t = get("https://karirhub.kemnaker.go.id/llms.txt"); print("=== llms.txt"); print(t)
-st, sm = get("https://karirhub.kemnaker.go.id/sitemap.xml"); locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-print("=== sitemap", st, len(locs), "entries; sample:", locs[:8])
-subs = [l for l in locs if l.endswith(".xml")]
-job = [l for l in locs if re.search(r"lowongan|job|vacanc", l, re.I) and not l.endswith(".xml")]
-for s in subs[:6]:
-    st, x = get(s); ls = re.findall(r"<loc>([^<]+)</loc>", x); print("  sub", s, st, len(ls), ls[:3]); job += [l for l in ls if re.search(r"lowongan|job", l, re.I)]
-print("job-like urls:", len(job), job[:5])
-for u in job[:3]:
-    st, h = get(u); txt = re.sub(r"\s+", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", h, flags=re.S))
-    print("--- detail", u, st, "| ld+json JobPosting:", "JobPosting" in h, "|", txt[:500])
+"""Read-only: render Karirhub's public search page like a visitor and count listings per company name. Slow and polite (one search
+every few seconds), as Karirhub's AI-agent guidance asks."""
+import asyncio, re
+from playwright.async_api import async_playwright
+NAMES = {"AADI": "Adaro Indonesia", "ADRO": "Alamtri", "ADMR": "Alamtri Minerals", "BUMI": "Kaltim Prima Coal", "BUMI2": "Arutmin",
+         "BYAN": "Bayan", "CUAN": "Petrindo", "DOID": "Bukit Makmur", "DSSA": "Golden Energy", "GEMS": "Borneo Indobara", "HRUM": "Harum Energy",
+         "INDY": "Indika", "ITMG": "Indo Tambangraya", "ITMG2": "Indominco", "KKGI": "Resource Alam", "MBAP": "Mitrabara", "MYOH": "Samindo",
+         "PLN": "PLN", "PTBA": "Bukit Asam", "PTRO": "Petrosea", "SMMT": "Golden Eagle", "UNTR": "United Tractors", "UNTR2": "Pamapersada"}
+async def main():
+    async with async_playwright() as p:
+        b = await p.chromium.launch(); pg = await b.new_page(user_agent="Mozilla/5.0 (research; SANARA Intelligence)")
+        await pg.goto("https://karirhub.kemnaker.go.id/lowongan-dalam-negeri/lowongan?keyword=tambang", wait_until="networkidle", timeout=60000)
+        await pg.wait_for_timeout(3000)
+        body = await pg.inner_text("body"); print("=== sample search 'tambang':", re.sub(r"\s+", " ", body)[:900])
+        for t, n in NAMES.items():
+            try:
+                await pg.goto(f"https://karirhub.kemnaker.go.id/lowongan-dalam-negeri/lowongan?keyword={n.replace(' ', '%20')}", wait_until="networkidle", timeout=60000)
+                await pg.wait_for_timeout(2500)
+                txt = await pg.inner_text("body")
+                total = re.search(r"([\d.,]+)\s*(lowongan|hasil|pekerjaan)", txt, re.I)
+                hits = len(re.findall(re.escape(n), txt, re.I))
+                print(f"{t:6s} '{n}': mentions on page {hits}, count text {total.group(0) if total else '-'}", flush=True)
+            except Exception as e: print(t, "error", type(e).__name__)
+            await asyncio.sleep(3)
+        await b.close()
+asyncio.run(main())
