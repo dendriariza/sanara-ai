@@ -3107,32 +3107,6 @@
   }
  ],
  "splitAway": {
-  "M3245": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M3245",
-     "name": "FKP Coal Mine",
-     "share": 1.0,
-     "productionMt": 2.2
-    }
-   ],
-   "sharedHa": null,
-   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
-  },
-  "M4472": {
-   "ticker": "BYAN",
-   "mines": [
-    {
-     "id": "M4472",
-     "name": "Apira Utama Coal Mine",
-     "share": 0.99,
-     "productionMt": null
-    }
-   ],
-   "sharedHa": null,
-   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
-  },
   "M4478": {
    "ticker": "BYAN",
    "mines": [

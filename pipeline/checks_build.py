@@ -171,10 +171,24 @@ SAT_SRC = {"label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sen
            "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"}
 
 
+CROWDED, MIN_ISOLATED = 0.25, 0.9   # a site is isolated below CROWDED; a company is compared only if isolated sites carry MIN_ISOLATED of its GEM output
+
+
+def isolated_share(t, sites):
+    """Share of the company's operating GEM output at isolated measured sites."""
+    ops = [m for m in json.loads(Path("lib/wgj/gem.json").read_text())["companies"].get(t, {}).get("mines", []) if m["status"] == "Operating"]
+    tot = sum(m.get("production") or 0 for m in ops)
+    iso = {m["id"] for s in sites if (s.get("crowded") or 0) < CROWDED for m in s["mines"]}
+    return sum(m.get("production") or 0 for m in ops if m["id"] in iso) / tot if tot else 0.0
+
+
 def land_rows(t):
     sat = Path("lib/satellite.json")
     if t not in LAND_REPORTED or not sat.exists(): return []
     every = [s for s in json.loads(sat.read_text())["sites"].values() if s["ticker"] == t]
+    # footprint polygons carry no owner: where mines crowd together the outline takes in neighbours' land, so a company total is
+    # set beside the report only when isolated sites carry nearly all of its output (none do as of Dec 2026)
+    if isolated_share(t, every) < MIN_ISOLATED: return []
     rows = []
     for e in LAND_REPORTED[t]:
         sites = [s for s in every if not e.get("mines") or {m["id"] for m in s["mines"]} & e["mines"]]

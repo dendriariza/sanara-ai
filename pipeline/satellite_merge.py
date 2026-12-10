@@ -23,7 +23,7 @@ def main():
             if set(res) == {"latest"}:
                 if site in d["sites"]: d["sites"][site]["latest"] = res["latest"]
             else:
-                d["sites"][site] = res
+                d["sites"][site] = res; d.get("splitAway", {}).pop(site, None)
             print(site, "merged", file=sys.stderr)
     # drop sites no longer watched (skipped or redrawn under another id), with their pictures and cache
     aoi = Path("taxonomy/climate-emissions/satellite/aoi.geojson")

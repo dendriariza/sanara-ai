@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
 import { STATUS, TX, txFor } from "@/lib/transition";
-import { SAT, SAT_SRC, satFor } from "@/lib/satellite";
+import { SAT, SAT_SRC, satFor, FOREST, CROWDED, isolatedShare } from "@/lib/satellite";
 import { BeforeAfter, YearStrip } from "@/components/SatelliteView";
 import { checksFor, industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
 
@@ -137,10 +137,11 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
   const grouped = keys.some((k) => k.g);
   const get = (k: string, g: string, y: number) => rep.find((c) => c.check === k && c.year === y && ((c as { group?: string }).group ?? "") === g);
   const anyMasked = sites.some(([, s]) => s.masked);
+  const iso = isolatedShare(ticker, sites.map(([, x]) => x));
   return (
     <div className="b-card sat">
       <h4 className="ds-h" style={{ marginTop: 0 }}>Seen from space: land opened and land turned green <span className="an-label an-label-outside_estimate" style={{ verticalAlign: "middle" }}>Outside estimate</span></h4>
-      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. Where mines sit close together, ground goes to the mine nearest it once each mine's size in Global Energy Monitor's tracker is allowed for, among every coal mine GEM lists in Indonesia, so no hectare counts for two companies; this is a modelled split, not licence boundaries. {anyMasked
+      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. The outlines come from mapped mine footprints, which say where mining is but not whose it is: where mines sit close together an outline also takes in neighbours' pits. Each site is therefore marked isolated or crowded by how much of its outline lies nearer another mine GEM lists, and the satellite's hectares are set beside the company's own figures only when isolated sites carry nearly all of its output. {keys.length === 0 ? `Here they carry ${Math.round(iso * 100)}% of it, so the figures below describe the land around each mine, not the company's accounts.` : ""} {anyMasked
         ? "Land the 2021 oil-palm map shows as plantation is left out of newly green, so plantation replanting does not count as reclamation; it stays in newly bare, because mines also expand into old plantations."
         : "The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure."}</p>
       {keys.length > 0 && (
@@ -154,7 +155,7 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
         const ys = s.images.years; const a = ys[0], b = ys[ys.length - 1]; const name = s.mines.map((m) => m.name.replace(/ Coal Mine$/, "")).join(", ");
         return (
           <div key={id} className="sat-site">
-            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched{s.crowded != null && s.crowded >= 0.5 ? ` · crowded district: ${Math.round(s.crowded * 100)}% of the ground around it is nearer other mines` : ""}</span></h5>
+            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched · {s.crowded != null && s.crowded >= CROWDED ? `crowded: ${Math.round(s.crowded * 100)}% of the outline is nearer another mine` : "isolated"}</span></h5>
             <p>{s.reading}</p>
             {ys.length >= 2 && <div className="sat-grid">
               <figure><BeforeAfter before={`/satellite/${id}_${a}.png`} after={`/satellite/${id}_${b}.png`} a={String(a)} b={String(b)} alt={name} /><figcaption>Drag to compare the {a} and {b} dry seasons. White line: the outline watched.</figcaption></figure>
@@ -165,6 +166,9 @@ export function SatelliteLand({ ticker }: { ticker: string }) {
             <table className="data sat-table"><thead><tr><th>Dry season</th><th>Bare</th><th>Vegetated</th><th>Newly bare</th><th>Newly green</th><th>Measurable</th></tr></thead>
               <tbody>{Object.entries(s.years).filter(([, v]) => v.bareHa != null).map(([y, v]) => (
                 <tr key={y}><td>{y}</td><td>{ha(v.bareHa)}</td><td>{ha(v.vegetatedHa)}</td><td>{ha(v.newlyBareHa)}</td><td>{ha(v.newlyGreenHa)}</td><td>{Math.round((v.clearShare ?? 0) * 100)}%</td></tr>))}</tbody></table>
+            {(() => { const fl = FOREST.sites[id]; if (!fl) return null; return (s.crowded ?? 0) < CROWDED
+              ? <p style={{ fontSize: 14 }}>Tree cover lost inside the outline, 2021–2025: {ha(fl.loss2021to2025Ha)} (of {ha(fl.forest2000Ha)} with tree cover in 2000). Any stand-replacing loss counts: mining, plantation clearing, fire, logging. <span className="dim">{FOREST.credit}.</span></p>
+              : <p className="dim" style={{ fontSize: 12 }}>Tree cover loss not shown: the outline takes in neighbouring mines' land.</p>; })()}
             <p className="dim" style={{ fontSize: 12 }}>Outline: {s.outline}{s.fallback ? " (approximate)" : ""}.{s.masked ? ` Oil palm inside the outline (2021 map): ${ha(s.palmHa)}, left out of newly green.` : " Oil palm not masked at this site."}</p>
           </div>
         );

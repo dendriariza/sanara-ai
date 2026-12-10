@@ -96,10 +96,12 @@ def reading(site, yrs, latest):
     return txt.strip()
 
 
-def to_png(rgb, outline, path, overlay=None):
+def to_png(rgb, outline, path, overlay=None, ref=None):
+    """ref: cells to set the brightness scale from (e.g. cloud-free cells), so bright clouds do not darken the picture."""
     from PIL import Image
     v = np.nan_to_num(rgb.astype(float))
-    lo, hi = np.nanpercentile(v[v > 0], [2, 98]) if (v > 0).any() else (0, 1)
+    pool = v[(ref[..., None] & (v > 0))] if ref is not None and ref.any() else v[v > 0]
+    lo, hi = np.nanpercentile(pool, [2, 98]) if pool.size else (0, 1)
     img = np.clip((v - lo) / max(hi - lo, 1e-6) * 255, 0, 255).astype(np.uint8)
     if overlay is not None:
         for mask, col in overlay:
@@ -220,7 +222,8 @@ def latest_picture(cat, geom, epsg, site, days=150, want=0.85, inside_override=N
     cf = CACHE / site / "crop.json"
     cj = json.loads(cf.read_text()) if cf.exists() else None
     sl = (slice(*cj["r"]), slice(*cj["c"])) if cj and cj.get("shape") == [int(x) for x in inside.shape] else crop_of(inside)
-    to_png(rgb[sl], outline[sl], PNG / f"{site}_latest.png")
+    clear_px = np.isin(scl[pick], CLEAR)
+    to_png(rgb[sl], outline[sl], PNG / f"{site}_latest.png", ref=clear_px[sl])
     return {"date": str(ds.time.values[pick])[:10], "clear": round(clear[pick], 2)}
 
 

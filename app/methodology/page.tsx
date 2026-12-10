@@ -81,10 +81,14 @@ export default async function Methodology() {
           vegetated, natural regrowth and scrub clearing also count, and an outline can take in a neighbour’s ground. Where a site carries
           the oil-palm map (Descals et al. 2024, plantations as of 2021), plantation land is left out of newly green so replanting is not
           read as reclamation; it stays in newly bare, because mines also expand into old plantations. Within one company, ground two
-          outlines share is counted once. Across companies, each cell goes to the mine nearest it once mine size is allowed for (distance
-          minus the radius of a circle with the mine's size in GEM), among every coal mine GEM lists in Indonesia; a modelled split, not
-          licence boundaries. Sites with no mapped mine footprint near GEM's point are not measured, and outlines grow to take in bare
-          ground connected to the pit that the 2019 footprint polygons missed.
+          outlines share is counted once, for the nearer site. Mapped mine footprints do not say whose pit is whose, and splitting
+          ground among neighbouring mines by distance or by the mine sizes GEM lists was tried and does not hold up, so each site is
+          labelled instead: isolated when under a quarter of its outline lies nearer some other mine GEM lists, crowded otherwise.
+          The satellite’s hectares are set beside a company’s own reclamation figures only when isolated sites carry 90% or more of
+          its output; for now none do, and the figures describe the land around each mine. Sites with no mapped footprint near GEM’s
+          point are not measured, and outlines grow to take in bare ground connected to the pit that the footprints missed.
+          Tree cover lost inside isolated outlines comes from Global Forest Change (Hansen/UMD/Google/USGS/NASA): canopy of 30% or
+          more in 2000, lost in a given year from any cause.
         </p>
         <p>
           Three checks compare what a report says with assets listed by GEM, read against the report’s own pages. Captive coal: whether
