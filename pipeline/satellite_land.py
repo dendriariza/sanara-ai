@@ -22,10 +22,10 @@ Growth   Footprint polygons date from about 2019, so pits that grew since can ru
          (its Voronoi cell, up to 4 km beyond the polygons' reach), ground bare in at least two dry seasons is added when it connects to
          the outline, after an opening that cuts features narrower than about 100 m (haul roads), so roads do not drag in villages or
          plantation blocks; oil palm is never added. Figures are measured on the grown outline.
-Split    Ground is attributed to the mine with the smallest weighted distance, d - r, where d is the distance to the mine's GEM point
-         and r = sqrt(size / pi) is the radius of a circle with the mine's size in GEM (km2; median where missing), among every
-         Indonesian coal mine GEM lists, tracked here or not. Big mines reach further than small neighbours; no cell belongs to two
-         mines, so no hectare is counted for two companies. A modelled split, not licence boundaries.
+Split    Ground two watched sites both claim goes to the nearer site's GEM point, so no hectare counts for two companies. No guess is
+         made about unwatched neighbours' ground (point splits by distance or by GEM mine size were tested and do not hold up). Instead
+         each site gets a crowding share: the part of its outline nearer some other operating GEM mine than its own. Figures are set
+         beside a company's report only where its isolated sites (crowding under CROWDED) carry nearly all its GEM output.
 Output   One site per call: <out>/<site>.json, public/satellite/<site>_*.png, cache/<site>/<year>.npz. satellite_merge.py joins
          the sites into lib/satellite.json.
 
@@ -43,6 +43,7 @@ OUT = Path("lib/satellite.json"); PNG = Path("public/satellite")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
 BARE, VEG, MIN_OBS, RES = 0.30, 0.50, 2, 20
 MIN_CLEAR, TOP_RGB, GROW_YEARS, OPEN_IT = 0.20, 6, 2, 2
+CROWDED = 0.25   # crowding share at or above which a site is treated as in a crowded district
 ALL_MINES = Path("taxonomy/climate-emissions/satellite/gem_mines_idn.csv")
 CACHE, PALM = Path("taxonomy/climate-emissions/satellite/cache"), Path("taxonomy/climate-emissions/satellite/oilpalm")
 CLEAR = [2, 4, 5, 6, 7]           # scene classes kept: dark area (exposed coal, wet pits), vegetation, bare soil, water, unclassified; cloud, shadow, cirrus dropped
@@ -109,35 +110,35 @@ def to_png(rgb, outline, path, overlay=None):
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
 
 
-def owner_mask(p, epsg, geobox):
-    """Cells this site owns under the size-weighted split (see Split above)."""
-    import csv, math
+def nearest_mask(p, epsg, geobox, competitors):
+    """Cells nearer this site's GEM point than to any competitor point (plain distance). Mines sharing a point act as one."""
+    import math
     from pyproj import Transformer
-    rows = list(csv.DictReader(ALL_MINES.open()))
-    def num(v):
-        try: return float(v)
-        except (TypeError, ValueError): return None
-    sizes = [x for x in (num(r["sizeKm2"]) for r in rows) if x]
-    med = sorted(sizes)[len(sizes) // 2]
-    own = {m["id"] for m in p["mines"]}
-    pts = {}
-    for r in rows:   # group by place: mines sharing a GEM point act as one, sizes added
-        key = "SELF" if r["id"] in own else (round(float(r["lon"]), 4), round(float(r["lat"]), 4))
-        q = pts.setdefault(key, {"lon": float(r["lon"]), "lat": float(r["lat"]), "size": 0.0})
-        q["size"] += num(r["sizeKm2"]) or med
-    if "SELF" not in pts: pts["SELF"] = {"lon": p["lon"], "lat": p["lat"], "size": med}
     tf = Transformer.from_crs(4326, epsg, always_xy=True)
     h, w = geobox.shape; tr = geobox.affine
     xs = tr.c + tr.a * (np.arange(w) + 0.5); ys = tr.f + tr.e * (np.arange(h) + 0.5)
-    cx, cy = (xs[0] + xs[-1]) / 2, (ys[0] + ys[-1]) / 2; reach = max(xs[-1] - xs[0], ys[0] - ys[-1]) + 60000
     X, Y = np.meshgrid(xs, ys)
-    best = np.full((h, w), np.inf, np.float32); mine = np.zeros((h, w), bool)
-    for key, q in pts.items():
-        x, y = tf.transform(q["lon"], q["lat"])
-        if key != "SELF" and math.hypot(x - cx, y - cy) > reach: continue
-        dd = np.hypot(X - x, Y - y).astype(np.float32) - 1000 * math.sqrt(q["size"] / math.pi)
-        win = dd < best; best[win] = dd[win]; mine[win] = key == "SELF"
-    return mine
+    sx, sy = tf.transform(p["lon"], p["lat"])
+    mine_d = np.hypot(X - sx, Y - sy).astype(np.float32)
+    best = np.full((h, w), np.inf, np.float32)
+    cx, cy = (xs[0] + xs[-1]) / 2, (ys[0] + ys[-1]) / 2; reach = max(xs[-1] - xs[0], ys[0] - ys[-1]) + 30000
+    for lon, lat in competitors:
+        x, y = tf.transform(lon, lat)
+        if math.hypot(x - sx, y - sy) < 200 or math.hypot(x - cx, y - cy) > reach: continue   # same place as this site, or too far
+        best = np.minimum(best, np.hypot(X - x, Y - y).astype(np.float32))
+    return mine_d <= best
+
+
+def watched_points(site):
+    """GEM points of every other watched site (all companies): ground is split among these so no hectare counts twice."""
+    feats = json.loads(AOI.read_text())["features"]
+    return [(f["properties"]["lon"], f["properties"]["lat"]) for f in feats if f["properties"]["site"] != site and "lat" in f["properties"]]
+
+
+def all_mine_points():
+    """Every operating Indonesian coal mine GEM lists, tracked or not: used only to say how crowded a site is."""
+    import csv
+    return [(float(r["lon"]), float(r["lat"])) for r in csv.DictReader(ALL_MINES.open()) if r["status"] == "Operating"]
 
 
 def grid_masks(geom, epsg, geobox):
@@ -260,7 +261,7 @@ def measure(cat, f, years):
     gb = odc.stac.load([first], bands=["SCL"], bbox=bbox, crs=f"EPSG:{epsg}", resolution=RES, chunks={}).odc.geobox
     core0, _ = grid_masks(geom, epsg, gb)
     limit0, _ = grid_masks(lim_geom, epsg, gb)
-    own = owner_mask(p, epsg, gb)
+    own = nearest_mask(p, epsg, gb, watched_points(site))
     core, limit = core0 & own, limit0 & own
     shared = round(float((core0 & ~own).sum() * (RES * RES) / 1e4))
     if core.sum() * (RES * RES) / 1e4 < 50:   # under 50 ha left: the ground around it belongs to bigger mines nearby
@@ -315,9 +316,11 @@ def measure(cat, f, years):
         overlay_png(PNG / f"{site}_{done[-1]}.png", [((both & (a == 2) & (b == 1))[sl], (230, 60, 50)), (green[sl], (60, 200, 90))], PNG / f"{site}_change.png")
         change = f"{site}_change.png"
     area = round(float(inside.sum() * ha)); grown = round(added * ha)
-    how = p["how"] + (f"; {shared:,} ha of it nearer another mine (size-weighted) left to that mine" if shared else "") + (f"; grown by {grown:,} ha of connected bare ground the polygons missed" if grown else "")
+    near_all = nearest_mask(p, epsg, gb, all_mine_points())
+    crowded = round(float((inside & ~near_all).sum() / max(inside.sum(), 1)), 2)   # share nearer some other mine: a label, not a cut
+    how = p["how"] + (f"; {shared:,} ha of it nearer another watched mine left to that mine" if shared else "") + (f"; grown by {grown:,} ha of connected bare ground the polygons missed" if grown else "")
     out = {"ticker": p["ticker"], "mines": p["mines"], "areaHa": area, "outline": how, "fallback": p["fallback"], "grownHa": grown,
-           "sharedHa": shared, "crowded": round(shared / max(shared + area, 1), 2), "split": "size-weighted",
+           "sharedHa": shared, "crowded": crowded, "split": "nearest watched site",
            "masked": palm is not None, "palmHa": round(float((palm & inside).sum() * ha)) if palm is not None else None,
            "years": {str(k): v for k, v in yrs.items()}, "reading": reading(site, yrs, None),
            "images": {"years": done, "change": change}, "latest": latest_picture(cat, geom, epsg, site, inside_override=(inside, outline, gb))}
