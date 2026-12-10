@@ -1,0 +1,3176 @@
+{
+ "credit": "Contains modified Copernicus Sentinel data",
+ "method": {
+  "res": 20,
+  "bare": 0.3,
+  "veg": 0.5,
+  "minObs": 2,
+  "season": "June to October",
+  "imagery": "Sentinel-2 L2A, Microsoft Planetary Computer"
+ },
+ "sites": {
+  "M0660_M7212": {
+   "ticker": "ITMG",
+   "mines": [
+    {
+     "id": "M0660",
+     "name": "Bharinto Ekatama Coal Mine",
+     "share": 1.0,
+     "productionMt": 8.5
+    },
+    {
+     "id": "M7212",
+     "name": "TIS Coal Mine",
+     "share": 0.9999,
+     "productionMt": 0.17
+    }
+   ],
+   "areaHa": 18267,
+   "outline": "2 footprint polygons within 15 km, widened by 1.5 km; grown by 439 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 439,
+   "sharedHa": 0,
+   "crowded": 0.17,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 225,
+   "years": {
+    "2019": {
+     "scenes": 17,
+     "used": 16,
+     "bareHa": 2257,
+     "vegetatedHa": 14245,
+     "clearShare": 0.91
+    },
+    "2020": {
+     "scenes": 16,
+     "used": 15,
+     "bareHa": 2461,
+     "vegetatedHa": 14847,
+     "clearShare": 0.9,
+     "newlyBareHa": 228,
+     "comparedHa": 16341,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 59
+    },
+    "2021": {
+     "scenes": 15,
+     "used": 14,
+     "bareHa": 2614,
+     "vegetatedHa": 15150,
+     "clearShare": 0.92,
+     "newlyBareHa": 259,
+     "comparedHa": 17196,
+     "palmGreenHa": 11,
+     "newlyGreenHa": 212
+    },
+    "2022": {
+     "scenes": 23,
+     "used": 9,
+     "bareHa": 3265,
+     "vegetatedHa": 14593,
+     "clearShare": 0.44,
+     "newlyBareHa": 569,
+     "comparedHa": 17748,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 7
+    },
+    "2023": {
+     "scenes": 33,
+     "used": 15,
+     "bareHa": 3760,
+     "vegetatedHa": 14173,
+     "clearShare": 0.6,
+     "newlyBareHa": 512,
+     "comparedHa": 17760,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 86
+    },
+    "2024": {
+     "scenes": 10,
+     "used": 7,
+     "bareHa": 3871,
+     "vegetatedHa": 14102,
+     "clearShare": 0.57,
+     "newlyBareHa": 231,
+     "comparedHa": 17924,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 140
+    },
+    "2025": {
+     "scenes": 18,
+     "used": 12,
+     "bareHa": 3975,
+     "vegetatedHa": 14086,
+     "clearShare": 0.65,
+     "newlyBareHa": 237,
+     "comparedHa": 17936,
+     "palmGreenHa": 9,
+     "newlyGreenHa": 190
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 2,257 ha in 2019 to 3,975 ha in 2025. Over 2019\u20132025, about 2,036 ha turned from vegetated to bare and about 694 ha from bare to vegetated, so roughly 0.34 ha greened for every hectare opened. In 2025 alone: 237 ha newly bare, 190 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 225 ha inside the outline is oil palm (2021 map); 40 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0660_M7212_change.png"
+   },
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.88
+   }
+  },
+  "M0673": {
+   "ticker": "ITMG",
+   "mines": [
+    {
+     "id": "M0673",
+     "name": "Indominco Mandiri Coal Mine",
+     "share": 1.0,
+     "productionMt": 7.35
+    }
+   ],
+   "areaHa": 25667,
+   "outline": "25 footprint polygons within 15 km, widened by 1.5 km; 4,204 ha of it nearer another watched mine left to that mine; grown by 453 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 453,
+   "sharedHa": 4204,
+   "crowded": 0.22,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 589,
+   "years": {
+    "2019": {
+     "scenes": 40,
+     "used": 19,
+     "bareHa": 5359,
+     "vegetatedHa": 17828,
+     "clearShare": 0.91
+    },
+    "2020": {
+     "scenes": 24,
+     "used": 10,
+     "bareHa": 5331,
+     "vegetatedHa": 19446,
+     "clearShare": 0.91,
+     "newlyBareHa": 164,
+     "comparedHa": 23020,
+     "palmGreenHa": 18,
+     "newlyGreenHa": 198
+    },
+    "2021": {
+     "scenes": 31,
+     "used": 13,
+     "bareHa": 4964,
+     "vegetatedHa": 20166,
+     "clearShare": 0.94,
+     "newlyBareHa": 183,
+     "comparedHa": 24649,
+     "palmGreenHa": 28,
+     "newlyGreenHa": 524
+    },
+    "2022": {
+     "scenes": 34,
+     "used": 6,
+     "bareHa": 5330,
+     "vegetatedHa": 19840,
+     "clearShare": 0.45,
+     "newlyBareHa": 336,
+     "comparedHa": 25114,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 8
+    },
+    "2023": {
+     "scenes": 69,
+     "used": 16,
+     "bareHa": 5796,
+     "vegetatedHa": 19408,
+     "clearShare": 0.76,
+     "newlyBareHa": 510,
+     "comparedHa": 25029,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 75
+    },
+    "2024": {
+     "scenes": 24,
+     "used": 7,
+     "bareHa": 6017,
+     "vegetatedHa": 19310,
+     "clearShare": 0.74,
+     "newlyBareHa": 285,
+     "comparedHa": 25187,
+     "palmGreenHa": 15,
+     "newlyGreenHa": 158
+    },
+    "2025": {
+     "scenes": 33,
+     "used": 10,
+     "bareHa": 6078,
+     "vegetatedHa": 19231,
+     "clearShare": 0.87,
+     "newlyBareHa": 240,
+     "comparedHa": 25239,
+     "palmGreenHa": 9,
+     "newlyGreenHa": 140
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 5,359 ha in 2019 to 6,078 ha in 2025. Over 2019\u20132025, about 1,718 ha turned from vegetated to bare and about 1,103 ha from bare to vegetated, so roughly 0.64 ha greened for every hectare opened. In 2025 alone: 240 ha newly bare, 140 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 589 ha inside the outline is oil palm (2021 map); 74 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0673_change.png"
+   },
+   "latest": {
+    "date": "2026-08-29",
+    "clear": 0.86
+   }
+  },
+  "M0716": {
+   "ticker": "ITMG",
+   "mines": [
+    {
+     "id": "M0716",
+     "name": "Trubaindo Coal Mine",
+     "share": 1.0,
+     "productionMt": 2.94
+    }
+   ],
+   "areaHa": 10947,
+   "outline": "8 footprint polygons within 15 km, widened by 1.5 km; 249 ha of it nearer another watched mine left to that mine; grown by 410 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 410,
+   "sharedHa": 249,
+   "crowded": 0.55,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 526,
+   "years": {
+    "2019": {
+     "scenes": 17,
+     "used": 16,
+     "bareHa": 1565,
+     "vegetatedHa": 7558,
+     "clearShare": 0.84
+    },
+    "2020": {
+     "scenes": 16,
+     "used": 14,
+     "bareHa": 1671,
+     "vegetatedHa": 8587,
+     "clearShare": 0.88,
+     "newlyBareHa": 91,
+     "comparedHa": 9119,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 55
+    },
+    "2021": {
+     "scenes": 15,
+     "used": 11,
+     "bareHa": 1506,
+     "vegetatedHa": 9080,
+     "clearShare": 0.88,
+     "newlyBareHa": 43,
+     "comparedHa": 10256,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 229
+    },
+    "2022": {
+     "scenes": 23,
+     "used": 7,
+     "bareHa": 1666,
+     "vegetatedHa": 8998,
+     "clearShare": 0.26,
+     "newlyBareHa": 97,
+     "comparedHa": 10585,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 13
+    },
+    "2023": {
+     "scenes": 33,
+     "used": 17,
+     "bareHa": 1826,
+     "vegetatedHa": 8911,
+     "clearShare": 0.52,
+     "newlyBareHa": 159,
+     "comparedHa": 10614,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 67
+    },
+    "2024": {
+     "scenes": 10,
+     "used": 7,
+     "bareHa": 1938,
+     "vegetatedHa": 8828,
+     "clearShare": 0.47,
+     "newlyBareHa": 140,
+     "comparedHa": 10737,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 47
+    },
+    "2025": {
+     "scenes": 18,
+     "used": 12,
+     "bareHa": 1894,
+     "vegetatedHa": 8898,
+     "clearShare": 0.59,
+     "newlyBareHa": 84,
+     "comparedHa": 10741,
+     "palmGreenHa": 7,
+     "newlyGreenHa": 140
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 1,565 ha in 2019 to 1,894 ha in 2025. Over 2019\u20132025, about 614 ha turned from vegetated to bare and about 551 ha from bare to vegetated, so roughly 0.90 ha greened for every hectare opened. In 2025 alone: 84 ha newly bare, 140 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024, 2025; hidden cells keep their last clear reading, so change there shows up a year late. About 526 ha inside the outline is oil palm (2021 map); 29 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0716_change.png"
+   },
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.89
+   }
+  },
+  "M1368": {
+   "ticker": "ITMG",
+   "mines": [
+    {
+     "id": "M1368",
+     "name": "JBG Coal Mine",
+     "share": 1.0,
+     "productionMt": 0.18
+    }
+   ],
+   "areaHa": 10728,
+   "outline": "15 footprint polygons within 15 km, widened by 1.5 km; 6,644 ha of it nearer another watched mine left to that mine; grown by 4 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 4,
+   "sharedHa": 6644,
+   "crowded": 0.79,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 4173,
+   "years": {
+    "2019": {
+     "scenes": 25,
+     "used": 23,
+     "bareHa": 1416,
+     "vegetatedHa": 7433,
+     "clearShare": 0.83
+    },
+    "2020": {
+     "scenes": 23,
+     "used": 18,
+     "bareHa": 1320,
+     "vegetatedHa": 8898,
+     "clearShare": 0.89,
+     "newlyBareHa": 18,
+     "comparedHa": 8848,
+     "palmGreenHa": 8,
+     "newlyGreenHa": 146
+    },
+    "2021": {
+     "scenes": 15,
+     "used": 11,
+     "bareHa": 1241,
+     "vegetatedHa": 9284,
+     "clearShare": 0.92,
+     "newlyBareHa": 71,
+     "comparedHa": 10210,
+     "palmGreenHa": 25,
+     "newlyGreenHa": 163
+    },
+    "2022": {
+     "scenes": 36,
+     "used": 17,
+     "bareHa": 1670,
+     "vegetatedHa": 8908,
+     "clearShare": 0.65,
+     "newlyBareHa": 382,
+     "comparedHa": 10511,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 5
+    },
+    "2023": {
+     "scenes": 39,
+     "used": 20,
+     "bareHa": 2506,
+     "vegetatedHa": 8157,
+     "clearShare": 0.65,
+     "newlyBareHa": 763,
+     "comparedHa": 10578,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 11
+    },
+    "2024": {
+     "scenes": 20,
+     "used": 15,
+     "bareHa": 2599,
+     "vegetatedHa": 8081,
+     "clearShare": 0.59,
+     "newlyBareHa": 173,
+     "comparedHa": 10663,
+     "palmGreenHa": 14,
+     "newlyGreenHa": 76
+    },
+    "2025": {
+     "scenes": 25,
+     "used": 19,
+     "bareHa": 2652,
+     "vegetatedHa": 8029,
+     "clearShare": 0.65,
+     "newlyBareHa": 249,
+     "comparedHa": 10668,
+     "palmGreenHa": 61,
+     "newlyGreenHa": 132
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 1,416 ha in 2019 to 2,652 ha in 2025. Over 2019\u20132025, about 1,656 ha turned from vegetated to bare and about 533 ha from bare to vegetated, so roughly 0.32 ha greened for every hectare opened. In 2025 alone: 249 ha newly bare, 132 ha newly vegetated. Cloud hid more than 40% of the area all season in 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 4,173 ha inside the outline is oil palm (2021 map); 108 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M1368_change.png"
+   },
+   "latest": {
+    "date": "2026-12-07",
+    "clear": 1.0
+   }
+  },
+  "M0661": {
+   "ticker": "GEMS",
+   "mines": [
+    {
+     "id": "M0661",
+     "name": "Borneo Indobara Coal Mine",
+     "share": 0.981,
+     "productionMt": 42.14
+    }
+   ],
+   "areaHa": 40692,
+   "outline": "89 footprint polygons within 15 km, widened by 1.5 km; 7,870 ha of it nearer another watched mine left to that mine; grown by 926 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 926,
+   "sharedHa": 7870,
+   "crowded": 0.94,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 15637,
+   "years": {
+    "2019": {
+     "scenes": 49,
+     "used": 22,
+     "bareHa": 8729,
+     "vegetatedHa": 24358,
+     "clearShare": 0.86
+    },
+    "2020": {
+     "scenes": 36,
+     "used": 15,
+     "bareHa": 8338,
+     "vegetatedHa": 28802,
+     "clearShare": 0.91,
+     "newlyBareHa": 207,
+     "comparedHa": 32889,
+     "palmGreenHa": 385,
+     "newlyGreenHa": 428
+    },
+    "2021": {
+     "scenes": 31,
+     "used": 11,
+     "bareHa": 8272,
+     "vegetatedHa": 29496,
+     "clearShare": 0.92,
+     "newlyBareHa": 673,
+     "comparedHa": 36805,
+     "palmGreenHa": 135,
+     "newlyGreenHa": 571
+    },
+    "2022": {
+     "scenes": 67,
+     "used": 14,
+     "bareHa": 10418,
+     "vegetatedHa": 27637,
+     "clearShare": 0.67,
+     "newlyBareHa": 1879,
+     "comparedHa": 37606,
+     "palmGreenHa": 5,
+     "newlyGreenHa": 15
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 19,
+     "bareHa": 12697,
+     "vegetatedHa": 25597,
+     "clearShare": 0.62,
+     "newlyBareHa": 2075,
+     "comparedHa": 37880,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 31
+    },
+    "2024": {
+     "scenes": 40,
+     "used": 12,
+     "bareHa": 12988,
+     "vegetatedHa": 25135,
+     "clearShare": 0.71,
+     "newlyBareHa": 865,
+     "comparedHa": 37960,
+     "palmGreenHa": 112,
+     "newlyGreenHa": 283
+    },
+    "2025": {
+     "scenes": 51,
+     "used": 20,
+     "bareHa": 13543,
+     "vegetatedHa": 24744,
+     "clearShare": 0.69,
+     "newlyBareHa": 845,
+     "comparedHa": 37973,
+     "palmGreenHa": 88,
+     "newlyGreenHa": 350
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 8,729 ha in 2019 to 13,543 ha in 2025. Over 2019\u20132025, about 6,544 ha turned from vegetated to bare and about 1,678 ha from bare to vegetated, so roughly 0.26 ha greened for every hectare opened. In 2025 alone: 845 ha newly bare, 350 ha newly vegetated. About 15,637 ha inside the outline is oil palm (2021 map); 729 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0661_change.png"
+   },
+   "latest": {
+    "date": "2026-09-26",
+    "clear": 0.78
+   }
+  },
+  "M4089": {
+   "ticker": "GEMS",
+   "mines": [
+    {
+     "id": "M4089",
+     "name": "KIM Coal Mine",
+     "share": 0.9999,
+     "productionMt": 2.45
+    }
+   ],
+   "areaHa": 4170,
+   "outline": "4 footprint polygons within 15 km, widened by 1.5 km; grown by 43 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 43,
+   "sharedHa": 0,
+   "crowded": 0.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 1021,
+   "years": {
+    "2019": {
+     "scenes": 41,
+     "used": 20,
+     "bareHa": 688,
+     "vegetatedHa": 3064,
+     "clearShare": 0.9
+    },
+    "2020": {
+     "scenes": 31,
+     "used": 12,
+     "bareHa": 731,
+     "vegetatedHa": 3335,
+     "clearShare": 0.95,
+     "newlyBareHa": 38,
+     "comparedHa": 3748,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 16
+    },
+    "2021": {
+     "scenes": 25,
+     "used": 12,
+     "bareHa": 834,
+     "vegetatedHa": 3292,
+     "clearShare": 0.94,
+     "newlyBareHa": 116,
+     "comparedHa": 4064,
+     "palmGreenHa": 5,
+     "newlyGreenHa": 27
+    },
+    "2022": {
+     "scenes": 24,
+     "used": 9,
+     "bareHa": 1004,
+     "vegetatedHa": 3131,
+     "clearShare": 0.84,
+     "newlyBareHa": 167,
+     "comparedHa": 4119,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 4
+    },
+    "2023": {
+     "scenes": 52,
+     "used": 13,
+     "bareHa": 1208,
+     "vegetatedHa": 2951,
+     "clearShare": 0.48,
+     "newlyBareHa": 184,
+     "comparedHa": 4135,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2024": {
+     "scenes": 40,
+     "used": 16,
+     "bareHa": 1234,
+     "vegetatedHa": 2919,
+     "clearShare": 0.67,
+     "newlyBareHa": 65,
+     "comparedHa": 4151,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 31
+    },
+    "2025": {
+     "scenes": 36,
+     "used": 11,
+     "bareHa": 1287,
+     "vegetatedHa": 2873,
+     "clearShare": 0.64,
+     "newlyBareHa": 74,
+     "comparedHa": 4151,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 27
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 688 ha in 2019 to 1,287 ha in 2025. Over 2019\u20132025, about 644 ha turned from vegetated to bare and about 108 ha from bare to vegetated, so roughly 0.17 ha greened for every hectare opened. In 2025 alone: 74 ha newly bare, 27 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 1,021 ha inside the outline is oil palm (2021 map); 11 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4089_change.png"
+   },
+   "latest": {
+    "date": "2026-09-16",
+    "clear": 1.0
+   }
+  },
+  "M4207": {
+   "ticker": "GEMS",
+   "mines": [
+    {
+     "id": "M4207",
+     "name": "TKS Coal Mine",
+     "share": 0.9999,
+     "productionMt": null
+    }
+   ],
+   "areaHa": 5037,
+   "outline": "5 footprint polygons within 15 km, widened by 1.5 km; grown by 50 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 50,
+   "sharedHa": 0,
+   "crowded": 1.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 82,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 18,
+     "bareHa": 400,
+     "vegetatedHa": 4362,
+     "clearShare": 0.95
+    },
+    "2020": {
+     "scenes": 61,
+     "used": 12,
+     "bareHa": 425,
+     "vegetatedHa": 4490,
+     "clearShare": 0.94,
+     "newlyBareHa": 28,
+     "comparedHa": 4756,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 8
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 12,
+     "bareHa": 407,
+     "vegetatedHa": 4579,
+     "clearShare": 0.96,
+     "newlyBareHa": 16,
+     "comparedHa": 4913,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 41
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 7,
+     "bareHa": 503,
+     "vegetatedHa": 4496,
+     "clearShare": 0.69,
+     "newlyBareHa": 85,
+     "comparedHa": 4983,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 12,
+     "bareHa": 723,
+     "vegetatedHa": 4301,
+     "clearShare": 0.54,
+     "newlyBareHa": 198,
+     "comparedHa": 4998,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2024": {
+     "scenes": 47,
+     "used": 10,
+     "bareHa": 745,
+     "vegetatedHa": 4281,
+     "clearShare": 0.83,
+     "newlyBareHa": 73,
+     "comparedHa": 5023,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 50
+    },
+    "2025": {
+     "scenes": 75,
+     "used": 15,
+     "bareHa": 730,
+     "vegetatedHa": 4299,
+     "clearShare": 0.83,
+     "newlyBareHa": 28,
+     "comparedHa": 5026,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 43
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 400 ha in 2019 to 730 ha in 2025. Over 2019\u20132025, about 428 ha turned from vegetated to bare and about 146 ha from bare to vegetated, so roughly 0.34 ha greened for every hectare opened. In 2025 alone: 28 ha newly bare, 43 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 82 ha inside the outline is oil palm (2021 map); 5 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4207_change.png"
+   },
+   "latest": {
+    "date": "2026-09-11",
+    "clear": 1.0
+   }
+  },
+  "M0657": {
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M0657",
+     "name": "Asam-Asam Coal Mine",
+     "share": 0.7,
+     "productionMt": 5.6
+    }
+   ],
+   "areaHa": 18582,
+   "outline": "15 footprint polygons within 15 km, widened by 1.5 km; 24,335 ha of it nearer another watched mine left to that mine; grown by 95 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 95,
+   "sharedHa": 24335,
+   "crowded": 0.49,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 5829,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 19,
+     "bareHa": 4333,
+     "vegetatedHa": 10686,
+     "clearShare": 0.81
+    },
+    "2020": {
+     "scenes": 78,
+     "used": 16,
+     "bareHa": 4090,
+     "vegetatedHa": 13735,
+     "clearShare": 0.89,
+     "newlyBareHa": 73,
+     "comparedHa": 15003,
+     "palmGreenHa": 22,
+     "newlyGreenHa": 380
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 11,
+     "bareHa": 3652,
+     "vegetatedHa": 14575,
+     "clearShare": 0.91,
+     "newlyBareHa": 133,
+     "comparedHa": 17741,
+     "palmGreenHa": 64,
+     "newlyGreenHa": 494
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 6,
+     "bareHa": 4105,
+     "vegetatedHa": 14204,
+     "clearShare": 0.36,
+     "newlyBareHa": 380,
+     "comparedHa": 18226,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 6
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 10,
+     "bareHa": 5805,
+     "vegetatedHa": 12665,
+     "clearShare": 0.5,
+     "newlyBareHa": 1558,
+     "comparedHa": 18305,
+     "palmGreenHa": 5,
+     "newlyGreenHa": 12
+    },
+    "2024": {
+     "scenes": 78,
+     "used": 14,
+     "bareHa": 5885,
+     "vegetatedHa": 12611,
+     "clearShare": 0.65,
+     "newlyBareHa": 467,
+     "comparedHa": 18460,
+     "palmGreenHa": 61,
+     "newlyGreenHa": 344
+    },
+    "2025": {
+     "scenes": 80,
+     "used": 10,
+     "bareHa": 6009,
+     "vegetatedHa": 12510,
+     "clearShare": 0.66,
+     "newlyBareHa": 602,
+     "comparedHa": 18494,
+     "palmGreenHa": 133,
+     "newlyGreenHa": 359
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 4,333 ha in 2019 to 6,009 ha in 2025. Over 2019\u20132025, about 3,213 ha turned from vegetated to bare and about 1,595 ha from bare to vegetated, so roughly 0.50 ha greened for every hectare opened. In 2025 alone: 602 ha newly bare, 359 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 5,829 ha inside the outline is oil palm (2021 map); 285 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0657_change.png"
+   },
+   "latest": {
+    "date": "2026-12-07",
+    "clear": 0.73
+   }
+  },
+  "M0659": {
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M0659",
+     "name": "Batulicin Coal Mine",
+     "share": 0.7,
+     "productionMt": 6.3
+    }
+   ],
+   "areaHa": 19691,
+   "outline": "27 footprint polygons within 15 km, widened by 1.5 km; grown by 725 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 725,
+   "sharedHa": 0,
+   "crowded": 0.6,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 2819,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 31,
+     "bareHa": 3810,
+     "vegetatedHa": 11726,
+     "clearShare": 0.82
+    },
+    "2020": {
+     "scenes": 65,
+     "used": 27,
+     "bareHa": 3475,
+     "vegetatedHa": 14614,
+     "clearShare": 0.9,
+     "newlyBareHa": 39,
+     "comparedHa": 15499,
+     "palmGreenHa": 284,
+     "newlyGreenHa": 167
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 27,
+     "bareHa": 3442,
+     "vegetatedHa": 15102,
+     "clearShare": 0.91,
+     "newlyBareHa": 119,
+     "comparedHa": 18017,
+     "palmGreenHa": 11,
+     "newlyGreenHa": 191
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 12,
+     "bareHa": 4172,
+     "vegetatedHa": 14553,
+     "clearShare": 0.6,
+     "newlyBareHa": 552,
+     "comparedHa": 18503,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 20,
+     "bareHa": 5896,
+     "vegetatedHa": 13082,
+     "clearShare": 0.64,
+     "newlyBareHa": 1479,
+     "comparedHa": 18718,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 8
+    },
+    "2024": {
+     "scenes": 68,
+     "used": 25,
+     "bareHa": 6183,
+     "vegetatedHa": 12807,
+     "clearShare": 0.71,
+     "newlyBareHa": 397,
+     "comparedHa": 18937,
+     "palmGreenHa": 8,
+     "newlyGreenHa": 107
+    },
+    "2025": {
+     "scenes": 80,
+     "used": 20,
+     "bareHa": 6399,
+     "vegetatedHa": 12595,
+     "clearShare": 0.68,
+     "newlyBareHa": 397,
+     "comparedHa": 18955,
+     "palmGreenHa": 27,
+     "newlyGreenHa": 153
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 3,810 ha in 2019 to 6,399 ha in 2025. Over 2019\u20132025, about 2,983 ha turned from vegetated to bare and about 629 ha from bare to vegetated, so roughly 0.21 ha greened for every hectare opened. In 2025 alone: 397 ha newly bare, 153 ha newly vegetated. About 2,819 ha inside the outline is oil palm (2021 map); 330 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0659_change.png"
+   },
+   "latest": {
+    "date": "2026-10-08",
+    "clear": 0.82
+   }
+  },
+  "M0678": {
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M0678",
+     "name": "KPC Operation Coal Mine",
+     "share": 0.5099,
+     "productionMt": 53.5
+    }
+   ],
+   "areaHa": 22842,
+   "outline": "6 footprint polygons within 15 km, widened by 1.5 km; grown by 2,677 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 2677,
+   "sharedHa": 0,
+   "crowded": 0.54,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 998,
+   "years": {
+    "2019": {
+     "scenes": 41,
+     "used": 19,
+     "bareHa": 4699,
+     "vegetatedHa": 15024,
+     "clearShare": 0.87
+    },
+    "2020": {
+     "scenes": 27,
+     "used": 14,
+     "bareHa": 5369,
+     "vegetatedHa": 16807,
+     "clearShare": 0.93,
+     "newlyBareHa": 584,
+     "comparedHa": 19635,
+     "palmGreenHa": 25,
+     "newlyGreenHa": 189
+    },
+    "2021": {
+     "scenes": 34,
+     "used": 16,
+     "bareHa": 5702,
+     "vegetatedHa": 16867,
+     "clearShare": 0.94,
+     "newlyBareHa": 811,
+     "comparedHa": 22126,
+     "palmGreenHa": 37,
+     "newlyGreenHa": 561
+    },
+    "2022": {
+     "scenes": 41,
+     "used": 11,
+     "bareHa": 6520,
+     "vegetatedHa": 15937,
+     "clearShare": 0.79,
+     "newlyBareHa": 955,
+     "comparedHa": 22375,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 23
+    },
+    "2023": {
+     "scenes": 64,
+     "used": 17,
+     "bareHa": 7676,
+     "vegetatedHa": 14960,
+     "clearShare": 0.62,
+     "newlyBareHa": 1024,
+     "comparedHa": 22422,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 46
+    },
+    "2024": {
+     "scenes": 28,
+     "used": 11,
+     "bareHa": 7720,
+     "vegetatedHa": 14912,
+     "clearShare": 0.76,
+     "newlyBareHa": 356,
+     "comparedHa": 22593,
+     "palmGreenHa": 17,
+     "newlyGreenHa": 286
+    },
+    "2025": {
+     "scenes": 30,
+     "used": 11,
+     "bareHa": 7917,
+     "vegetatedHa": 14686,
+     "clearShare": 0.8,
+     "newlyBareHa": 470,
+     "comparedHa": 22533,
+     "palmGreenHa": 10,
+     "newlyGreenHa": 228
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 4,699 ha in 2019 to 7,917 ha in 2025. Over 2019\u20132025, about 4,200 ha turned from vegetated to bare and about 1,333 ha from bare to vegetated, so roughly 0.32 ha greened for every hectare opened. In 2025 alone: 470 ha newly bare, 228 ha newly vegetated. About 998 ha inside the outline is oil palm (2021 map); 91 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0678_change.png"
+   },
+   "latest": {
+    "date": "2026-12-07",
+    "clear": 0.59
+   }
+  },
+  "M0691": {
+   "ticker": "PTBA",
+   "mines": [
+    {
+     "id": "M0691",
+     "name": "PTBA Coal Mines",
+     "share": 1.0,
+     "productionMt": 41.75
+    }
+   ],
+   "areaHa": 40024,
+   "outline": "50 footprint polygons within 15 km, widened by 1.5 km; 2,590 ha of it nearer another watched mine left to that mine; grown by 1,296 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 1296,
+   "sharedHa": 2590,
+   "crowded": 0.78,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 655,
+   "years": {
+    "2019": {
+     "scenes": 46,
+     "used": 21,
+     "bareHa": 8726,
+     "vegetatedHa": 26270,
+     "clearShare": 0.88
+    },
+    "2020": {
+     "scenes": 44,
+     "used": 18,
+     "bareHa": 8990,
+     "vegetatedHa": 29611,
+     "clearShare": 0.92,
+     "newlyBareHa": 460,
+     "comparedHa": 34912,
+     "palmGreenHa": 60,
+     "newlyGreenHa": 466
+    },
+    "2021": {
+     "scenes": 39,
+     "used": 19,
+     "bareHa": 9790,
+     "vegetatedHa": 29513,
+     "clearShare": 0.92,
+     "newlyBareHa": 1089,
+     "comparedHa": 38558,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 470
+    },
+    "2022": {
+     "scenes": 43,
+     "used": 8,
+     "bareHa": 12491,
+     "vegetatedHa": 26985,
+     "clearShare": 0.56,
+     "newlyBareHa": 2529,
+     "comparedHa": 39201,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 8
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 21,
+     "bareHa": 17459,
+     "vegetatedHa": 22408,
+     "clearShare": 0.51,
+     "newlyBareHa": 4580,
+     "comparedHa": 39453,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 2
+    },
+    "2024": {
+     "scenes": 43,
+     "used": 18,
+     "bareHa": 19200,
+     "vegetatedHa": 20650,
+     "clearShare": 0.58,
+     "newlyBareHa": 1822,
+     "comparedHa": 39815,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 62
+    },
+    "2025": {
+     "scenes": 52,
+     "used": 24,
+     "bareHa": 19688,
+     "vegetatedHa": 19966,
+     "clearShare": 0.66,
+     "newlyBareHa": 1206,
+     "comparedHa": 39625,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 508
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 8,726 ha in 2019 to 19,688 ha in 2025. Over 2019\u20132025, about 11,686 ha turned from vegetated to bare and about 1,516 ha from bare to vegetated, so roughly 0.13 ha greened for every hectare opened. In 2025 alone: 1,206 ha newly bare, 508 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 655 ha inside the outline is oil palm (2021 map); 66 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0691_change.png"
+   },
+   "latest": {
+    "date": "2026-10-18",
+    "clear": 0.97
+   }
+  },
+  "M0704_M0705": {
+   "ticker": "AADI",
+   "mines": [
+    {
+     "id": "M0704",
+     "name": "Tutupan Coal Mine",
+     "share": 0.885,
+     "productionMt": 43.8
+    },
+    {
+     "id": "M0705",
+     "name": "Wara Coal Mine",
+     "share": 0.885,
+     "productionMt": 7.0
+    }
+   ],
+   "areaHa": 31509,
+   "outline": "25 footprint polygons within 15 km, widened by 1.5 km; 473 ha of it nearer another watched mine left to that mine; grown by 493 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 493,
+   "sharedHa": 473,
+   "crowded": 0.38,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 563,
+   "years": {
+    "2019": {
+     "scenes": 23,
+     "used": 19,
+     "bareHa": 12224,
+     "vegetatedHa": 15023,
+     "clearShare": 0.87
+    },
+    "2020": {
+     "scenes": 14,
+     "used": 13,
+     "bareHa": 12689,
+     "vegetatedHa": 17393,
+     "clearShare": 0.9,
+     "newlyBareHa": 638,
+     "comparedHa": 27026,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 519
+    },
+    "2021": {
+     "scenes": 14,
+     "used": 12,
+     "bareHa": 12361,
+     "vegetatedHa": 18146,
+     "clearShare": 0.91,
+     "newlyBareHa": 747,
+     "comparedHa": 29806,
+     "palmGreenHa": 5,
+     "newlyGreenHa": 1038
+    },
+    "2022": {
+     "scenes": 30,
+     "used": 8,
+     "bareHa": 14268,
+     "vegetatedHa": 16502,
+     "clearShare": 0.68,
+     "newlyBareHa": 1637,
+     "comparedHa": 30336,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 8
+    },
+    "2023": {
+     "scenes": 36,
+     "used": 21,
+     "bareHa": 16350,
+     "vegetatedHa": 14623,
+     "clearShare": 0.58,
+     "newlyBareHa": 1882,
+     "comparedHa": 30616,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 4
+    },
+    "2024": {
+     "scenes": 14,
+     "used": 8,
+     "bareHa": 17033,
+     "vegetatedHa": 13967,
+     "clearShare": 0.71,
+     "newlyBareHa": 913,
+     "comparedHa": 30833,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 249
+    },
+    "2025": {
+     "scenes": 19,
+     "used": 14,
+     "bareHa": 17551,
+     "vegetatedHa": 13463,
+     "clearShare": 0.65,
+     "newlyBareHa": 627,
+     "comparedHa": 30856,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 118
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 12,224 ha in 2019 to 17,551 ha in 2025. Over 2019\u20132025, about 6,444 ha turned from vegetated to bare and about 1,936 ha from bare to vegetated, so roughly 0.30 ha greened for every hectare opened. In 2025 alone: 627 ha newly bare, 118 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 563 ha inside the outline is oil palm (2021 map); 14 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0704_M0705_change.png"
+   },
+   "latest": {
+    "date": "2026-10-06",
+    "clear": 0.9
+   }
+  },
+  "M0706": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M0706",
+     "name": "WBM Coal Mine",
+     "share": 1.0,
+     "productionMt": 2.35
+    }
+   ],
+   "areaHa": 22091,
+   "outline": "47 footprint polygons within 15 km, widened by 1.5 km; 36,538 ha of it nearer another watched mine left to that mine; grown by 5 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 5,
+   "sharedHa": 36538,
+   "crowded": 0.69,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 3385,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 16,
+     "bareHa": 2911,
+     "vegetatedHa": 16444,
+     "clearShare": 0.88
+    },
+    "2020": {
+     "scenes": 78,
+     "used": 15,
+     "bareHa": 2776,
+     "vegetatedHa": 18794,
+     "clearShare": 0.93,
+     "newlyBareHa": 124,
+     "comparedHa": 19310,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 354
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 11,
+     "bareHa": 2456,
+     "vegetatedHa": 19392,
+     "clearShare": 0.96,
+     "newlyBareHa": 137,
+     "comparedHa": 21469,
+     "palmGreenHa": 19,
+     "newlyGreenHa": 412
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 6,
+     "bareHa": 2908,
+     "vegetatedHa": 19020,
+     "clearShare": 0.66,
+     "newlyBareHa": 408,
+     "comparedHa": 21838,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 33
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 9,
+     "bareHa": 4271,
+     "vegetatedHa": 17751,
+     "clearShare": 0.44,
+     "newlyBareHa": 1280,
+     "comparedHa": 21926,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 9
+    },
+    "2024": {
+     "scenes": 78,
+     "used": 11,
+     "bareHa": 4125,
+     "vegetatedHa": 17920,
+     "clearShare": 0.71,
+     "newlyBareHa": 393,
+     "comparedHa": 22017,
+     "palmGreenHa": 12,
+     "newlyGreenHa": 545
+    },
+    "2025": {
+     "scenes": 80,
+     "used": 16,
+     "bareHa": 4156,
+     "vegetatedHa": 17862,
+     "clearShare": 0.78,
+     "newlyBareHa": 470,
+     "comparedHa": 21999,
+     "palmGreenHa": 11,
+     "newlyGreenHa": 397
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 2,911 ha in 2019 to 4,156 ha in 2025. Over 2019\u20132025, about 2,812 ha turned from vegetated to bare and about 1,750 ha from bare to vegetated, so roughly 0.62 ha greened for every hectare opened. In 2025 alone: 470 ha newly bare, 397 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 3,385 ha inside the outline is oil palm (2021 map); 55 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0706_change.png"
+   },
+   "latest": {
+    "date": "2026-12-07",
+    "clear": 0.88
+   }
+  },
+  "M0711": {
+   "ticker": "HRUM",
+   "mines": [
+    {
+     "id": "M0711",
+     "name": "MSJ Coal Mine",
+     "share": 0.8,
+     "productionMt": 5.8
+    }
+   ],
+   "areaHa": 45945,
+   "outline": "100 footprint polygons within 15 km, widened by 1.5 km; 16,403 ha of it nearer another watched mine left to that mine; grown by 1,686 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 1686,
+   "sharedHa": 16403,
+   "crowded": 0.93,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 3534,
+   "years": {
+    "2019": {
+     "scenes": 41,
+     "used": 17,
+     "bareHa": 8060,
+     "vegetatedHa": 28328,
+     "clearShare": 0.81
+    },
+    "2020": {
+     "scenes": 26,
+     "used": 8,
+     "bareHa": 8439,
+     "vegetatedHa": 33573,
+     "clearShare": 0.87,
+     "newlyBareHa": 351,
+     "comparedHa": 36296,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 353
+    },
+    "2021": {
+     "scenes": 27,
+     "used": 11,
+     "bareHa": 8575,
+     "vegetatedHa": 35058,
+     "clearShare": 0.89,
+     "newlyBareHa": 697,
+     "comparedHa": 41913,
+     "palmGreenHa": 9,
+     "newlyGreenHa": 920
+    },
+    "2022": {
+     "scenes": 30,
+     "used": 6,
+     "bareHa": 10367,
+     "vegetatedHa": 33669,
+     "clearShare": 0.42,
+     "newlyBareHa": 1413,
+     "comparedHa": 43612,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 21
+    },
+    "2023": {
+     "scenes": 64,
+     "used": 13,
+     "bareHa": 12817,
+     "vegetatedHa": 31683,
+     "clearShare": 0.64,
+     "newlyBareHa": 2217,
+     "comparedHa": 43994,
+     "palmGreenHa": 10,
+     "newlyGreenHa": 201
+    },
+    "2024": {
+     "scenes": 28,
+     "used": 5,
+     "bareHa": 13421,
+     "vegetatedHa": 31219,
+     "clearShare": 0.62,
+     "newlyBareHa": 983,
+     "comparedHa": 44480,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 470
+    },
+    "2025": {
+     "scenes": 34,
+     "used": 11,
+     "bareHa": 13707,
+     "vegetatedHa": 31011,
+     "clearShare": 0.71,
+     "newlyBareHa": 884,
+     "comparedHa": 44600,
+     "palmGreenHa": 9,
+     "newlyGreenHa": 624
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 8,060 ha in 2019 to 13,707 ha in 2025. Over 2019\u20132025, about 6,545 ha turned from vegetated to bare and about 2,589 ha from bare to vegetated, so roughly 0.40 ha greened for every hectare opened. In 2025 alone: 884 ha newly bare, 624 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 3,534 ha inside the outline is oil palm (2021 map); 36 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0711_change.png"
+   },
+   "latest": {
+    "date": "2026-09-18",
+    "clear": 0.84
+   }
+  },
+  "M0714": {
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M0714",
+     "name": "Satui Coal Mine",
+     "share": 0.7,
+     "productionMt": 1.18
+    }
+   ],
+   "areaHa": 20276,
+   "outline": "63 footprint polygons within 15 km, widened by 1.5 km; 43,029 ha of it nearer another watched mine left to that mine; grown by 75 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 75,
+   "sharedHa": 43029,
+   "crowded": 0.87,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 7287,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 15,
+     "bareHa": 4350,
+     "vegetatedHa": 12327,
+     "clearShare": 0.85
+    },
+    "2020": {
+     "scenes": 78,
+     "used": 13,
+     "bareHa": 4371,
+     "vegetatedHa": 14413,
+     "clearShare": 0.9,
+     "newlyBareHa": 154,
+     "comparedHa": 16571,
+     "palmGreenHa": 44,
+     "newlyGreenHa": 194
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 7,
+     "bareHa": 4130,
+     "vegetatedHa": 14890,
+     "clearShare": 0.91,
+     "newlyBareHa": 266,
+     "comparedHa": 18464,
+     "palmGreenHa": 85,
+     "newlyGreenHa": 300
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 5,
+     "bareHa": 5218,
+     "vegetatedHa": 14119,
+     "clearShare": 0.53,
+     "newlyBareHa": 781,
+     "comparedHa": 18981,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 7
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 8,
+     "bareHa": 6470,
+     "vegetatedHa": 13070,
+     "clearShare": 0.49,
+     "newlyBareHa": 1056,
+     "comparedHa": 19334,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 6
+    },
+    "2024": {
+     "scenes": 78,
+     "used": 9,
+     "bareHa": 6766,
+     "vegetatedHa": 12824,
+     "clearShare": 0.64,
+     "newlyBareHa": 429,
+     "comparedHa": 19492,
+     "palmGreenHa": 35,
+     "newlyGreenHa": 143
+    },
+    "2025": {
+     "scenes": 80,
+     "used": 10,
+     "bareHa": 6804,
+     "vegetatedHa": 12830,
+     "clearShare": 0.71,
+     "newlyBareHa": 298,
+     "comparedHa": 19539,
+     "palmGreenHa": 95,
+     "newlyGreenHa": 199
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 4,350 ha in 2019 to 6,804 ha in 2025. Over 2019\u20132025, about 2,984 ha turned from vegetated to bare and about 849 ha from bare to vegetated, so roughly 0.28 ha greened for every hectare opened. In 2025 alone: 298 ha newly bare, 199 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 7,287 ha inside the outline is oil palm (2021 map); 263 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M0714_change.png"
+   },
+   "latest": {
+    "date": "2026-09-26",
+    "clear": 0.78
+   }
+  },
+  "M1489": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M1489",
+     "name": "GBP Coal Mine",
+     "share": 0.8829,
+     "productionMt": 0.3
+    }
+   ],
+   "areaHa": 18397,
+   "outline": "20 footprint polygons within 15 km, widened by 1.5 km; grown by 26 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 26,
+   "sharedHa": 0,
+   "crowded": 0.07,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 629,
+   "years": {
+    "2019": {
+     "scenes": 37,
+     "used": 16,
+     "bareHa": 936,
+     "vegetatedHa": 16611,
+     "clearShare": 0.95
+    },
+    "2020": {
+     "scenes": 30,
+     "used": 15,
+     "bareHa": 991,
+     "vegetatedHa": 16935,
+     "clearShare": 0.93,
+     "newlyBareHa": 17,
+     "comparedHa": 17526,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 21
+    },
+    "2021": {
+     "scenes": 29,
+     "used": 12,
+     "bareHa": 947,
+     "vegetatedHa": 17195,
+     "clearShare": 0.95,
+     "newlyBareHa": 39,
+     "comparedHa": 17879,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 102
+    },
+    "2022": {
+     "scenes": 49,
+     "used": 8,
+     "bareHa": 1139,
+     "vegetatedHa": 17051,
+     "clearShare": 0.54,
+     "newlyBareHa": 149,
+     "comparedHa": 18133,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 5
+    },
+    "2023": {
+     "scenes": 70,
+     "used": 17,
+     "bareHa": 1563,
+     "vegetatedHa": 16764,
+     "clearShare": 0.71,
+     "newlyBareHa": 328,
+     "comparedHa": 18188,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 40
+    },
+    "2024": {
+     "scenes": 21,
+     "used": 7,
+     "bareHa": 1842,
+     "vegetatedHa": 16499,
+     "clearShare": 0.44,
+     "newlyBareHa": 316,
+     "comparedHa": 18326,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 49
+    },
+    "2025": {
+     "scenes": 37,
+     "used": 14,
+     "bareHa": 1967,
+     "vegetatedHa": 16373,
+     "clearShare": 0.75,
+     "newlyBareHa": 302,
+     "comparedHa": 18325,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 168
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 936 ha in 2019 to 1,967 ha in 2025. Over 2019\u20132025, about 1,151 ha turned from vegetated to bare and about 385 ha from bare to vegetated, so roughly 0.33 ha greened for every hectare opened. In 2025 alone: 302 ha newly bare, 168 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 629 ha inside the outline is oil palm (2021 map); 2 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M1489_change.png"
+   },
+   "latest": {
+    "date": "2026-09-06",
+    "clear": 0.99
+   }
+  },
+  "M3254_M3261": {
+   "ticker": "AADI",
+   "mines": [
+    {
+     "id": "M3254",
+     "name": "LSA Coal Mine",
+     "share": 0.75,
+     "productionMt": 3.9
+    },
+    {
+     "id": "M3261",
+     "name": "SCM Coal Mine",
+     "share": 0.75,
+     "productionMt": 3.95
+    }
+   ],
+   "areaHa": 4429,
+   "outline": "8 footprint polygons within 15 km, widened by 1.5 km; 11,235 ha of it nearer another watched mine left to that mine; grown by 126 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 126,
+   "sharedHa": 11235,
+   "crowded": 0.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 450,
+   "years": {
+    "2019": {
+     "scenes": 23,
+     "used": 20,
+     "bareHa": 529,
+     "vegetatedHa": 3592,
+     "clearShare": 0.93
+    },
+    "2020": {
+     "scenes": 14,
+     "used": 12,
+     "bareHa": 625,
+     "vegetatedHa": 3723,
+     "clearShare": 0.96,
+     "newlyBareHa": 93,
+     "comparedHa": 4119,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 19
+    },
+    "2021": {
+     "scenes": 14,
+     "used": 11,
+     "bareHa": 620,
+     "vegetatedHa": 3776,
+     "clearShare": 0.95,
+     "newlyBareHa": 38,
+     "comparedHa": 4344,
+     "palmGreenHa": 7,
+     "newlyGreenHa": 41
+    },
+    "2022": {
+     "scenes": 30,
+     "used": 13,
+     "bareHa": 844,
+     "vegetatedHa": 3566,
+     "clearShare": 0.68,
+     "newlyBareHa": 211,
+     "comparedHa": 4393,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2023": {
+     "scenes": 36,
+     "used": 21,
+     "bareHa": 1253,
+     "vegetatedHa": 3167,
+     "clearShare": 0.41,
+     "newlyBareHa": 398,
+     "comparedHa": 4404,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2024": {
+     "scenes": 14,
+     "used": 10,
+     "bareHa": 1616,
+     "vegetatedHa": 2810,
+     "clearShare": 0.66,
+     "newlyBareHa": 383,
+     "comparedHa": 4419,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 22
+    },
+    "2025": {
+     "scenes": 19,
+     "used": 16,
+     "bareHa": 1724,
+     "vegetatedHa": 2687,
+     "clearShare": 0.64,
+     "newlyBareHa": 139,
+     "comparedHa": 4409,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 16
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 529 ha in 2019 to 1,724 ha in 2025. Over 2019\u20132025, about 1,262 ha turned from vegetated to bare and about 99 ha from bare to vegetated, so roughly 0.08 ha greened for every hectare opened. In 2025 alone: 139 ha newly bare, 16 ha newly vegetated. Cloud hid more than 40% of the area all season in 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 450 ha inside the outline is oil palm (2021 map); 18 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M3254_M3261_change.png"
+   },
+   "latest": {
+    "date": "2026-09-26",
+    "clear": 0.93
+   }
+  },
+  "M3969": {
+   "ticker": "HRUM",
+   "mines": [
+    {
+     "id": "M3969",
+     "name": "BKP Coal Mine",
+     "share": 0.999,
+     "productionMt": 0.05
+    }
+   ],
+   "areaHa": 4965,
+   "outline": "5 footprint polygons within 15 km, widened by 1.5 km; grown by 121 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 121,
+   "sharedHa": 0,
+   "crowded": 0.95,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 323,
+   "years": {
+    "2019": {
+     "scenes": 73,
+     "used": 19,
+     "bareHa": 267,
+     "vegetatedHa": 4443,
+     "clearShare": 0.95
+    },
+    "2020": {
+     "scenes": 64,
+     "used": 15,
+     "bareHa": 279,
+     "vegetatedHa": 4585,
+     "clearShare": 0.96,
+     "newlyBareHa": 15,
+     "comparedHa": 4709,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 6
+    },
+    "2021": {
+     "scenes": 67,
+     "used": 14,
+     "bareHa": 320,
+     "vegetatedHa": 4591,
+     "clearShare": 0.95,
+     "newlyBareHa": 47,
+     "comparedHa": 4864,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 12
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 8,
+     "bareHa": 550,
+     "vegetatedHa": 4379,
+     "clearShare": 0.57,
+     "newlyBareHa": 212,
+     "comparedHa": 4911,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 9,
+     "bareHa": 677,
+     "vegetatedHa": 4266,
+     "clearShare": 0.72,
+     "newlyBareHa": 162,
+     "comparedHa": 4930,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 48
+    },
+    "2024": {
+     "scenes": 42,
+     "used": 6,
+     "bareHa": 729,
+     "vegetatedHa": 4216,
+     "clearShare": 0.71,
+     "newlyBareHa": 88,
+     "comparedHa": 4942,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 36
+    },
+    "2025": {
+     "scenes": 76,
+     "used": 15,
+     "bareHa": 737,
+     "vegetatedHa": 4206,
+     "clearShare": 0.83,
+     "newlyBareHa": 43,
+     "comparedHa": 4939,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 30
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 267 ha in 2019 to 737 ha in 2025. Over 2019\u20132025, about 567 ha turned from vegetated to bare and about 133 ha from bare to vegetated, so roughly 0.23 ha greened for every hectare opened. In 2025 alone: 43 ha newly bare, 30 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 323 ha inside the outline is oil palm (2021 map); 5 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M3969_change.png"
+   },
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 1.0
+   }
+  },
+  "M4066": {
+   "ticker": "PTBA",
+   "mines": [
+    {
+     "id": "M4066",
+     "name": "IPC Coal Mine",
+     "share": 0.51,
+     "productionMt": 0.87
+    }
+   ],
+   "areaHa": 63359,
+   "outline": "129 footprint polygons within 15 km, widened by 1.5 km; 5,763 ha of it nearer another watched mine left to that mine; grown by 416 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 416,
+   "sharedHa": 5763,
+   "crowded": 0.89,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 4175,
+   "years": {
+    "2019": {
+     "scenes": 41,
+     "used": 17,
+     "bareHa": 13000,
+     "vegetatedHa": 38900,
+     "clearShare": 0.84
+    },
+    "2020": {
+     "scenes": 26,
+     "used": 9,
+     "bareHa": 13658,
+     "vegetatedHa": 44884,
+     "clearShare": 0.85,
+     "newlyBareHa": 726,
+     "comparedHa": 51745,
+     "palmGreenHa": 14,
+     "newlyGreenHa": 636
+    },
+    "2021": {
+     "scenes": 27,
+     "used": 10,
+     "bareHa": 12816,
+     "vegetatedHa": 47931,
+     "clearShare": 0.9,
+     "newlyBareHa": 969,
+     "comparedHa": 58205,
+     "palmGreenHa": 82,
+     "newlyGreenHa": 1894
+    },
+    "2022": {
+     "scenes": 30,
+     "used": 3,
+     "bareHa": 14917,
+     "vegetatedHa": 46127,
+     "clearShare": 0.29,
+     "newlyBareHa": 1855,
+     "comparedHa": 60712,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 44
+    },
+    "2023": {
+     "scenes": 64,
+     "used": 13,
+     "bareHa": 19558,
+     "vegetatedHa": 42100,
+     "clearShare": 0.63,
+     "newlyBareHa": 4422,
+     "comparedHa": 60947,
+     "palmGreenHa": 20,
+     "newlyGreenHa": 355
+    },
+    "2024": {
+     "scenes": 27,
+     "used": 8,
+     "bareHa": 20838,
+     "vegetatedHa": 41041,
+     "clearShare": 0.63,
+     "newlyBareHa": 1888,
+     "comparedHa": 61608,
+     "palmGreenHa": 41,
+     "newlyGreenHa": 727
+    },
+    "2025": {
+     "scenes": 33,
+     "used": 11,
+     "bareHa": 21095,
+     "vegetatedHa": 40806,
+     "clearShare": 0.7,
+     "newlyBareHa": 1466,
+     "comparedHa": 61731,
+     "palmGreenHa": 73,
+     "newlyGreenHa": 1101
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 13,000 ha in 2019 to 21,095 ha in 2025. Over 2019\u20132025, about 11,326 ha turned from vegetated to bare and about 4,757 ha from bare to vegetated, so roughly 0.42 ha greened for every hectare opened. In 2025 alone: 1,466 ha newly bare, 1,101 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 4,175 ha inside the outline is oil palm (2021 map); 234 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4066_change.png"
+   },
+   "latest": {
+    "date": "2026-08-29",
+    "clear": 0.69
+   }
+  },
+  "M4098": {
+   "ticker": "HRUM",
+   "mines": [
+    {
+     "id": "M4098",
+     "name": "KUP Coal Mine",
+     "share": 0.505,
+     "productionMt": 0.26
+    }
+   ],
+   "areaHa": 23289,
+   "outline": "21 footprint polygons within 15 km, widened by 1.5 km; 13,690 ha of it nearer another watched mine left to that mine; grown by 71 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 71,
+   "sharedHa": 13690,
+   "crowded": 0.71,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 86,
+   "years": {
+    "2019": {
+     "scenes": 79,
+     "used": 20,
+     "bareHa": 3850,
+     "vegetatedHa": 16662,
+     "clearShare": 0.89
+    },
+    "2020": {
+     "scenes": 51,
+     "used": 9,
+     "bareHa": 4071,
+     "vegetatedHa": 18155,
+     "clearShare": 0.87,
+     "newlyBareHa": 237,
+     "comparedHa": 20458,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 163
+    },
+    "2021": {
+     "scenes": 58,
+     "used": 13,
+     "bareHa": 4015,
+     "vegetatedHa": 18759,
+     "clearShare": 0.93,
+     "newlyBareHa": 339,
+     "comparedHa": 22124,
+     "palmGreenHa": 7,
+     "newlyGreenHa": 423
+    },
+    "2022": {
+     "scenes": 67,
+     "used": 3,
+     "bareHa": 4145,
+     "vegetatedHa": 18657,
+     "clearShare": 0.16,
+     "newlyBareHa": 122,
+     "comparedHa": 22770,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 20
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 10,
+     "bareHa": 5598,
+     "vegetatedHa": 17352,
+     "clearShare": 0.71,
+     "newlyBareHa": 1366,
+     "comparedHa": 22745,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 55
+    },
+    "2024": {
+     "scenes": 47,
+     "used": 7,
+     "bareHa": 5846,
+     "vegetatedHa": 17055,
+     "clearShare": 0.74,
+     "newlyBareHa": 708,
+     "comparedHa": 22812,
+     "palmGreenHa": 6,
+     "newlyGreenHa": 388
+    },
+    "2025": {
+     "scenes": 59,
+     "used": 10,
+     "bareHa": 5812,
+     "vegetatedHa": 17036,
+     "clearShare": 0.84,
+     "newlyBareHa": 566,
+     "comparedHa": 22751,
+     "palmGreenHa": 11,
+     "newlyGreenHa": 523
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 3,850 ha in 2019 to 5,812 ha in 2025. Over 2019\u20132025, about 3,338 ha turned from vegetated to bare and about 1,572 ha from bare to vegetated, so roughly 0.47 ha greened for every hectare opened. In 2025 alone: 566 ha newly bare, 523 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 86 ha inside the outline is oil palm (2021 map); 29 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4098_change.png"
+   },
+   "latest": {
+    "date": "2026-11-24",
+    "clear": 0.69
+   }
+  },
+  "M4171": {
+   "ticker": "HRUM",
+   "mines": [
+    {
+     "id": "M4171",
+     "name": "SB Coal Mine",
+     "share": 0.9999,
+     "productionMt": 0.5
+    }
+   ],
+   "areaHa": 11632,
+   "outline": "25 footprint polygons within 15 km, widened by 1.5 km; 20,234 ha of it nearer another watched mine left to that mine; grown by 80 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 80,
+   "sharedHa": 20234,
+   "crowded": 0.12,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 13,
+   "years": {
+    "2019": {
+     "scenes": 79,
+     "used": 19,
+     "bareHa": 1694,
+     "vegetatedHa": 8972,
+     "clearShare": 0.92
+    },
+    "2020": {
+     "scenes": 51,
+     "used": 11,
+     "bareHa": 1603,
+     "vegetatedHa": 9674,
+     "clearShare": 0.92,
+     "newlyBareHa": 44,
+     "comparedHa": 10605,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 124
+    },
+    "2021": {
+     "scenes": 58,
+     "used": 13,
+     "bareHa": 1502,
+     "vegetatedHa": 9952,
+     "clearShare": 0.96,
+     "newlyBareHa": 107,
+     "comparedHa": 11234,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 220
+    },
+    "2022": {
+     "scenes": 67,
+     "used": 3,
+     "bareHa": 1697,
+     "vegetatedHa": 9764,
+     "clearShare": 0.36,
+     "newlyBareHa": 193,
+     "comparedHa": 11448,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 5
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 10,
+     "bareHa": 1916,
+     "vegetatedHa": 9501,
+     "clearShare": 0.79,
+     "newlyBareHa": 334,
+     "comparedHa": 11317,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 71
+    },
+    "2024": {
+     "scenes": 47,
+     "used": 6,
+     "bareHa": 1911,
+     "vegetatedHa": 9517,
+     "clearShare": 0.7,
+     "newlyBareHa": 158,
+     "comparedHa": 11404,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 164
+    },
+    "2025": {
+     "scenes": 59,
+     "used": 9,
+     "bareHa": 1898,
+     "vegetatedHa": 9524,
+     "clearShare": 0.9,
+     "newlyBareHa": 146,
+     "comparedHa": 11402,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 146
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 1,694 ha in 2019 to 1,898 ha in 2025. Over 2019\u20132025, about 982 ha turned from vegetated to bare and about 730 ha from bare to vegetated, so roughly 0.74 ha greened for every hectare opened. In 2025 alone: 146 ha newly bare, 146 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022; hidden cells keep their last clear reading, so change there shows up a year late. About 13 ha inside the outline is oil palm (2021 map); 3 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4171_change.png"
+   },
+   "latest": {
+    "date": "2026-10-15",
+    "clear": 0.55
+   }
+  },
+  "M4181": {
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M4181",
+     "name": "Senakin Coal Mine",
+     "share": 0.7,
+     "productionMt": 0.55
+    }
+   ],
+   "areaHa": 13132,
+   "outline": "28 footprint polygons within 15 km, widened by 1.5 km; 35,738 ha of it nearer another watched mine left to that mine; grown by 3 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 3,
+   "sharedHa": 35738,
+   "crowded": 0.8,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 4397,
+   "years": {
+    "2019": {
+     "scenes": 80,
+     "used": 19,
+     "bareHa": 2484,
+     "vegetatedHa": 8070,
+     "clearShare": 0.86
+    },
+    "2020": {
+     "scenes": 78,
+     "used": 15,
+     "bareHa": 2351,
+     "vegetatedHa": 9537,
+     "clearShare": 0.9,
+     "newlyBareHa": 33,
+     "comparedHa": 10535,
+     "palmGreenHa": 35,
+     "newlyGreenHa": 173
+    },
+    "2021": {
+     "scenes": 63,
+     "used": 11,
+     "bareHa": 2113,
+     "vegetatedHa": 9985,
+     "clearShare": 0.91,
+     "newlyBareHa": 111,
+     "comparedHa": 11779,
+     "palmGreenHa": 90,
+     "newlyGreenHa": 210
+    },
+    "2022": {
+     "scenes": 80,
+     "used": 7,
+     "bareHa": 2828,
+     "vegetatedHa": 9395,
+     "clearShare": 0.47,
+     "newlyBareHa": 594,
+     "comparedHa": 12093,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 4
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 11,
+     "bareHa": 4117,
+     "vegetatedHa": 8215,
+     "clearShare": 0.49,
+     "newlyBareHa": 1198,
+     "comparedHa": 12222,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 15
+    },
+    "2024": {
+     "scenes": 78,
+     "used": 15,
+     "bareHa": 4287,
+     "vegetatedHa": 8048,
+     "clearShare": 0.61,
+     "newlyBareHa": 514,
+     "comparedHa": 12287,
+     "palmGreenHa": 158,
+     "newlyGreenHa": 186
+    },
+    "2025": {
+     "scenes": 80,
+     "used": 14,
+     "bareHa": 4266,
+     "vegetatedHa": 8070,
+     "clearShare": 0.67,
+     "newlyBareHa": 338,
+     "comparedHa": 12293,
+     "palmGreenHa": 213,
+     "newlyGreenHa": 145
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 2,484 ha in 2019 to 4,266 ha in 2025. Over 2019\u20132025, about 2,788 ha turned from vegetated to bare and about 733 ha from bare to vegetated, so roughly 0.26 ha greened for every hectare opened. In 2025 alone: 338 ha newly bare, 145 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023; hidden cells keep their last clear reading, so change there shows up a year late. About 4,397 ha inside the outline is oil palm (2021 map); 499 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4181_change.png"
+   },
+   "latest": {
+    "date": "2026-09-26",
+    "clear": 0.82
+   }
+  },
+  "M4480": {
+   "ticker": "AADI",
+   "mines": [
+    {
+     "id": "M4480",
+     "name": "Bukit Enim Energi Coal Mine",
+     "share": 0.6104,
+     "productionMt": null
+    }
+   ],
+   "areaHa": 2954,
+   "outline": "15 footprint polygons within 15 km, widened by 1.5 km; 18,585 ha of it nearer another watched mine left to that mine; grown by 364 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 364,
+   "sharedHa": 18585,
+   "crowded": 0.66,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 43,
+   "years": {
+    "2019": {
+     "scenes": 46,
+     "used": 20,
+     "bareHa": 885,
+     "vegetatedHa": 1642,
+     "clearShare": 0.86
+    },
+    "2020": {
+     "scenes": 44,
+     "used": 18,
+     "bareHa": 960,
+     "vegetatedHa": 1875,
+     "clearShare": 0.88,
+     "newlyBareHa": 55,
+     "comparedHa": 2524,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 29
+    },
+    "2021": {
+     "scenes": 39,
+     "used": 17,
+     "bareHa": 998,
+     "vegetatedHa": 1895,
+     "clearShare": 0.84,
+     "newlyBareHa": 66,
+     "comparedHa": 2835,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 47
+    },
+    "2022": {
+     "scenes": 43,
+     "used": 9,
+     "bareHa": 1224,
+     "vegetatedHa": 1684,
+     "clearShare": 0.56,
+     "newlyBareHa": 210,
+     "comparedHa": 2880,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2023": {
+     "scenes": 80,
+     "used": 19,
+     "bareHa": 1670,
+     "vegetatedHa": 1269,
+     "clearShare": 0.57,
+     "newlyBareHa": 415,
+     "comparedHa": 2907,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2024": {
+     "scenes": 43,
+     "used": 18,
+     "bareHa": 1777,
+     "vegetatedHa": 1163,
+     "clearShare": 0.55,
+     "newlyBareHa": 109,
+     "comparedHa": 2938,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2025": {
+     "scenes": 52,
+     "used": 23,
+     "bareHa": 1755,
+     "vegetatedHa": 1170,
+     "clearShare": 0.61,
+     "newlyBareHa": 36,
+     "comparedHa": 2924,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 43
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 885 ha in 2019 to 1,755 ha in 2025. Over 2019\u20132025, about 891 ha turned from vegetated to bare and about 123 ha from bare to vegetated, so roughly 0.14 ha greened for every hectare opened. In 2025 alone: 36 ha newly bare, 43 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2023, 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 43 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4480_change.png"
+   },
+   "latest": {
+    "date": "2026-10-18",
+    "clear": 0.99
+   }
+  },
+  "M6730": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6730",
+     "name": "FSP Coal Mine",
+     "share": 0.9,
+     "productionMt": 9.96
+    }
+   ],
+   "areaHa": 1332,
+   "outline": "4 footprint polygons within 15 km, widened by 1.5 km; 4,272 ha of it nearer another watched mine left to that mine",
+   "fallback": false,
+   "grownHa": 0,
+   "sharedHa": 4272,
+   "crowded": 0.99,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 31,
+   "years": {
+    "2019": {
+     "scenes": 36,
+     "used": 15,
+     "bareHa": 76,
+     "vegetatedHa": 1182,
+     "clearShare": 0.95
+    },
+    "2020": {
+     "scenes": 32,
+     "used": 15,
+     "bareHa": 101,
+     "vegetatedHa": 1213,
+     "clearShare": 0.95,
+     "newlyBareHa": 16,
+     "comparedHa": 1258,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2021": {
+     "scenes": 38,
+     "used": 16,
+     "bareHa": 101,
+     "vegetatedHa": 1226,
+     "clearShare": 0.96,
+     "newlyBareHa": 7,
+     "comparedHa": 1314,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 9
+    },
+    "2022": {
+     "scenes": 50,
+     "used": 10,
+     "bareHa": 146,
+     "vegetatedHa": 1182,
+     "clearShare": 0.79,
+     "newlyBareHa": 44,
+     "comparedHa": 1326,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2023": {
+     "scenes": 51,
+     "used": 11,
+     "bareHa": 193,
+     "vegetatedHa": 1133,
+     "clearShare": 0.85,
+     "newlyBareHa": 52,
+     "comparedHa": 1324,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2024": {
+     "scenes": 22,
+     "used": 7,
+     "bareHa": 251,
+     "vegetatedHa": 1077,
+     "clearShare": 0.73,
+     "newlyBareHa": 60,
+     "comparedHa": 1326,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 4
+    },
+    "2025": {
+     "scenes": 35,
+     "used": 11,
+     "bareHa": 285,
+     "vegetatedHa": 1037,
+     "clearShare": 0.87,
+     "newlyBareHa": 64,
+     "comparedHa": 1321,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 22
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 76 ha in 2019 to 285 ha in 2025. Over 2019\u20132025, about 243 ha turned from vegetated to bare and about 39 ha from bare to vegetated, so roughly 0.16 ha greened for every hectare opened. In 2025 alone: 64 ha newly bare, 22 ha newly vegetated. About 31 ha inside the outline is oil palm (2021 map); 1 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M6730_change.png"
+   },
+   "latest": {
+    "date": "2026-08-29",
+    "clear": 1.0
+   }
+  },
+  "M7209": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M7209",
+     "name": "Bara Tabang Coal Mine",
+     "share": 0.9,
+     "productionMt": 50.5
+    }
+   ],
+   "areaHa": 4911,
+   "outline": "2 footprint polygons within 15 km, widened by 1.5 km; grown by 1,383 ha of connected bare ground the polygons missed",
+   "fallback": false,
+   "grownHa": 1383,
+   "sharedHa": 0,
+   "crowded": 0.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 248,
+   "years": {
+    "2019": {
+     "scenes": 36,
+     "used": 15,
+     "bareHa": 1613,
+     "vegetatedHa": 2906,
+     "clearShare": 0.92
+    },
+    "2020": {
+     "scenes": 32,
+     "used": 15,
+     "bareHa": 1789,
+     "vegetatedHa": 3028,
+     "clearShare": 0.94,
+     "newlyBareHa": 160,
+     "comparedHa": 4499,
+     "palmGreenHa": 1,
+     "newlyGreenHa": 57
+    },
+    "2021": {
+     "scenes": 38,
+     "used": 16,
+     "bareHa": 1842,
+     "vegetatedHa": 3027,
+     "clearShare": 0.92,
+     "newlyBareHa": 145,
+     "comparedHa": 4804,
+     "palmGreenHa": 4,
+     "newlyGreenHa": 112
+    },
+    "2022": {
+     "scenes": 50,
+     "used": 11,
+     "bareHa": 2177,
+     "vegetatedHa": 2710,
+     "clearShare": 0.8,
+     "newlyBareHa": 320,
+     "comparedHa": 4862,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2023": {
+     "scenes": 51,
+     "used": 11,
+     "bareHa": 2519,
+     "vegetatedHa": 2364,
+     "clearShare": 0.8,
+     "newlyBareHa": 366,
+     "comparedHa": 4868,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 19
+    },
+    "2024": {
+     "scenes": 23,
+     "used": 9,
+     "bareHa": 3039,
+     "vegetatedHa": 1860,
+     "clearShare": 0.79,
+     "newlyBareHa": 546,
+     "comparedHa": 4878,
+     "palmGreenHa": 2,
+     "newlyGreenHa": 41
+    },
+    "2025": {
+     "scenes": 35,
+     "used": 12,
+     "bareHa": 3177,
+     "vegetatedHa": 1706,
+     "clearShare": 0.76,
+     "newlyBareHa": 201,
+     "comparedHa": 4874,
+     "palmGreenHa": 3,
+     "newlyGreenHa": 43
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 1,613 ha in 2019 to 3,177 ha in 2025. Over 2019\u20132025, about 1,738 ha turned from vegetated to bare and about 275 ha from bare to vegetated, so roughly 0.16 ha greened for every hectare opened. In 2025 alone: 201 ha newly bare, 43 ha newly vegetated. About 248 ha inside the outline is oil palm (2021 map); 13 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M7209_change.png"
+   },
+   "latest": {
+    "date": "2026-10-26",
+    "clear": 0.92
+   }
+  },
+  "M3245": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M3245",
+     "name": "FKP Coal Mine",
+     "share": 1.0,
+     "productionMt": 2.2
+    }
+   ],
+   "areaHa": 249,
+   "outline": "8 footprint polygons within 15 km, widened by 1.5 km; 10,536 ha of it nearer another watched mine left to that mine",
+   "fallback": false,
+   "grownHa": 0,
+   "sharedHa": 10536,
+   "crowded": 0.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 0,
+   "years": {
+    "2019": {
+     "scenes": 17,
+     "used": 15,
+     "bareHa": 14,
+     "vegetatedHa": 173,
+     "clearShare": 0.96
+    },
+    "2020": {
+     "scenes": 16,
+     "used": 15,
+     "bareHa": 16,
+     "vegetatedHa": 173,
+     "clearShare": 0.96,
+     "newlyBareHa": 2,
+     "comparedHa": 184,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2021": {
+     "scenes": 15,
+     "used": 14,
+     "bareHa": 14,
+     "vegetatedHa": 174,
+     "clearShare": 0.96,
+     "newlyBareHa": 2,
+     "comparedHa": 186,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 2
+    },
+    "2022": {
+     "scenes": 23,
+     "used": 7,
+     "bareHa": 17,
+     "vegetatedHa": 172,
+     "clearShare": 0.34,
+     "newlyBareHa": 2,
+     "comparedHa": 188,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2023": {
+     "scenes": 33,
+     "used": 15,
+     "bareHa": 22,
+     "vegetatedHa": 170,
+     "clearShare": 0.6,
+     "newlyBareHa": 2,
+     "comparedHa": 188,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2024": {
+     "scenes": 10,
+     "used": 7,
+     "bareHa": 27,
+     "vegetatedHa": 167,
+     "clearShare": 0.5,
+     "newlyBareHa": 4,
+     "comparedHa": 191,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2025": {
+     "scenes": 18,
+     "used": 11,
+     "bareHa": 29,
+     "vegetatedHa": 164,
+     "clearShare": 0.63,
+     "newlyBareHa": 4,
+     "comparedHa": 191,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 14 ha in 2019 to 29 ha in 2025. Over 2019\u20132025, about 16 ha turned from vegetated to bare and about 5 ha from bare to vegetated, so roughly 0.31 ha greened for every hectare opened. In 2025 alone: 4 ha newly bare, 1 ha newly vegetated. Cloud hid more than 40% of the area all season in 2022, 2024; hidden cells keep their last clear reading, so change there shows up a year late.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M3245_change.png"
+   },
+   "latest": {
+    "date": "2026-11-30",
+    "clear": 0.98
+   }
+  },
+  "M4472": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M4472",
+     "name": "Apira Utama Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "areaHa": 744,
+   "outline": "2 footprint polygons within 15 km, widened by 1.5 km; 1,332 ha of it nearer another watched mine left to that mine",
+   "fallback": false,
+   "grownHa": 0,
+   "sharedHa": 1332,
+   "crowded": 1.0,
+   "split": "nearest watched site",
+   "masked": true,
+   "palmHa": 117,
+   "years": {
+    "2019": {
+     "scenes": 36,
+     "used": 16,
+     "bareHa": 72,
+     "vegetatedHa": 584,
+     "clearShare": 0.92
+    },
+    "2020": {
+     "scenes": 32,
+     "used": 13,
+     "bareHa": 63,
+     "vegetatedHa": 616,
+     "clearShare": 0.95,
+     "newlyBareHa": 3,
+     "comparedHa": 640,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2021": {
+     "scenes": 38,
+     "used": 12,
+     "bareHa": 80,
+     "vegetatedHa": 623,
+     "clearShare": 0.95,
+     "newlyBareHa": 3,
+     "comparedHa": 679,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 3
+    },
+    "2022": {
+     "scenes": 50,
+     "used": 9,
+     "bareHa": 96,
+     "vegetatedHa": 610,
+     "clearShare": 0.75,
+     "newlyBareHa": 12,
+     "comparedHa": 700,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 0
+    },
+    "2023": {
+     "scenes": 51,
+     "used": 13,
+     "bareHa": 105,
+     "vegetatedHa": 601,
+     "clearShare": 0.79,
+     "newlyBareHa": 10,
+     "comparedHa": 699,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 1
+    },
+    "2024": {
+     "scenes": 21,
+     "used": 7,
+     "bareHa": 110,
+     "vegetatedHa": 595,
+     "clearShare": 0.48,
+     "newlyBareHa": 8,
+     "comparedHa": 704,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 2
+    },
+    "2025": {
+     "scenes": 35,
+     "used": 7,
+     "bareHa": 109,
+     "vegetatedHa": 587,
+     "clearShare": 0.83,
+     "newlyBareHa": 10,
+     "comparedHa": 694,
+     "palmGreenHa": 0,
+     "newlyGreenHa": 2
+    }
+   },
+   "reading": "Bare ground inside the outline grew, from 72 ha in 2019 to 109 ha in 2025. Over 2019\u20132025, about 46 ha turned from vegetated to bare and about 11 ha from bare to vegetated, so roughly 0.24 ha greened for every hectare opened. In 2025 alone: 10 ha newly bare, 2 ha newly vegetated. Cloud hid more than 40% of the area all season in 2024; hidden cells keep their last clear reading, so change there shows up a year late. About 117 ha inside the outline is oil palm (2021 map); 0 ha of greening there is left out as plantation replanting.",
+   "images": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "change": "M4472_change.png"
+   },
+   "latest": {
+    "date": "2026-09-21",
+    "clear": 0.94
+   }
+  }
+ },
+ "skipped": [
+  {
+   "site": "M2451",
+   "ticker": "ITMG",
+   "mines": [
+    {
+     "id": "M2451",
+     "name": "GPK Coal Mine",
+     "share": 0.6655,
+     "productionMt": 1.09
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M4336",
+   "ticker": "GEMS",
+   "mines": [
+    {
+     "id": "M4336",
+     "name": "Wahana Rimba Lestari Coal Mine",
+     "share": 1.0,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M6739",
+   "ticker": "BUMI",
+   "mines": [
+    {
+     "id": "M6739",
+     "name": "PEB Coal Mine",
+     "share": 0.9998,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  },
+  {
+   "site": "M0689",
+   "ticker": "AADI",
+   "mines": [
+    {
+     "id": "M0689",
+     "name": "PCS Coal Mine",
+     "share": 0.75,
+     "productionMt": null
+    }
+   ],
+   "why": "no mapped mine footprint within 10 km of GEM's point"
+  }
+ ],
+ "splitAway": {
+  "M4478": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M4478",
+     "name": "Brian Anjat Sentosa Coal Mine",
+     "share": 0.999,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": 3529,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  },
+  "M6722": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6722",
+     "name": "Cahaya Alam Coal Mine",
+     "share": 0.9999,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": 2075,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  },
+  "M6749": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6749",
+     "name": "Silau Kencana Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": 1490,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  },
+  "M6757": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6757",
+     "name": "Tanur Jaya Coal Mine",
+     "share": 0.99,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": 2075,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  },
+  "M6759": {
+   "ticker": "BYAN",
+   "mines": [
+    {
+     "id": "M6759",
+     "name": "Tiwa Abadi Coal Mine",
+     "share": 0.9999,
+     "productionMt": null
+    }
+   ],
+   "sharedHa": 2075,
+   "why": "all mapped mine ground around it is nearer a bigger mine once size is allowed for"
+  }
+ }
+}

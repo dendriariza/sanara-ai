@@ -3,7 +3,9 @@ import type { ReactNode } from "react";
 import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
 import { STATUS, TX, txFor } from "@/lib/transition";
-import { industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
+import { SAT, SAT_SRC, satFor, FOREST, CROWDED, isolatedShare } from "@/lib/satellite";
+import { BeforeAfter, YearStrip } from "@/components/SatelliteView";
+import { checksFor, industryOf, LABEL, lensFor, nameOf, sectionOf, topicsOf, withLabel, type Check, type Topic } from "@/lib/companyPages";
 
 /** The shell every company tab shares: the existing page head, with the company's tabs in the existing switch style. */
 export function CompanyShell({ ticker, tab, children }: { ticker: string; tab: string; children: ReactNode }) {
@@ -116,9 +118,62 @@ export function TransitionLadder({ ticker }: { ticker: string }) {
               ))}
             </ul>
           </div>
+          {s.key === "results" && <SatelliteLand ticker={ticker} />}
         </section>
       ))}
       <p className="ds-note">How the stages are built and what each datapoint means: <Link href="/topics/transition/">Transition across companies</Link> and <Link href="/methodology/">Method</Link>.</p>
     </>
+  );
+}
+
+const ha = (v?: number | null) => v == null ? "–" : `${Math.round(v).toLocaleString("en-US")} ha`;
+
+/** Results, seen from space: pictures of each mine by dry season, what changed, and the satellite's hectares beside the report's. */
+export function SatelliteLand({ ticker }: { ticker: string }) {
+  const sites = satFor(ticker); if (!sites.length) return null;
+  const rep = checksFor(ticker, "transition").filter((c) => c.check === "land_opened" || c.check === "land_greened");
+  const keys = [...new Map(rep.map((c) => [`${(c as { group?: string }).group ?? ""}|${c.year}`, { g: (c as { group?: string }).group ?? "", y: c.year as number }])).values()]
+    .sort((a, b) => a.g.localeCompare(b.g) || a.y - b.y);
+  const grouped = keys.some((k) => k.g);
+  const get = (k: string, g: string, y: number) => rep.find((c) => c.check === k && c.year === y && ((c as { group?: string }).group ?? "") === g);
+  const anyMasked = sites.some(([, s]) => s.masked);
+  const iso = isolatedShare(ticker, sites.map(([, x]) => x));
+  return (
+    <div className="b-card sat">
+      <h4 className="ds-h" style={{ marginTop: 0 }}>Seen from space: land opened and land turned green <span className="an-label an-label-outside_estimate" style={{ verticalAlign: "middle" }}>Outside estimate</span></h4>
+      <p className="ds-note">Each dry season (June to October) is one cloud-free picture built from every Sentinel-2 pass. Inside the outline, ground is read as bare or vegetated from how green it is; a cell that turns from vegetated to bare counts as opened, one that turns from bare to vegetated as greened. Replanted land takes one to three years to show, so the satellite trails the report. The outlines come from mapped mine footprints, which say where mining is but not whose it is: where mines sit close together an outline also takes in neighbours' pits. Each site is therefore marked isolated or crowded by how much of its outline lies nearer another mine GEM lists, and the satellite's hectares are set beside the company's own figures only when isolated sites carry nearly all of its output. {keys.length === 0 ? `Here they carry ${Math.round(iso * 100)}% of it, so the figures below describe the land around each mine, not the company's accounts.` : ""} {anyMasked
+        ? "Land the 2021 oil-palm map shows as plantation is left out of newly green, so plantation replanting does not count as reclamation; it stays in newly bare, because mines also expand into old plantations."
+        : "The outlines also take in oil-palm blocks and villages around the mines; plantation replanting reads as land opened and then greened, so newly green runs high. Treat newly bare as the closer measure."}</p>
+      {keys.length > 0 && (
+        <table className="data sat-table">
+          <thead><tr>{grouped && <th>Unit</th>}<th>Year</th><th>Report: opened</th><th>Satellite: newly bare</th><th>Report: reclaimed</th><th>Satellite: newly green</th></tr></thead>
+          <tbody>{keys.map(({ g, y }) => { const o = get("land_opened", g, y), r = get("land_greened", g, y); const x = (o ?? r) as unknown as { satBare?: number; satGreen?: number }; return (
+            <tr key={`${g}${y}`}>{grouped && <td>{g}</td>}<td>{y}</td><td>{o ? ha(o.report as number) : <span className="dim">not printed</span>}</td><td>{ha(x.satBare)}</td><td>{r ? ha(r.report as number) : <span className="dim">not printed</span>}</td><td>{ha(x.satGreen)}</td></tr>); })}</tbody>
+        </table>
+      )}
+      {sites.map(([id, s]) => {
+        const ys = s.images.years; const a = ys[0], b = ys[ys.length - 1]; const name = s.mines.map((m) => m.name.replace(/ Coal Mine$/, "")).join(", ");
+        return (
+          <div key={id} className="sat-site">
+            <h5>{name} <span className="dim">· {ha(s.areaHa)} watched · {s.crowded != null && s.crowded >= CROWDED ? `crowded: ${Math.round(s.crowded * 100)}% of the outline is nearer another mine` : "isolated"}</span></h5>
+            <p>{s.reading}</p>
+            {ys.length >= 2 && <div className="sat-grid">
+              <figure><BeforeAfter before={`/satellite/${id}_${a}.png`} after={`/satellite/${id}_${b}.png`} a={String(a)} b={String(b)} alt={name} /><figcaption>Drag to compare the {a} and {b} dry seasons. White line: the outline watched.</figcaption></figure>
+              {s.images.change && <figure><img className="sat-img" src={`/satellite/${s.images.change}`} alt={`${name}, change ${a} to ${b}`} /><figcaption><span className="sat-key" style={{ background: "#e63c32" }} /> opened since {a} · <span className="sat-key" style={{ background: "#3cc85a" }} /> turned green since {a}</figcaption></figure>}
+              <figure><YearStrip site={id} years={ys} alt={name} /><figcaption>Each dry season.</figcaption></figure>
+              {s.latest && <figure><img className="sat-img" src={`/satellite/${id}_latest.png`} alt={`${name}, latest clear picture`} /><figcaption>Latest picture, {typeof s.latest === "string" ? s.latest : `${s.latest.date}, ${Math.round(s.latest.clear * 100)}% of the outline clear`}. Refreshed monthly.</figcaption></figure>}
+            </div>}
+            <table className="data sat-table"><thead><tr><th>Dry season</th><th>Bare</th><th>Vegetated</th><th>Newly bare</th><th>Newly green</th><th>Measurable</th></tr></thead>
+              <tbody>{Object.entries(s.years).filter(([, v]) => v.bareHa != null).map(([y, v]) => (
+                <tr key={y}><td>{y}</td><td>{ha(v.bareHa)}</td><td>{ha(v.vegetatedHa)}</td><td>{ha(v.newlyBareHa)}</td><td>{ha(v.newlyGreenHa)}</td><td>{Math.round((v.clearShare ?? 0) * 100)}%</td></tr>))}</tbody></table>
+            {(() => { const fl = FOREST.sites[id]; if (!fl) return null; return (s.crowded ?? 0) < CROWDED
+              ? <p style={{ fontSize: 14 }}>Tree cover lost inside the outline, 2021–2025: {ha(fl.loss2021to2025Ha)} (of {ha(fl.forest2000Ha)} with tree cover in 2000). Any stand-replacing loss counts: mining, plantation clearing, fire, logging. <span className="dim">{FOREST.credit}.</span></p>
+              : <p className="dim" style={{ fontSize: 12 }}>Tree cover loss not shown: the outline takes in neighbouring mines' land.</p>; })()}
+            <p className="dim" style={{ fontSize: 12 }}>Outline: {s.outline}{s.fallback ? " (approximate)" : ""}.{s.masked ? ` Oil palm inside the outline (2021 map): ${ha(s.palmHa)}, left out of newly green.` : " Oil palm not masked at this site."}</p>
+          </div>
+        );
+      })}
+      <p className="dim" style={{ fontSize: 12 }}>{SAT.credit}. Sources: {SAT_SRC.map((x, i) => <span key={i}>{i ? "; " : ""}<a href={x.url}>{x.label}</a></span>)}. Bare below NDVI {SAT.method.bare}, vegetated from {SAT.method.veg}, {SAT.method.res} m cells. The outline says where to look; the land is attributed to the company through GEM's mine ownership, and outlines can include neighbouring operations.</p>
+    </div>
   );
 }

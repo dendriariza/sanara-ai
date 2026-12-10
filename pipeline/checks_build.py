@@ -156,6 +156,71 @@ def note(t, check, year):
     return NOTES.get((t, check, year)) or NOTES.get((t, check, None))
 
 
+# ---- satellite: land the report says it opened and reclaimed each year, against Sentinel-2 change inside the mine outlines
+LAND_REPORTED = {   # per company, one entry per unit the report splits out: (opened ha, reclaimed ha) per year, None where not printed
+    "ITMG": [{"ref": "SR 2025 p. 64", "years": {2023: (691.07, 630.40), 2024: (863.75, 551.28), 2025: (1283.31, 475.82)}}],
+    "GEMS": [{"ref": "SR 2025 p. 154 (opened = growth in total disturbed area)", "years": {2024: (1069.00, 218.93), 2025: (1030.62, 177.72)}}],
+    "BUMI": [{"group": "KPC", "mines": {"M0678"}, "ref": "SR 2025 p. 174", "years": {2025: (1310.30, 1277.29)}},
+             {"group": "Arutmin", "mines": {"M0657", "M0659", "M0714", "M4181"}, "ref": "SR 2025 p. 174", "years": {2025: (202.96, 328.97)}}],
+    "PTBA": [{"ref": "SR 2025 p. 124 (opened = growth in total disturbed area)", "years": {2024: (758.95, None), 2025: (419.95, None)}}],
+    "AADI": [{"ref": "SR 2025 p. 12", "years": {2023: (None, 475.24), 2024: (None, 533.98), 2025: (None, 622.15)}}],
+    "HRUM": [{"ref": "SR 2025 p. 23", "years": {2023: (None, 232.3), 2024: (None, 240.0), 2025: (None, 295.9)}}],
+    "BYAN": [{"ref": "SR 2025 p. 21", "years": {2023: (None, 528.50), 2024: (None, 597.64), 2025: (None, 486.19)}}],
+}
+SAT_SRC = {"label": "Copernicus Sentinel-2 L2A (contains modified Copernicus Sentinel data); outlines from Tang and Werner (2023), Zenodo 7894216; oil palm from Descals et al. (2024), Zenodo 13379129",
+           "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"}
+
+
+CROWDED, MIN_ISOLATED = 0.25, 0.9   # a site is isolated below CROWDED; a company is compared only if isolated sites carry MIN_ISOLATED of its GEM output
+
+
+def isolated_share(t, sites):
+    """Share of the company's operating GEM output at isolated measured sites."""
+    ops = [m for m in json.loads(Path("lib/wgj/gem.json").read_text())["companies"].get(t, {}).get("mines", []) if m["status"] == "Operating"]
+    tot = sum(m.get("production") or 0 for m in ops)
+    iso = {m["id"] for s in sites if (s.get("crowded") or 0) < CROWDED for m in s["mines"]}
+    return sum(m.get("production") or 0 for m in ops if m["id"] in iso) / tot if tot else 0.0
+
+
+def land_rows(t):
+    sat = Path("lib/satellite.json")
+    if t not in LAND_REPORTED or not sat.exists(): return []
+    every = [s for s in json.loads(sat.read_text())["sites"].values() if s["ticker"] == t]
+    # footprint polygons carry no owner: where mines crowd together the outline takes in neighbours' land, so a company total is
+    # set beside the report only when isolated sites carry nearly all of its output (none do as of Dec 2026)
+    if isolated_share(t, every) < MIN_ISOLATED: return []
+    rows = []
+    for e in LAND_REPORTED[t]:
+        sites = [s for s in every if not e.get("mines") or {m["id"] for m in s["mines"]} & e["mines"]]
+        if not sites: continue
+        g = e.get("group"); lab = f" ({g})" if g else ""
+        masked = all(s.get("masked") for s in sites)
+        for y, (opened, recl) in sorted(e["years"].items(), reverse=True):
+            ys = [s["years"].get(str(y), {}) for s in sites]
+            if not all(v.get("newlyBareHa") is not None for v in ys): continue
+            nb, ng = sum(v["newlyBareHa"] for v in ys), sum(v["newlyGreenHa"] for v in ys)
+            clear = min(v.get("clearShare", 0) for v in ys)
+            crowd = max((s.get("crowded") or 0) for s in sites)
+            base = (f"Sentinel-2, {len(sites)} mine outline{'s' if len(sites) > 1 else ''}, dry season {y - 1} to {y}; ground split with neighbouring mines by size"
+                    + (f"; crowded district ({crowd:.0%} of the ground around one site went to other mines)" if crowd >= 0.5 else "")
+                    + (f"; cloud left only {clear:.0%} of one outline measurable" if clear < 0.6 else ""))
+            if opened is not None:
+                rows.append({"topic": "transition", "check": "land_opened", "group": g, "satBare": nb, "satGreen": ng, "item": f"Land opened in the year against satellite: newly bare{lab}", "year": y, "unit": "ha",
+                             "report": opened, "reportRef": e["ref"], "outside": nb, "outsideBasis": base, "source": SAT_SRC, "label": "outside_estimate",
+                             "gap": round(100 * (opened - nb) / nb, 1) if nb else None,
+                             "reason": "Cells that read as vegetated one dry season and bare the next. Land cleared of scrub or grass, or reopened after earlier reclamation, also counts; "
+                                       "land opened outside the outline does not. A measure of change on the ground, not of the company's permit accounting, so no match is claimed."})
+            if recl is not None:
+                rows.append({"topic": "transition", "check": "land_greened", "group": g, "satBare": nb, "satGreen": ng, "item": f"Land reclaimed in the year against satellite: newly green{lab}", "year": y, "unit": "ha",
+                             "report": recl, "reportRef": e["ref"], "outside": ng, "outsideBasis": base + ("; oil palm left out" if masked else ""), "source": SAT_SRC, "label": "outside_estimate",
+                             "gap": round(100 * (recl - ng) / ng, 1) if ng else None,
+                             "reason": "Cells that read as bare one dry season and vegetated the next. Replanting takes one to three years to show from space, so this lags what the report counts as reclaimed; "
+                                       + ("land inside the 2021 oil-palm map is left out, so plantation replanting does not count, though natural regrowth on idle ground still does. "
+                                          if masked else "natural regrowth on idle ground and oil-palm replanting inside the outline also count, so this runs high. ")
+                                       + "Shown beside the report, not judged against it."})
+    return rows
+
+
 def main():
     run = json.loads(RUN.read_text()); gem = json.loads(GEM.read_text())["companies"]
     gold = {(g["ticker"], g["id"], str(g["fy"])): g for g in json.loads(GOLD.read_text())["items"]}
@@ -310,6 +375,7 @@ def main():
                              "reason": ("Read against the report's pages. Closure obligations are mentioned, as the law requires, but no plan with dates or provisions for the workers at these mines is published. "
                                         "GEM's closing year is usually the licence or contract end and licences are often extended, so this shows a disclosure gap, not a closure.") if t in CLOSURE else
                                        (None if plan else "The transition reading found no closure plan in the report (not yet page-checked). GEM's closing year is usually the licence or contract end and licences are often extended; the gap is the missing plan, not a closure.")})
+        rows += land_rows(t)
         rows.append({"topic": "climate-emissions", "check": "coverage", "item": "Mines covered by the report", "label": "pending",
                      "reason": f"GEM lists {g['operating']} operating mine{'s' if g['operating'] != 1 else ''}; the report's own list of mines is not read yet.", "outside": g["operating"]})
         order = {"differs": 0, "checked": 1, "outside_estimate": 2, "pending": 3}
