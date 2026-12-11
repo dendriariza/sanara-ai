@@ -58,14 +58,6 @@
    "title": "Penduduk 15+ yang bekerja menurut lapangan usaha (17 sektor) dan pendidikan tertinggi"
   },
   {
-   "name": "wage_by_age_sector",
-   "var_id": 585,
-   "domains": [
-    "0000"
-   ],
-   "title": "Rata-rata upah/gaji bersih sebulan buruh/karyawan menurut kelompok umur dan lapangan pekerjaan utama (9 sektor)"
-  },
-  {
    "name": "employed_by_hours_sector",
    "var_id": 2337,
    "domains": [
@@ -80,6 +72,14 @@
     "0000"
    ],
    "title": "Penduduk 15+ yang bekerja menurut lapangan usaha"
+  },
+  {
+   "name": "wage_by_province_sector",
+   "var_id": 2475,
+   "domains": [
+    "0000"
+   ],
+   "title": "Rata-rata upah/gaji bersih sebulan buruh/karyawan/pegawai menurut provinsi dan lapangan usaha (17 sektor)"
   }
  ],
  "from_year": 2019
