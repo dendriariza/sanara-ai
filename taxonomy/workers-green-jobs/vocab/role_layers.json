@@ -1,0 +1,1002 @@
+{
+ "_about": "Layer and group of every role phrase the green-jobs screen found (library terms, 66 reports), reviewed December 2026. Required by regulation = a rule names the post itself; Green operations = environmental work a mine does to operate; Transition = work that exists because the business is changing; Governance and reporting = ESG and sustainability units, kept out of the transition count. Roles not listed here are placed by the rules in pipeline/wgj_topic_build.py and marked unreviewed.",
+ "layers": [
+  "Required by regulation",
+  "Green operations",
+  "Transition",
+  "Governance and reporting"
+ ],
+ "groups": {
+  "Required by regulation": [
+   "Pollution-control officers",
+   "Energy manager and auditor",
+   "Sustainable-finance officer"
+  ],
+  "Green operations": [
+   "Environmental management",
+   "Reclamation and land",
+   "Water and waste"
+  ],
+  "Transition": [
+   "Decarbonisation and carbon",
+   "Renewables and storage",
+   "Green industry",
+   "Reskilling"
+  ],
+  "Governance and reporting": [
+   "ESG and sustainability units"
+  ]
+ },
+ "basis": {
+  "Pollution-control officers": "Environment rules require certified persons in charge of water and air pollution control and hazardous waste (PPPA, POPAL, PPPU, POIPPU, PLB3).",
+  "Energy manager and auditor": "Government Regulation 33/2023 on energy conservation (replacing 70/2009): large energy users must appoint an energy manager and have energy audits done.",
+  "Sustainable-finance officer": "OJK sustainable-finance rules (POJK 51/2017): the report names the person responsible for implementing sustainable finance."
+ },
+ "roles": {
+  "penanggung jawab pengendalian pencemaran": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab pengelolaan limbah": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "person in charge of water pollution control": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab pengendalian pencemaran udara": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab pengendalian pencemaran air": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "person in charge of air pollution control": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab operasional pengolahan air": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab operasional pengolahan": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "person in charge of wastewater": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "manager (pppa": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "person in charge of waste water": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "pppa) person in charge": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "manager (pppu": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "wastewater treatment, person in charge": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "penanggung jawab operasional pengelolaan air": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab operasional pengelolaan air limbah": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "pppu), penanggung jawab": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "person in charge of waster pollution (pppa": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "person in charge of toxic and hazardous waste": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab dalam pengelolaan limbah": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab tps limbah b3": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "manager of air pollution control (pppu": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "officer (pppu": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "penanggung jawab pengendalian limbah b3": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "person in charge of hazardous waste": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "person in charge of operations for air pollution control": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "officer (popal": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "penanggung jawab utama pelaporan keberlanjutan": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Resolved Dec 2026: 'main person responsible for sustainability reporting' is a reporting post, not a certified pollution-control post. Moved to Governance and reporting. Alternative if KKGI p.40 shows it is the POJK 51/2017 appointment: Sustainable-finance officer group."
+  },
+  "penanggung jawab pengelolaan air": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "penanggung jawab pengelolaan air limbah": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": null
+  },
+  "plb3 (penanggung jawab": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Agree. Fragment of a certified post (PPPA/PPPU/POPAL/PLB3 abbreviation cut by the screen)."
+  },
+  "manajer energi": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: kept in Required by regulation. The energy-conservation rules (PP 70/2009, now PP 33/2023) name the post itself (energy manager, periodic energy audit), so it meets the layer definition. That the work is decarbonisation does not move it to Transition: the layer records why the post exists, not what it does."
+  },
+  "energy auditor": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "energy manager": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "auditor energi": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "energy managers": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "auditors audit energi": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "manajer energi | energy manager": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "personnel in energy management": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "energy audits are conducted by internal auditors": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Weak: internal auditors doing energy audits, not a dedicated post. Keep, low weight."
+  },
+  "managers and energy auditors": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "manajer energi managers and energy auditors": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": null
+  },
+  "penanggung jawab penerapan keuangan berkelanjutan": {
+   "layer": "Required by regulation",
+   "group": "Sustainable-finance officer",
+   "note": null
+  },
+  "person in charge of sustainable finance": {
+   "layer": "Required by regulation",
+   "group": "Sustainable-finance officer",
+   "note": null
+  },
+  "sustainable finance implementation officer": {
+   "layer": "Required by regulation",
+   "group": "Sustainable-finance officer",
+   "note": null
+  },
+  "manager as in charge of sustainable finance": {
+   "layer": "Required by regulation",
+   "group": "Sustainable-finance officer",
+   "note": null
+  },
+  "penanggung jawab keuangan berkelanjutan": {
+   "layer": "Required by regulation",
+   "group": "Sustainable-finance officer",
+   "note": null
+  },
+  "environment department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "departemen lingkungan": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "environment division": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "pengawas lingkungan": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "environmental department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "auditor iso 14001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "manager dan hr manager aspac property": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "Not a green role: HR / property manager caught by the screen category."
+  },
+  "manajer lingkungan": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "environmental management department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "personel k3lh": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "head iso 14001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "propernas. departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "environment departments": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "head iso 50001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Kept in Green operations: ISO 50001 is an energy-management certification role, not a post named in a rule. Could argue Transition."
+  },
+  "k3lh ami dijalankan oleh departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "k3lh di ami dikelola oleh departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department and the environmental department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department. both departemen lingkungan": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "k3lh personnel": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "auditor iso 50001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Kept in Green operations: ISO 50001 is an energy-management certification role, not a post named in a rule. Could argue Transition."
+  },
+  "environmental specialists": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "environmental supervisor": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "amdal department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "kplh serta foreman": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "manager kplh": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "division, safety, health & environment division": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "auditor bersertifikat lead auditor iso 14001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "auditors certified as lead auditors iso 14001": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "iso 14001:2015 lead auditors": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "kplh system and reviewed by security officer": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "Not a green role: the post named is a security officer; KPLH is only the system reviewed."
+  },
+  "iso 14001 lead auditors": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "pengelolaan lingkungan, yakni divisi": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "personnel, focusing on proper": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "environmental management system (ems) lead auditor": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pengelolaan lingkungan yang dilaksanakan oleh departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pengelolaan lingkungan, yang dijalankan oleh departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department ini the environment department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "propernas. tim departments": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "departments that are members of the propernas": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department, dan environment department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pengelolaan lingkungan di perseroan melibatkan departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "departemen the company’s environmental management": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "departemen on environmental management systems": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "propernas team. these departments": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "koordinator | coordinator evp hsse": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pengelolaan lingkungan. departemen": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "koordinator bidang 3r": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Group: Water, waste and pollution (3R = reduce-reuse-recycle, a waste role)."
+  },
+  "department, namely the environmental management": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "environmental management & mining support sub-division": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "koordinator 3r": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Group: Water, waste and pollution (3R = reduce-reuse-recycle, a waste role)."
+  },
+  "3r coordinator": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Group: Water, waste and pollution (3R = reduce-reuse-recycle, a waste role)."
+  },
+  "department head environment department": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "environmental monitoring staff": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "b40 di 95,38% pengawas": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "Screen noise: a B40 biodiesel figure plus the word 'pengawas'; no role identifiable."
+  },
+  "staff with proper": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "departemen teknik lingkungan": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": null
+  },
+  "koordinator bidang sumber daya dan keanekaragaman hayati": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "staff biodiversity": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "watershed rehabilitation department": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "reclamation & rehab section": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "reclamation engineer": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "reklamasi dan jasa manajemen pengawas": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "reclamation department": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "department reclamation": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "pascatambang merupakan tanggung jawab departemen": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department. itm set the targets in biodiversity": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "reklamasi dan the following section": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pascatambang bertanggung departments": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "revegetasi departemen": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "keanekaragaman hayati menjadi 1,02 spesies per m2. departemen": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "post-mining department": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "biodiversity coordinator": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "biodiversity field coordinator": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "biodiversity staff": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "reklamasi yang corporate she division": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "reclamation areas, eliminating head": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "Screen noise: no identifiable post in the fragment."
+  },
+  "revegetation technician": {
+   "layer": "Green operations",
+   "group": "Reclamation and land",
+   "note": null
+  },
+  "hazardous waste management officer": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PLB3 post (penanggung jawab pengelolaan limbah B3)."
+  },
+  "divisi water & waste management": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "wastewater management operational supervisor": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified POPAL post; same post as the Indonesian rows in the pollution-control group."
+  },
+  "water pollution control manager": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PPPA post; same post as row 'manager (pppa'."
+  },
+  "waste management division": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": null
+  },
+  "air pollution control manager": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PPPU post; same post as row 'manager (pppu'."
+  },
+  "waste management. adaro personnel": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "limbah b3 (foreman": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "hazardous waste (foreman": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "manager of air pollution control": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "Same post as 'manager of air pollution control (pppu' (GEMS 2023 p.108), which is already in the pollution-control group."
+  },
+  "water pollution control officer": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PPPA post."
+  },
+  "air pollution control officer": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PPPU post; same source page as 'officer (pppu'."
+  },
+  "divisi water management": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": null
+  },
+  "divisi, yakni divisi water & waste management": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "pengelolaan air dan the hsec department": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "wastewater treatment operational officer": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified POPAL post; same source page as 'officer (popal'."
+  },
+  "limbah b3 staff": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": null
+  },
+  "staff waste management": {
+   "layer": "Green operations",
+   "group": "Water and waste",
+   "note": null
+  },
+  "hazardous waste management supervisor": {
+   "layer": "Required by regulation",
+   "group": "Pollution-control officers",
+   "note": "English rendering of the certified PLB3 post."
+  },
+  "manager lca": {
+   "layer": "Transition",
+   "group": "Decarbonisation and carbon",
+   "note": null
+  },
+  "auditors from meningkatkan efisiensi energi": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: fragment of an energy-manager / energy-auditor mention (screen category). Moved to the energy-manager group so the same post is not split across two layers."
+  },
+  "section roadmap to net zero emissions": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "A section of the report (Roadmap to Net Zero Emissions), not a unit of the company; marked Noise in the screen-test review."
+  },
+  "decarbonization agenda” iswar lubis, head": {
+   "layer": "Exclude",
+   "group": null,
+   "note": "Outsider: the quoted head of a city transport agency (INDY 2025 p.67), not a company role."
+  },
+  "efisiensi energi bagi karyawan, yaitu pelatihan auditor": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: fragment of an energy-manager / energy-auditor mention (screen category). Moved to the energy-manager group so the same post is not split across two layers."
+  },
+  "coordinator of life cycle assessment": {
+   "layer": "Transition",
+   "group": "Decarbonisation and carbon",
+   "note": null
+  },
+  "efisiensi energi, manager": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: fragment of an energy-manager / energy-auditor mention (screen category). Moved to the energy-manager group so the same post is not split across two layers."
+  },
+  "efisiensi energi, perusahaan telah memiliki manajer": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: fragment of an energy-manager / energy-auditor mention (screen category). Moved to the energy-manager group so the same post is not split across two layers."
+  },
+  "staf inventarisasi emisi": {
+   "layer": "Transition",
+   "group": "Decarbonisation and carbon",
+   "note": null
+  },
+  "staff emission inventory": {
+   "layer": "Transition",
+   "group": "Decarbonisation and carbon",
+   "note": null
+  },
+  "efisiensi energi, ptba telah manager": {
+   "layer": "Required by regulation",
+   "group": "Energy manager and auditor",
+   "note": "Resolved Dec 2026: fragment of an energy-manager / energy-auditor mention (screen category). Moved to the energy-manager group so the same post is not split across two layers."
+  },
+  "smart grid koordinator": {
+   "layer": "Transition",
+   "group": "Renewables and storage",
+   "note": null
+  },
+  "teknisi alat berat (upskilling": {
+   "layer": "Transition",
+   "group": "Reskilling",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "esg department": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability reporting specialist": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Certified Sustainability Reporting Specialist (CSRS) is a training certificate, not a rule-named post. Governance is right."
+  },
+  "divisi esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "divisi keberlanjutan": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability officer": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability officers": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability divisions": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "head of sustainability": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "esg division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "departemen esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability department": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "kepala divisi esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "head of the risk management, gcg and sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "esg manager": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "divisi esg dan komite esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "departemen hse, csr & amdal": {
+   "layer": "Green operations",
+   "group": "Environmental management",
+   "note": "HSE / AMDAL department is environmental operations, not an ESG unit. Group: Environmental management and monitoring."
+  },
+  "officer. tim esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "divisi tersebut called the sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "sustainability reporting specialists": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "departemen between the sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "specialists and certified sustainability reporting": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "esg analysts": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "sustainability specialist": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "esg analyst": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": null
+  },
+  "divisi yang of the sustainability committee": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "division head sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "head yang bertanggung sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "division, led by the sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "esg committee coordinates with relevant division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "departemen esg in addition, the esg department": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "kepala divisi pelaporan komite esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "divisi. komite esg": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "esg committee that brings together divisions": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "komite esg grup perseroan menyatukan divisi": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "division bertugas sustainability division": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  },
+  "department untuk sustainability department": {
+   "layer": "Governance and reporting",
+   "group": "ESG and sustainability units",
+   "note": "Agree. Sentence fragment, not a clean title; the unit it names fits the layer. Merge with the clean phrase when consolidating."
+  }
+ }
+}
