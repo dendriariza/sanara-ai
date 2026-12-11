@@ -418,5 +418,15 @@
   "def": "",
   "notes": "Sumber: BPS, Survei Angkatan Kerja Nasional (Sakernas)",
   "vertical": 14
+ },
+ {
+  "var_id": 583,
+  "title": "Upah Minimum Regional/Propinsi",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: Kementerian Ketenagakerjaan\nData Kalimantan Utara tahun 2013 masih bergabung dengan Kalimantan Timur\nData dikutip dari Publikasi Statistik Indonesia",
+  "vertical": 89
  }
 ]

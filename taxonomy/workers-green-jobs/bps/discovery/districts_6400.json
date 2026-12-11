@@ -1,52 +1,52 @@
 [
  {
-  "domain_id": "6401",
-  "domain_name": "Paser",
-  "domain_url": "https://paserkab.bps.go.id"
+  "domain_id": "1701",
+  "domain_name": "Bengkulu Selatan",
+  "domain_url": "https://bengkuluselatankab.bps.go.id"
  },
  {
-  "domain_id": "6402",
-  "domain_name": "Kutai Barat",
-  "domain_url": "https://kubarkab.bps.go.id"
+  "domain_id": "1702",
+  "domain_name": "Rejang Lebong",
+  "domain_url": "https://rejanglebongkab.bps.go.id"
  },
  {
-  "domain_id": "6403",
-  "domain_name": "Kutai Kartanegara",
-  "domain_url": "https://kukarkab.bps.go.id"
+  "domain_id": "1703",
+  "domain_name": "Bengkulu Utara",
+  "domain_url": "https://bengkuluutarakab.bps.go.id"
  },
  {
-  "domain_id": "6404",
-  "domain_name": "Kutai Timur",
-  "domain_url": "https://kutimkab.bps.go.id"
+  "domain_id": "1704",
+  "domain_name": "Kaur",
+  "domain_url": "https://kaurkab.bps.go.id"
  },
  {
-  "domain_id": "6405",
-  "domain_name": "Berau",
-  "domain_url": "https://beraukab.bps.go.id"
+  "domain_id": "1705",
+  "domain_name": "Seluma",
+  "domain_url": "https://selumakab.bps.go.id"
  },
  {
-  "domain_id": "6409",
-  "domain_name": "Penajam Paser Utara",
-  "domain_url": "https://ppukab.bps.go.id"
+  "domain_id": "1706",
+  "domain_name": "Mukomuko",
+  "domain_url": "https://mukomukokab.bps.go.id"
  },
  {
-  "domain_id": "6411",
-  "domain_name": "Mahakam Ulu",
-  "domain_url": "https://mahulukab.bps.go.id"
+  "domain_id": "1707",
+  "domain_name": "Lebong",
+  "domain_url": "https://lebongkab.bps.go.id"
  },
  {
-  "domain_id": "6471",
-  "domain_name": "Balikpapan",
-  "domain_url": "https://balikpapankota.bps.go.id"
+  "domain_id": "1708",
+  "domain_name": "Kepahiang",
+  "domain_url": "https://kepahiangkab.bps.go.id"
  },
  {
-  "domain_id": "6472",
-  "domain_name": "Samarinda",
-  "domain_url": "https://samarindakota.bps.go.id"
+  "domain_id": "1709",
+  "domain_name": "Bengkulu Tengah",
+  "domain_url": "https://bengkulutengahkab.bps.go.id"
  },
  {
-  "domain_id": "6474",
-  "domain_name": "Bontang",
-  "domain_url": "https://bontangkota.bps.go.id"
+  "domain_id": "1771",
+  "domain_name": "Bengkulu",
+  "domain_url": "https://bengkulukota.bps.go.id"
  }
 ]

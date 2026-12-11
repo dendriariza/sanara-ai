@@ -1,5 +1,15 @@
 [
  {
+  "var_id": 2758,
+  "title": "8.5.1* Upah Rata - Rata Per Jam Pekerja Menurut Jenis Pekerjaan",
+  "sub_id": 180,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan 2025",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p>Sumber: Badan Pusat Statistik<br /></p>",
+  "vertical": 643
+ },
+ {
   "var_id": 2652,
   "title": "8.5.2* Tingkat Pengangguran Terbuka Menurut Status Disabilitas",
   "sub_id": 180,
@@ -90,6 +100,16 @@
   "vertical": 1
  },
  {
+  "var_id": 225,
+  "title": "Balas Jasa Pekerja Tetap dan Upah Pekerja Harian Perusahaan Konstruksi",
+  "sub_id": 4,
+  "sub_name": "Konstruksi",
+  "unit": "Juta Rupiah",
+  "def": "",
+  "notes": "<p>Sumber:\n- Benchmark Statistik Konstruksi untuk Data Tahun 2010 s.d. 2023 - Statistik Konstruksi 2024 untuk Data Tahun 2024 Catatan:\n- Data Papua Barat Daya masih bergabung dengan Provinsi Papua Barat \n- Data Papua Selatan, Papua Tengah, dan Papua Pegunungan masih bergabung dengan Provinsi Papua\n- Data tahun 2024 merupakan angka sementara<br /></p>",
+  "vertical": 1
+ },
+ {
   "var_id": 704,
   "title": "Bukan Angkatan Kerja (BAK) Menurut Golongan Umur",
   "sub_id": 6,
@@ -130,6 +150,16 @@
   "vertical": 538
  },
  {
+  "var_id": 550,
+  "title": "Indeks Triwulanan Balas Jasa Pekerja Tetap dan Upah Pekerja Harian Konstruksi Menurut Provinsi (2016=100)",
+  "sub_id": 4,
+  "sub_name": "Konstruksi",
+  "unit": null,
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p>Sumber:</p><p><br /></p><p><br /></p><p><br /></p><ul><li>Benchmark Indeks Konstruksi (2016=100) untuk Data Tahun 2010 s.d. 2023</li><li>Indikator Konstruksi untuk Data Tahun 2024 s.d. 2026</li></ul><p><br /></p><p><br /></p><p><br /></p><p>Catatan:</p><p><br /></p><p><br /></p><p><br /></p><ul><li>Data Kalimantan Utara sebelum tahun 2016 masih bergabung dengan Provinsi Kalimantan Timur</li><li>Data Papua Barat Daya masih bergabung dengan Provinsi Papua Barat </li><li>Data Papua Selatan, Papua Tengah, dan Papua Pegunungan masih bergabung dengan Provinsi Papua</li></ul><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 1
+ },
+ {
   "var_id": 1953,
   "title": "Jumlah dan Persentase Penduduk Bekerja dan Pengangguran",
   "sub_id": 6,
@@ -158,6 +188,26 @@
   "def": "",
   "notes": "<p>Sumber : Badan Pusat Statistik (diolah)</p><p>2024: Menggunakan angka sementara PDB/PDRB</p><p>2025: Menggunakan angka sangat sementara PDB/PDRB</p><p>Catatan: Data laju pertumbuhan PDB/TK 2024 dihitung berdasarkan data pada provinsi induk (Provinsi Papua dan Papua Barat) karena Data tenaga kerja untuk DOB tersedia di 2024, sehingga data laju pertumbuhan untuk DOB tersedia di 2025</p>",
   "vertical": 1
+ },
+ {
+  "var_id": 242,
+  "title": "Median Balas Jasa dan Upah Pekerja per Tahun Usaha Konstruksi Perorangan",
+  "sub_id": 4,
+  "sub_name": "Konstruksi",
+  "unit": "Ribu Rupiah",
+  "def": "",
+  "notes": "Sumber:\nSurvei Usaha Konstruksi Perorangan\nCatatan:\nData Papua Barat Daya, Papua Selatan, Papua Tengah, dan Papua Pegunungan belum tersedia",
+  "vertical": 1
+ },
+ {
+  "var_id": 683,
+  "title": "Nilai Upah dan Gaji Menurut Golongan Rumah Tangga",
+  "sub_id": 104,
+  "sub_name": "Neraca Sosial Ekonomi",
+  "unit": "Milyar Rupiah",
+  "def": "",
+  "notes": "Data dikutip dari Publikasi Statistik Indonesia 2015",
+  "vertical": 183
  },
  {
   "var_id": 2479,
@@ -222,8 +272,8 @@
  {
   "var_id": 2825,
   "title": "Penduduk Berumur 15 Tahun Keatas yang Bekerja Selama Seminggu Terakhir Menurut Kabupaten/Kota dan Lapangan Usaha",
-  "sub_id": null,
-  "sub_name": null,
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
   "unit": "Orang",
   "def": "",
   "notes": "<p><br /></p><p>\n    <b>Catatan:</b><br />\n    1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25% ≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada Publikasi Statistik Pendapatan Februari dan Agustus 2026.<br />\n    2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan.<br />\n    3. Lapangan usaha adalah bidang kegiatan dari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja. Lapangan usaha pada publikasi ini didasarkan pada KBLI 2025.<br /><br />\n    <b>Sumber:</b> Survei Angkatan Kerja Nasional (Sakernas) Agustus\n</p><p><br /></p>",
@@ -320,6 +370,136 @@
   "vertical": 1
  },
  {
+  "var_id": 590,
+  "title": "Rata-Rata Upah Buruh Industri Kecil",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Ribu Rupiah",
+  "def": "",
+  "notes": "Sumber: Statistik Upah (BPS) dan Kemenakertrans",
+  "vertical": 157
+ },
+ {
+  "var_id": 95,
+  "title": "Rata-Rata Upah Buruh per Bulan di bawah Mandor/Supervisor, (1996=100)",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": null,
+  "def": "",
+  "notes": "Catatan: \n<ol>\n<li>Upah Buruh hotel : \n<br>Data September 2014 adalah Angka Sementara berdasarkan pengolahan 62,9% dokumen\n</li><li>Upah Buruh Industri : \n<br>- Data Juni 2014 adalah Angka Sementara berdasarkan pengolahan 53,4% dokumen \n<br>- Data September 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,5% dokumen\n</li><li>Upah Buruh Pertambangan :\n<br>- Data Maret 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 28,6% dokumen \t  \t \n<br>- Data Juni 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,7% dokumen \t\t\n<br>- Data September adalah Angka Sangat Sementara 2014 berdasarkan pengolahan 18,4% dokumen\n</li>\n</ol>\t\t\t\t\t\t\t\nSumber : \t\t\t\t\t\t\t\n<br>- Data upah diolah langsung oleh Subdit Statistik Upah dan Pendapatan berdasarkan hasil Survei Upah Buruh triwulanan \t\n<br>- Data IHK untuk penghitungan upah riil diperoleh dari Subdit Statistik Harga Konsumen/Indikator Ekonomi dan Buletin Ringkasan Bulanan \t\n<br>",
+  "vertical": 85
+ },
+ {
+  "var_id": 96,
+  "title": "Rata-Rata Upah Buruh per Bulan di bawah Mandor/Supervisor, (2007=100)",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": null,
+  "def": "",
+  "notes": "Catatan: \n<ol>\n<li>Upah Buruh hotel : \n<br>Data September 2014 adalah Angka Sementara berdasarkan pengolahan 62,9% dokumen</li><li>Upah Buruh Industri : \n<br>- Data Juni 2014 adalah Angka Sementara berdasarkan pengolahan 53,4% dokumen \n<br>- Data September 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,5% dokumen\n</li><li>Upah Buruh Pertambangan :\n<br>- Data Maret 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 28,6% dokumen \t  \t \n<br>- Data Juni 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,7% dokumen \t\t\n<br>- Data September adalah Angka Sangat Sementara 2014 berdasarkan pengolahan 18,4% dokumen\n</li>\n<li>Upah Buruh Perdagangan : \n<br>- Data Juni 2014 berdasarkan pengolahan 82,1% dokumen \t\t\n<br>- Data September 2014 berdasarkan pengolahan 68,1% dokumen\n</li><li>Upah Buruh Peternakan dan perikanan : \n<br>- Data Maret 2014 berdasarkan pengolahan 76,2% dokumen \t\n<br>- Data Juni 2014 berdasarkan pengolahan 68,4% dokumen \t\n<br>- Data September 2014 berdasarkan pengolahan 65,5% dokumen\n</li></ol>\t\t\t\t\t\t\t\nSumber : \t\t\t\t\t\t\t\n<br>\n- Data upah diolah langsung oleh Subdit Statistik Upah dan Pendapatan berdasarkan hasil Survei Upah Buruh triwulanan \t\n<br>- Data IHK untuk penghitungan upah riil diperoleh dari Subdit Statistik Harga Konsumen/Indikator Ekonomi dan Buletin Ringkasan Bulanan \t\n",
+  "vertical": 86
+ },
+ {
+  "var_id": 97,
+  "title": "Rata-Rata Upah Buruh per Bulan di bawah Mandor/Supervisor, (2012=100)",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": null,
+  "def": "",
+  "notes": "Catatan: \n<ol>\n<li>Upah Buruh hotel : \n<br>Data September 2014 adalah Angka Sementara berdasarkan pengolahan 62,9% dokumen</li><li>Upah Buruh Industri : \n<br>- Data Juni 2014 adalah Angka Sementara berdasarkan pengolahan 53,4% dokumen \n<br>- Data September 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,5% dokumen\n</li><li>Upah Buruh Pertambangan :\n<br>- Data Maret 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 28,6% dokumen \t  \t \n<br>- Data Juni 2014 adalah Angka Sangat Sementara berdasarkan pengolahan 34,7% dokumen \t\t\n<br>- Data September adalah Angka Sangat Sementara 2014 berdasarkan pengolahan 18,4% dokumen\n</li>\n<li>Upah Buruh Perdagangan : \n<br>- Data Juni 2014 berdasarkan pengolahan 82,1% dokumen \t\t\n<br>- Data September 2014 berdasarkan pengolahan 68,1% dokumen\n</li><li>Upah Buruh Peternakan dan perikanan : \n<br>- Data Maret 2014 berdasarkan pengolahan 76,2% dokumen \t\n<br>- Data Juni 2014 berdasarkan pengolahan 68,4% dokumen \t\n<br>- Data September 2014 berdasarkan pengolahan 65,5% dokumen\n</li></ol>\t\t\t\t\t\t\t\nSumber : \t\t\t\t\t\t\t\n<br>\n- Data upah diolah langsung oleh Subdit Statistik Upah dan Pendapatan berdasarkan hasil Survei Upah Buruh triwulanan \t\n<br>- Data IHK untuk penghitungan upah riil diperoleh dari Subdit Statistik Harga Konsumen/Indikator Ekonomi dan Buletin Ringkasan Bulanan \t\n",
+  "vertical": 86
+ },
+ {
+  "var_id": 52,
+  "title": "Rata-Rata Upah dan Gaji per Ekuivalen Tenaga Kerja (ETK) Menurut Klasifikasi Tenaga Kerja",
+  "sub_id": 104,
+  "sub_name": "Neraca Sosial Ekonomi",
+  "unit": "Ribu Rupiah",
+  "def": "",
+  "notes": "",
+  "vertical": 53
+ },
+ {
+  "var_id": 676,
+  "title": "Rata-Rata Upah dan Gaji per Kapita Menurut Golongan Rumah Tangga",
+  "sub_id": 104,
+  "sub_name": "Neraca Sosial Ekonomi",
+  "unit": "Ribu Rupiah",
+  "def": "",
+  "notes": "Data dikutip dari Publikasi Statistik Indonesia 2015",
+  "vertical": 183
+ },
+ {
+  "var_id": 1521,
+  "title": "Rata-Rata Upah/Gaji",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber : Survei  Angkatan  Kerja  Nasional  (Sakernas).\n <br />\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\nData upah yang disajikan adalah upah penduduk yang bekerja dengan status/kedudukan dalam pekerjaannya adalah buruh.\nA.\tPertanian, Kehutanan, dan Perikanan\nB.\tPertambangan dan Penggalian\nC.\tIndustri\nD.\tPenyediaan Listrik, Gas, Uap/Air Panas, dan Udara Dingin\nE.\tPenyediaan Air, Pengelolaan Air Limbah, Penanganan Limbah, dan Remediasi\nF.\tKonstruksi\nG.\tPerdagangan Besar dan Eceran\nH.\tTransportasi dan Penyimpanan\nI.\tPenyediaan Akomodasi dan Penyediaan Makan Minum\n       J, K. Aktivitas Penerbitan dan Telekomunikasi\nL. Aktivitas Keuangan dan Asuransi\nM. Aktivitas Real Estat\nN, O. Aktivitas Profesional, Ilmiah, dan Teknis dan Aktivitas \nAdministratif dan Penunjang Usaha\nP. Administrasi Pemerintahan dan Pertahanan, serta Jaminan Sosial Wajib\nQ. Pendidikan\nR. Aktivitas Kesehatan Manusia dan Aktivitas Sosial\nS, T, U, V. Kesenian, Aktivitas Jasa Lainnya, Aktivitas Rumah Tangga, dan  Aktivitas Badan Internasional\n",
+  "vertical": 389
+ },
+ {
+  "var_id": 2563,
+  "title": "Rata-Rata Upah/Gaji (Triwulanan)",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Sumber:\nSurvei Angkatan Kerja Nasional (Sakernas)\n\nCatatan:\n1. 1986-1998: Tahun 1986-1998 penghitungan tanpa data Provinsi Timor Timor\n2. 1995 : Sakernas tidak dilaksanakan\n3. 2000 : Tanpa Maluku\n4. 2011–2013: Tahun 2011-2013 perkiraan merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2010-2035\n5. 2014–2017: Tahun 2014-2017 perkiraan dibobot dengan proyeksi penduduk 2010-2035 (SP2010)\n6. 2018–2019: Tahun 2018-2019 merupakan hasil backcasting yang dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n7. Februari 2020 – August 2021: Februari 2020 - Agustus 2021 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015) \n8. Februari 2022: Februari 2022 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n9. Agustus 2022: Agustus 2022 perkiraan dibobot dengan proyeksi penduduk 2015-2045 (SUPAS 2015)\n10. Februari 2023: Februari 2023 perkiraan dibobot dengan proyeksi penduduk Interim SP2020\n11. Agustus 2023 dst: Agustus 2023 dst perkiraan dibobot dengan proyeksi penduduk (SP 2020)\n\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n\nUpah/Gaji Bersih per bulan adalah upah/gaji yang diterima oleh pegawai/karyawan pada bulan sebelumnya dari pekerjaan utama, yang terdiri dari gaji pokok dan tunjangan, baik dalam bentuk uang atau barang yang dibayarkan oleh pemberi kerja.\n\nA.Pertanian, Kehutanan, dan Perikanan\nB.Pertambangan dan Penggalian\nC.Industri\nD.Penyediaan Listrik, Gas, Uap/Air Panas, dan Udara Dingin\nE.Penyediaan Air, Pengelolaan Air Limbah, Penanganan Limbah, dan Remediasi\nF.Konstruksi\nG.Perdagangan Besar dan Eceran\nH.Transportasi dan Penyimpanan\nI.Penyediaan Akomodasi dan Penyediaan Makan Minum\nJ, K.Aktivitas Penerbitan dan Telekomunikasi\nL.Aktivitas Keuangan dan Asuransi\nM.Aktivitas Real Estat\nN, O.Aktivitas Profesional, Ilmiah, dan Teknis dan Aktivitas Administratif dan Penunjang Usaha\nP.Administrasi Pemerintahan dan Pertahanan, serta Jaminan Sosial Wajib\nQ.Pendidikan\nR.Aktivitas Kesehatan Manusia dan Aktivitas Sosial\nS, T, U, V. Kesenian, Aktivitas Jasa Lainnya, Aktivitas Rumah Tangga, dan  Aktivitas Badan Internasional<br /></p>",
+  "vertical": 389
+ },
+ {
+  "var_id": 2474,
+  "title": "Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Pendidikan Tertinggi yang Ditamatkan dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n•\tPendidikan Tertinggi yang Ditamatkan adalah tingkat pendidikan yang dicapai seseorang setelah mengikuti pelajaran pada kelas tertinggi suatu tingkatan sekolah formal dengan mendapatkan tanda tamat/ijazah.\n\n•\tLapangan Pekerjaan adalah bidang kegiatan dari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja.\n",
+  "vertical": 592
+ },
+ {
+  "var_id": 2470,
+  "title": "Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Kelompok Umur dan Jenis Pekerjaan Utama",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Pekerja di Indonesia Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n\n•\tJenis Pekerjaan/Jabatan adalah macam pekerjaan yang dilakukan oleh seseorang atau ditugaskan kepada seseorang yang sedang bekerja atau yang sementara tidak bekerja\n<br /></p>",
+  "vertical": 154
+ },
+ {
+  "var_id": 2471,
+  "title": "Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Kelompok Umur dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n•\tLapangan Pekerjaan adalah bidang kegiatan dari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja.\n",
+  "vertical": 154
+ },
+ {
+  "var_id": 586,
+  "title": "Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Pendidikan Tertinggi yang Ditamatkan dan Jumlah Jam Kerja Seminggu yang Lalu (jam) dari Pekerjaan Utama",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n\nJumlah Jam Kerja Seminggu adalah waktu yang dinyatakan dalam jam yang dipergunakan untuk bekerja.\n•\tBagi para buruh/karyawan/pegawai yang biasanya mempunyai jam kerja tetap, penghitungan jam kerja harus dikurangi jam istirahat resmi maupun jam meninggalkan kantor/bolos. Bila melakukan lembur, maka jam kerjanya harus dihitung.\n•\tPedagang keliling jam kerjanya dihitung mulai dari menyiapkan usaha, berangkat dari rumah sampai tiba kembali di rumah dikurangi jam kerja yang digunakan untuk kegiatan lain, seperti mampir ke rumah famili/kawan, istirahat, mengurus KTP dan sebagainya.\n•\tPendidikan Tertinggi yang Ditamatkan adalah tingkat pendidikan yang dicapai seseorang setelah mengikuti pelajaran pada kelas tertinggi suatu tingkatan sekolah formal dengan mendapatkan tanda tamat/ijazah.<br /></p>",
+  "vertical": 156
+ },
+ {
+  "var_id": 2475,
+  "title": "Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Provinsi dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2025.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n•\tLapangan Pekerjaan adalah bidang kegiatan dari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja.\n",
+  "vertical": 155
+ },
+ {
   "var_id": 566,
   "title": "Rata-rata Pendapatan Bersih Sebulan Pekerja Berusaha Sendiri menurut Lapangan Pekerjaan Utama",
   "sub_id": 19,
@@ -330,6 +510,16 @@
   "vertical": 1
  },
  {
+  "var_id": 582,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Kelompok Umur dan Jenis Pekerjaan",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Data: Sakernas",
+  "vertical": 154
+ },
+ {
   "var_id": 585,
   "title": "Rata-rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Kelompok Umur dan Lapangan Pekerjaan Utama di 9 Sektor",
   "sub_id": 19,
@@ -338,6 +528,26 @@
   "def": "",
   "notes": "Data: Sakernas",
   "vertical": 154
+ },
+ {
+  "var_id": 575,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Pendidikan Tertinggi yang Ditamatkan  dan Jenis Pekerjaan Utama",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n•\tJenis Pekerjaan/Jabatan adalah macam pekerjaan yang dilakukan oleh seseorang atau ditugaskan kepada seseorang yang sedang bekerja atau yang sementara tidak bekerja\n•\tPendidikan Tertinggi yang Ditamatkan adalah tingkat pendidikan yang dicapai seseorang setelah mengikuti pelajaran pada kelas tertinggi suatu tingkatan sekolah formal dengan mendapatkan tanda tamat/ijazah.<br /></p>",
+  "vertical": 156
+ },
+ {
+  "var_id": 583,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Provinsi dan Jenis Pekerjaan Utama",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Sumber: Survei Angkatan Kerja Nasional (Sakernas)\nCatatan:\n1. Beberapa angka memiliki nilai Kesalahan Baku Relatif (Relative Standard Error/RSE) dalam rentang 25%≤ RSE ≤ 50%. Informasi lebih lanjut dapat dilihat pada publikasi Keadaan Angkatan Kerja di Indonesia Februari dan Agustus 2026.\n2. Data yang kosong menandakan bahwa nilai RSE ≥ 50%, sehingga data tidak ditampilkan\nUpah/Gaji Bersih adalah imbalan/balas jasa yang diterima oleh buruh/karyawan/pegawai selama sebulan yang lalu dari pekerjaan utama, yang terdiri dari komponen upah/gaji pokok dan tunjangan, baik berupa uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.\nPekerja terdiri atas buruh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di nonpertanian.\n\nBuruh/Karyawan/Pegawai adalah seseorang yang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap dengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak mempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai, tetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika memiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n•\tJenis Pekerjaan/Jabatan adalah macam pekerjaan yang dilakukan oleh seseorang atau ditugaskan kepada seseorang yang sedang bekerja atau yang sementara tidak bekerja\n\n<br /></p>",
+  "vertical": 155
  },
  {
   "var_id": 2200,
@@ -412,8 +622,8 @@
  {
   "var_id": 2824,
   "title": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota ",
-  "sub_id": null,
-  "sub_name": null,
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
   "unit": null,
   "def": "",
   "notes": "<p>\n    <b>Definisi:</b> <b>Tingkat pengangguran terbuka</b> adalah persentase jumlah pengangguran terhadap jumlah angkatan kerja. <b>Angkatan Kerja</b> adalah penduduk usia kerja (15 tahun ke atas) yang bekerja atau punya pekerjaan namun sementara tidak bekerja, dan pengangguran. <b>Pengangguran</b> yaitu penduduk yang aktif mencari pekerjaan, penduduk yang sedang mempersiapkan usaha/pekerjaan baru, penduduk yang tidak mencari pekerjaan karena merasa tidak mungkin mendapat pekerjaan, atau kelompok penduduk yang tidak aktif mencari pekerjaan dengan alasan sudah mempunyai pekerjaan tetapi belum mulai bekerja. <br>\n    <b>Sumber:</b> Survei Angkatan Kerja Nasional, Agustus/National Labour Force Survey, August\n</p>",
@@ -480,6 +690,76 @@
   "vertical": 512
  },
  {
+  "var_id": 220,
+  "title": "Upah Minimum Regional/Propinsi",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<ul>\n<li>Sumber: Kementerian Ketenagakerjaan</li>\n<li>Data Kalimantan Utara tahun 2013 masih bergabung dengan Kalimantan Timur</li>\n<li>Data dikutip dari Publikasi Statistik Indonesia</li></ul>\n",
+  "vertical": 1
+ },
+ {
+  "var_id": 1173,
+  "title": "Upah Rata - Rata Per Jam Pekerja Menurut Daerah Tempat Tinggal",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><ul><li>Sumber: Sakernas, BPS\n</li><li>Tahun 2015-2019 angka revisi karena perubahan penimbang<br /></li></ul><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 310
+ },
+ {
+  "var_id": 1174,
+  "title": "Upah Rata - Rata Per Jam Pekerja Menurut Jenis Kelamin",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><ul><li>Sumber: Sakernas BPS</li><li>Tahun 2015-2019 angka revisi dengan penimbang baru</li></ul><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 217
+ },
+ {
+  "var_id": 1176,
+  "title": "Upah Rata - Rata Per Jam Pekerja Menurut Kelompok Umur",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><ul><li>Sumber: Sakernas BPS</li><li>Tahun 2015-2019 angka revisi dengan penimbang baru</li></ul><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 154
+ },
+ {
+  "var_id": 1172,
+  "title": "Upah Rata - Rata Per Jam Pekerja Menurut Provinsi",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><ul><li>Sumber: Sakernas, BPS\n</li><li>Tahun 2015-2019 angka revisi karena perubahan penimbang<br /></li></ul><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 1
+ },
+ {
+  "var_id": 1175,
+  "title": "Upah Rata - Rata Per Jam Pekerja Menurut Tingkat Pendidikan",
+  "sub_id": 181,
+  "sub_name": "Tujuan Pembangunan Berkelanjutan Edisi I",
+  "unit": "Rupiah/Jam",
+  "def": "",
+  "notes": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><ul><li>Sumber: Sakernas BPS</li><li>Tahun 2015-2019 angka revisi dengan penimbang baru</li></ul><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p>",
+  "vertical": 311
+ },
+ {
+  "var_id": 45,
+  "title": "Upah dan Gaji Menurut Klasifikasi Tenaga Kerja",
+  "sub_id": 104,
+  "sub_name": "Neraca Sosial Ekonomi",
+  "unit": "Milyar Rupiah",
+  "def": "",
+  "notes": "",
+  "vertical": 53
+ },
+ {
   "var_id": 510,
   "title": "Volume Produksi Pertambangan Bahan Galian",
   "sub_id": 10,
@@ -488,5 +768,45 @@
   "def": "",
   "notes": "<p>Tahun 2024 angka sementara</p><ul><li>Batu, Andesit dan Batu Lain digabung menjadi Batu dan Andesit</li>\n<li>Batu Apung dan Zeolit masuk Lainnya</li></ul>",
   "vertical": 146
+ },
+ {
+  "var_id": 2818,
+  "title": "[KBLI 2025] Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai Menurut Pendidikan Tertinggi yang Ditamatkan dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p class=\"MsoNormal\">Sumber: Survei Angkatan Kerja Nasional (Sakernas) </p><p></p>\n\n<p class=\"MsoNormal\">Catatan: </p><p></p>\n\n<p class=\"MsoNormal\">1. Beberapa angka memiliki nilai Kesalahan Baku Relatif\n(Relative Standard Error/RSE) dalam rentang 25%<span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≤</span>\nRSE <span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≤</span> 50%. Informasi lebih lanjut dapat dilihat pada publikasi\nKeadaan Angkatan Kerja di Indonesia Februari dan Agustus 2026.</p><p></p>\n\n<p class=\"MsoNormal\"> 2. Data yang kosong\nmenandakan bahwa nilai RSE <span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≥</span> 50%, sehingga data tidak\nditampilkan.</p><p></p>\n\n<p class=\"MsoNormal\">•             <b>Rata-rata upah/gaji/pendapatan sebulan</b>\nadalah rata-rata upah/gaji/pendapatan dalam rupiah yang diperoleh seorang\npekerja berstatus buruh/karyawan/ pegawai, pekerja bebas pertanian. dan pekerja\nbebas non pertanian sebulan yang lalu.</p><p></p>\n\n<p class=\"MsoNormal\">•             <b>Pekerja</b> terdiri atas\nburuh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di\nnonpertanian.</p><p></p>\n\n<p class=\"MsoNormal\"></p><p> </p>•             <b>Buruh/Karyawan/Pegawai</b> adalah seseorang\nyang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap\ndengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak\nmempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai,\ntetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika\nmemiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n\n<p class=\"MsoNormal\"><span style=\"text-indent:-13.5pt;font-family:Symbol;\">·<span style=\"font-variant:normal;font-size:7pt;line-height:normal;font-family:'Times New Roman';\">     \n</span></span><b style=\"text-indent:-13.5pt;\"><span style=\"font-family:Calibri, 'sans-serif';\">Lapangan Usaha </span></b><span style=\"text-indent:-13.5pt;font-family:Calibri, 'sans-serif';\">adalah bidang kegiatan\ndari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja. </span><span style=\"text-indent:-13.5pt;\">Lapangan\nusaha pada publikasi ini didasarkan pada KBLI 2025.</span></p>\n\n<p style=\"margin-top:0in;margin-right:0in;margin-bottom:1pt;margin-left:9pt;text-align:justify;text-indent:-9pt;vertical-align:baseline;\"><span style=\"text-indent:-9pt;text-align:left;font-size:10pt;font-family:Symbol;color:rgb(91,98,107);\">·<span style=\"font-variant:normal;font-size:7pt;line-height:normal;font-family:'Times New Roman';\">   </span></span><b style=\"text-indent:-9pt;text-align:left;\"><span style=\"font-size:10pt;font-family:Roboto;color:rgb(91,98,107);\">Pendidikan ditamatkan tertinggi</span></b><span style=\"text-indent:-9pt;text-align:left;font-size:10pt;font-family:Roboto;color:rgb(91,98,107);\">\nadalah yang tingkat pendidikan yang dicapai seseorang setelah mengikuti\npelajaran pada kelas tertinggi sesuai tingkatan sekolah dengan mendapatkan\ntanda tamat (ijazah).</span></p>",
+  "vertical": 592
+ },
+ {
+  "var_id": 2817,
+  "title": "[KBLI 2025] Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Kelompok Umur dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p class=\"MsoNormal\">Sumber: Survei Angkatan Kerja Nasional (Sakernas) </p><p></p>\n\n<p class=\"MsoNormal\">Catatan: </p><p></p>\n\n<p class=\"MsoNormal\">1. Beberapa angka memiliki nilai Kesalahan Baku Relatif\n(Relative Standard Error/RSE) dalam rentang 25%<span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≤</span>\nRSE <span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≤</span> 50%. Informasi lebih lanjut dapat dilihat pada publikasi\nKeadaan Angkatan Kerja di Indonesia Februari dan Agustus 2026.</p><p></p>\n\n<p class=\"MsoNormal\"> 2. Data yang kosong\nmenandakan bahwa nilai RSE <span lang=\"ko\" style=\"font-family:'Malgun Gothic', 'sans-serif';\" xml:lang=\"ko\">≥</span> 50%, sehingga data tidak\nditampilkan.</p><p></p>\n\n<p class=\"MsoNormal\">•             <b>Rata-rata upah/gaji/pendapatan sebulan</b>\nadalah rata-rata upah/gaji/pendapatan dalam rupiah yang diperoleh seorang\npekerja berstatus buruh/karyawan/ pegawai, pekerja bebas pertanian. dan pekerja\nbebas non pertanian sebulan yang lalu.</p><p></p>\n\n<p class=\"MsoNormal\">•             <b>Pekerja</b> terdiri atas\nburuh/karyawan/pegawai, pekerja bebas di pertanian, dan pekerja bebas di\nnonpertanian.</p><p></p>\n\n<p class=\"MsoNormal\"></p><p> </p>•             <b>Buruh/Karyawan/Pegawai</b> adalah seseorang\nyang bekerja pada orang lain atau instansi/kantor/perusahaan secara tetap\ndengan menerima upah/gaji baik berupa uang maupun barang. Buruh yang tidak\nmempunyai majikan tetap, tidak digolongkan sebagai buruh/karyawan/pegawai,\ntetapi sebagai pekerja bebas. Seseorang dianggap memiliki majikan tetap jika\nmemiliki 1 (satu) majikan yang sama dalam sebulan terakhir.\n\n<p class=\"MsoNormal\"><span style=\"text-indent:-13.5pt;font-family:Symbol;\">·<span style=\"font-variant:normal;font-size:7pt;line-height:normal;font-family:'Times New Roman';\">     \n</span></span><b style=\"text-indent:-13.5pt;\"><span style=\"font-family:Calibri, 'sans-serif';\">Lapangan Usaha </span></b><span style=\"text-indent:-13.5pt;font-family:Calibri, 'sans-serif';\">adalah bidang kegiatan\ndari pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja. </span><span style=\"text-indent:-13.5pt;\">Lapangan\nusaha pada publikasi ini didasarkan pada KBLI 2025.</span></p>",
+  "vertical": 154
+ },
+ {
+  "var_id": 2846,
+  "title": "[KBLI 2025] Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Lapangan Usaha di 17 Sektor",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "<p>Catatan: Kategori Lapangan Usaha pada Agustus 2026 menggunakan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025<br /></p><p class=\"MsoNormal\">Sumber: Survei Angkatan Kerja Nasional (Sakernas) </p><p><br /></p><p></p><p>\n<br /><br /></p>",
+  "vertical": 649
+ },
+ {
+  "var_id": 2819,
+  "title": "[KBLI 2025] Rata-Rata Upah/Gaji Bersih Sebulan Buruh/Karyawan/Pegawai menurut Provinsi dan Lapangan Usaha di 17 Sektor",
+  "sub_id": 19,
+  "sub_name": "Upah Buruh",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "",
+  "vertical": 155
  }
 ]

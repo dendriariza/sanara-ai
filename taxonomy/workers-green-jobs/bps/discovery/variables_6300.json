@@ -88,5 +88,15 @@
   "def": "",
   "notes": "Untuk tahun 2016, angka estimasi hanya sampai level Provinsi saja.",
   "vertical": 2
+ },
+ {
+  "var_id": 150,
+  "title": "Upah Minimum Provinsi",
+  "sub_id": 19,
+  "sub_name": "Upah  Buruh",
+  "unit": null,
+  "def": null,
+  "notes": null,
+  "vertical": 2
  }
 ]

@@ -190,6 +190,16 @@
   "vertical": 33
  },
  {
+  "var_id": 307,
+  "title": "Rata-rata Upah/Gaji Bersih Sebulan Pekerja Formal Menurut Kabupaten/Kota",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "1: Pertanian, Kehutanan, Perikanan\n<br> \n2: Pertambangan dan Penggalian; Industri Pengolahan; Pengadaan Listrik dan Gas; Pengadaan Air; Pengelolaan Sampah, Limbah, dan Daur Ulang; Konstruksi \n<br>\n3: Perdagangan Besar dan Eceran; Reparasi Mobil dan Sepeda Motor; Transportasi dan Pergudangan; Penyediaan Akomodasi dan Makan Minum; Informasi dan Komunikasi; Jasa Keuangan dan Asuransi; Real Estat; Jasa Perusahaan; Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib; Jasa Pendidikan; Jasa Kesehatan dan Kegiatan Sosial; Jasa Lainnya\n<br>\nSumber : BPS, Survei Angkatan Kerja Nasional (Sakernas) Agustus",
+  "vertical": 1
+ },
+ {
   "var_id": 311,
   "title": "Rata-rata Upah/Gaji Bersih Sebulan Pekerja Formal Menurut Kelompok Umur dan Lapangan Pekerjaan Utama",
   "sub_id": 6,
@@ -248,5 +258,15 @@
   "def": "",
   "notes": "Data sebelum tahun 2015 adalah gabungan Kalimantan Timur dan Kalimantan Utara.\n<br/>\nSumber : Survei Angkatan Kerja Nasional",
   "vertical": 23
+ },
+ {
+  "var_id": 310,
+  "title": "Upah Minimum Regional",
+  "sub_id": 6,
+  "sub_name": "Tenaga Kerja",
+  "unit": "Rupiah",
+  "def": "",
+  "notes": "Sumber : Dinas Tenaga Kerja dan Transmigrasi Provinsi Kalimantan Timur",
+  "vertical": 1
  }
 ]
