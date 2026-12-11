@@ -48,6 +48,38 @@
     "6500"
    ],
    "title": "TPT Agustus menurut kabupaten/kota, Kalimantan Utara"
+  },
+  {
+   "name": "employed_by_sector_education",
+   "var_id": 1971,
+   "domains": [
+    "0000"
+   ],
+   "title": "Penduduk 15+ yang bekerja menurut lapangan usaha (17 sektor) dan pendidikan tertinggi"
+  },
+  {
+   "name": "wage_by_age_sector",
+   "var_id": 585,
+   "domains": [
+    "0000"
+   ],
+   "title": "Rata-rata upah/gaji bersih sebulan buruh/karyawan menurut kelompok umur dan lapangan pekerjaan utama (9 sektor)"
+  },
+  {
+   "name": "employed_by_hours_sector",
+   "var_id": 2337,
+   "domains": [
+    "0000"
+   ],
+   "title": "Penduduk 15+ yang bekerja menurut jumlah jam kerja dan lapangan usaha"
+  },
+  {
+   "name": "employed_by_sector",
+   "var_id": 2479,
+   "domains": [
+    "0000"
+   ],
+   "title": "Penduduk 15+ yang bekerja menurut lapangan usaha"
   }
  ],
  "from_year": 2019
