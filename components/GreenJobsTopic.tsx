@@ -43,6 +43,8 @@ export default function GreenJobsTopic({ compare }: { compare: Chart[] }) {
     caveat: "BPS Sakernas, August round, workers aged 15 and over by province and sector. Mining and quarrying includes all minerals and quarrying, not coal alone.",
   };
   const edu = T.bps.education as { year: number; shares: Record<string, { workers: number; seniorHighOrAbove: number; vocationalHigh: number; tertiary: number }> } | null;
+  const wage = T.bps.wage as { year: number; provinces: Record<string, number | string>[] } | null;
+  const WAGE = [["mining", "Mining"], ["electricity", "Electricity and gas"], ["water", "Water and waste"], ["manufacturing", "Manufacturing"], ["construction", "Construction"], ["farming", "Farming"], ["all", "All sectors"]];
   const EDU = [["mining", "Mining and quarrying"], ["electricity", "Electricity and gas"], ["water", "Water, waste and recycling"], ["manufacturing", "Manufacturing"], ["construction", "Construction"], ["all", "All sectors"]];
   const people = compare.filter((c) => ["peer_outsourced", "peer_training", "peer_women", "peer_women_mgmt", "peer_disclosure"].includes(c.id));
   const resk = T.ladder[5];
@@ -160,7 +162,17 @@ export default function GreenJobsTopic({ compare }: { compare: Chart[] }) {
               <tbody>{EDU.filter(([k]) => edu.shares[k]).map(([k, name]) => { const r = edu.shares[k]; return <tr key={k}><td>{name}</td><td className="num">{n(r.workers)}</td><td className="num">{r.seniorHighOrAbove}%</td><td className="num">{r.vocationalHigh}%</td><td className="num">{r.tertiary}%</td></tr>; })}</tbody>
             </table>
           </div>
-          <p className="ds-note">{edu.shares.mining.seniorHighOrAbove}% of mining and quarrying workers finished senior high school or more, against {edu.shares.electricity.seniorHighOrAbove}% in electricity and gas, the sector renewable jobs sit in. A move from the pit to the power sector asks for more schooling than most mining workers have. BPS Sakernas, August {edu.year}, national; mining includes small-scale quarrying. Wages by sector are not in the BPS series fetched so far.</p>
+          <p className="ds-note">{edu.shares.mining.seniorHighOrAbove}% of mining and quarrying workers finished senior high school or more, against {edu.shares.electricity.seniorHighOrAbove}% in electricity and gas, the sector renewable jobs sit in. A move from the pit to the power sector asks for more schooling than most mining workers have. BPS Sakernas, August {edu.year}, national; mining includes small-scale quarrying.</p>
+        </>}
+        {wage && <>
+          <h4 className="ds-note" style={{ fontWeight: 500, color: "var(--ink)" }}>What leaving the mine costs: average monthly wage by sector, coal provinces, {wage.year}</h4>
+          <div className="b-card" style={{ overflowX: "auto", marginTop: 14 }}>
+            <table className="data">
+              <thead><tr><th>Province</th>{WAGE.map(([, name]) => <th key={name} className="num">{name}</th>)}<th className="num">Electricity against mining</th></tr></thead>
+              <tbody>{wage.provinces.map((w) => <tr key={w.province}><td>{w.province}</td>{WAGE.map(([k]) => <td key={k} className="num">{w[k] != null ? (Number(w[k]) / 1e6).toFixed(1) : "–"}</td>)}<td className="num">{Math.round(100 * (Number(w.electricity) / Number(w.mining) - 1))}%</td></tr>)}</tbody>
+            </table>
+          </div>
+          <p className="ds-note">Rp million a month, average net wage of employees. Mining pays more than every sector compared in each coal province, so for most mine workers a move into the sectors closest to green work is a pay cut. BPS Sakernas, August {wage.year}; mining and quarrying as a whole, not coal alone.</p>
         </>}
         <h4 className="ds-note" style={{ fontWeight: 500, color: "var(--ink)" }}>Mine occupations in the World Bank green-task scores</h4>
         <div className="b-card" style={{ overflowX: "auto", marginTop: 14 }}>

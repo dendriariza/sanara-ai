@@ -169,12 +169,19 @@ def main():
         end = sum(d["workforceLicenceEnding"] for d in r["districts"])
         licence.append({"ticker": t, "mineWorkforce": r["workforceGross"], "licenceEnding": end, "districts": [d["name"] for d in r["districts"] if d["workforceLicenceEnding"]],
                         "transitionRoles": companies[t]["layers"]["transition"], "reskilling": given(t, "G15")})
-    edu, wage = bps_table("employed_by_sector_education"), bps_table("wage_by_age_sector")
+    edu, wage = bps_table("employed_by_sector_education"), bps_table("wage_by_province_sector")
     bps = {"education": None, "wage": None}
     sect = lambda s: "mining" if re.search(r"(?i)pertambangan", s) else "electricity" if re.search(r"(?i)listrik", s) else "water" if re.search(r"(?i)pengelolaan sampah|pengadaan air", s) \
         else "manufacturing" if re.search(r"(?i)industri pengolahan|^industri$", s) else "construction" if re.search(r"(?i)konstruksi|bangunan", s) else "farming" if re.search(r"(?i)pertanian", s) \
         else "all" if re.search(r"(?i)^(jumlah|total)", s) else None
-    for nm, tab in (("education", edu), ("wage", wage)):
+    if wage:
+        y = max(wage); PN = {"INDONESIA": "Indonesia", "KALIMANTAN TIMUR": "East Kalimantan", "KALIMANTAN TENGAH": "Central Kalimantan", "KALIMANTAN SELATAN": "South Kalimantan",
+                             "SUMATERA SELATAN": "South Sumatra", "KALIMANTAN UTARA": "North Kalimantan"}
+        rows = defaultdict(dict)
+        for (a, b), v in wage[y].items():
+            if a.upper() in PN and sect(b) and isinstance(v, (int, float)): rows[PN[a.upper()]][sect(b)] = v
+        bps["wage"] = {"year": int(y), "provinces": [dict(province=p, **rows[p]) for p in ["Indonesia"] + PROV if p in rows]}
+    for nm, tab in (("education", edu),):
         if not tab: continue
         y = max(tab); rows = defaultdict(dict)
         for (a, b), v in tab[y].items():
@@ -207,6 +214,10 @@ def main():
         f"In the five coal provinces, mining and quarrying jobs went from {m0:,} to {m1:,} between {yrs[0]} and {yrs[-1]} (BPS). Electricity, gas, water and waste together went from {u0:,} to {u1:,}: one job for every {round(m1 / u1)} in mining.",
         f"Mines whose licence or contract ends by {REG['horizon']} employ about {end_all:,} workers at these companies (GEM). None of those companies names a transition role in its latest report; the ones that report reskilling or just transition account for {pct(end_resk, end_all)}% of those workers.",
     ]
+    if bps["wage"]:
+        W = bps["wage"]["provinces"]; top = [w for w in W if all(w["mining"] >= w[k] for k in ("electricity", "water", "manufacturing", "construction", "farming") if k in w)]
+        gap = round(100 * (sum(w["mining"] for w in W) / sum(w["electricity"] for w in W) - 1))
+        findings.insert(6, f"Mining is the best-paid of the sectors compared in {len(top)} of {len(W)} coal provinces (BPS, {bps['wage']['year']}): on average {gap}% above electricity and gas, the sector renewable jobs sit in. For most mine workers a move out of coal is a pay cut.")
     out = {"updated": datetime.date.today().isoformat(), "question": "Is green work in Indonesian coal companies growing into a transition, and can the workers and districts that depend on coal follow it?",
            "reports": sum(len(v) for v in scan["companies"].values()), "order": order, "layers": [{"key": KEY[l], "name": l, "groups": spec["groups"][l]} for l in LAYERS], "basis": spec["basis"],
            "findings": findings, "companies": companies, "trend": trend, "ladder": ladder, "strategy": strategy, "methods": methods_out,

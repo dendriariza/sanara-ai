@@ -73,6 +73,7 @@
   "The latest reports write about renewable energy on 511 pages and name 2 transition roles.",
   "0 of 18 companies use the words green jobs or green skills, and 0 print a number of green workers. 3 report reskilling or just transition for their workers.",
   "In the five coal provinces, mining and quarrying jobs went from 354,611 to 519,704 between 2021 and 2025 (BPS). Electricity, gas, water and waste together went from 59,826 to 62,786: one job for every 8 in mining.",
+  "Mining is the best-paid of the sectors compared in 5 of 5 coal provinces (BPS, 2025): on average 28% above electricity and gas, the sector renewable jobs sit in. For most mine workers a move out of coal is a pay cut.",
   "Mines whose licence or contract ends by 2035 employ about 43,459 workers at these companies (GEM). None of those companies names a transition role in its latest report; the ones that report reskilling or just transition account for 10% of those workers."
  ],
  "companies": {
@@ -3494,7 +3495,61 @@
     }
    }
   },
-  "wage": null
+  "wage": {
+   "year": 2025,
+   "provinces": [
+    {
+     "province": "East Kalimantan",
+     "farming": 4437670,
+     "mining": 6632753,
+     "manufacturing": 4978610,
+     "electricity": 5393154,
+     "water": 5007179,
+     "construction": 4361213,
+     "all": 4475944
+    },
+    {
+     "province": "Central Kalimantan",
+     "farming": 3251951,
+     "mining": 4253897,
+     "manufacturing": 3056312,
+     "electricity": 3327363,
+     "water": 3293592,
+     "construction": 3716973,
+     "all": 3451676
+    },
+    {
+     "province": "South Kalimantan",
+     "farming": 2937079,
+     "mining": 4975706,
+     "manufacturing": 2691398,
+     "electricity": 4572661,
+     "water": 3145805,
+     "construction": 2849386,
+     "all": 3164480
+    },
+    {
+     "province": "South Sumatra",
+     "farming": 2340552,
+     "mining": 6788283,
+     "manufacturing": 2947638,
+     "electricity": 4802398,
+     "water": 3889603,
+     "construction": 2742058,
+     "all": 3015055
+    },
+    {
+     "province": "North Kalimantan",
+     "farming": 2987674,
+     "mining": 5748893,
+     "manufacturing": 3925506,
+     "electricity": 4061738,
+     "water": 4595745,
+     "construction": 2973695,
+     "all": 3675921
+    }
+   ]
+  }
  },
  "standing": [
   {
