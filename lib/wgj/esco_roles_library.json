@@ -1,0 +1,2116 @@
+{
+ "AADI": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "energy auditor",
+    "category": "energy_emissions",
+    "pages": [
+     64
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "esg department",
+    "category": "sustainability_esg",
+    "pages": [
+     33,
+     67
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "waste management. adaro personnel",
+    "category": "pollution_waste_water",
+    "pages": [
+     61
+    ],
+    "esco": "waste management officer",
+    "escoCode": "1321.2.5",
+    "greenShare": 0.58,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "environment department",
+    "category": "environment",
+    "pages": [
+     56
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 0.77,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manajer energi",
+    "category": "energy_emissions",
+    "pages": [
+     64
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "energy managers",
+    "category": "energy_emissions",
+    "pages": [
+     64
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "section roadmap to net zero emissions",
+    "category": "pollution_waste_water",
+    "pages": [
+     23
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     173
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "ADMR": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "energy auditor",
+    "category": "energy_emissions",
+    "pages": [
+     113,
+     174
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "department and the environmental department",
+    "category": "environment",
+    "pages": [
+     165
+    ],
+    "esco": "environmental protection manager",
+    "escoCode": "1349.13",
+    "greenShare": 0.67,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "environment division",
+    "category": "environment",
+    "pages": [
+     80,
+     103
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 0.77,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manajer energi",
+    "category": "energy_emissions",
+    "pages": [
+     113,
+     174
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "personnel in energy management",
+    "category": "energy_emissions",
+    "pages": [
+     113
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "energy managers",
+    "category": "energy_emissions",
+    "pages": [
+     113
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian pencemaran udara",
+    "category": "environment",
+    "pages": [
+     155
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian pencemaran air",
+    "category": "environment",
+    "pages": [
+     155
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian pencemaran",
+    "category": "pollution_waste_water",
+    "pages": [
+     155
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 0.86,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "reclamation & rehab section",
+    "category": "land_biodiversity",
+    "pages": [
+     103
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "reclamation engineer",
+    "category": "land_biodiversity",
+    "pages": [
+     103
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "department. both departemen lingkungan",
+    "category": "environment",
+    "pages": [
+     165
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.16,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "personel k3lh",
+    "category": "environment",
+    "pages": [
+     167
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.38,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     235
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "ADRO": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "esg department",
+    "category": "sustainability_esg",
+    "pages": [
+     32
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "energy managers",
+    "category": "energy_emissions",
+    "pages": [
+     123
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manajer energi",
+    "category": "energy_emissions",
+    "pages": [
+     123
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     267
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "BUMI": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     202
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "environmental supervisor",
+    "category": "environment",
+    "pages": [
+     109
+    ],
+    "esco": "environmental protection manager",
+    "escoCode": "1349.13",
+    "greenShare": 0.67,
+    "match": 0.62,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   }
+  ]
+ },
+ "BYAN": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "managers and energy auditors",
+    "category": "energy_emissions",
+    "pages": [
+     94
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "energy manager",
+    "category": "energy_emissions",
+    "pages": [
+     94
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manajer energi",
+    "category": "energy_emissions",
+    "pages": [
+     94
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "energy managers",
+    "category": "energy_emissions",
+    "pages": [
+     94
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "sustainability reporting specialist",
+    "category": "sustainability_esg",
+    "pages": [
+     145
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     3,
+     150
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "CUAN": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "penanggung jawab operasional pengolahan air",
+    "category": "pollution_waste_water",
+    "pages": [
+     52
+    ],
+    "esco": "wastewater treatment operator",
+    "escoCode": "3132.4",
+    "greenShare": 0.48,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "person in charge of waste water",
+    "category": "pollution_waste_water",
+    "pages": [
+     52
+    ],
+    "esco": "wastewater treatment operator",
+    "escoCode": "3132.4",
+    "greenShare": 0.48,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian pencemaran air",
+    "category": "environment",
+    "pages": [
+     52
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian pencemaran",
+    "category": "pollution_waste_water",
+    "pages": [
+     52
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 0.86,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "person in charge of air pollution control",
+    "category": "pollution_waste_water",
+    "pages": [
+     52
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "person in charge of water pollution control",
+    "category": "pollution_waste_water",
+    "pages": [
+     52
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab operasional pengolahan",
+    "category": "land_biodiversity",
+    "pages": [
+     52
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.14,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     84
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "DOID": {
+  "year": "2024",
+  "roles": []
+ },
+ "DSSA": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "auditor iso 14001",
+    "category": "environment",
+    "pages": [
+     414
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "iso 14001:2015 lead auditors",
+    "category": "environment",
+    "pages": [
+     414
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manager dan hr manager aspac property",
+    "category": "environment",
+    "pages": [
+     62
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.16,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     424
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "GEMS": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "auditor energi",
+    "category": "energy_emissions",
+    "pages": [
+     224
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "energy auditor",
+    "category": "energy_emissions",
+    "pages": [
+     224
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     6,
+     74,
+     300,
+     317
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "head of sustainability",
+    "category": "sustainability_esg",
+    "pages": [
+     75
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 0.88,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "pengawas lingkungan",
+    "category": "environment",
+    "pages": [
+     109
+    ],
+    "esco": "environmental protection manager",
+    "escoCode": "1349.13",
+    "greenShare": 0.67,
+    "match": 0.62,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "auditor iso 14001",
+    "category": "environment",
+    "pages": [
+     109,
+     224
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "iso 14001 lead auditors",
+    "category": "environment",
+    "pages": [
+     109
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab pengendalian limbah b3",
+    "category": "pollution_waste_water",
+    "pages": [
+     109
+    ],
+    "esco": "hazardous waste technician",
+    "escoCode": "3116.1.4",
+    "greenShare": 0.55,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "person in charge of hazardous waste",
+    "category": "pollution_waste_water",
+    "pages": [
+     109
+    ],
+    "esco": "hazardous waste technician",
+    "escoCode": "3116.1.4",
+    "greenShare": 0.55,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "officer (pppu",
+    "category": "environment",
+    "pages": [
+     223
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "water pollution control officer",
+    "category": "pollution_waste_water",
+    "pages": [
+     223
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "air pollution control officer",
+    "category": "pollution_waste_water",
+    "pages": [
+     223
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "specialists and certified sustainability reporting",
+    "category": "sustainability_esg",
+    "pages": [
+     326
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "departemen between the sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     300
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.25,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "person in charge of sustainable finance",
+    "category": "sustainability_esg",
+    "pages": [
+     382
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.5,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "HRUM": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "divisi keberlanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     58,
+     59,
+     60,
+     61
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "divisi water & waste management",
+    "category": "pollution_waste_water",
+    "pages": [
+     117
+    ],
+    "esco": "waste management officer",
+    "escoCode": "1321.2.5",
+    "greenShare": 0.58,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "divisi, yakni divisi water & waste management",
+    "category": "pollution_waste_water",
+    "pages": [
+     117
+    ],
+    "esco": "waste management officer",
+    "escoCode": "1321.2.5",
+    "greenShare": 0.58,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "waste management division",
+    "category": "pollution_waste_water",
+    "pages": [
+     117
+    ],
+    "esco": "waste management officer",
+    "escoCode": "1321.2.5",
+    "greenShare": 0.58,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "sustainability officer",
+    "category": "sustainability_esg",
+    "pages": [
+     60
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "sustainability officers",
+    "category": "sustainability_esg",
+    "pages": [
+     60
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     141
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "person in charge of sustainable finance",
+    "category": "sustainability_esg",
+    "pages": [
+     141
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.5,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "INDY": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "esg analyst",
+    "category": "sustainability_esg",
+    "pages": [
+     57
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "environmental management system (ems) lead auditor",
+    "category": "environment",
+    "pages": [
+     155
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "personnel, focusing on proper",
+    "category": "environment",
+    "pages": [
+     85
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.2,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "decarbonization agenda” iswar lubis, head",
+    "category": "pollution_waste_water",
+    "pages": [
+     67
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "ITMG": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "auditor energi",
+    "category": "energy_emissions",
+    "pages": [
+     49
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "energy auditor",
+    "category": "energy_emissions",
+    "pages": [
+     49
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "head of sustainability",
+    "category": "sustainability_esg",
+    "pages": [
+     130
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 0.88,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "pengawas lingkungan",
+    "category": "environment",
+    "pages": [
+     174
+    ],
+    "esco": "environmental protection manager",
+    "escoCode": "1349.13",
+    "greenShare": 0.67,
+    "match": 0.62,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab operasional pengolahan air",
+    "category": "pollution_waste_water",
+    "pages": [
+     174
+    ],
+    "esco": "wastewater treatment operator",
+    "escoCode": "3132.4",
+    "greenShare": 0.48,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "wastewater treatment operational officer",
+    "category": "pollution_waste_water",
+    "pages": [
+     174
+    ],
+    "esco": "wastewater treatment operator",
+    "escoCode": "3132.4",
+    "greenShare": 0.48,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "officer (popal",
+    "category": "environment",
+    "pages": [
+     174
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "pengelolaan lingkungan, yang dijalankan oleh departemen",
+    "category": "environment",
+    "pages": [
+     46
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.09,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab operasional pengolahan",
+    "category": "land_biodiversity",
+    "pages": [
+     174
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.14,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "efisiensi energi bagi karyawan, yaitu pelatihan auditor",
+    "category": "energy_emissions",
+    "pages": [
+     49
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.03,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     175
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "KKGI": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "reklamasi dan the following section",
+    "category": "land_biodiversity",
+    "pages": [
+     101
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "penanggung jawab utama pelaporan keberlanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     40
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.15,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     114
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "MBAP": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "environmental department",
+    "category": "environment",
+    "pages": [
+     119
+    ],
+    "esco": "environmental protection manager",
+    "escoCode": "1349.13",
+    "greenShare": 0.67,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "environment department",
+    "category": "environment",
+    "pages": [
+     117
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 0.77,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "post-mining department",
+    "category": "environment",
+    "pages": [
+     108
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "propernas. departemen",
+    "category": "environment",
+    "pages": [
+     94
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.04,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "environment departments",
+    "category": "environment",
+    "pages": [
+     113
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.21,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     174
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "MYOH": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "sustainability officers",
+    "category": "sustainability_esg",
+    "pages": [
+     42
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     3,
+     87
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "sustainable finance implementation officer",
+    "category": "sustainability_esg",
+    "pages": [
+     3,
+     40
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.37,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "PLN": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     51
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "sustainability officer",
+    "category": "sustainability_esg",
+    "pages": [
+     68,
+     131
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "koordinator | coordinator evp hsse",
+    "category": "environment",
+    "pages": [
+     65
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.03,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "divisi yang of the sustainability committee",
+    "category": "sustainability_esg",
+    "pages": [
+     64
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.25,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     262
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "smart grid koordinator",
+    "category": "renewables",
+    "pages": [
+     65
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.12,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "PTBA": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "auditor energi",
+    "category": "energy_emissions",
+    "pages": [
+     118,
+     166,
+     415
+    ],
+    "esco": "energy assessor",
+    "escoCode": "3112.1.5",
+    "greenShare": 0.88,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     117,
+     182,
+     311,
+     387,
+     389,
+     391,
+     392,
+     410
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "division head sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     44
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "staff waste management",
+    "category": "pollution_waste_water",
+    "pages": [
+     118
+    ],
+    "esco": "waste management officer",
+    "escoCode": "1321.2.5",
+    "greenShare": 0.58,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "environment division",
+    "category": "environment",
+    "pages": [
+     212,
+     387,
+     389
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 0.77,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "department head environment department",
+    "category": "environment",
+    "pages": [
+     392
+    ],
+    "esco": "environmental programme coordinator",
+    "escoCode": "2133.6",
+    "greenShare": 0.56,
+    "match": 0.77,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "hazardous waste management supervisor",
+    "category": "pollution_waste_water",
+    "pages": [
+     127
+    ],
+    "esco": "hazardous waste technician",
+    "escoCode": "3116.1.4",
+    "greenShare": 0.55,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "wastewater management operational supervisor",
+    "category": "pollution_waste_water",
+    "pages": [
+     125,
+     126,
+     127
+    ],
+    "esco": "wastewater treatment operator",
+    "escoCode": "3132.4",
+    "greenShare": 0.48,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "energy manager",
+    "category": "energy_emissions",
+    "pages": [
+     117,
+     118,
+     415
+    ],
+    "esco": "energy manager",
+    "escoCode": "1349.12",
+    "greenShare": 0.45,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manager (pppa",
+    "category": "environment",
+    "pages": [
+     126,
+     127,
+     426,
+     427
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "manager (pppu",
+    "category": "environment",
+    "pages": [
+     125
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "environmental monitoring staff",
+    "category": "environment",
+    "pages": [
+     414
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "water pollution control manager",
+    "category": "pollution_waste_water",
+    "pages": [
+     126,
+     127,
+     427
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "air pollution control manager",
+    "category": "pollution_waste_water",
+    "pages": [
+     125
+    ],
+    "esco": "environmental technician",
+    "escoCode": "2133.15",
+    "greenShare": 0.42,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "environmental management department",
+    "category": "environment",
+    "pages": [
+     254,
+     390
+    ],
+    "esco": "environmental engineer",
+    "escoCode": "2143.1",
+    "greenShare": 0.4,
+    "match": 0.62,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "sustainability reporting specialist",
+    "category": "sustainability_esg",
+    "pages": [
+     125,
+     414,
+     426
+    ],
+    "esco": "corporate social responsibility manager",
+    "escoCode": "1219.2",
+    "greenShare": 0.33,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "biodiversity field coordinator",
+    "category": "land_biodiversity",
+    "pages": [
+     117
+    ],
+    "esco": "conservation scientist",
+    "escoCode": "2133.3",
+    "greenShare": 0.26,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "biodiversity staff",
+    "category": "land_biodiversity",
+    "pages": [
+     118
+    ],
+    "esco": "conservation scientist",
+    "escoCode": "2133.3",
+    "greenShare": 0.26,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "reklamasi yang corporate she division",
+    "category": "land_biodiversity",
+    "pages": [
+     221
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "reclamation areas, eliminating head",
+    "category": "land_biodiversity",
+    "pages": [
+     221
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "revegetation technician",
+    "category": "land_biodiversity",
+    "pages": [
+     429
+    ],
+    "esco": "environmental mining engineer",
+    "escoCode": "2143.1.1",
+    "greenShare": 0.19,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Green elements",
+    "flag": "ESCO has no mine reclamation occupation; closest used"
+   },
+   {
+    "role": "3r coordinator",
+    "category": "environment",
+    "pages": [
+     118
+    ],
+    "esco": "department manager",
+    "escoCode": "1219.4",
+    "greenShare": 0.01,
+    "match": 0.67,
+    "by": "words",
+    "tier": "Green elements",
+    "flag": null
+   },
+   {
+    "role": "efisiensi energi, ptba telah manager",
+    "category": "energy_emissions",
+    "pages": [
+     166
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.07,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     9
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "head yang bertanggung sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     311
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.14,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "division, led by the sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     311
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.25,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "esg committee coordinates with relevant division",
+    "category": "sustainability_esg",
+    "pages": [
+     388
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.11,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "PTRO": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "esg department",
+    "category": "sustainability_esg",
+    "pages": [
+     103
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "b40 di 95,38% pengawas",
+    "category": "environment",
+    "pages": [
+     40
+    ],
+    "esco": "oil refinery control room operator",
+    "escoCode": "3134.3",
+    "greenShare": 0.0,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Green elements",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     130
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "teknisi alat berat (upskilling",
+    "category": "transition_workforce",
+    "pages": [
+     72
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "SMMT": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "plb3 (penanggung jawab",
+    "category": "environment",
+    "pages": [
+     187
+    ],
+    "esco": "hazardous waste technician",
+    "escoCode": "3116.1.4",
+    "greenShare": 0.55,
+    "match": 1.0,
+    "by": "rule",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     213
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ },
+ "UNTR": {
+  "year": "2025",
+  "roles": [
+   {
+    "role": "sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     105,
+     106,
+     150,
+     161
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "esg manager",
+    "category": "sustainability_esg",
+    "pages": [
+     248
+    ],
+    "esco": "sustainability manager",
+    "escoCode": "1213.8",
+    "greenShare": 0.75,
+    "match": 1.0,
+    "by": "words",
+    "tier": "Core green",
+    "flag": null
+   },
+   {
+    "role": "departemen teknik lingkungan",
+    "category": "environment",
+    "pages": [
+     17
+    ],
+    "esco": "environmental scientist",
+    "escoCode": "2133.7",
+    "greenShare": 0.38,
+    "match": 0.84,
+    "by": "words",
+    "tier": "Greening",
+    "flag": null
+   },
+   {
+    "role": "division bertugas sustainability division",
+    "category": "sustainability_esg",
+    "pages": [
+     105
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.25,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "department untuk sustainability department",
+    "category": "sustainability_esg",
+    "pages": [
+     150
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.25,
+    "by": null,
+    "tier": null,
+    "flag": null
+   },
+   {
+    "role": "penanggung jawab penerapan keuangan berkelanjutan",
+    "category": "sustainability_esg",
+    "pages": [
+     279
+    ],
+    "esco": null,
+    "escoCode": null,
+    "greenShare": null,
+    "match": 0.02,
+    "by": null,
+    "tier": null,
+    "flag": null
+   }
+  ]
+ }
+}

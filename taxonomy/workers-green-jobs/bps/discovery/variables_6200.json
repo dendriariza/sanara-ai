@@ -90,6 +90,16 @@
   "vertical": 60
  },
  {
+  "var_id": 321,
+  "title": "Produksi Kayu Gergajian",
+  "sub_id": 60,
+  "sub_name": "Kehutanan",
+  "unit": null,
+  "def": "",
+  "notes": "Sumber  : Dinas Kehutanan Provinsi Kalimantan Tengah",
+  "vertical": 1
+ },
+ {
   "var_id": 551,
   "title": "Tingkat Partisipasi Angkatan Kerja Menurut Kabupaten/Kota di Provinsi Kalimantan Tengah",
   "sub_id": 6,

@@ -7,9 +7,9 @@ ESCO's green share (the share of an occupation's skills ESCO labels green) then 
 Writes lib/wgj/esco_roles.json. Matches are SANARA's and are not reviewed; units (a department, a division) are matched to
 the occupation of the person who would lead or staff them.
 
-  python3 -I pipeline/esco_match.py
+  python3 -I pipeline/esco_match.py [--scan FILE] [--out FILE]
 """
-import csv, json, re
+import argparse, csv, json, re
 from collections import defaultdict
 from pathlib import Path
 
@@ -53,6 +53,7 @@ def words(s):
 
 
 def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--scan", default=str(SCAN)); ap.add_argument("--out", default=str(OUT)); a = ap.parse_args()
     occ = []
     for r in csv.DictReader(ESCO.open(encoding="utf-8")):
         labels = [r["label"]] + [x for x in r["alt_labels"].split(" | ") if x]
@@ -61,7 +62,7 @@ def main():
     for o in occ:
         for w in set().union(*o["sets"]): idf[w] += 1
     wt = lambda w: 1 / (1 + idf.get(w, 0)) ** 0.5
-    scan = json.loads(SCAN.read_text()); out = {}
+    scan = json.loads(Path(a.scan).read_text()); out = {}
     for t, ys in scan["companies"].items():
         y = max(ys); rows = []
         for cat, c in ys[y]["categories"].items():
@@ -83,7 +84,7 @@ def main():
                              "greenShare": round(best["share"], 2) if tier else None, "match": round(bs, 2), "by": how if tier else None, "tier": tier,
                              "flag": "ESCO has no mine reclamation occupation; closest used" if tier and best["label"] == "environmental mining engineer" else None})
         out[t] = {"year": y, "roles": sorted(rows, key=lambda x: -(x["greenShare"] or -1))}
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1))
     n = sum(len(v["roles"]) for v in out.values()); m = sum(1 for v in out.values() for r in v["roles"] if r["tier"])
     print(f"{m} of {n} roles matched to an ESCO occupation")
     for k in ("Core green", "Greening", "Green elements"): print(f"  {k}: {sum(1 for v in out.values() for r in v['roles'] if r['tier'] == k)}")

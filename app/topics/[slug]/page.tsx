@@ -4,6 +4,7 @@ import { BrandPage } from "@/components/Chrome";
 import { ChartCard } from "@/components/AnalysisCharts";
 import { SETS, setFor } from "@/lib/analysisData";
 import { REGIONAL, lensFor, withLabel } from "@/lib/companyPages";
+import GreenJobsTopic, { GJ_QUESTION, GJ_SECTIONS } from "@/components/GreenJobsTopic";
 
 type P = { params: Promise<{ slug: string }> };
 export function generateStaticParams() { return SETS.map((s) => ({ slug: s.slug })); }
@@ -18,12 +19,14 @@ export default async function TopicPage({ params }: P) {
   const seen = new Set<string>(); const compare = all.flatMap((a) => a.charts).filter((c) => c.id.startsWith("peer_") && !seen.has(c.id) && seen.add(c.id)).map(withLabel)
     .map((c) => ({ ...c, lenses: Object.fromEntries(Object.entries(c.lenses).map(([k, l]) => [k, { reading: l.reading?.includes(":") ? undefined : l.reading }])) }));
   const regions = slug === "workers-green-jobs" ? REGIONAL.districts.filter((d) => d.share != null).slice(0, 25) : [];
-  const sections = [compare.length ? ["compare", "Compare companies"] : null, regions.length ? ["regions", "Coal regions"] : null, ["coverage", "Coverage"], ["definitions", "Definitions"]].filter(Boolean) as string[][];
+  const gj = slug === "workers-green-jobs";
+  const sections = gj ? [...GJ_SECTIONS, ["regions", "Coal regions"], ["coverage", "Coverage"], ["definitions", "Definitions"]] : [compare.length ? ["compare", "Compare companies"] : null, regions.length ? ["regions", "Coal regions"] : null, ["coverage", "Coverage"], ["definitions", "Definitions"]].filter(Boolean) as string[][];
   return (
-    <BrandPage active="Topics" wide kicker={<><Link href="/topics/">Topics</Link> / {set.industry}</>} title={set.name}
+    <BrandPage active="Topics" wide kicker={<><Link href="/topics/">Topics</Link> / {set.industry}</>} title={set.name} lede={gj ? GJ_QUESTION : undefined}
       meta={<>{all.length} {set.subject === "bank" ? "banks" : "companies"}<br /><b>Not reviewed</b></>}>
       <nav className="an-switch" aria-label="Topic sections">{sections.map(([k, n]) => <a key={k} href={`#${k}`}>{n}</a>)}</nav>
-      {compare.length > 0 && <section id="compare">
+      {gj && <GreenJobsTopic compare={compare} />}
+      {!gj && compare.length > 0 && <section id="compare">
         <h3 className="ds-h">Compare companies</h3>
         <p className="ds-note" style={{ marginTop: -6 }}>One bar per company whose report prints the figure; companies that do not print it are listed under each chart, never shown as zero.</p>
         <div className="an-charts">{compare.map((c) => <ChartCard key={c.id} c={c} lensKey={lensFor(c)} />)}</div>

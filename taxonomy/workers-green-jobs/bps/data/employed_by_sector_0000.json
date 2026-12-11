@@ -1,0 +1,950 @@
+{
+ "2025": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 125,
+    "label": "2025"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790125254": 41609136,
+   "124790125255": 41247117,
+   "224790125254": 1644392,
+   "224790125255": 1728814,
+   "324790125254": 19602200,
+   "324790125255": 20308685,
+   "424790125254": 358781,
+   "424790125255": 363987,
+   "524790125254": 626518,
+   "524790125255": 596565,
+   "624790125254": 8700181,
+   "624790125255": 9543258,
+   "724790125254": 28073467,
+   "724790125255": 27452952,
+   "824790125254": 6167623,
+   "824790125255": 6270920,
+   "924790125254": 11479960,
+   "924790125255": 11692579,
+   "1024790125254": 1248445,
+   "1024790125255": 1064357,
+   "1124790125254": 1659648,
+   "1124790125255": 1650077,
+   "1224790125254": 498473,
+   "1224790125255": 509154,
+   "1324790125254": 2532979,
+   "1324790125255": 2581616,
+   "1424790125254": 5323636,
+   "1424790125255": 5130470,
+   "1524790125254": 7348363,
+   "1524790125255": 7413725,
+   "1624790125254": 2507242,
+   "1624790125255": 2458567,
+   "1724790125254": 6390136,
+   "1724790125255": 6529421,
+   "1824790125254": 145771180,
+   "1824790125255": 146542264
+  },
+  "related": null
+ },
+ "2024": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 124,
+    "label": "2024"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790124254": 40720959,
+   "124790124255": 40757151,
+   "224790124254": 1702556,
+   "224790124255": 1733523,
+   "324790124254": 18880391,
+   "324790124255": 20010758,
+   "424790124254": 360997,
+   "424790124255": 355280,
+   "524790124254": 575441,
+   "524790124255": 556713,
+   "624790124254": 8645266,
+   "624790124255": 9470763,
+   "724790124254": 27085695,
+   "724790124255": 27328692,
+   "824790124254": 5900351,
+   "824790124255": 6199637,
+   "924790124254": 11108827,
+   "924790124255": 11270801,
+   "1024790124254": 1230780,
+   "1024790124255": 1026529,
+   "1124790124254": 1638487,
+   "1124790124255": 1711261,
+   "1224790124254": 479902,
+   "1224790124255": 559307,
+   "1324790124254": 2214743,
+   "1324790124255": 2445403,
+   "1424790124254": 5465768,
+   "1424790124255": 5093430,
+   "1524790124254": 7259205,
+   "1524790124255": 7158071,
+   "1624790124254": 2497559,
+   "1624790124255": 2374984,
+   "1724790124254": 6412119,
+   "1724790124255": 6589701,
+   "1824790124254": 142179046,
+   "1824790124255": 144642004
+  },
+  "related": null
+ },
+ "2023": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 123,
+    "label": "2023"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790123254": 40694572,
+   "124790123255": 39451238,
+   "224790123254": 1696911,
+   "224790123255": 1662488,
+   "324790123254": 18829997,
+   "324790123255": 19343332,
+   "424790123254": 357148,
+   "424790123255": 322629,
+   "524790123254": 568604,
+   "524790123255": 493076,
+   "624790123254": 8605748,
+   "624790123255": 9251821,
+   "724790123254": 2623881,
+   "724790123255": 26552658,
+   "824790123254": 5835171,
+   "824790123255": 6147477,
+   "924790123254": 10146818,
+   "924790123255": 10785255,
+   "1024790123254": 1192482,
+   "1024790123255": 989872,
+   "1124790123254": 1600153,
+   "1124790123255": 1637167,
+   "1224790123254": 477275,
+   "1224790123255": 481752,
+   "1324790123254": 2057271,
+   "1324790123255": 2331434,
+   "1424790123254": 4715229,
+   "1424790123255": 4880331,
+   "1524790123254": 673607,
+   "1524790123255": 6921209,
+   "1624790123254": 2476565,
+   "1624790123255": 2210722,
+   "1724790123254": 6403675,
+   "1724790123255": 6389916,
+   "1824790123254": 138632511,
+   "1824790123255": 139852377
+  },
+  "related": null
+ },
+ "2022": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 122,
+    "label": "2022"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790122254": 40635997,
+   "124790122255": 38703996,
+   "224790122254": 1587978,
+   "224790122255": 1530157,
+   "324790122254": 18671926,
+   "324790122255": 19172397,
+   "424790122254": 309484,
+   "424790122255": 311124,
+   "524790122254": 534247,
+   "524790122255": 511150,
+   "624790122254": 8188425,
+   "624790122255": 8481349,
+   "724790122254": 25800553,
+   "724790122255": 26193890,
+   "824790122254": 5710510,
+   "824790122255": 5805308,
+   "924790122254": 9635433,
+   "924790122255": 9607709,
+   "1024790122254": 1097558,
+   "1024790122255": 1009091,
+   "1124790122254": 1512007,
+   "1124790122255": 1626460,
+   "1224790122254": 450519,
+   "1224790122255": 450007,
+   "1324790122254": 1940203,
+   "1324790122255": 2237712,
+   "1424790122254": 4633405,
+   "1424790122255": 4875999,
+   "1524790122254": 6626638,
+   "1524790122255": 6512249,
+   "1624790122254": 2384745,
+   "1624790122255": 2234153,
+   "1724790122254": 5892267,
+   "1724790122255": 6033962,
+   "1824790122254": 135611895,
+   "1824790122255": 135296713
+  },
+  "related": null
+ },
+ "2021": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 121,
+    "label": "2021"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790121254": 38777600,
+   "124790121255": 37130676,
+   "224790121254": 1348217,
+   "224790121255": 1443422,
+   "324790121254": 17823568,
+   "324790121255": 18694463,
+   "424790121254": 274622,
+   "424790121255": 284518,
+   "524790121254": 498535,
+   "524790121255": 562726,
+   "624790121254": 7929651,
+   "624790121255": 8293769,
+   "724790121254": 25161613,
+   "724790121255": 25736110,
+   "824790121254": 5307649,
+   "824790121255": 5443654,
+   "924790121254": 9167542,
+   "924790121255": 9180340,
+   "1024790121254": 1083471,
+   "1024790121255": 998199,
+   "1124790121254": 1513576,
+   "1124790121255": 1597805,
+   "1224790121254": 471378,
+   "1224790121255": 355955,
+   "1324790121254": 1891659,
+   "1324790121255": 2017071,
+   "1424790121254": 4657639,
+   "1424790121255": 4848980,
+   "1524790121254": 6493179,
+   "1524790121255": 6491628,
+   "1624790121254": 2307668,
+   "1624790121255": 2197328,
+   "1724790121254": 6356738,
+   "1724790121255": 5773879,
+   "1824790121254": 131064305,
+   "1824790121255": 131050523
+  },
+  "related": null
+ },
+ "2020": {
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2026-07-14 14:14:37",
+  "subject": [
+   {
+    "val": 520,
+    "label": "Tenaga Kerja"
+   }
+  ],
+  "var": [
+   {
+    "val": 2479,
+    "label": "Penduduk 15 Tahun Ke Atas yang Bekerja menurut Lapangan Usaha",
+    "unit": "Orang",
+    "subj": "Tenaga Kerja",
+    "def": "Sumber: Survei Angkatan Kerja Nasional (Sakernas)",
+    "decimal": 0,
+    "note": ""
+   }
+  ],
+  "turvar": [
+   {
+    "val": "0",
+    "label": "Tidak ada"
+   }
+  ],
+  "labelvervar": "Lapangan Pekerjaan Utama - Tenaga Kerja",
+  "vervar": [
+   {
+    "val": 1,
+    "label": "Pertanian, Kehutanan, dan Perikanan"
+   },
+   {
+    "val": 2,
+    "label": "Pertambangan dan Penggalian"
+   },
+   {
+    "val": 3,
+    "label": "Industri Pengolahan"
+   },
+   {
+    "val": 4,
+    "label": "Pengadaan Listrik dan Gas"
+   },
+   {
+    "val": 5,
+    "label": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang"
+   },
+   {
+    "val": 6,
+    "label": "Konstruksi"
+   },
+   {
+    "val": 7,
+    "label": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor"
+   },
+   {
+    "val": 8,
+    "label": "Transportasi dan Pergudangan"
+   },
+   {
+    "val": 9,
+    "label": "Penyediaan Akomodasi dan Makan Minum"
+   },
+   {
+    "val": 10,
+    "label": "Informasi dan Komunikasi"
+   },
+   {
+    "val": 11,
+    "label": "Jasa Keuangan dan Asuransi"
+   },
+   {
+    "val": 12,
+    "label": "Real Estat"
+   },
+   {
+    "val": 13,
+    "label": "Jasa Perusahaan"
+   },
+   {
+    "val": 14,
+    "label": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib"
+   },
+   {
+    "val": 15,
+    "label": "Jasa Pendidikan"
+   },
+   {
+    "val": 16,
+    "label": "Jasa Kesehatan dan Kegiatan Sosial"
+   },
+   {
+    "val": 17,
+    "label": "Jasa Lainnya"
+   },
+   {
+    "val": 18,
+    "label": "Total"
+   }
+  ],
+  "tahun": [
+   {
+    "val": 120,
+    "label": "2020"
+   }
+  ],
+  "turtahun": [
+   {
+    "val": 254,
+    "label": "Februari "
+   },
+   {
+    "val": 255,
+    "label": "Agustus"
+   }
+  ],
+  "datacontent": {
+   "124790120254": 38956801,
+   "124790120255": 38224371,
+   "224790120254": 1342568,
+   "224790120255": 1352236,
+   "324790120254": 18709441,
+   "324790120255": 17482849,
+   "424790120254": 343830,
+   "424790120255": 303551,
+   "524790120254": 463359,
+   "524790120255": 490984,
+   "624790120254": 8116426,
+   "624790120255": 8066497,
+   "724790120254": 24773768,
+   "724790120255": 24702695,
+   "824790120254": 5509153,
+   "824790120255": 5591941,
+   "924790120254": 9059188,
+   "924790120255": 8543794,
+   "1024790120254": 962935,
+   "1024790120255": 933273,
+   "1124790120254": 1819735,
+   "1124790120255": 1557927,
+   "1224790120254": 426483,
+   "1224790120255": 393665,
+   "1324790120254": 1824699,
+   "1324790120255": 1796755,
+   "1424790120254": 5435306,
+   "1424790120255": 4569946,
+   "1524790120254": 7110557,
+   "1524790120255": 6028610,
+   "1624790120254": 2219080,
+   "1624790120255": 2005522,
+   "1724790120254": 6219537,
+   "1724790120255": 6409568,
+   "1824790120254": 133292866,
+   "1824790120255": 128454184
+  },
+  "related": null
+ }
+}

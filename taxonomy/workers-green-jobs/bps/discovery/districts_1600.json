@@ -1,87 +1,137 @@
 [
  {
-  "domain_id": "1601",
-  "domain_name": "Ogan Komering Ulu",
-  "domain_url": "https://okukab.bps.go.id"
+  "domain_id": "3201",
+  "domain_name": "Bogor",
+  "domain_url": "https://bogorkab.bps.go.id"
  },
  {
-  "domain_id": "1602",
-  "domain_name": "Ogan Komering Ilir",
-  "domain_url": "https://okikab.bps.go.id"
+  "domain_id": "3202",
+  "domain_name": "Sukabumi",
+  "domain_url": "https://sukabumikab.bps.go.id"
  },
  {
-  "domain_id": "1603",
-  "domain_name": "Muara Enim",
-  "domain_url": "https://muaraenimkab.bps.go.id"
+  "domain_id": "3203",
+  "domain_name": "Cianjur",
+  "domain_url": "https://cianjurkab.bps.go.id"
  },
  {
-  "domain_id": "1604",
-  "domain_name": "Lahat",
-  "domain_url": "https://lahatkab.bps.go.id"
+  "domain_id": "3204",
+  "domain_name": "Bandung",
+  "domain_url": "https://bandungkab.bps.go.id"
  },
  {
-  "domain_id": "1605",
-  "domain_name": "Musi Rawas",
-  "domain_url": "https://musirawaskab.bps.go.id"
+  "domain_id": "3205",
+  "domain_name": "Garut",
+  "domain_url": "https://garutkab.bps.go.id"
  },
  {
-  "domain_id": "1606",
-  "domain_name": "Musi Banyuasin",
-  "domain_url": "https://musibanyuasinkab.bps.go.id"
+  "domain_id": "3206",
+  "domain_name": "Tasikmalaya",
+  "domain_url": "https://tasikmalayakab.bps.go.id"
  },
  {
-  "domain_id": "1607",
-  "domain_name": "Banyu Asin",
-  "domain_url": "https://banyuasinkab.bps.go.id"
+  "domain_id": "3207",
+  "domain_name": "Ciamis",
+  "domain_url": "https://ciamiskab.bps.go.id"
  },
  {
-  "domain_id": "1608",
-  "domain_name": "Ogan Komering Ulu Selatan",
-  "domain_url": "https://okuselatankab.bps.go.id"
+  "domain_id": "3208",
+  "domain_name": "Kuningan",
+  "domain_url": "https://kuningankab.bps.go.id"
  },
  {
-  "domain_id": "1609",
-  "domain_name": "Ogan Komering Ulu Timur",
-  "domain_url": "https://okutimurkab.bps.go.id"
+  "domain_id": "3209",
+  "domain_name": "Cirebon",
+  "domain_url": "https://cirebonkab.bps.go.id"
  },
  {
-  "domain_id": "1610",
-  "domain_name": "Ogan Ilir",
-  "domain_url": "https://oganilirkab.bps.go.id"
+  "domain_id": "3210",
+  "domain_name": "Majalengka",
+  "domain_url": "https://majalengkakab.bps.go.id"
  },
  {
-  "domain_id": "1611",
-  "domain_name": "Empat Lawang",
-  "domain_url": "https://empatlawangkab.bps.go.id"
+  "domain_id": "3211",
+  "domain_name": "Sumedang",
+  "domain_url": "https://sumedangkab.bps.go.id"
  },
  {
-  "domain_id": "1612",
-  "domain_name": "Penukal Abab Lematang Ilir",
-  "domain_url": "https://palikab.bps.go.id"
+  "domain_id": "3212",
+  "domain_name": "Indramayu",
+  "domain_url": "https://indramayukab.bps.go.id"
  },
  {
-  "domain_id": "1613",
-  "domain_name": "Musi Rawas Utara",
-  "domain_url": "https://muratarakab.bps.go.id"
+  "domain_id": "3213",
+  "domain_name": "Subang",
+  "domain_url": "https://subangkab.bps.go.id"
  },
  {
-  "domain_id": "1671",
-  "domain_name": "Palembang",
-  "domain_url": "https://palembangkota.bps.go.id"
+  "domain_id": "3214",
+  "domain_name": "Purwakarta",
+  "domain_url": "https://purwakartakab.bps.go.id"
  },
  {
-  "domain_id": "1672",
-  "domain_name": "Prabumulih",
-  "domain_url": "https://prabumulihkota.bps.go.id"
+  "domain_id": "3215",
+  "domain_name": "Karawang",
+  "domain_url": "https://karawangkab.bps.go.id"
  },
  {
-  "domain_id": "1673",
-  "domain_name": "Pagar Alam",
-  "domain_url": "https://pagaralamkota.bps.go.id"
+  "domain_id": "3216",
+  "domain_name": "Bekasi",
+  "domain_url": "https://bekasikab.bps.go.id"
  },
  {
-  "domain_id": "1674",
-  "domain_name": "Lubuklinggau",
-  "domain_url": "https://lubuklinggaukota.bps.go.id"
+  "domain_id": "3217",
+  "domain_name": "Bandung Barat",
+  "domain_url": "https://bandungbaratkab.bps.go.id"
+ },
+ {
+  "domain_id": "3218",
+  "domain_name": "Pangandaran",
+  "domain_url": "https://pangandarankab.bps.go.id"
+ },
+ {
+  "domain_id": "3271",
+  "domain_name": "Bogor",
+  "domain_url": "https://bogorkota.bps.go.id"
+ },
+ {
+  "domain_id": "3272",
+  "domain_name": "Sukabumi",
+  "domain_url": "https://sukabumikota.bps.go.id"
+ },
+ {
+  "domain_id": "3273",
+  "domain_name": "Bandung",
+  "domain_url": "https://bandungkota.bps.go.id"
+ },
+ {
+  "domain_id": "3274",
+  "domain_name": "Cirebon",
+  "domain_url": "https://cirebonkota.bps.go.id"
+ },
+ {
+  "domain_id": "3275",
+  "domain_name": "Bekasi",
+  "domain_url": "https://bekasikota.bps.go.id"
+ },
+ {
+  "domain_id": "3276",
+  "domain_name": "Depok",
+  "domain_url": "https://depokkota.bps.go.id"
+ },
+ {
+  "domain_id": "3277",
+  "domain_name": "Cimahi",
+  "domain_url": "https://cimahikota.bps.go.id"
+ },
+ {
+  "domain_id": "3278",
+  "domain_name": "Tasikmalaya",
+  "domain_url": "https://tasikmalayakota.bps.go.id"
+ },
+ {
+  "domain_id": "3279",
+  "domain_name": "Banjar",
+  "domain_url": "https://banjarkota.bps.go.id"
  }
 ]

@@ -1,27 +1,67 @@
 [
  {
-  "domain_id": "6501",
-  "domain_name": "Malinau",
-  "domain_url": "https://malinaukab.bps.go.id"
+  "domain_id": "6301",
+  "domain_name": "Tanah Laut",
+  "domain_url": "https://tanahlautkab.bps.go.id"
  },
  {
-  "domain_id": "6502",
-  "domain_name": "Bulungan",
-  "domain_url": "https://bulungankab.bps.go.id"
+  "domain_id": "6302",
+  "domain_name": "Kota Baru",
+  "domain_url": "https://kotabarukab.bps.go.id"
  },
  {
-  "domain_id": "6503",
-  "domain_name": "Tana Tidung",
-  "domain_url": "https://tanatidungkab.bps.go.id"
+  "domain_id": "6303",
+  "domain_name": "Banjar",
+  "domain_url": "https://banjarkab.bps.go.id"
  },
  {
-  "domain_id": "6504",
-  "domain_name": "Nunukan",
-  "domain_url": "https://nunukankab.bps.go.id"
+  "domain_id": "6304",
+  "domain_name": "Barito Kuala",
+  "domain_url": "https://baritokualakab.bps.go.id"
  },
  {
-  "domain_id": "6571",
-  "domain_name": "Tarakan",
-  "domain_url": "https://tarakankota.bps.go.id"
+  "domain_id": "6305",
+  "domain_name": "Tapin",
+  "domain_url": "https://tapinkab.bps.go.id"
+ },
+ {
+  "domain_id": "6306",
+  "domain_name": "Hulu Sungai Selatan",
+  "domain_url": "https://hulusungaiselatankab.bps.go.id"
+ },
+ {
+  "domain_id": "6307",
+  "domain_name": "Hulu Sungai Tengah",
+  "domain_url": "https://hulusungaitengahkab.bps.go.id"
+ },
+ {
+  "domain_id": "6308",
+  "domain_name": "Hulu Sungai Utara",
+  "domain_url": "https://hulusungaiutarakab.bps.go.id"
+ },
+ {
+  "domain_id": "6309",
+  "domain_name": "Tabalong",
+  "domain_url": "https://tabalongkab.bps.go.id"
+ },
+ {
+  "domain_id": "6310",
+  "domain_name": "Tanah Bumbu",
+  "domain_url": "https://tanahbumbukab.bps.go.id"
+ },
+ {
+  "domain_id": "6311",
+  "domain_name": "Balangan",
+  "domain_url": "https://balangankab.bps.go.id"
+ },
+ {
+  "domain_id": "6371",
+  "domain_name": "Banjarmasin",
+  "domain_url": "https://banjarmasinkota.bps.go.id"
+ },
+ {
+  "domain_id": "6372",
+  "domain_name": "Banjar Baru",
+  "domain_url": "https://banjarbarukota.bps.go.id"
  }
 ]

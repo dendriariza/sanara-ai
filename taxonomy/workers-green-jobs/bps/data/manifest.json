@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-11",
  "files": [
   {
    "file": "employed_by_district_sector_0000.json",
@@ -84,6 +84,50 @@
     "2024",
     "2025",
     "2026"
+   ]
+  },
+  {
+   "file": "employed_by_sector_education_0000.json",
+   "var_id": 1971,
+   "domain": "0000",
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "file": "employed_by_hours_sector_0000.json",
+   "var_id": 2337,
+   "domain": "0000",
+   "years": [
+    "2025"
+   ]
+  },
+  {
+   "file": "employed_by_sector_0000.json",
+   "var_id": 2479,
+   "domain": "0000",
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "file": "wage_by_province_sector_0000.json",
+   "var_id": 2475,
+   "domain": "0000",
+   "years": [
+    "2024",
+    "2025"
    ]
   }
  ]

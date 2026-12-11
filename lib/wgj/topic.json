@@ -1,0 +1,3856 @@
+{
+ "updated": "2026-12-10",
+ "question": "Is green work in Indonesian coal companies growing into a transition, and can the workers and districts that depend on coal follow it?",
+ "reports": 66,
+ "order": [
+  "PLN",
+  "PTRO",
+  "PTBA",
+  "ADMR",
+  "GEMS",
+  "ITMG",
+  "AADI",
+  "CUAN",
+  "HRUM",
+  "BYAN",
+  "MBAP",
+  "UNTR",
+  "ADRO",
+  "DSSA",
+  "INDY",
+  "KKGI",
+  "BUMI",
+  "MYOH",
+  "SMMT",
+  "DOID"
+ ],
+ "layers": [
+  {
+   "key": "required",
+   "name": "Required by regulation",
+   "groups": [
+    "Pollution-control officers",
+    "Energy manager and auditor",
+    "Sustainable-finance officer"
+   ]
+  },
+  {
+   "key": "operations",
+   "name": "Green operations",
+   "groups": [
+    "Environmental management",
+    "Reclamation and land",
+    "Water and waste"
+   ]
+  },
+  {
+   "key": "transition",
+   "name": "Transition",
+   "groups": [
+    "Decarbonisation and carbon",
+    "Renewables and storage",
+    "Green industry",
+    "Reskilling"
+   ]
+  },
+  {
+   "key": "governance",
+   "name": "Governance and reporting",
+   "groups": [
+    "ESG and sustainability units"
+   ]
+  }
+ ],
+ "basis": {
+  "Pollution-control officers": "Environment rules require certified persons in charge of water and air pollution control and hazardous waste (PPPA, POPAL, PPPU, POIPPU, PLB3).",
+  "Energy manager and auditor": "Government Regulation 33/2023 on energy conservation (replacing 70/2009): large energy users must appoint an energy manager and have energy audits done.",
+  "Sustainable-finance officer": "OJK sustainable-finance rules (POJK 51/2017): the report names the person responsible for implementing sustainable finance."
+ },
+ "findings": [
+  "19 of 20 companies name green roles in their latest report, 130 roles in all. 76% are posts a regulation requires or environmental work a mine does to operate; 22% are ESG and sustainability units; 2% are transition roles.",
+  "2 of 20 companies name a transition role (PLN, PTRO): 2 roles in all.",
+  "Among the 12 companies with a report for every year from 2022 to 2025, named roles went from 41 to 78; transition roles went from 3 to 1.",
+  "The latest reports write about renewable energy on 511 pages and name 2 transition roles.",
+  "0 of 18 companies use the words green jobs or green skills, and 0 print a number of green workers. 3 report reskilling or just transition for their workers.",
+  "In the five coal provinces, mining and quarrying jobs went from 354,611 to 519,704 between 2021 and 2025 (BPS). Electricity, gas, water and waste together went from 59,826 to 62,786: one job for every 8 in mining.",
+  "Mining is the best-paid of the sectors compared in 5 of 5 coal provinces (BPS, 2025): on average 28% above electricity and gas, the sector renewable jobs sit in. For most mine workers a move out of coal is a pay cut.",
+  "Mines whose licence or contract ends by 2035 employ about 43,459 workers at these companies (GEM). None of those companies names a transition role in its latest report; the ones that report reskilling or just transition account for 10% of those workers."
+ ],
+ "companies": {
+  "AADI": {
+   "name": "Adaro Andalan Indonesia",
+   "year": 2025,
+   "layers": {
+    "required": 4,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 3,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 1,
+    "Reclamation and land": 0,
+    "Water and waste": 1,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "manajer energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      64
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy auditor",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      64
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy managers",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      64
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      173
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environment department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 2,
+     "pages": [
+      56
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "waste management. adaro personnel",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 1,
+     "pages": [
+      61
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg department",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 6,
+     "pages": [
+      33,
+      67
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 17,
+    "greenIndustry": 12,
+    "label": 0,
+    "transitionWorkforce": 4
+   }
+  },
+  "ADMR": {
+   "name": "Alamtri Minerals Indonesia",
+   "year": 2025,
+   "layers": {
+    "required": 8,
+    "operations": 6,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 3,
+    "Energy manager and auditor": 4,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 4,
+    "Reclamation and land": 2,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [
+    {
+     "role": "manajer energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      113,
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy auditor",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      113,
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "personnel in energy management",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      113
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy managers",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      113
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab pengendalian pencemaran",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 2,
+     "pages": [
+      155
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab pengendalian pencemaran udara",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      155
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab pengendalian pencemaran air",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      155
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      235
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environment division",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 2,
+     "pages": [
+      80,
+      103
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "department and the environmental department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      165
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "department. both departemen lingkungan",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      165
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "personel k3lh",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      167
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "reclamation & rehab section",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      103
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "reclamation engineer",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      103
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 8,
+    "greenIndustry": 12,
+    "label": 0,
+    "transitionWorkforce": 7
+   }
+  },
+  "ADRO": {
+   "name": "Alamtri Resources Indonesia",
+   "year": 2025,
+   "layers": {
+    "required": 3,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 2,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "energy managers",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      123
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "manajer energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 2,
+     "pages": [
+      123
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      267
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg department",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      32
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 31,
+    "greenIndustry": 14,
+    "label": 0,
+    "transitionWorkforce": 11
+   }
+  },
+  "BUMI": {
+   "name": "BUMI",
+   "year": 2025,
+   "layers": {
+    "required": 0,
+    "operations": 1,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 0,
+    "Environmental management": 1,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "environmental supervisor",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      109
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      202
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 8,
+    "greenIndustry": 23,
+    "label": 0,
+    "transitionWorkforce": 7
+   }
+  },
+  "BYAN": {
+   "name": "Bayan Resources",
+   "year": 2025,
+   "layers": {
+    "required": 5,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 4,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "energy manager",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      94
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "manajer energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      94
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy managers",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      94
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "managers and energy auditors",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      94
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 2,
+     "pages": [
+      3,
+      150
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability reporting specialist",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      145
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 19,
+    "greenIndustry": 9,
+    "label": 0,
+    "transitionWorkforce": 4
+   }
+  },
+  "CUAN": {
+   "name": "Petrindo Jaya Kreasi",
+   "year": 2025,
+   "layers": {
+    "required": 7,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 6,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [
+    {
+     "role": "person in charge of water pollution control",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 2,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab pengendalian pencemaran",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 2,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "person in charge of air pollution control",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 2,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab operasional pengolahan air",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "person in charge of waste water",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab operasional pengolahan",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      52
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      84
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 10,
+    "greenIndustry": 15,
+    "label": 0,
+    "transitionWorkforce": 8
+   }
+  },
+  "DOID": {
+   "name": "BUMA Internasional Grup (Delta Dunia Makmur)",
+   "year": 2024,
+   "layers": {
+    "required": 0,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 0,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 9,
+    "greenIndustry": 13,
+    "label": 0,
+    "transitionWorkforce": 7
+   }
+  },
+  "DSSA": {
+   "name": "Dian Swastatika Sentosa",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 2,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 2,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 2,
+     "pages": [
+      424
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "auditor iso 14001",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      414
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "iso 14001:2015 lead auditors",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      414
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 74,
+    "greenIndustry": 30,
+    "label": 0,
+    "transitionWorkforce": 31
+   }
+  },
+  "GEMS": {
+   "name": "Golden Energy Mines",
+   "year": 2025,
+   "layers": {
+    "required": 7,
+    "operations": 3,
+    "transition": 0,
+    "governance": 4
+   },
+   "groups": {
+    "Pollution-control officers": 4,
+    "Energy manager and auditor": 2,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 3,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 4
+   },
+   "roles": [
+    {
+     "role": "auditor energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      224
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy auditor",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      224
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "officer (pppu",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 2,
+     "pages": [
+      223
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab pengendalian limbah b3",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      109
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "person in charge of hazardous waste",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      109
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "water pollution control officer",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      223
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "person in charge of sustainable finance",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      382
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "auditor iso 14001",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 3,
+     "pages": [
+      109,
+      224
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "pengawas lingkungan",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 2,
+     "pages": [
+      109
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "iso 14001 lead auditors",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      109
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 7,
+     "pages": [
+      6,
+      74,
+      300,
+      317
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "head of sustainability",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      75
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "departemen between the sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      300
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "specialists and certified sustainability reporting",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      326
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 27,
+    "greenIndustry": 25,
+    "label": 0,
+    "transitionWorkforce": 20
+   }
+  },
+  "HRUM": {
+   "name": "Harum Energy",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 3,
+    "transition": 0,
+    "governance": 3
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 3,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 3
+   },
+   "roles": [
+    {
+     "role": "person in charge of sustainable finance",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 2,
+     "pages": [
+      141
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "divisi water & waste management",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 2,
+     "pages": [
+      117
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "divisi, yakni divisi water & waste management",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 1,
+     "pages": [
+      117
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "waste management division",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 1,
+     "pages": [
+      117
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "divisi keberlanjutan",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 10,
+     "pages": [
+      58,
+      59,
+      60,
+      61
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability officer",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 2,
+     "pages": [
+      60
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability officers",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 2,
+     "pages": [
+      60
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 16,
+    "greenIndustry": 50,
+    "label": 0,
+    "transitionWorkforce": 20
+   }
+  },
+  "INDY": {
+   "name": "Indika Energy",
+   "year": 2025,
+   "layers": {
+    "required": 0,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 0,
+    "Environmental management": 2,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "personnel, focusing on proper",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      85
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environmental management system (ems) lead auditor",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      155
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg analyst",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      57
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 31,
+    "greenIndustry": 43,
+    "label": 0,
+    "transitionWorkforce": 27
+   }
+  },
+  "ITMG": {
+   "name": "Indo Tambangraya Megah",
+   "year": 2025,
+   "layers": {
+    "required": 8,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 4,
+    "Energy manager and auditor": 3,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 2,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "efisiensi energi bagi karyawan, yaitu pelatihan auditor",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      49
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "auditor energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      49
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "energy auditor",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      49
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "officer (popal",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab operasional pengolahan air",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "wastewater treatment operational officer",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab operasional pengolahan",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      175
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "pengawas lingkungan",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 2,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "pengelolaan lingkungan, yang dijalankan oleh departemen",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      46
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "head of sustainability",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      130
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 24,
+    "greenIndustry": 26,
+    "label": 0,
+    "transitionWorkforce": 23
+   }
+  },
+  "KKGI": {
+   "name": "Resource Alam Indonesia",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 1,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      114
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "reklamasi dan the following section",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      101
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab utama pelaporan keberlanjutan",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      40
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 14,
+    "greenIndustry": 13,
+    "label": 0,
+    "transitionWorkforce": 4
+   }
+  },
+  "MBAP": {
+   "name": "Mitrabara Adiperdana",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 5,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 4,
+    "Reclamation and land": 1,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      174
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "propernas. departemen",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      94
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environment departments",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      113
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environment department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      117
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environmental department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      119
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "post-mining department",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      108
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 25,
+    "greenIndustry": 18,
+    "label": 0,
+    "transitionWorkforce": 9
+   }
+  },
+  "MYOH": {
+   "name": "Samindo Resources",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "sustainable finance implementation officer",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 4,
+     "pages": [
+      3,
+      40,
+      87
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability officers",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 2,
+     "pages": [
+      42
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 8,
+    "greenIndustry": 4,
+    "label": 0,
+    "transitionWorkforce": 6
+   }
+  },
+  "PLN": {
+   "name": "PLN",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 1,
+    "governance": 3
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 1,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 1,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 3
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      262
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "koordinator | coordinator evp hsse",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      65
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "smart grid koordinator",
+     "layer": "Transition",
+     "group": "Renewables and storage",
+     "mentions": 1,
+     "pages": [
+      65
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability officer",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 3,
+     "pages": [
+      68,
+      131
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      51
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "divisi yang of the sustainability committee",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      64
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 90,
+    "greenIndustry": 31,
+    "label": 1,
+    "transitionWorkforce": 41
+   }
+  },
+  "PTBA": {
+   "name": "Bukit Asam",
+   "year": 2025,
+   "layers": {
+    "required": 8,
+    "operations": 10,
+    "transition": 0,
+    "governance": 6
+   },
+   "groups": {
+    "Pollution-control officers": 4,
+    "Energy manager and auditor": 3,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 4,
+    "Reclamation and land": 4,
+    "Water and waste": 2,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 6
+   },
+   "roles": [
+    {
+     "role": "energy manager",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 6,
+     "pages": [
+      117,
+      118,
+      415
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "auditor energi",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 4,
+     "pages": [
+      118,
+      166,
+      415
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "efisiensi energi, ptba telah manager",
+     "layer": "Required by regulation",
+     "group": "Energy manager and auditor",
+     "mentions": 1,
+     "pages": [
+      166
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "manager (pppa",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 7,
+     "pages": [
+      126,
+      127,
+      426,
+      427
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "manager (pppu",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 4,
+     "pages": [
+      125
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "wastewater management operational supervisor",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 3,
+     "pages": [
+      125,
+      126,
+      127
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "hazardous waste management supervisor",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      127
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      9
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environment division",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 4,
+     "pages": [
+      212,
+      387,
+      389
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environmental management department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 3,
+     "pages": [
+      254,
+      390
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "department head environment department",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      392
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "environmental monitoring staff",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      414
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "biodiversity field coordinator",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      117
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "biodiversity staff",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      118
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "reklamasi yang corporate she division",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      221
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "revegetation technician",
+     "layer": "Green operations",
+     "group": "Reclamation and land",
+     "mentions": 1,
+     "pages": [
+      429
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "3r coordinator",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 1,
+     "pages": [
+      118
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "staff waste management",
+     "layer": "Green operations",
+     "group": "Water and waste",
+     "mentions": 1,
+     "pages": [
+      118
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 18,
+     "pages": [
+      117,
+      182,
+      311,
+      387,
+      389,
+      391
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability reporting specialist",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 3,
+     "pages": [
+      125,
+      414,
+      426
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "division head sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      44
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "head yang bertanggung sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      311
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "division, led by the sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      311
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg committee coordinates with relevant division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      388
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 43,
+    "greenIndustry": 49,
+    "label": 0,
+    "transitionWorkforce": 29
+   }
+  },
+  "PTRO": {
+   "name": "Petrosea",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 0,
+    "transition": 1,
+    "governance": 1
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 1,
+    "ESG and sustainability units": 1
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      130
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "teknisi alat berat (upskilling",
+     "layer": "Transition",
+     "group": "Reskilling",
+     "mentions": 1,
+     "pages": [
+      72
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg department",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 2,
+     "pages": [
+      103
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 10,
+    "greenIndustry": 19,
+    "label": 0,
+    "transitionWorkforce": 8
+   }
+  },
+  "SMMT": {
+   "name": "Golden Eagle Energy",
+   "year": 2025,
+   "layers": {
+    "required": 2,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "groups": {
+    "Pollution-control officers": 1,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 0,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 0
+   },
+   "roles": [
+    {
+     "role": "plb3 (penanggung jawab",
+     "layer": "Required by regulation",
+     "group": "Pollution-control officers",
+     "mentions": 1,
+     "pages": [
+      187
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      213
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 7,
+    "greenIndustry": 6,
+    "label": 0,
+    "transitionWorkforce": 7
+   }
+  },
+  "UNTR": {
+   "name": "United Tractors",
+   "year": 2025,
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 0,
+    "governance": 4
+   },
+   "groups": {
+    "Pollution-control officers": 0,
+    "Energy manager and auditor": 0,
+    "Sustainable-finance officer": 1,
+    "Environmental management": 1,
+    "Reclamation and land": 0,
+    "Water and waste": 0,
+    "Decarbonisation and carbon": 0,
+    "Renewables and storage": 0,
+    "Green industry": 0,
+    "Reskilling": 0,
+    "ESG and sustainability units": 4
+   },
+   "roles": [
+    {
+     "role": "penanggung jawab penerapan keuangan berkelanjutan",
+     "layer": "Required by regulation",
+     "group": "Sustainable-finance officer",
+     "mentions": 1,
+     "pages": [
+      279
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "departemen teknik lingkungan",
+     "layer": "Green operations",
+     "group": "Environmental management",
+     "mentions": 1,
+     "pages": [
+      17
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 7,
+     "pages": [
+      105,
+      106,
+      150,
+      161
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "division bertugas sustainability division",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      105
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "department untuk sustainability department",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      150
+     ],
+     "reviewed": true
+    },
+    {
+     "role": "esg manager",
+     "layer": "Governance and reporting",
+     "group": "ESG and sustainability units",
+     "mentions": 1,
+     "pages": [
+      248
+     ],
+     "reviewed": true
+    }
+   ],
+   "unreviewed": 0,
+   "topicPages": {
+    "renewables": 40,
+    "greenIndustry": 36,
+    "label": 0,
+    "transitionWorkforce": 8
+   }
+  }
+ },
+ "trend": {
+  "companies": [
+   "ADMR",
+   "ADRO",
+   "BUMI",
+   "CUAN",
+   "DSSA",
+   "HRUM",
+   "INDY",
+   "KKGI",
+   "MBAP",
+   "MYOH",
+   "PTBA",
+   "PTRO"
+  ],
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "layers": {
+   "required": [
+    20,
+    28,
+    35,
+    32
+   ],
+   "operations": [
+    14,
+    16,
+    32,
+    30
+   ],
+   "transition": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "governance": [
+    4,
+    6,
+    13,
+    15
+   ]
+  },
+  "withTransition": [
+   2,
+   0,
+   1,
+   1
+  ]
+ },
+ "ladder": [
+  {
+   "rung": "Names any green role",
+   "companies": [
+    "AADI",
+    "ADMR",
+    "ADRO",
+    "BUMI",
+    "BYAN",
+    "CUAN",
+    "DSSA",
+    "GEMS",
+    "HRUM",
+    "INDY",
+    "ITMG",
+    "KKGI",
+    "MBAP",
+    "MYOH",
+    "PLN",
+    "PTBA",
+    "PTRO",
+    "SMMT",
+    "UNTR"
+   ],
+   "of": 20,
+   "basis": "screen"
+  },
+  {
+   "rung": "Names a post a regulation requires",
+   "companies": [
+    "AADI",
+    "ADMR",
+    "ADRO",
+    "BYAN",
+    "CUAN",
+    "DSSA",
+    "GEMS",
+    "HRUM",
+    "ITMG",
+    "KKGI",
+    "MBAP",
+    "MYOH",
+    "PLN",
+    "PTBA",
+    "PTRO",
+    "SMMT",
+    "UNTR"
+   ],
+   "of": 20,
+   "basis": "screen"
+  },
+  {
+   "rung": "Names an environmental operations role or unit",
+   "companies": [
+    "AADI",
+    "ADMR",
+    "BUMI",
+    "DSSA",
+    "GEMS",
+    "HRUM",
+    "INDY",
+    "ITMG",
+    "KKGI",
+    "MBAP",
+    "PLN",
+    "PTBA",
+    "UNTR"
+   ],
+   "of": 20,
+   "basis": "screen"
+  },
+  {
+   "rung": "Names an ESG or sustainability unit",
+   "companies": [
+    "AADI",
+    "ADRO",
+    "BUMI",
+    "BYAN",
+    "GEMS",
+    "HRUM",
+    "INDY",
+    "ITMG",
+    "KKGI",
+    "MYOH",
+    "PLN",
+    "PTBA",
+    "PTRO",
+    "UNTR"
+   ],
+   "of": 20,
+   "basis": "screen"
+  },
+  {
+   "rung": "Names a transition role",
+   "companies": [
+    "PLN",
+    "PTRO"
+   ],
+   "of": 20,
+   "basis": "screen"
+  },
+  {
+   "rung": "Reports reskilling or just transition for its workers",
+   "companies": [
+    "DOID",
+    "INDY",
+    "ITMG"
+   ],
+   "of": 18,
+   "basis": "reading"
+  },
+  {
+   "rung": "Uses the words green jobs or green skills",
+   "companies": [],
+   "of": 18,
+   "basis": "reading"
+  },
+  {
+   "rung": "Prints a number of green workers",
+   "companies": [],
+   "of": 18,
+   "basis": "reading"
+  }
+ ],
+ "strategy": [
+  {
+   "ticker": "PLN",
+   "stages": {
+    "says": {
+     "disclosed": 4,
+     "of": 4,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 1,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 90,
+   "reportPages": 277,
+   "transitionRoles": [
+    "smart grid koordinator"
+   ]
+  },
+  {
+   "ticker": "PTRO",
+   "stages": {
+    "says": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 10,
+   "reportPages": 138,
+   "transitionRoles": [
+    "teknisi alat berat (upskilling"
+   ]
+  },
+  {
+   "ticker": "PTBA",
+   "stages": {
+    "says": {
+     "disclosed": 3,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 43,
+   "reportPages": 533,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "ADMR",
+   "stages": {
+    "says": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 8,
+   "reportPages": 255,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "GEMS",
+   "stages": {
+    "says": {
+     "disclosed": 3,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 27,
+   "reportPages": 389,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "ITMG",
+   "stages": {
+    "says": {
+     "disclosed": 5,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 24,
+   "reportPages": 189,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "AADI",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 17,
+   "reportPages": 189,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "CUAN",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 10,
+   "reportPages": 93,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "HRUM",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 16,
+   "reportPages": 159,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "BYAN",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 19,
+   "reportPages": 163,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "MBAP",
+   "stages": {
+    "says": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 25,
+   "reportPages": 191,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "UNTR",
+   "stages": {
+    "says": {
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 2,
+     "of": 7,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 40,
+   "reportPages": 299,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "ADRO",
+   "stages": {
+    "says": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 31,
+   "reportPages": 287,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "DSSA",
+   "stages": {
+    "says": {
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 1,
+     "of": 2,
+     "status": "partial"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 74,
+   "reportPages": 623,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "INDY",
+   "stages": {
+    "says": {
+     "disclosed": 6,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 2,
+     "of": 2,
+     "status": "evidence"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 31,
+   "reportPages": 179,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "KKGI",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 14,
+   "reportPages": 119,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "BUMI",
+   "stages": {
+    "says": {
+     "disclosed": 2,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 0,
+     "of": 4,
+     "status": "none"
+    }
+   },
+   "pagesRenewables": 8,
+   "reportPages": 271,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "MYOH",
+   "stages": {
+    "says": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 0,
+     "of": 7,
+     "status": "none"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 8,
+   "reportPages": 91,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "SMMT",
+   "stages": {
+    "says": {
+     "disclosed": 0,
+     "of": 6,
+     "status": "none"
+    },
+    "funds": {
+     "disclosed": 0,
+     "of": 3,
+     "status": "none"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 6,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 1,
+     "of": 4,
+     "status": "partial"
+    }
+   },
+   "pagesRenewables": 7,
+   "reportPages": 300,
+   "transitionRoles": []
+  },
+  {
+   "ticker": "DOID",
+   "stages": {
+    "says": {
+     "disclosed": 4,
+     "of": 6,
+     "status": "evidence"
+    },
+    "funds": {
+     "disclosed": 1,
+     "of": 3,
+     "status": "partial"
+    },
+    "builds": {
+     "disclosed": 0,
+     "of": 2,
+     "status": "none"
+    },
+    "hires": {
+     "disclosed": 1,
+     "of": 7,
+     "status": "partial"
+    },
+    "trains": {
+     "disclosed": 2,
+     "of": 4,
+     "status": "evidence"
+    }
+   },
+   "pagesRenewables": 9,
+   "reportPages": 233,
+   "transitionRoles": []
+  }
+ ],
+ "methods": [
+  {
+   "esco": "Greening",
+   "worldBank": "Green",
+   "roles": 35,
+   "examples": [
+    "environmental programme coordinator",
+    "environmental technician",
+    "wastewater treatment operator"
+   ]
+  },
+  {
+   "esco": "Greening",
+   "worldBank": "Zero",
+   "roles": 23,
+   "examples": [
+    "waste management officer",
+    "energy manager",
+    "corporate social responsibility manager"
+   ]
+  },
+  {
+   "esco": "Core green",
+   "worldBank": "Zero",
+   "roles": 19,
+   "examples": [
+    "sustainability manager",
+    "environmental protection manager"
+   ]
+  },
+  {
+   "esco": "Core green",
+   "worldBank": "Green",
+   "roles": 8,
+   "examples": [
+    "energy assessor"
+   ]
+  },
+  {
+   "esco": "Green elements",
+   "worldBank": "Green",
+   "roles": 6,
+   "examples": [
+    "environmental mining engineer"
+   ]
+  },
+  {
+   "esco": "Greening",
+   "worldBank": "Green-potential",
+   "roles": 4,
+   "examples": [
+    "hazardous waste technician"
+   ]
+  },
+  {
+   "esco": "Green elements",
+   "worldBank": "Zero",
+   "roles": 1,
+   "examples": [
+    "department manager"
+   ]
+  }
+ ],
+ "workforce": {
+  "outsourcedShare": {
+   "PTBA": 78.7,
+   "SMMT": 71.82,
+   "HRUM": 43.89,
+   "INDY": 38.26,
+   "AADI": 32.54,
+   "ITMG": 28.77,
+   "MBAP": 0.0
+  },
+  "trainingHours": {
+   "PTBA": 70.0,
+   "ITMG": 32.0,
+   "HRUM": 28.0,
+   "INDY": 26.95,
+   "BYAN": 22.0,
+   "KKGI": 19.7,
+   "GEMS": 17.29,
+   "MBAP": 10.0,
+   "AADI": 9.59,
+   "SMMT": 8.0
+  }
+ },
+ "provinces": [
+  {
+   "province": "East Kalimantan",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mining": [
+    122077,
+    130564,
+    154128,
+    168391,
+    169202
+   ],
+   "utilities": [
+    21938,
+    16877,
+    13581,
+    15533,
+    11569
+   ],
+   "total": [
+    1720361,
+    1746920,
+    1847295,
+    1976447,
+    1969739
+   ]
+  },
+  {
+   "province": "Central Kalimantan",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mining": [
+    90464,
+    96980,
+    135522,
+    136447,
+    151533
+   ],
+   "utilities": [
+    8266,
+    5597,
+    6462,
+    7727,
+    6464
+   ],
+   "total": [
+    1346437,
+    1344475,
+    1349875,
+    1402275,
+    1417683
+   ]
+  },
+  {
+   "province": "South Kalimantan",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mining": [
+    70180,
+    86667,
+    96475,
+    96183,
+    94351
+   ],
+   "utilities": [
+    10260,
+    11250,
+    13526,
+    10943,
+    18086
+   ],
+   "total": [
+    2109427,
+    2092225,
+    2079681,
+    2129276,
+    2153139
+   ]
+  },
+  {
+   "province": "South Sumatra",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mining": [
+    61287,
+    75036,
+    88052,
+    84301,
+    89197
+   ],
+   "utilities": [
+    16991,
+    21101,
+    26560,
+    28623,
+    23014
+   ],
+   "total": [
+    4179708,
+    4289704,
+    4399659,
+    4480100,
+    4492574
+   ]
+  },
+  {
+   "province": "North Kalimantan",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mining": [
+    10603,
+    12723,
+    10491,
+    12125,
+    15421
+   ],
+   "utilities": [
+    2371,
+    1872,
+    4002,
+    3909,
+    3653
+   ],
+   "total": [
+    338152,
+    353984,
+    372270,
+    378361,
+    380572
+   ]
+  }
+ ],
+ "mineOccupations": [
+  {
+   "isco": "8111",
+   "occupation": "Miners and quarriers",
+   "narrow": null,
+   "broad": 11.11,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "3117",
+   "occupation": "Mining and metallurgical technicians",
+   "narrow": null,
+   "broad": 12.5,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "8112",
+   "occupation": "Mineral and stone processing plant operators",
+   "narrow": null,
+   "broad": 10.0,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "7542",
+   "occupation": "Shotfirers and blasters",
+   "narrow": null,
+   "broad": 9.09,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "8113",
+   "occupation": "Well drillers and borers and related workers",
+   "narrow": null,
+   "broad": 10.0,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "8332",
+   "occupation": "Heavy truck and lorry drivers",
+   "narrow": null,
+   "broad": 33.33,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "8342",
+   "occupation": "Earthmoving and related plant operators",
+   "narrow": null,
+   "broad": null,
+   "tier": "Zero"
+  },
+  {
+   "isco": "3131",
+   "occupation": "Power production plant operators",
+   "narrow": 16.67,
+   "broad": 16.67,
+   "tier": "Green"
+  },
+  {
+   "isco": "7233",
+   "occupation": "Agricultural and industrial machinery mechanics and repairers",
+   "narrow": null,
+   "broad": 57.14,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "7412",
+   "occupation": "Electrical mechanics and fitters",
+   "narrow": null,
+   "broad": 57.14,
+   "tier": "Green-potential"
+  },
+  {
+   "isco": "2146",
+   "occupation": "Mining engineers, metallurgists and related professionals",
+   "narrow": null,
+   "broad": null,
+   "tier": "Zero"
+  },
+  {
+   "isco": "2114",
+   "occupation": "Geologists and geophysicists",
+   "narrow": 25.0,
+   "broad": 25.0,
+   "tier": "Green"
+  },
+  {
+   "isco": "2133",
+   "occupation": "Environmental protection professionals",
+   "narrow": 85.71,
+   "broad": 85.71,
+   "tier": "Green"
+  },
+  {
+   "isco": "2143",
+   "occupation": "Environmental engineers",
+   "narrow": 88.89,
+   "broad": 88.89,
+   "tier": "Green"
+  },
+  {
+   "isco": "3257",
+   "occupation": "Environmental and occupational health inspectors and associates",
+   "narrow": 40.0,
+   "broad": 50.0,
+   "tier": "Green"
+  },
+  {
+   "isco": "3132",
+   "occupation": "Incinerator and water treatment plant operators",
+   "narrow": 50.0,
+   "broad": 50.0,
+   "tier": "Green"
+  }
+ ],
+ "licence": [
+  {
+   "ticker": "PTRO",
+   "mineWorkforce": 226,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 1,
+   "reskilling": false
+  },
+  {
+   "ticker": "PTBA",
+   "mineWorkforce": 2184,
+   "licenceEnding": 2184,
+   "districts": [
+    "Muara Enim",
+    "Kota Samarinda"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "ADMR",
+   "mineWorkforce": 1069,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "GEMS",
+   "mineWorkforce": 2614,
+   "licenceEnding": 657,
+   "districts": [
+    "Bungo",
+    "Musi Banyuasin"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "ITMG",
+   "mineWorkforce": 3816,
+   "licenceEnding": 2632,
+   "districts": [
+    "Kutai Barat",
+    "Kutai Timur",
+    "Kutai Kartanegara",
+    "Tanah Laut"
+   ],
+   "transitionRoles": 0,
+   "reskilling": true
+  },
+  {
+   "ticker": "AADI",
+   "mineWorkforce": 4574,
+   "licenceEnding": 4574,
+   "districts": [
+    "Tabalong",
+    "Balangan"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "CUAN",
+   "mineWorkforce": 335,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "HRUM",
+   "mineWorkforce": 1690,
+   "licenceEnding": 1414,
+   "districts": [
+    "Kutai Kartanegara",
+    "Barito Utara"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "BYAN",
+   "mineWorkforce": 6525,
+   "licenceEnding": 5316,
+   "districts": [
+    "Kutai Kartanegara"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "MBAP",
+   "mineWorkforce": 739,
+   "licenceEnding": 739,
+   "districts": [
+    "Malinau"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "UNTR",
+   "mineWorkforce": 2468,
+   "licenceEnding": 638,
+   "districts": [
+    "Kapuas"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "ADRO",
+   "mineWorkforce": 1069,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "DSSA",
+   "mineWorkforce": 2994,
+   "licenceEnding": 1037,
+   "districts": [
+    "Musi Banyuasin",
+    "Bungo",
+    "Gunung Mas"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "INDY",
+   "mineWorkforce": 1627,
+   "licenceEnding": 1627,
+   "districts": [
+    "Paser"
+   ],
+   "transitionRoles": 0,
+   "reskilling": true
+  },
+  {
+   "ticker": "KKGI",
+   "mineWorkforce": 1190,
+   "licenceEnding": 239,
+   "districts": [
+    "Murung Raya"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "BUMI",
+   "mineWorkforce": 24139,
+   "licenceEnding": 22163,
+   "districts": [
+    "Kutai Timur",
+    "Tanah Bumbu",
+    "Kotabaru"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "MYOH",
+   "mineWorkforce": 0,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "SMMT",
+   "mineWorkforce": 239,
+   "licenceEnding": 239,
+   "districts": [
+    "Musi Rawas"
+   ],
+   "transitionRoles": 0,
+   "reskilling": false
+  },
+  {
+   "ticker": "DOID",
+   "mineWorkforce": 0,
+   "licenceEnding": 0,
+   "districts": [],
+   "transitionRoles": 0,
+   "reskilling": true
+  }
+ ],
+ "horizon": 2035,
+ "bps": {
+  "education": {
+   "year": 2025,
+   "shares": {
+    "farming": {
+     "workers": 41247117,
+     "seniorHighOrAbove": 21.3,
+     "vocationalHigh": 5.2,
+     "tertiary": 2.1
+    },
+    "mining": {
+     "workers": 1728814,
+     "seniorHighOrAbove": 47.5,
+     "vocationalHigh": 11.9,
+     "tertiary": 8.0
+    },
+    "manufacturing": {
+     "workers": 20308685,
+     "seniorHighOrAbove": 51.8,
+     "vocationalHigh": 22.3,
+     "tertiary": 6.5
+    },
+    "electricity": {
+     "workers": 363987,
+     "seniorHighOrAbove": 81.4,
+     "vocationalHigh": 30.4,
+     "tertiary": 22.4
+    },
+    "water": {
+     "workers": 596565,
+     "seniorHighOrAbove": 39.9,
+     "vocationalHigh": 15.2,
+     "tertiary": 7.2
+    },
+    "construction": {
+     "workers": 9543258,
+     "seniorHighOrAbove": 34.2,
+     "vocationalHigh": 12.3,
+     "tertiary": 4.4
+    },
+    "all": {
+     "workers": 146542264,
+     "seniorHighOrAbove": 48.1,
+     "vocationalHigh": 13.9,
+     "tertiary": 13.1
+    }
+   }
+  },
+  "wage": {
+   "year": 2025,
+   "provinces": [
+    {
+     "province": "East Kalimantan",
+     "farming": 4437670,
+     "mining": 6632753,
+     "manufacturing": 4978610,
+     "electricity": 5393154,
+     "water": 5007179,
+     "construction": 4361213,
+     "all": 4475944
+    },
+    {
+     "province": "Central Kalimantan",
+     "farming": 3251951,
+     "mining": 4253897,
+     "manufacturing": 3056312,
+     "electricity": 3327363,
+     "water": 3293592,
+     "construction": 3716973,
+     "all": 3451676
+    },
+    {
+     "province": "South Kalimantan",
+     "farming": 2937079,
+     "mining": 4975706,
+     "manufacturing": 2691398,
+     "electricity": 4572661,
+     "water": 3145805,
+     "construction": 2849386,
+     "all": 3164480
+    },
+    {
+     "province": "South Sumatra",
+     "farming": 2340552,
+     "mining": 6788283,
+     "manufacturing": 2947638,
+     "electricity": 4802398,
+     "water": 3889603,
+     "construction": 2742058,
+     "all": 3015055
+    },
+    {
+     "province": "North Kalimantan",
+     "farming": 2987674,
+     "mining": 5748893,
+     "manufacturing": 3925506,
+     "electricity": 4061738,
+     "water": 4595745,
+     "construction": 2973695,
+     "all": 3675921
+    }
+   ]
+  }
+ },
+ "standing": [
+  {
+   "ticker": "PLN",
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 1,
+    "governance": 3
+   },
+   "stagesWithEvidence": 5,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": null,
+   "licenceEnding": null,
+   "mineWorkforce": null
+  },
+  {
+   "ticker": "PTRO",
+   "layers": {
+    "required": 1,
+    "operations": 0,
+    "transition": 1,
+    "governance": 1
+   },
+   "stagesWithEvidence": 3,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 0,
+   "mineWorkforce": 226
+  },
+  {
+   "ticker": "PTBA",
+   "layers": {
+    "required": 8,
+    "operations": 10,
+    "transition": 0,
+    "governance": 6
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": 78.7,
+   "trainingHours": 70.0,
+   "reskilling": false,
+   "licenceEnding": 2184,
+   "mineWorkforce": 2184
+  },
+  {
+   "ticker": "ADMR",
+   "layers": {
+    "required": 8,
+    "operations": 6,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 3,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 0,
+   "mineWorkforce": 1069
+  },
+  {
+   "ticker": "GEMS",
+   "layers": {
+    "required": 7,
+    "operations": 3,
+    "transition": 0,
+    "governance": 4
+   },
+   "stagesWithEvidence": 3,
+   "outsourcedShare": null,
+   "trainingHours": 17.29,
+   "reskilling": false,
+   "licenceEnding": 657,
+   "mineWorkforce": 2614
+  },
+  {
+   "ticker": "ITMG",
+   "layers": {
+    "required": 8,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": 28.77,
+   "trainingHours": 32.0,
+   "reskilling": true,
+   "licenceEnding": 2632,
+   "mineWorkforce": 3816
+  },
+  {
+   "ticker": "AADI",
+   "layers": {
+    "required": 4,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": 32.54,
+   "trainingHours": 9.59,
+   "reskilling": false,
+   "licenceEnding": 4574,
+   "mineWorkforce": 4574
+  },
+  {
+   "ticker": "CUAN",
+   "layers": {
+    "required": 7,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 0,
+   "mineWorkforce": 335
+  },
+  {
+   "ticker": "HRUM",
+   "layers": {
+    "required": 1,
+    "operations": 3,
+    "transition": 0,
+    "governance": 3
+   },
+   "stagesWithEvidence": 5,
+   "outsourcedShare": 43.89,
+   "trainingHours": 28.0,
+   "reskilling": false,
+   "licenceEnding": 1414,
+   "mineWorkforce": 1690
+  },
+  {
+   "ticker": "BYAN",
+   "layers": {
+    "required": 5,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 5,
+   "outsourcedShare": null,
+   "trainingHours": 22.0,
+   "reskilling": false,
+   "licenceEnding": 5316,
+   "mineWorkforce": 6525
+  },
+  {
+   "ticker": "MBAP",
+   "layers": {
+    "required": 1,
+    "operations": 5,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 3,
+   "outsourcedShare": 0.0,
+   "trainingHours": 10.0,
+   "reskilling": false,
+   "licenceEnding": 739,
+   "mineWorkforce": 739
+  },
+  {
+   "ticker": "UNTR",
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 0,
+    "governance": 4
+   },
+   "stagesWithEvidence": 5,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 638,
+   "mineWorkforce": 2468
+  },
+  {
+   "ticker": "ADRO",
+   "layers": {
+    "required": 3,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 0,
+   "mineWorkforce": 1069
+  },
+  {
+   "ticker": "DSSA",
+   "layers": {
+    "required": 1,
+    "operations": 2,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 1037,
+   "mineWorkforce": 2994
+  },
+  {
+   "ticker": "INDY",
+   "layers": {
+    "required": 0,
+    "operations": 2,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": 38.26,
+   "trainingHours": 26.95,
+   "reskilling": true,
+   "licenceEnding": 1627,
+   "mineWorkforce": 1627
+  },
+  {
+   "ticker": "KKGI",
+   "layers": {
+    "required": 1,
+    "operations": 1,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 2,
+   "outsourcedShare": null,
+   "trainingHours": 19.7,
+   "reskilling": false,
+   "licenceEnding": 239,
+   "mineWorkforce": 1190
+  },
+  {
+   "ticker": "BUMI",
+   "layers": {
+    "required": 0,
+    "operations": 1,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 2,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": null,
+   "licenceEnding": 22163,
+   "mineWorkforce": 24139
+  },
+  {
+   "ticker": "MYOH",
+   "layers": {
+    "required": 1,
+    "operations": 0,
+    "transition": 0,
+    "governance": 1
+   },
+   "stagesWithEvidence": 2,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": false,
+   "licenceEnding": 0,
+   "mineWorkforce": 0
+  },
+  {
+   "ticker": "SMMT",
+   "layers": {
+    "required": 2,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 2,
+   "outsourcedShare": 71.82,
+   "trainingHours": 8.0,
+   "reskilling": false,
+   "licenceEnding": 239,
+   "mineWorkforce": 239
+  },
+  {
+   "ticker": "DOID",
+   "layers": {
+    "required": 0,
+    "operations": 0,
+    "transition": 0,
+    "governance": 0
+   },
+   "stagesWithEvidence": 4,
+   "outsourcedShare": null,
+   "trainingHours": null,
+   "reskilling": true,
+   "licenceEnding": 0,
+   "mineWorkforce": 0
+  }
+ ]
+}
