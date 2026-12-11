@@ -120,6 +120,15 @@
     "2024",
     "2025"
    ]
+  },
+  {
+   "file": "wage_by_province_sector_0000.json",
+   "var_id": 2475,
+   "domain": "0000",
+   "years": [
+    "2024",
+    "2025"
+   ]
   }
  ]
 }
