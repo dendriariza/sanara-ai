@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       doc_ids:
-        description: "doc_id(s), space-separated (e.g. ADRO_SR_2024_1a2b3c4d). Leave empty to process all un-extracted documents."
+        description: "doc_id(s), space-separated (e.g. ADRO_SR_2024_1a2b3c4d), or TICKER:YEAR for reports already read (e.g. ADRO:2024). Leave empty to process all un-extracted documents."
         required: false
         default: ""
       min_conf:
@@ -67,21 +67,36 @@ jobs:
 
       - name: Resolve documents
         id: docs
+        env:
+          DOC_IDS: ${{ github.event.inputs.doc_ids }}
         run: |
-          if [ -n "${{ github.event.inputs.doc_ids }}" ]; then
-            echo "docs=${{ github.event.inputs.doc_ids }}" >> "$GITHUB_OUTPUT"
-          else
-            python3 - <<'EOF' >> "$GITHUB_OUTPUT"
-          import os, psycopg
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import os, re, sys, psycopg
+          want = os.environ.get("DOC_IDS", "").split()
+          for w in want:
+              if not re.fullmatch(r"[A-Za-z0-9_:.-]+", w): sys.exit(f"doc_ids: not a doc_id or TICKER:YEAR: {w}")
           with psycopg.connect(os.environ["DATABASE_URL"]) as c, c.cursor() as cur:
-              cur.execute("""select d.doc_id from documents d
-                             where d.storage_path is not null
-                               and exists (select 1 from document_pages p where p.doc_id = d.doc_id)
-                               and not exists (select 1 from extraction_runs r where d.doc_id = any(r.doc_ids) and r.status='done')
-                             order by d.ticker, d.fiscal_year desc""")
-              print("docs=" + " ".join(r[0] for r in cur.fetchall()))
+              if not want:
+                  cur.execute("""select d.doc_id from documents d
+                                 where d.storage_path is not null
+                                   and exists (select 1 from document_pages p where p.doc_id = d.doc_id)
+                                   and not exists (select 1 from extraction_runs r where d.doc_id = any(r.doc_ids) and r.status='done')
+                                 order by d.ticker, d.fiscal_year desc""")
+                  docs = [r[0] for r in cur.fetchall()]
+              else:
+                  docs = []
+                  for w in want:        # TICKER:YEAR = every report of that company and year already read once (a targeted re-run)
+                      if ":" not in w: docs.append(w); continue
+                      t, y = w.split(":", 1)
+                      cur.execute("""select d.doc_id from documents d
+                                     where d.ticker = %s and d.fiscal_year = %s
+                                       and exists (select 1 from extraction_runs r where d.doc_id = any(r.doc_ids) and r.status='done')
+                                     order by d.doc_id""", (t.upper(), int(y)))
+                      got = [r[0] for r in cur.fetchall()]
+                      if not got: print(f"{w}: no report read yet, skipped", file=sys.stderr)
+                      docs += [g for g in got if g not in docs]
+          print("docs=" + " ".join(docs))
           EOF
-          fi
           cat "$GITHUB_OUTPUT"
 
       - name: Triage + extract

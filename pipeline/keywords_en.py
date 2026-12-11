@@ -59,3 +59,11 @@ KEYWORDS_EN = {
     "E04": ["ESG Leaders", "SRI-KEHATI", "ESG Quality 45", "ESG index", "IDX ESG"],
     "E05": ["sanctions", "sanction", "industrial relations dispute", "violation", "pollution", "fines", "non-compliance"],
 }
+
+# Green-jobs terms from the SANARA Green Vocabulary Library (built by vocab_to_keywords.py), added after the lists above.
+import json as _json, pathlib as _pathlib
+_g = _pathlib.Path(__file__).with_name("keywords_green.json")
+if _g.exists():
+    for _k, _v in _json.load(open(_g)).items():
+        _have = {x.lower() for x in KEYWORDS_EN.get(_k, [])}
+        KEYWORDS_EN[_k] = KEYWORDS_EN.get(_k, []) + [x for x in _v if x.lower() not in _have]
