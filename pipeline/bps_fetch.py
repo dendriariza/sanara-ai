@@ -16,7 +16,7 @@ OUT = Path("taxonomy/workers-green-jobs/bps")
 # provinces with the companies' mines, plus the national domain
 DOMAINS = {"0000": "Indonesia", "1600": "Sumatera Selatan", "6200": "Kalimantan Tengah",
            "6300": "Kalimantan Selatan", "6400": "Kalimantan Timur", "6500": "Kalimantan Utara"}
-KEYWORDS = ["bekerja", "pengangguran", "angkatan kerja", "lapangan pekerjaan", "pertambangan"]
+KEYWORDS = ["bekerja", "pengangguran", "angkatan kerja", "lapangan pekerjaan", "pertambangan", "upah", "gaji"]
 
 
 def key():
