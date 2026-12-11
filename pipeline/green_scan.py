@@ -7,7 +7,7 @@ taxonomy/workers-green-jobs/green_terms.json, and writes lib/wgj/green_scan.json
 
 A hit says the report writes about this kind of work; it is not a headcount. Role hits are the candidates for green roles.
 
-  python3 -I pipeline/green_scan.py [--reports reports]
+  python3 -I pipeline/green_scan.py [--reports reports] [--terms FILE] [--out FILE] [--tickers A,B]
 """
 import argparse, glob, json, re, subprocess
 from collections import defaultdict
@@ -36,10 +36,11 @@ def pages(pdf):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--reports", default="reports"); a = ap.parse_args()
-    spec = json.loads(TERMS.read_text()); cats = spec["categories"]
+    ap = argparse.ArgumentParser(); ap.add_argument("--reports", default="reports"); ap.add_argument("--terms", default=str(TERMS))
+    ap.add_argument("--out", default=str(OUT)); ap.add_argument("--tickers", default=""); a = ap.parse_args()
+    spec = json.loads(Path(a.terms).read_text()); cats = spec["categories"]
     C = json.loads(COMPANIES.read_text())["companies"]
-    coal = [t for t, v in C.items() if v.get("industry", "Coal mining") != "Banking"]
+    coal = a.tickers.split(",") if a.tickers else [t for t, v in C.items() if v.get("industry", "Coal mining") != "Banking"]
     role = re.compile(r"(?i)\b(?:%s)s?\b" % "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in sorted(spec["role_words"], key=len, reverse=True)))
     cred = re.compile(r"(?i)\b(?:%s)\w*" % "|".join(re.escape(w) for w in sorted(spec["credential_words"], key=len, reverse=True)))
     outsider = re.compile(r"(?i)\b(?:%s)\b" % "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in sorted(spec["outsider_words"], key=len, reverse=True)))
@@ -84,7 +85,7 @@ def main():
                           "roles": rl[:40], "terms": dict(sorted(found.items(), key=lambda x: -x[1])[:15]), "lines": lines}
             out["companies"].setdefault(t, {})[year] = {"doc": f"{kind} {year}", "pages": len(pp), "categories": res}
             print(f"{t} {year} ({len(pp)} pages): " + ", ".join(f"{k} {v['distinctRoles']}r/{v['credentialHits']}c/{v['pages']}p" for k, v in res.items()))
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
